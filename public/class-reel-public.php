@@ -12,6 +12,7 @@ class Ecommreels_Story_Public {
     }
 
     public function ecommreels_admin_enqueue_scripts() {
+        if ( is_singular() || is_page() || is_archive() ) {
             global $post;
             
             if ( isset( $post->post_content ) && has_shortcode( $post->post_content, 'ecommreels-reel' ) ) {
@@ -39,6 +40,7 @@ class Ecommreels_Story_Public {
                 wp_enqueue_style( $enqueue_style_name, ECOMMREELS_ASSETS . $enqueue_style_path, [], ECOMMREELS_VERSION, 'all' );
                 wp_enqueue_style( 'ecommreels-tailwind', ECOMMREELS_ASSETS . 'build/tailwind.css', [], ECOMMREELS_VERSION, 'all' );
             }
+        }
     }
 }
 
