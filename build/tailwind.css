@@ -830,6 +830,14 @@ video {
   aspect-ratio: 9/16;
 }
 
+.\!h-auto {
+  height: auto !important;
+}
+
+.\!h-full {
+  height: 100% !important;
+}
+
 .h-0 {
   height: 0px;
 }
@@ -897,6 +905,10 @@ video {
 
 .max-h-\[700px\] {
   max-height: 700px;
+}
+
+.\!w-full {
+  width: 100% !important;
 }
 
 .w-0 {

@@ -2,9 +2,9 @@
 Contributors: debuggersstudio
 Tags: video, story, reels
 Requires at least: 5.8
-Tested up to: 6.8
+Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 1.1.2
+Stable tag: 1.1.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -19,6 +19,9 @@ Using Reels on your home, product, shop or any other pages improves the shopping
 This WordPress plugin also lets customers shop directly from the videos and Images, making the buying process smoother. With many customization options, you can add Creative elements like captions, images, and calls-to-action, to  match the videos with your brand’s style. 
 
 EcommReels comes with lots of features that help you create interesting content and give your customers the experience they deserve.
+
+[Plugin Demo](https://wp.dstudio.asia/reels-wp/) | [Documentation](https://documentation.dstudio.asia/reels-wp/)
+
 
 ## EcommReels Features:
 
@@ -79,8 +82,12 @@ To add reels or story videos to your website, you can use the WordPress plugin E
 
 == Changelog ==
 
-= 1.1.2 =
+= 1.1.3 =
+Fixes & Improvements
+- Fixed image height/width issues to properly handle portrait vs. landscape.
 
+
+= 1.1.2 =
 New Features
 - Added **Prev/Next Button** for easier navigation through media files.
 - Introduced **Button Size Control** with a slider (range: 0.5 to 3).
