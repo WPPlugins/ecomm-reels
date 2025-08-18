@@ -62,6 +62,7 @@ class Ecommreels_Story_Admin {
      * Displays the story list page.
      */
     public function ecommreels_story_list_page() {
+        $is_stats = isset( $_GET['stats'] );
         $story_id = isset( $_GET['story'] ) ? intval( $_GET['story'] ) : null;
         $action = isset( $_GET['action'] ) ? sanitize_text_field( wp_unslash( $_GET['action'] ) ) : null;
 
@@ -71,7 +72,9 @@ class Ecommreels_Story_Admin {
             }
         }
 
-        if ( $story_id ) {
+        if ( $is_stats) {
+            echo '<div id="ecommreels-admin-story-stats"></div>';
+        } elseif ( $story_id ) {
             echo '<div id="ecommreels-admin-single-story"></div>';
         } elseif ( $action === 'create' ) {
             echo '<div id="ecommreels-create-story"></div>';

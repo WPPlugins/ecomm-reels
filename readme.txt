@@ -4,7 +4,7 @@ Tags: Shoppable video, UGC, reels, video carousel, product video
 Requires at least: 5.8
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 1.1.4
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -81,6 +81,13 @@ To add reels or story videos to your website, you can use the WordPress plugin R
 2. Search for "ReelsWP", Install & Activate it
 
 == Changelog ==
+
+= 1.2.0 =
+Update the UI
+- Updated Story Group Table design.
+- Added Stats Page.
+- Added Stats Page.
+- Added Side Panel in customization page for layout customization.
 
 = 1.1.4 =
 Fixes & Improvements
