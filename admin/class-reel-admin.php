@@ -32,8 +32,8 @@ class Ecommreels_Story_Admin {
 
         add_submenu_page(
             'my-reels',
-            __( 'ReelsWP - Dashboard', 'ecomm-reels' ),
-            __( 'Dashboard', 'ecomm-reels' ),
+            __( 'ReelsWP - All Reels', 'ecomm-reels' ),
+            __( 'All Reels', 'ecomm-reels' ),
             'manage_options',
             'my-reels',
             [ $this, 'ecommreels_story_list_page' ]
@@ -41,8 +41,8 @@ class Ecommreels_Story_Admin {
 
         add_submenu_page(
             'my-reels',
-            __( 'Add New Reel', 'ecomm-reels' ),
-            __( 'Add New Reel', 'ecomm-reels' ),
+            __( 'Add Reel', 'ecomm-reels' ),
+            __( 'Add Reel', 'ecomm-reels' ),
             'manage_options',
             'my-reels-add-new',
             [ $this, 'ecommreels_add_new_reel_page' ]
