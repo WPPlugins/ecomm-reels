@@ -4,7 +4,7 @@ Tags: Shoppable video, UGC, reels, video carousel, product video
 Requires at least: 5.8
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 1.2.1
+Stable tag: 1.2.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -82,46 +82,41 @@ To add reels or story videos to your website, you can use the WordPress plugin R
 
 == Changelog ==
 
+= 1.2.2 =
+Tweak: Ensured buttons on a single page have distinct colors.  
+New: Added warning before leaving the page without saving the story or styles.  
+Tweak: Updated story group table's icons.  
+
+
 = 1.2.1 =
-- Change page names:  
-  - "Dashboard" to "All Reels"  
-  - "Add New Reels" to "Add Reels"  
-- Make the "Save Style" button full-width and change the text to "Update."  
-- Add a label to the customization panel: "Layout Customization."  
-- Reposition the "Cancel Update" button next to the "Save Story" button and change the text to "Cancel."  
+Tweak: Changed page names — "Dashboard" → "All Reels", "Add New Reels" → "Add Reels".  
+Tweak: Made the "Save Style" button full-width and updated text to "Update".  
+New: Added label "Layout Customization" to the customization panel.  
+Tweak: Repositioned "Cancel Update" button next to "Save Story" and updated text to "Cancel".  
 
 = 1.2.0 =
-Update the UI
-- Updated Story Group Table design.
-- Added Stats Page.
-- Added Stats Page.
-- Added Side Panel in customization page for layout customization.
+Tweak: Updated Story Group Table design.  
+New: Added Stats Page.  
+New: Added Side Panel in customization page for layout customization.  
 
 = 1.1.4 =
-Fixes & Improvements
-- Fixed Thumbnails responsive issues on user end.
-- Add a button in customization page to go to the dashboard.
-
+Fix: Resolved thumbnails responsiveness issues on user end.  
+New: Added button in customization page to quickly navigate to the dashboard.  
 
 = 1.1.3 =
-Fixes & Improvements
-- Fixed image height/width issues to properly handle portrait vs. landscape.
-
+Fix: Corrected image height/width handling for portrait vs. landscape images.  
 
 = 1.1.2 =
-New Features
-- Added **Prev/Next Button** for easier navigation through media files.
-- Introduced **Button Size Control** with a slider (range: 0.5 to 3).
-- Added **Font Size Control** to adjust text appearance dynamically.
-- Enabled **Text and Button Editing** via double-click interaction.
+New: Added **Prev/Next Button** for easier navigation through media files.  
+New: Introduced **Button Size Control** with a slider (range: 0.5 to 3).  
+New: Added **Font Size Control** to adjust text appearance dynamically.  
+New: Enabled **Text and Button Editing** via double-click interaction.  
+Fix: Corrected image height/width handling for portrait vs. landscape images.  
+Fix: Corrected video height and width rendering to respect aspect ratio.  
+Fix: Resolved video auto-play issues across sessions.  
+Fix: Fixed play/pause toggle logic to behave consistently.  
+Tweak: Adjusted file indicator animation duration for better playback sync.  
+Tweak: Improved progress bar animation for smoother transitions.  
 
-Fixes & Improvements
-- Fixed image height/width issues to properly handle portrait vs. landscape.
-- Fixed video height and width rendering to respect aspect ratio.
-- Resolved video auto-play issues across sessions.
-- Fixed play/pause toggle logic to behave consistently.
-- Adjusted file indicator animation duration for better playback sync.
-- Improved progress bar animation for smoother transitions.
-
-= 1.0.1 
-- Initial stable release
+= 1.0.1 =
+Initial stable release.
