@@ -11,27 +11,27 @@ if ( !defined( 'ABSPATH' ) ) {
 class Ecommreels_Main {
     public function __construct()
     {
-        $this->ecommreels_load_plugin_textdomain();
+        // $this->ecommreels_load_plugin_textdomain();
         $this->ecommreels_load_file_dependecies();
         $this->ecommreels_install_tables();
     }
 
-    public function ecommreels_load_plugin_textdomain()
-    {
-        load_plugin_textdomain( 'ecomm-reels', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
-    }
+    // public function ecommreels_load_plugin_textdomain()
+    // {
+    //     load_plugin_textdomain( 'ecomm-reels', false, dirname( plugin_basename( __FILE__ ) ) . '/languages' );
+    // }
 
     public function ecommreels_load_file_dependecies()
     {
         $files = [
-            'admin/' . ECOMMREELS_FILE_PRFIX . 'reel-admin.php',
-            'public/' . ECOMMREELS_FILE_PRFIX . 'reel-public.php',
-            'api/' . ECOMMREELS_FILE_PRFIX . 'reels-info.php',
-            'api/' . ECOMMREELS_FILE_PRFIX . 'single-reel-info.php',
-            'api/' . ECOMMREELS_FILE_PRFIX . 'create-reel.php',
-            'api/' . ECOMMREELS_FILE_PRFIX . 'delete-reel.php',
-            'api/' . ECOMMREELS_FILE_PRFIX . 'store-clicks.php',
-            'api/' . ECOMMREELS_FILE_PRFIX . 'reel-views.php',
+            'admin/' . ECOMMREELS_FILE_PREFIX . 'reel-admin.php',
+            'public/' . ECOMMREELS_FILE_PREFIX . 'reel-public.php',
+            'api/' . ECOMMREELS_FILE_PREFIX . 'reels-info.php',
+            'api/' . ECOMMREELS_FILE_PREFIX . 'single-reel-info.php',
+            'api/' . ECOMMREELS_FILE_PREFIX . 'create-reel.php',
+            'api/' . ECOMMREELS_FILE_PREFIX . 'delete-reel.php',
+            'api/' . ECOMMREELS_FILE_PREFIX . 'store-clicks.php',
+            'api/' . ECOMMREELS_FILE_PREFIX . 'reel-views.php',
         ];
 
         foreach ( $files as $file ) {
