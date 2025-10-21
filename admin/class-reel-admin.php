@@ -76,14 +76,16 @@ class Ecommreels_Story_Admin
         }
 
         wp_enqueue_media();
-        wp_enqueue_script(
-            'ecommreels-ecomm-reels-build-script',
-            ECOMMREELS_ASSETS . 'build/index.js',
-            ['react', 'react-jsx-runtime', 'wp-dom-ready', 'wp-element', 'wp-i18n'],
-            WP_REELS_VER,
-            true
-        );
 
+        if (!class_exists('ReelsWPPro_Main')) {
+            wp_enqueue_script(
+                'ecommreels-ecomm-reels-build-script',
+                ECOMMREELS_ASSETS . 'build/index.js',
+                ['react', 'react-jsx-runtime', 'wp-dom-ready', 'wp-element', 'wp-i18n'],
+                WP_REELS_VER,
+                true
+            );
+        }
         wp_localize_script(
             'ecommreels-ecomm-reels-build-script',
             'ecommreelsInfo',

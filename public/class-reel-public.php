@@ -20,14 +20,15 @@ class Ecommreels_Story_Public
 
             if (isset($post->post_content) && has_shortcode($post->post_content, 'ecommreels-reel')) {
                 // Enqueue the main script
-                wp_enqueue_script(
-                    'ecommreels-ecomm-reels-build-script',
-                    ECOMMREELS_ASSETS . 'build/index.js',
-                    ['react', 'react-jsx-runtime', 'wp-dom-ready', 'wp-element', 'wp-i18n'],
-                    WP_REELS_VER,
-                    true
-                );
-
+                if (!class_exists('ReelsWPPro_Main')) {
+                    wp_enqueue_script(
+                        'ecommreels-ecomm-reels-build-script',
+                        ECOMMREELS_ASSETS . 'build/index.js',
+                        ['react', 'react-jsx-runtime', 'wp-dom-ready', 'wp-element', 'wp-i18n'],
+                        WP_REELS_VER,
+                        true
+                    );
+                }
                 $nonce = wp_create_nonce('wp_rest');
                 // Pass all needed API data at once
                 wp_localize_script('ecommreels-ecomm-reels-build-script', 'ecommreelsInfo', [

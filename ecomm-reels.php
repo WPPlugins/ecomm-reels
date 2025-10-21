@@ -2,7 +2,7 @@
 /*
  * Plugin Name:       ReelsWP – Shoppable Videos & UGC Carousels for WooCommerce
  * Description:       Add user-generated videos or images to your website to give customers a better look at products and shop directly from the videos or images.
- * Version:           2.0.0
+ * Version:           2.0.1
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Debuggers Studio
@@ -19,7 +19,7 @@ define('ECOMMREELS_FILE', __FILE__);
 define('ECOMMREELS_PATH', plugin_dir_path(__FILE__));
 define('ECOMMREELS_ASSETS', plugins_url('/', __FILE__));
 define('ECOMMREELS_FILE_PREFIX', 'class-');
-define('WP_REELS_VER', '2.0.0');
+define('WP_REELS_VER', '2.0.1');
 
 // 1) Composer autoloader (optional, guarded)
 $autoload = ECOMMREELS_PATH . 'vendor/autoload.php';
@@ -34,6 +34,8 @@ require_once ECOMMREELS_PATH . 'includes/api/ReelsWP_Router.php';
 // require_once ECOMMREELS_PATH . 'includes/class-api.php';
 require_once ECOMMREELS_PATH . 'includes/class-db.php';
 require_once ECOMMREELS_PATH . 'includes/class-upgrader.php';
+
+require_once ECOMMREELS_PATH . 'includes/class-feedback.php';
 // 3) Activation: fresh installs create schema
 register_activation_hook(ECOMMREELS_FILE, ['WP_Reels_DB', 'activate']);
 
