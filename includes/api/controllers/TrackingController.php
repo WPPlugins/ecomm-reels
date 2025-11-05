@@ -6,11 +6,12 @@ use WP_REST_Server;
 use WP_REST_Request;
 use WP_REST_Response;
 use WP_REST_Controller;
+use WP_Error;
 
 use ReelsWP\domain\repositories\StoriesRepo;
 use ReelsWP\domain\repositories\SettingsRepo;
 use ReelsWP\domain\repositories\TrackingRepo;
-use ReelsWP\domain\services\Renderer;
+use ReelsWP\domain\repositories\GroupsRepo;
 use ReelsWP\domain\services\RateLimiter;
 // (Optional) use ReelsWP\domain\services\Analytics;
 
@@ -21,18 +22,29 @@ class TrackingController extends WP_REST_Controller
 
   /** @var TrackingRepo */
   private $repo;
+  private $stories_repo;
+  private $groups_repo;
 
   public function __construct()
   {
     $this->namespace = 'wp-reels/v1';
     $this->repo = new TrackingRepo();
+    $this->stories_repo = new StoriesRepo();
+    $this->groups_repo = new GroupsRepo();
   }
 
   public function register_routes()
   {
 
+    // GET stories for a group
+    register_rest_route($this->namespace, '/stories/(?P<group_id>\d+)', [
+      'methods'             => WP_REST_Server::READABLE,
+      'callback'            => [$this, 'get_stories_by_group'],
+      'permission_callback' => '__return_true',
+    ]);
+
     // Public: story view
-    register_rest_route($this->namespace, '/groups/(?P<group_id>\d+)/stories/(?P<id>\d+)/view', [
+    register_rest_route($this->namespace, '/group/(?P<group_id>\d+)/story/(?P<id>\d+)/view', [
       'methods'             => WP_REST_Server::CREATABLE,
       'callback'            => [$this, 'increment_view'],
       'permission_callback' => '__return_true',
@@ -58,19 +70,8 @@ class TrackingController extends WP_REST_Controller
       ],
     ]);
 
-    // Public: render group (cached)
-    register_rest_route($this->namespace, '/render/(?P<group_id>\d+)', [
-      'methods'             => WP_REST_Server::READABLE,
-      'callback'            => [$this, 'render_group'],
-      'permission_callback' => '__return_true',
-      'args'                => [
-        // 'group_id' => [ 'validate_callback' => 'is_numeric' ],
-        'flush'    => ['required' => false, 'type' => 'boolean'], // admin-only if you later add flush
-      ],
-    ]);
-
     // Get group stats
-    register_rest_route($this->namespace, '/groups/(?P<group_id>\d+)/stats', [
+    register_rest_route($this->namespace, '/group/(?P<group_id>\d+)/stats', [
       'methods'             => WP_REST_Server::READABLE,
       'callback'            => [$this, 'get_group_stats'],
       'permission_callback' => function () {
@@ -83,6 +84,29 @@ class TrackingController extends WP_REST_Controller
         // ],
       ],
     ]);
+  }
+
+  public function get_stories_by_group(WP_REST_Request $req)
+  {
+    try {
+      $group_id = (int) $req['group_id'];
+
+      $group = $this->groups_repo->get_by_id($group_id);
+      if (!$group) {
+        return new WP_Error('group_not_found', 'Invalid group ID', ['status' => 404]);
+      }
+
+      $stories = $this->stories_repo->get_stories_by_group($group_id);
+
+      $group['stories'] = $stories;
+
+      return rest_ensure_response(new WP_REST_Response($group, 200));
+    } catch (\Throwable $e) {
+      return rest_ensure_response(new WP_REST_Response([
+        'error'   => 'get_failed',
+        'message' => $e->getMessage(),
+      ], 500));
+    }
   }
 
   public function increment_view(WP_REST_Request $req)
@@ -103,36 +127,11 @@ class TrackingController extends WP_REST_Controller
 
       StoriesRepo::increment_view($id);
 
-      if ($group_id) {
-        Renderer::build_render_json_for_group($group_id, true);
-      }
-
       // (Optional) Analytics::log_event('view', ['story_id'=>$id]);
       return rest_ensure_response(new WP_REST_Response(['ok' => true], 200));
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
         'error'   => 'increment_failed',
-        'message' => $e->getMessage(),
-      ], 500));
-    }
-  }
-
-
-
-  public function render_group(WP_REST_Request $req)
-  {
-    try {
-      $gid    = (int) $req['group_id'];
-      $render = Renderer::build_render_json_for_group($gid, false);
-      if (empty($render)) {
-        return rest_ensure_response(new WP_REST_Response([
-          'error' => 'not_found',
-        ], 404));
-      }
-      return rest_ensure_response(new WP_REST_Response($render, 200));
-    } catch (\Throwable $e) {
-      return rest_ensure_response(new WP_REST_Response([
-        'error'   => 'render_failed',
         'message' => $e->getMessage(),
       ], 500));
     }

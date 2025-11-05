@@ -6,37 +6,47 @@ namespace ReelsWP\domain\repositories;
 // includes/domain/repositories/class-stories-repo.php
 defined('ABSPATH') || exit;
 
+use ReelsWP\domain\repositories\FilesRepo;
+
 class StoriesRepo extends BaseRepo
 {
+	private $files_repo;
 
-	public function create(int $group_id, array $in): array
+	public function __construct()
+	{
+		parent::__construct();
+		$this->files_repo = new FilesRepo();
+	}
+
+	public function create(array $in): array
 	{
 		$uuid  = !empty($in['story_uuid']) ? sanitize_text_field($in['story_uuid']) : wp_generate_uuid4();
 		$title = isset($in['title']) ? sanitize_text_field($in['title']) : null;
-		$oi    = isset($in['order_index']) ? (int)$in['order_index'] : 0;
 
 		$this->wpdb->insert("{$this->p}reels_stories", [
-			'group_id'    => $group_id,
 			'story_uuid'  => $uuid,
 			'title'       => $title,
 			'view_count'  => 0,
-			'order_index' => $oi,
-			'is_active'   => 1,
-		], ['%d', '%s', '%s', '%d', '%d', '%d']);
+		], ['%s', '%s', '%d']);
+
+		$story_id = (int)$this->wpdb->insert_id;
+
+		if (!empty($in['group_id'])) {
+			$this->add_to_group($story_id, (int)$in['group_id']);
+		}
 
 		return [
-			'id'        => (int)$this->wpdb->insert_id,
+			'id'        => $story_id,
 			'story_uuid' => $uuid,
-			'group_id'  => $group_id,
 		];
 	}
 
-	/** Returns the parent group_id so controllers can rebuild render_json. */
-	public function update(int $id, array $in): int
+
+	public function update(int $id, array $in): ?array
 	{
 		$fields = [];
 		$fmts = [];
-		$map = ['title' => '%s', 'order_index' => '%d', 'is_active' => '%d'];
+		$map = ['title' => '%s'];
 		foreach ($map as $k => $fmt) {
 			if (array_key_exists($k, $in)) {
 				$fields[$k] = $in[$k];
@@ -46,14 +56,91 @@ class StoriesRepo extends BaseRepo
 		if ($fields) {
 			$this->wpdb->update("{$this->p}reels_stories", $fields, ['id' => $id], $fmts, ['%d']);
 		}
-		return $this->group_id_from_story($id);
+		return $this->get_by_id($id);
 	}
 
 	public function delete(int $id): int
 	{
-		$gid = $this->group_id_from_story($id);
+		$this->wpdb->delete("{$this->p}reels_groups_stories", ['story_id' => $id], ['%d']);
 		$this->wpdb->delete("{$this->p}reels_stories", ['id' => $id], ['%d']);
-		return $gid;
+		return $id;
+	}
+
+	public function get_by_id(int $id): ?array
+	{
+		$sql = $this->wpdb->prepare(
+			"SELECT * FROM {$this->p}reels_stories WHERE id = %d",
+			$id
+		);
+		$story = $this->wpdb->get_row($sql, ARRAY_A);
+		if ($story) {
+			$story['files'] = $this->files_repo->get_files_by_story($id);
+		}
+		return $story;
+	}
+
+	public function add_to_group(int $story_id, int $group_id): void
+	{
+		$this->wpdb->replace("{$this->p}reels_groups_stories", [
+			'story_id' => $story_id,
+			'group_id' => $group_id,
+		], ['%d', '%d']);
+	}
+
+	public function remove_from_group(int $story_id, int $group_id): void
+	{
+		$this->wpdb->delete("{$this->p}reels_groups_stories", [
+			'story_id' => $story_id,
+			'group_id' => $group_id,
+		], ['%d', '%d']);
+	}
+
+	public function remove_all_stories_from_group(int $group_id): void
+	{
+		$this->wpdb->delete("{$this->p}reels_groups_stories", ['group_id' => $group_id], ['%d']);
+	}
+
+	public function get_stories_by_group(int $group_id): array
+	{
+		$sql = $this->wpdb->prepare(
+			"SELECT s.* FROM {$this->p}reels_stories s JOIN {$this->p}reels_groups_stories gs ON s.id = gs.story_id WHERE gs.group_id = %d ORDER BY gs.id ASC",
+			$group_id
+		);
+		$stories = $this->wpdb->get_results($sql, ARRAY_A);
+
+		foreach ($stories as &$story) {
+			$story['files'] = $this->files_repo->get_files_by_story($story['id']);
+		}
+
+		return $stories;
+	}
+
+	public function get_all(): array
+	{
+		$stories = $this->wpdb->get_results("SELECT * FROM {$this->p}reels_stories ORDER BY id DESC", ARRAY_A);
+
+		foreach ($stories as &$story) {
+			$story['files'] = $this->files_repo->get_files_by_story($story['id']);
+		}
+
+		return $stories;
+	}
+
+	public function get_all_not_in_group(int $group_id): array
+	{
+		$sql = $this->wpdb->prepare(
+			"SELECT * FROM {$this->p}reels_stories
+			 WHERE id NOT IN (SELECT story_id FROM {$this->p}reels_groups_stories WHERE group_id = %d)
+			 ORDER BY id DESC",
+			$group_id
+		);
+		$stories = $this->wpdb->get_results($sql, ARRAY_A);
+
+		foreach ($stories as &$story) {
+			$story['files'] = $this->files_repo->get_files_by_story($story['id']);
+		}
+
+		return $stories;
 	}
 
 	public static function increment_view(int $id): void
@@ -64,24 +151,6 @@ class StoriesRepo extends BaseRepo
 			"UPDATE {$p}reels_stories SET view_count = view_count + 1 WHERE id=%d",
 			$id
 		));
-	}
-
-	public function get_stories_by_group(int $group_id): array
-	{
-		$sql = $this->wpdb->prepare(
-			"SELECT * FROM {$this->p}reels_stories WHERE group_id = %d ORDER BY id ASC",
-			$group_id
-		);
-		$stories = $this->wpdb->get_results($sql, ARRAY_A);
-
-		$filesRepo = new FilesRepo();
-		foreach ($stories as &$story) {
-			if (isset($story['id'])) {
-				$story['files'] = $filesRepo->get_files_by_story((int)$story['id']);
-			}
-		}
-
-		return $stories;
 	}
 
 	public function get_next_undefined_name(): string
@@ -109,14 +178,5 @@ class StoriesRepo extends BaseRepo
 		$parts = explode(' ', $last_name);
 		$number = (int) end($parts);
 		return $base_name . ' ' . ($number + 1);
-	}
-
-	/** Helpers */
-	public function group_id_from_story(int $story_id): int
-	{
-		return (int)$this->wpdb->get_var($this->wpdb->prepare(
-			"SELECT group_id FROM {$this->p}reels_stories WHERE id=%d",
-			$story_id
-		));
 	}
 }

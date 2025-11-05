@@ -73,10 +73,11 @@ class TrackingRepo extends BaseRepo
         ), ARRAY_A);
 
         $stories = $this->wpdb->get_results($this->wpdb->prepare(
-            "SELECT id as story_id, title, view_count
-         FROM {$this->p}reels_stories
-         WHERE group_id = %d
-         ORDER BY order_index ASC",
+            "SELECT s.id as story_id, s.title, s.view_count
+               FROM {$this->p}reels_stories s
+               JOIN {$this->p}reels_groups_stories gs ON s.id = gs.story_id
+              WHERE gs.group_id = %d
+           ORDER BY s.id ASC",
             $group_id
         ), ARRAY_A);
 

@@ -1,7 +1,5 @@
 <?php
 
-use ReelsWP\domain\services\Renderer;
-
 defined('ABSPATH') || exit;
 
 class WP_Reels_Migrate_Legacy
@@ -59,9 +57,8 @@ class WP_Reels_Migrate_Legacy
             'slug'        => $slug,
             'group_name'  => $gname,
             'styles_json' => null,
-            'render_json' => null,
-            'order_index' => 0,
-        ], ['%d', '%s', '%s', '%s', '%d', '%d']);
+            'created_by'  => null,
+        ], ['%d', '%s', '%s', '%s', '%d']);
 
         $group_id = (int) $wpdb->get_var($wpdb->prepare(
             "SELECT id FROM {$p}reels_groups WHERE slug=%s",
@@ -81,25 +78,26 @@ class WP_Reels_Migrate_Legacy
             );
         }
 
-        $sidx = 0;
         foreach (($json['stories'] ?? []) as $s) {
             $story_uuid = !empty($s['_id']) ? $s['_id'] : wp_generate_uuid4();
 
             $wpdb->replace("{$p}reels_stories", [
-                'group_id'    => $group_id,
                 'story_uuid'  => $story_uuid,
                 'title'       => $s['title'] ?? null,
                 'view_count'  => (int) ($s['views'] ?? 0),
-                'order_index' => $sidx++,
-                'is_active'   => 1,
-            ], ['%d', '%s', '%s', '%d', '%d', '%d']);
+            ], ['%s', '%s', '%d']);
 
             $story_id = (int) $wpdb->get_var($wpdb->prepare(
                 "SELECT id FROM {$p}reels_stories WHERE story_uuid=%s",
                 $story_uuid
             ));
 
-            $fidx = 0;
+            if ($story_id && $group_id) {
+                $wpdb->replace("{$p}reels_groups_stories", [
+                    'group_id' => $group_id,
+                    'story_id' => $story_id,
+                ], ['%d', '%d']);
+            }
 
             foreach (($s['files'] ?? []) as $f) {
                 $file_uuid = !empty($f['_id']) ? $f['_id'] : wp_generate_uuid4();
@@ -123,7 +121,6 @@ class WP_Reels_Migrate_Legacy
                     'text_properties'     => $textJson,
                     'button_properties' => $buttonJson,
                     'image_properties'  => $imageJson,
-                    'order_index'            => $fidx++,
                 ], [
                     '%d',
                     '%s',
@@ -132,8 +129,7 @@ class WP_Reels_Migrate_Legacy
                     '%s',
                     '%s',
                     '%s',
-                    '%s',
-                    '%d'
+                    '%s'
                 ]);
 
                 if (!empty($buttonProps)) {
@@ -156,16 +152,11 @@ class WP_Reels_Migrate_Legacy
                                 'campaign_name' => $button['campaignName'] ?? null,
                                 'click_count'   => (int) ($button['clickCount'] ?? 0),
                             ],
-                            ['%d', '%d', '%s', '%s', '%s', '%s', '%d']
+                            ['%d', '%d', '%s', '%s', '%s', '%s', '%s', '%d']
                         );
                     }
                 }
             }
         }
-
-        // Build & save render_json (implement your own builder)
-        // if (function_exists('wp_reels_build_render_json_for_group')) {
-        Renderer::build_render_json_for_group($group_id);
-        // }
     }
 }

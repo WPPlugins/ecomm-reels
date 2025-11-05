@@ -6,9 +6,10 @@ use WP_REST_Server;
 use WP_REST_Request;
 use WP_REST_Response;
 use WP_REST_Controller;
+use WP_Error;
 use ReelsWP\domain\repositories\StoriesRepo;
 use ReelsWP\domain\repositories\FilesRepo;
-use ReelsWP\domain\services\Renderer;
+use ReelsWP\domain\repositories\GroupsRepo;
 
 defined('ABSPATH') || exit;
 
@@ -16,16 +17,25 @@ class StoriesController extends WP_REST_Controller
 {
   /** @var StoriesRepo */
   private $repo;
+  private $groups_repo;
 
   public function __construct()
   {
     $this->namespace = 'wp-reels/v1';
-    $this->rest_base = 'stories';
+    $this->rest_base = 'story';
     $this->repo      = new StoriesRepo();
+    $this->groups_repo = new GroupsRepo();
   }
 
   public function register_routes()
   {
+
+    // GET single story
+    register_rest_route($this->namespace, '/' . $this->rest_base . '/(?P<id>\d+)', [
+      'methods'             => WP_REST_Server::READABLE,
+      'callback'            => [$this, 'get_item'],
+      'permission_callback' => [$this, 'permission_admin'],
+    ]);
 
     // DELETE story
     register_rest_route($this->namespace, '/' . $this->rest_base . '/(?P<id>\d+)', [
@@ -34,23 +44,125 @@ class StoriesController extends WP_REST_Controller
       'permission_callback' => [$this, 'permission_admin'],
     ]);
 
-    // GET stories for a group
-    register_rest_route($this->namespace, '/groups/(?P<group_id>\d+)/stories', [
-      'methods'             => WP_REST_Server::READABLE,
-      'callback'            => [$this, 'get_stories_by_group'],
+    // SET stories for a group (or create new group)
+    register_rest_route($this->namespace, '/stories/manage-group-stories', [
+      'methods'             => WP_REST_Server::EDITABLE,
+      'callback'            => [$this, 'set_stories_for_group'],
       'permission_callback' => [$this, 'permission_admin'],
+      'args'                => [
+        'group_id' => [
+          'required' => false,
+          'type' => 'integer',
+        ],
+        'group_name' => [
+          'required' => false,
+          'type' => 'string',
+        ],
+        'styles' => [
+          'required' => false,
+          'type' => 'json'
+        ],
+        'story_ids' => [
+          'required' => true,
+          'type' => 'array',
+          'items' => [
+            'type' => 'integer',
+          ],
+        ],
+      ],
+    ]);
+
+    // GET all stories
+    register_rest_route($this->namespace, '/stories', [
+      'methods'             => WP_REST_Server::READABLE,
+      'callback'            => [$this, 'get_items'],
+      'permission_callback' => [$this, 'permission_admin'],
+      'args'                => [
+        'group_id' => [
+          'required' => false,
+          'type' => 'integer',
+        ],
+      ],
     ]);
   }
 
-  public function get_stories_by_group($req)
+  public function get_items($req)
   {
     try {
-      $group_id = (int) $req['group_id'];
-      $stories = $this->repo->get_stories_by_group($group_id);
+      $group_id = !empty($req['group_id']) ? (int) $req['group_id'] : null;
+
+      if ($group_id) {
+        $stories = $this->repo->get_all_not_in_group($group_id);
+      } else {
+        $stories = $this->repo->get_all();
+      }
+
       return rest_ensure_response(new WP_REST_Response($stories, 200));
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
         'error'   => 'get_failed',
+        'message' => $e->getMessage(),
+      ], 500));
+    }
+  }
+
+  public function get_item($req)
+  {
+    try {
+      $id = (int) $req['id'];
+      $story = $this->repo->get_by_id($id);
+      if (!$story) {
+        return new WP_Error('story_not_found', 'Invalid story ID', ['status' => 404]);
+      }
+      return rest_ensure_response(new WP_REST_Response($story, 200));
+    } catch (\Throwable $e) {
+      return rest_ensure_response(new WP_REST_Response([
+        'error'   => 'get_failed',
+        'message' => $e->getMessage(),
+      ], 500));
+    }
+  }
+
+  public function set_stories_for_group($req)
+  {
+    try {
+      $group_id = (int) ($req['group_id'] ?? null);
+      $story_ids = $req['story_ids'];
+      $group_name = $req['group_name'] ?? '';
+      $styles = $req['styles'] ?? '';
+
+      if (!$group_id) {
+        $group_data = [
+          'group_name' => $group_name,
+          'styles' => $styles,
+        ];
+        $new_group = $this->groups_repo->create($group_data);
+        $group_id = $new_group['id'];
+      } else {
+        $group_data = [
+          'group_name' => $group_name,
+          'styles' => $styles,
+        ];
+        $this->groups_repo->update($group_id, $group_data);
+      }
+
+      // If group_id is still 0, something went wrong or no stories to add
+      if (!$group_id) {
+        return new WP_Error('group_creation_failed', 'Could not create or find a group.', ['status' => 500]);
+      }
+
+      $this->repo->remove_all_stories_from_group($group_id);
+
+      if (!empty($story_ids)) {
+        foreach ($story_ids as $story_id) {
+          $this->repo->add_to_group((int) $story_id, $group_id);
+        }
+      }
+
+      return rest_ensure_response(new WP_REST_Response(['status' => 'ok', 'group_id' => $group_id], 200));
+    } catch (\Throwable $e) {
+      return rest_ensure_response(new WP_REST_Response([
+        'error'   => 'set_stories_failed',
         'message' => $e->getMessage(),
       ], 500));
     }
@@ -67,12 +179,9 @@ class StoriesController extends WP_REST_Controller
       $id  = (int) $req['id'];
       $files_repo = new FilesRepo();
       $files_repo->delete_files_by_story($id);
-      $gid = (int) $this->repo->delete($id);
+      $deleted_id = $this->repo->delete($id);
 
-      Renderer::build_render_json_for_group($gid, true);
-
-      // 204 No Content is idiomatic for deletes, but 200 is fine if you prefer JSON
-      return rest_ensure_response(new WP_REST_Response(['ok' => true], 200));
+      return rest_ensure_response(new WP_REST_Response(['id' => $deleted_id], 200));
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
         'error'   => 'delete_failed',

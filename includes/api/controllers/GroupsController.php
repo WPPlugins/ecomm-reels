@@ -7,7 +7,6 @@ use WP_REST_Request;
 use WP_REST_Response;
 use WP_REST_Controller;
 use ReelsWP\domain\repositories\GroupsRepo;
-use ReelsWP\domain\services\Renderer;
 
 defined('ABSPATH') || exit;
 
@@ -19,7 +18,7 @@ class GroupsController extends WP_REST_Controller
   public function __construct()
   {
     $this->namespace = 'wp-reels/v1';
-    $this->rest_base = 'groups';
+    $this->rest_base = 'group';
     $this->repo = new GroupsRepo();
   }
 
@@ -27,23 +26,21 @@ class GroupsController extends WP_REST_Controller
   {
 
     // (Optional) LIST groups for admin UI
-    register_rest_route($this->namespace, '/' . $this->rest_base, [
+    register_rest_route($this->namespace, '/groups', [
       'methods' => WP_REST_Server::READABLE,
       'callback' => [$this, 'list_items'],
       'permission_callback' => [$this, 'permission_admin'],
     ]);
 
-
-
-    // UPDATE group
-    register_rest_route($this->namespace, '/' . $this->rest_base . '/(?P<id>\d+)', [
-      'methods' => WP_REST_Server::EDITABLE,
-      'callback' => [$this, 'update_item'],
+    // CREATE/UPDATE group
+    register_rest_route($this->namespace, '/' . $this->rest_base, [
+      'methods' => WP_REST_Server::CREATABLE,
+      'callback' => [$this, 'upsert_item'],
       'permission_callback' => [$this, 'permission_admin'],
       'args' => [
+        'id' => ['required' => false, 'type' => 'integer'],
         'group_name' => ['required' => false, 'type' => 'string'],
         'styles' => ['required' => false, 'type' => 'json'],
-        'order_index' => ['required' => false, 'type' => 'integer']
       ],
     ]);
 
@@ -67,12 +64,21 @@ class GroupsController extends WP_REST_Controller
       $args = [
         'per_page' => (int) ($req['per_page'] ?? 50),
         'page' => (int) ($req['page'] ?? 1),
-        'orderby' => $req['orderby'] ?? 'order_index', // allow: order_index, id, group_name
-        'order' => $req['order'] ?? 'ASC',           // ASC|DESC
+        'orderby' => $req['orderby'] ?? 'id', // allow: id, group_name
+        'order' => $req['order'] ?? 'ASC',   // ASC|DESC
       ];
 
       $result = $this->repo->get_list($args);
-      $response = new WP_REST_Response($result['items'], 200);
+
+      // ✅ Return only id and group_name
+      $filtered_items = array_map(function ($item) {
+        return [
+          'id' => $item['id'] ?? null,
+          'group_name' => $item['group_name'] ?? null,
+        ];
+      }, $result['items']);
+
+      $response = new WP_REST_Response($filtered_items, 200);
       $response->header('X-WP-Total', (string) $result['total']);
       $response->header('X-WP-TotalPages', (string) $result['total_pages']);
       return $response;
@@ -84,30 +90,23 @@ class GroupsController extends WP_REST_Controller
     }
   }
 
-  public function create_item($req)
-  {
-    try {
-      $data = $this->repo->create($req->get_params());
-      Renderer::build_render_json_for_group((int) $data['id'], true);
-      return rest_ensure_response(new WP_REST_Response($data, 201));
-    } catch (\Throwable $e) {
-      return rest_ensure_response(new WP_REST_Response([
-        'error' => 'create_failed',
-        'message' => $e->getMessage(),
-      ], 500));
-    }
-  }
 
-  public function update_item($req)
+  public function upsert_item($req)
   {
     try {
-      $id = (int) $req['id'];
-      $this->repo->update($id, $req->get_params());
-      Renderer::build_render_json_for_group($id, true);
-      return rest_ensure_response(new WP_REST_Response(['ok' => true], 200));
+      $id = $req->get_param('id');
+      $params = $req->get_params();
+
+      if ($id) {
+        $data = $this->repo->update((int)$id, $params);
+        return rest_ensure_response(new WP_REST_Response($data, 200));
+      } else {
+        $data = $this->repo->create($params);
+        return rest_ensure_response(new WP_REST_Response($data, 201));
+      }
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
-        'error' => 'update_failed',
+        'error' => 'upsert_failed',
         'message' => $e->getMessage(),
       ], 500));
     }
@@ -117,10 +116,8 @@ class GroupsController extends WP_REST_Controller
   {
     try {
       $id = (int) $req['id'];
-      $this->repo->delete($id);
-      // Optional: also clear render_json if you want:
-      // Renderer::build_render_json_for_group($id, true); // only if you keep group shell
-      return rest_ensure_response(new WP_REST_Response(['ok' => true], 200));
+      $deleted_id = $this->repo->delete($id);
+      return rest_ensure_response(new WP_REST_Response(['id' => $deleted_id], 200));
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
         'error' => 'delete_failed',

@@ -4,7 +4,7 @@ Tags: Shoppable video, UGC, reels, video carousel, product video
 Requires at least: 5.8
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 2.0.1
+Stable tag: 3.0.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -20,7 +20,7 @@ This WordPress plugin also lets customers shop directly from the videos and Imag
 
 ReelsWP comes with lots of features that help you create interesting content and give your customers the experience they deserve.
 
-[Plugin Demo](https://wp.dstudio.asia/reels-wp/) | [Documentation](https://documentation.dstudio.asia/reels-wp/)
+[Plugin Demo](https://reelswp.com/) | [Documentation](https://reelswp.com/docs/)
 
 
 ## ReelsWP Features:
@@ -81,6 +81,11 @@ To add reels or story videos to your website, you can use the WordPress plugin R
 2. Search for "ReelsWP", Install & Activate it
 
 == Changelog ==
+
+= 3.0.0 =
+- New: Make the story reusable
+- Tweak: Update the UI
+- Breaking Change: Please clear cache and review integrations after upgrading
 
 = 2.0.0 =
 - New: Fully refactored codebase for improved performance and maintainability

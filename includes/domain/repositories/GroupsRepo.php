@@ -14,16 +14,16 @@ class GroupsRepo extends BaseRepo
 		$page = max(1, (int) ($args['page'] ?? 1));
 		$offset = ($page - 1) * $per_page;
 
-		$allowed_orderby = ['order_index', 'id', 'group_name'];
-		$orderby = in_array($args['orderby'] ?? 'order_index', $allowed_orderby, true)
-			? $args['orderby'] : 'order_index';
+		$allowed_orderby = ['id', 'group_name', 'created_at'];
+		$orderby = in_array($args['orderby'] ?? 'id', $allowed_orderby, true)
+			? $args['orderby'] : 'id';
 
 		$order = (strtoupper($args['order'] ?? 'ASC') === 'DESC') ? 'DESC' : 'ASC';
 
 		$total = (int) $this->wpdb->get_var("SELECT COUNT(*) FROM {$this->p}reels_groups");
 
 		$sql = $this->wpdb->prepare(
-			"SELECT id, slug, group_name, styles_json, order_index
+			"SELECT id, slug, group_name, styles_json, created_by, created_at
 		 FROM {$this->p}reels_groups
 		 ORDER BY {$orderby} {$order}
 		 LIMIT %d OFFSET %d",
@@ -51,7 +51,7 @@ class GroupsRepo extends BaseRepo
 	public function get_by_id(int $id): ?array
 	{
 		$sql = $this->wpdb->prepare(
-			"SELECT id, slug, group_name, styles_json, order_index
+			"SELECT id, slug, group_name, styles_json, created_by, created_at
 		 FROM {$this->p}reels_groups
 		 WHERE id = %d",
 			$id
@@ -68,29 +68,27 @@ class GroupsRepo extends BaseRepo
 
 	public function create(array $in): array
 	{
-		$base_slug = sanitize_title($in['slug'] ?? '');
+		$name = sanitize_text_field($in['group_name'] ?: $this->get_next_undefined_name());
+		$base_slug = sanitize_title($name);
 		$slug = $this->generate_unique_slug($base_slug);
-		$name = sanitize_text_field($in['group_name'] ?? '');
 		$styles = isset($in['styles']) ? wp_json_encode($in['styles']) : null;
-		$oi = isset($in['order_index']) ? (int) $in['order_index'] : 0;
-		$rl = isset($in['rate_limit']) ? (int) $in['rate_limit'] : null;
-		$tl = isset($in['time_limit']) ? (int) $in['time_limit'] : null;
+		$created_by = get_current_user_id() ?: null;
 
 		$this->wpdb->insert("{$this->p}reels_groups", [
 			'slug' => $slug,
 			'group_name' => $name,
 			'styles_json' => $styles,
-			'order_index' => $oi,
-		], ['%s', '%s', '%s', '%d', '%d', '%d', '%d']);
+			'created_by' => $created_by,
+		], ['%s', '%s', '%s', '%d']);
 
-		return ['id' => (int) $this->wpdb->insert_id, 'slug' => $slug];
+		return ['id' => (int) $this->wpdb->insert_id, 'group_name' => $name];
 	}
 
-	public function update(int $id, array $in): void
+	public function update(int $id, array $in): ?array
 	{
 		$fields = [];
 		$fmts = [];
-		$map = ['group_name' => '%s', 'order_index' => '%d'];
+		$map = ['group_name' => '%s'];
 		foreach ($map as $k => $fmt) {
 			if (array_key_exists($k, $in)) {
 				$fields[$k] = $in[$k];
@@ -104,11 +102,13 @@ class GroupsRepo extends BaseRepo
 		if ($fields) {
 			$this->wpdb->update("{$this->p}reels_groups", $fields, ['id' => $id], $fmts, ['%d']);
 		}
+		return $this->get_by_id($id);
 	}
 
-	public function delete(int $id): void
+	public function delete(int $id): int
 	{
 		$this->wpdb->delete("{$this->p}reels_groups", ['id' => $id], ['%d']);
+		return $id;
 	}
 
 	public function get_next_undefined_name(): string

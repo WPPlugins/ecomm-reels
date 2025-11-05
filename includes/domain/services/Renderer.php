@@ -42,9 +42,9 @@ class Renderer
                         'file_uuid'             => $file['file_uuid'],
                         'url'              => $file['url'],
                         'mime_type'             => $file['mime_type'],
-                        'textProperties'   => $file['text_properties'] ? json_decode($file['text_properties'], true) : [],
-                        'buttonProperties' => $file['button_properties'] ? json_decode($file['button_properties'], true) : [],
-                        'imageProperties'  => $file['image_properties'] ? json_decode($file['image_properties'], true) : [],
+                        'text_properties'   => $file['text_properties'] ? json_decode($file['text_properties'], true) : [],
+                        'button_properties' => $file['button_properties'] ? json_decode($file['button_properties'], true) : [],
+                        'image_properties'  => $file['image_properties'] ? json_decode($file['image_properties'], true) : [],
                     ];
                 }
             }
