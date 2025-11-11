@@ -17,6 +17,8 @@ class Ecommreels_Story_Admin
         add_action('admin_menu', [$this, 'ecommreels_admin_menu']);
         add_action('admin_enqueue_scripts', [$this, 'ecommreels_admin_enqueue_scripts']);
         add_shortcode('ecommreels-reel', [$this, 'ecommreels_shortcode']);
+        add_shortcode('reelswp-group', [$this, 'reelswp_group_shortcode']);
+        add_shortcode('reelswp-reel', [$this, 'reelswp_reel_shortcode']);
     }
 
     /**
@@ -28,22 +30,31 @@ class Ecommreels_Story_Admin
             __('ReelsWP', 'reels-wp'),
             __('ReelsWP', 'reels-wp'),
             'manage_options',
-            'reels-wp',
-            [$this, 'ecommreels_story_list_page'],
+            'reels-wp-groups',
+            [$this, 'reelswp_admin_root'],
             'dashicons-editor-video'
         );
 
         add_submenu_page(
-            'reels-wp',
+            'reels-wp-groups',
+            __('ReelsWP - All Groups', 'reels-wp'),
+            __('All Groups', 'reels-wp'),
+            'manage_options',
+            'reels-wp-groups',
+            [$this, 'reelswp_admin_root']
+        );
+
+        add_submenu_page(
+            'reels-wp-groups',
             __('ReelsWP - All Reels', 'reels-wp'),
             __('All Reels', 'reels-wp'),
             'manage_options',
             'reels-wp',
-            [$this, 'ecommreels_story_list_page']
+            [$this, 'ecommreels_reels_redirect']
         );
 
         add_submenu_page(
-            'reels-wp',
+            'reels-wp-groups',
             __('Settings', 'reels-wp'),
             __('Settings', 'reels-wp'),
             'manage_options',
@@ -54,13 +65,19 @@ class Ecommreels_Story_Admin
 
     public function ecommreels_settings_redirect()
     {
-        wp_safe_redirect(admin_url('admin.php?page=reels-wp#/?view=settings'));
+        wp_safe_redirect(admin_url('admin.php?page=reels-wp-groups#/?view=settings'));
+        exit;
+    }
+
+    public function ecommreels_reels_redirect()
+    {
+        wp_safe_redirect(admin_url('admin.php?page=reels-wp-groups#/?view=all-reels'));
         exit;
     }
     /**
      * Displays the story list page.
      */
-    public function ecommreels_story_list_page()
+    public function reelswp_admin_root()
     {
         echo '<div id="ecommreels-admin-app"></div>';
     }
@@ -115,6 +132,42 @@ class Ecommreels_Story_Admin
         }
 
         return '<div class="ecommreels-short-code" id="ecommreels-short-code-' . esc_attr($id) . '" data-id="' . esc_attr($id) . '"></div>';
+    }
+
+    /**
+     * Renders the reelswp-reel shortcode.
+     *
+     * @param array $atts Shortcode attributes.
+     * @return string HTML output.
+     */
+    public function reelswp_reel_shortcode($atts)
+    {
+        $atts = shortcode_atts(['id' => ''], $atts, 'reelswp-reel');
+        $id = intval($atts['id']);
+
+        if ($id <= 0) {
+            return '<p>' . esc_html__('Invalid reel ID.', 'reels-wp') . '</p>';
+        }
+
+        return '<div class="reelswp-reel-short-code" id="reelswp-reel-short-code-' . esc_attr($id) . '" data-id="' . esc_attr($id) . '"></div>';
+    }
+
+    /**
+     * Renders the reelswp-group shortcode.
+     *
+     * @param array $atts Shortcode attributes.
+     * @return string HTML output.
+     */
+    public function reelswp_group_shortcode($atts)
+    {
+        $atts = shortcode_atts(['id' => ''], $atts, 'reelswp-group');
+        $id = intval($atts['id']);
+
+        if ($id <= 0) {
+            return '<p>' . esc_html__('Invalid group ID.', 'reels-wp') . '</p>';
+        }
+
+        return '<div class="reelswp-group-short-code" id="reelswp-group-short-code-' . esc_attr($id) . '" data-id="' . esc_attr($id) . '"></div>';
     }
 }
 

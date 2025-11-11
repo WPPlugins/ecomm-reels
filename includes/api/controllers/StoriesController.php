@@ -82,6 +82,10 @@ class StoriesController extends WP_REST_Controller
           'required' => false,
           'type' => 'integer',
         ],
+        'search' => [
+          'required' => false,
+          'type' => 'string',
+        ]
       ],
     ]);
   }
@@ -90,14 +94,25 @@ class StoriesController extends WP_REST_Controller
   {
     try {
       $group_id = !empty($req['group_id']) ? (int) $req['group_id'] : null;
+      $search = !empty($req['search']) ? sanitize_text_field($req['search']) : null;
+
+      $args = [
+        'per_page' => (int) ($req['per_page'] ?? 50),
+        'page' => (int) ($req['page'] ?? 1),
+        'orderby' => $req['orderby'] ?? 'id', // allow: id, group_name
+        'order' => $req['order'] ?? 'DESC',   // ASC|DESC
+      ];
 
       if ($group_id) {
-        $stories = $this->repo->get_all_not_in_group($group_id);
+        $result = $this->repo->get_all_not_in_group($group_id, $search, $args);
       } else {
-        $stories = $this->repo->get_all();
+        $result = $this->repo->get_all($search, $args);
       }
 
-      return rest_ensure_response(new WP_REST_Response($stories, 200));
+      $response = new WP_REST_Response($result['items'], 200);
+      $response->header('X-WP-Total', (string) $result['total']);
+      $response->header('X-WP-TotalPages', (string) $result['total_pages']);
+      return $response;
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
         'error'   => 'get_failed',

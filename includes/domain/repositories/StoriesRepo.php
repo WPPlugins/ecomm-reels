@@ -115,32 +115,87 @@ class StoriesRepo extends BaseRepo
 		return $stories;
 	}
 
-	public function get_all(): array
+	public function get_all(?string $search_term = null, array $args = []): array
 	{
-		$stories = $this->wpdb->get_results("SELECT * FROM {$this->p}reels_stories ORDER BY id DESC", ARRAY_A);
+		$per_page = max(1, (int) ($args['per_page'] ?? 50));
+		$page = max(1, (int) ($args['page'] ?? 1));
+		$offset = ($page - 1) * $per_page;
+
+		$where_clauses = [];
+		$params = [];
+
+		if ($search_term) {
+			$where_clauses[] = "title LIKE %s";
+			$params[] = '%' . $this->wpdb->esc_like($search_term) . '%';
+		}
+
+		$where_sql = '';
+		if (!empty($where_clauses)) {
+			$where_sql = " WHERE " . implode(' AND ', $where_clauses);
+		}
+
+		$total_sql = "SELECT COUNT(*) FROM {$this->p}reels_stories" . $where_sql;
+		$total_query = $this->wpdb->prepare($total_sql, ...$params);
+		$total = (int) $this->wpdb->get_var($total_query);
+
+		$sql = "SELECT * FROM {$this->p}reels_stories" . $where_sql . " ORDER BY id DESC LIMIT %d OFFSET %d";
+		$params[] = $per_page;
+		$params[] = $offset;
+
+		$query = $this->wpdb->prepare($sql, ...$params);
+		$stories = $this->wpdb->get_results($query, ARRAY_A);
 
 		foreach ($stories as &$story) {
 			$story['files'] = $this->files_repo->get_files_by_story($story['id']);
 		}
 
-		return $stories;
+		$total_pages = (int) ceil($total / $per_page);
+
+		return [
+			'items' => $stories,
+			'total' => $total,
+			'total_pages' => $total_pages,
+		];
 	}
 
-	public function get_all_not_in_group(int $group_id): array
+	public function get_all_not_in_group(int $group_id, ?string $search_term = null, array $args = []): array
 	{
-		$sql = $this->wpdb->prepare(
-			"SELECT * FROM {$this->p}reels_stories
-			 WHERE id NOT IN (SELECT story_id FROM {$this->p}reels_groups_stories WHERE group_id = %d)
-			 ORDER BY id DESC",
-			$group_id
-		);
-		$stories = $this->wpdb->get_results($sql, ARRAY_A);
+		$per_page = max(1, (int) ($args['per_page'] ?? 50));
+		$page = max(1, (int) ($args['page'] ?? 1));
+		$offset = ($page - 1) * $per_page;
+
+		$where_clauses = ["id NOT IN (SELECT story_id FROM {$this->p}reels_groups_stories WHERE group_id = %d)"];
+		$params = [$group_id];
+
+		if ($search_term) {
+			$where_clauses[] = "title LIKE %s";
+			$params[] = '%' . $this->wpdb->esc_like($search_term) . '%';
+		}
+
+		$where_sql = " WHERE " . implode(' AND ', $where_clauses);
+
+		$total_sql = "SELECT COUNT(*) FROM {$this->p}reels_stories" . $where_sql;
+		$total_query = $this->wpdb->prepare($total_sql, ...$params);
+		$total = (int) $this->wpdb->get_var($total_query);
+
+		$sql = "SELECT * FROM {$this->p}reels_stories" . $where_sql . " ORDER BY id DESC LIMIT %d OFFSET %d";
+		$params[] = $per_page;
+		$params[] = $offset;
+
+		$query = $this->wpdb->prepare($sql, ...$params);
+		$stories = $this->wpdb->get_results($query, ARRAY_A);
 
 		foreach ($stories as &$story) {
 			$story['files'] = $this->files_repo->get_files_by_story($story['id']);
 		}
 
-		return $stories;
+		$total_pages = (int) ceil($total / $per_page);
+
+		return [
+			'items' => $stories,
+			'total' => $total,
+			'total_pages' => $total_pages,
+		];
 	}
 
 	public static function increment_view(int $id): void
