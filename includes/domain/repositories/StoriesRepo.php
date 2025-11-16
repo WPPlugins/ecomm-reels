@@ -210,7 +210,7 @@ class StoriesRepo extends BaseRepo
 
 	public function get_next_undefined_name(): string
 	{
-		$base_name = 'untitled story';
+		$base_name = 'untitled reel';
 		$like = $base_name . '%';
 		$last_name = $this->wpdb->get_var($this->wpdb->prepare(
 			"SELECT title FROM {$this->p}reels_stories WHERE title LIKE %s ORDER BY id DESC LIMIT 1",

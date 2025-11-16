@@ -20,6 +20,14 @@ class WP_Reels_Upgrader
         global $wpdb;
         $p = $wpdb->prefix;
 
+        // Stricter check: if the final migration table 'reels_groups_stories' exists,
+        // we can assume the database is modern.
+        $groups_stories_table = $p . 'reels_groups_stories';
+        if ($wpdb->get_var($wpdb->prepare("SHOW TABLES LIKE %s", $groups_stories_table))) {
+            update_option(self::OPT_VERSION, WP_REELS_VER, true);
+            return;
+        }
+
         // --- Legacy2 check first ---
         $legacy2_status = get_option(WP_Reels_Migrate_Legacy2::OPT_MIG2_STAT);
         $is_legacy2_migration_running = $legacy2_status && in_array($legacy2_status, ['pending', 'error_runtime']);
