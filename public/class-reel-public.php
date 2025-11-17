@@ -18,8 +18,23 @@ class Ecommreels_Story_Public
         if (is_singular() || is_page() || is_archive()) {
             global $post;
 
-            if (isset($post->post_content) && has_shortcode($post->post_content, 'ecommreels-reel')) {
-                // Enqueue the main script
+            if (!isset($post->post_content)) {
+                return;
+            }
+
+            // List all shortcodes you want to detect
+            $shortcodes = ['ecommreels-reel', 'reelswp-group', 'reelswp-reel'];
+            $has_any_shortcode = false;
+
+            foreach ($shortcodes as $shortcode) {
+                if (has_shortcode($post->post_content, $shortcode)) {
+                    $has_any_shortcode = true;
+                    break;
+                }
+            }
+
+            if ($has_any_shortcode) {
+                // Enqueue main script
                 if (!class_exists('ReelsWPPro_Main')) {
                     wp_enqueue_script(
                         'ecommreels-ecomm-reels-build-script',
