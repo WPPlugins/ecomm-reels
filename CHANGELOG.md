@@ -1,5 +1,14 @@
 # Changelog
 
+## [3.2.5](https://github.com/dstudio-asia/reels-wp/compare/v3.2.4...v3.2.5) (2025-11-25)
+
+
+### Bug Fixes
+
+* fix plugin files ([be5eaa7](https://github.com/dstudio-asia/reels-wp/commit/be5eaa7608d900800afef57b8126705ce3f4859e))
+* Remove 'v' prefix from tag name in release workflow ([78d9a98](https://github.com/dstudio-asia/reels-wp/commit/78d9a985b8f72d4a99dea347b7b1b4f69265b8f3))
+* Use sed to remove 'v' prefix in release workflow ([dee37f6](https://github.com/dstudio-asia/reels-wp/commit/dee37f69a40ec780eb3b983c1e51bda565a06f86))
+
 ## [3.2.4](https://github.com/dstudio-asia/reels-wp/compare/v3.2.3...v3.2.4) (2025-11-25)
 
 
