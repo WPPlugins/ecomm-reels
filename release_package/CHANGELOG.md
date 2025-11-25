@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.3](https://github.com/dstudio-asia/reels-wp/compare/v3.2.2...v3.2.3) (2025-11-25)
+
+
+### Bug Fixes
+
+* fix the plugin files ([5285551](https://github.com/dstudio-asia/reels-wp/commit/5285551e8024628aeec72ca39553451b54ac5915))
+
 ## [3.2.2](https://github.com/dstudio-asia/reels-wp/compare/v3.2.1...v3.2.2) (2025-11-25)
 
 
