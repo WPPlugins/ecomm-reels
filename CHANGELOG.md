@@ -1,5 +1,20 @@
 # Changelog
 
+## [3.2.6](https://github.com/dstudio-asia/reels-wp/compare/v3.2.5...v3.2.6) (2025-11-26)
+
+
+### Features
+
+* add btn_type for custom buttons and filter rendering logic ([7f5b6a9](https://github.com/dstudio-asia/reels-wp/commit/7f5b6a9d231aa534a4c91a990c3b1a53398ea7fa))
+
+
+### Bug Fixes
+
+* adjust translate utility classes for remove icon ([1a2c22a](https://github.com/dstudio-asia/reels-wp/commit/1a2c22a6706c8c80d9f4d44421c0b06d13dbc7f2))
+* correct submenu slug and script enqueue check ([34accab](https://github.com/dstudio-asia/reels-wp/commit/34accab876ed5fdbd0c11b1716519ae818a287f9))
+* ensure correct button type rendering and bump plugin version ([98c776f](https://github.com/dstudio-asia/reels-wp/commit/98c776f239fd975133ecb2d207e35a58e3221d3a))
+* force scale transitions on remove icon hover state ([3953298](https://github.com/dstudio-asia/reels-wp/commit/39532984810a5829df9920601a73eaae944a4f3b))
+
 ## [3.2.5](https://github.com/dstudio-asia/reels-wp/compare/v3.2.4...v3.2.5) (2025-11-25)
 
 

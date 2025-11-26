@@ -3,34 +3,38 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-class reelswp_feedback {
+class reelswp_feedback
+{
     private $plugin_version = WP_REELS_VER;
     private $plugin_name    = 'ReelsWP – Shoppable Videos & UGC Carousels for WooCommerce';
     private $plugin_slug    = 'ecomm-reels';
     private $feedback_url   = 'https://crm.dstudio.asia/api/feedback';
 
-    public function __construct() {
+    public function __construct()
+    {
         add_action('admin_enqueue_scripts', array($this, 'reelswp_enqueue_feedback_scripts'));
         add_action('admin_head', array($this, 'reelswp_show_deactivate_feedback_popup'));
         add_action('wp_ajax_' . $this->plugin_slug . '_reelswp_submit_deactivation_response', array($this, 'reelswp_submit_deactivation_response'));
     }
 
-    function reelswp_enqueue_feedback_scripts() {
+    function reelswp_enqueue_feedback_scripts()
+    {
         $screen = get_current_screen();
         if (isset($screen) && $screen->id == 'plugins') {
-            $ajax_nonce = wp_create_nonce( 'reelswp_deactivate_plugin' );
+            $ajax_nonce = wp_create_nonce('reelswp_deactivate_plugin');
             wp_enqueue_style('reelswp-deactivation-css', ECOMMREELS_ASSETS . 'assets/admin/css/feedback.css', null, $this->plugin_version);
             wp_enqueue_script('reelswp-deactivation-script', ECOMMREELS_ASSETS . 'assets/admin/js/feedback.js', array('jquery'), $this->plugin_version, true);
-            wp_localize_script( 'reelswp-deactivation-script', 'reelswp_ajax', array( 'nonce' => $ajax_nonce ) );
+            wp_localize_script('reelswp-deactivation-script', 'reelswp_ajax', array('nonce' => $ajax_nonce));
         }
     }
 
-    public function reelswp_show_deactivate_feedback_popup() {
+    public function reelswp_show_deactivate_feedback_popup()
+    {
         $screen = get_current_screen();
         if (!isset($screen) || $screen->id != 'plugins') {
             return;
         }
-        ?>
+?>
         <div class="reelswp-deactivation-popup reelswp-hidden" data-type="wrapper" data-slug="<?php echo esc_attr($this->plugin_slug); ?>">
             <div class="reelswp-overlay">
                 <div class="reelswp-close"><i class="dashicons dashicons-no"></i></div>
@@ -39,85 +43,86 @@ class reelswp_feedback {
                         <div class="reelswp-img-wrap">
                             <img src="<?php echo esc_url(ECOMMREELS_ASSETS . 'assets/images/logo.webp'); ?>" alt="Reels WP">
                         </div>
-                        <?php echo esc_html(__('Goodbyes are always hard', 'reels-wp')); ?>
+                        <?php echo esc_html(__('Goodbyes are always hard', 'ecomm-reels')); ?>
                     </div>
                     <div class="reelswp-messages-wrap">
-                        <p><?php echo esc_html(__('Would you quickly give us your reason for doing so?', 'reels-wp')); ?></p>
+                        <p><?php echo esc_html(__('Would you quickly give us your reason for doing so?', 'ecomm-reels')); ?></p>
                     </div>
                     <div class="reelswp-options-wrap">
                         <label class="reelswp-option-label">
                             <input type="radio" name="feedback" value="temp" class="reelswp-radio">
-                            <?php echo esc_html(__('Temporary deactivation', 'reels-wp')); ?>
+                            <?php echo esc_html(__('Temporary deactivation', 'ecomm-reels')); ?>
                         </label>
                         <label class="reelswp-option-label">
                             <input type="radio" name="feedback" value="setup" class="reelswp-radio">
-                            <?php echo esc_html(__('Set up is too difficult', 'reels-wp')); ?>
+                            <?php echo esc_html(__('Set up is too difficult', 'ecomm-reels')); ?>
                         </label>
                         <label class="reelswp-option-label">
                             <input type="radio" name="feedback" value="e-issues" class="reelswp-radio">
-                            <?php echo esc_html(__('Causes issues with Elementor', 'reels-wp')); ?>
+                            <?php echo esc_html(__('Causes issues with Elementor', 'ecomm-reels')); ?>
                         </label>
                         <label class="reelswp-option-label">
                             <input type="radio" name="feedback" value="documentation" class="reelswp-radio">
-                            <?php echo esc_html(__('Lack of documentation', 'reels-wp')); ?>
+                            <?php echo esc_html(__('Lack of documentation', 'ecomm-reels')); ?>
                         </label>
                         <label class="reelswp-option-label">
                             <input type="radio" name="feedback" value="features" class="reelswp-radio">
-                            <?php echo esc_html(__('Not the features I wanted', 'reels-wp')); ?>
+                            <?php echo esc_html(__('Not the features I wanted', 'ecomm-reels')); ?>
                         </label>
                         <label class="reelswp-option-label">
                             <input type="radio" name="feedback" value="better-plugin" class="reelswp-radio">
-                            <?php echo esc_html(__('Found a better plugin', 'reels-wp')); ?>
+                            <?php echo esc_html(__('Found a better plugin', 'ecomm-reels')); ?>
                         </label>
                         <label class="reelswp-option-label">
                             <input type="radio" name="feedback" value="incompatibility" class="reelswp-radio">
-                            <?php echo esc_html(__('Incompatible with theme or plugin', 'reels-wp')); ?>
+                            <?php echo esc_html(__('Incompatible with theme or plugin', 'ecomm-reels')); ?>
                         </label>
                         <label class="reelswp-option-label">
                             <input type="radio" name="feedback" value="other" class="reelswp-radio">
-                            <?php echo esc_html(__('Other', 'reels-wp')); ?>
+                            <?php echo esc_html(__('Other', 'ecomm-reels')); ?>
                         </label>
                     </div>
                     <div class="reelswp-messages-wrap reelswp-hidden" data-feedback>
-                        <p class="reelswp-hidden" data-feedback="setup"><?php echo esc_html(__('What was the difficult part?', 'reels-wp')); ?></p>
-                        <p class="reelswp-hidden" data-feedback="e-issues"><?php echo esc_html(__('What was the issue?', 'reels-wp')); ?></p>
-                        <p class="reelswp-hidden" data-feedback="documentation"><?php echo esc_html(__('What can we describe more?', 'reels-wp')); ?></p>
-                        <p class="reelswp-hidden" data-feedback="features"><?php echo esc_html(__('How could we improve?', 'reels-wp')); ?></p>
-                        <p class="reelswp-hidden" data-feedback="better-plugin"><?php echo esc_html(__('Can you mention it?', 'reels-wp')); ?></p>
-                        <p class="reelswp-hidden" data-feedback="incompatibility"><?php echo esc_html(__('With what plugin or theme is incompatible?', 'reels-wp')); ?></p>
-                        <p class="reelswp-hidden" data-feedback="other"><?php echo esc_html(__('Please specify:', 'reels-wp')); ?></p>
+                        <p class="reelswp-hidden" data-feedback="setup"><?php echo esc_html(__('What was the difficult part?', 'ecomm-reels')); ?></p>
+                        <p class="reelswp-hidden" data-feedback="e-issues"><?php echo esc_html(__('What was the issue?', 'ecomm-reels')); ?></p>
+                        <p class="reelswp-hidden" data-feedback="documentation"><?php echo esc_html(__('What can we describe more?', 'ecomm-reels')); ?></p>
+                        <p class="reelswp-hidden" data-feedback="features"><?php echo esc_html(__('How could we improve?', 'ecomm-reels')); ?></p>
+                        <p class="reelswp-hidden" data-feedback="better-plugin"><?php echo esc_html(__('Can you mention it?', 'ecomm-reels')); ?></p>
+                        <p class="reelswp-hidden" data-feedback="incompatibility"><?php echo esc_html(__('With what plugin or theme is incompatible?', 'ecomm-reels')); ?></p>
+                        <p class="reelswp-hidden" data-feedback="other"><?php echo esc_html(__('Please specify:', 'ecomm-reels')); ?></p>
                     </div>
                     <div class="reelswp-options-wrap reelswp-hidden" data-feedback>
                         <label class="reelswp-textarea-label">
-                            <textarea name="suggestions" rows="2" class="reelswp-textarea" placeholder="<?php echo esc_attr(__('Tell us more about your reason...', 'reels-wp')); ?>"></textarea>
+                            <textarea name="suggestions" rows="2" class="reelswp-textarea" placeholder="<?php echo esc_attr(__('Tell us more about your reason...', 'ecomm-reels')); ?>"></textarea>
                         </label>
                     </div>
                     <div class="reelswp-messages-wrap reelswp-hidden" data-feedback>
-                        <p><?php echo esc_html(__('Would you like to share your e-mail and elements usage with us so that we can write you back?', 'reels-wp')); ?></p>
+                        <p><?php echo esc_html(__('Would you like to share your e-mail and elements usage with us so that we can write you back?', 'ecomm-reels')); ?></p>
                     </div>
                     <div class="reelswp-options-wrap reelswp-hidden dennsimc-anonymous" data-feedback>
                         <label class="reelswp-checkbox-label">
                             <input type="checkbox" name="anonymous" value="1" class="reelswp-checkbox">
-                            <?php echo esc_html(__('No, I\'d like to stay anonymous', 'reels-wp')); ?>
+                            <?php echo esc_html(__('No, I\'d like to stay anonymous', 'ecomm-reels')); ?>
                         </label>
                     </div>
 
                     <div class="reelswp-buttons-wrap">
-                        <button class="reelswp-btn reelswp-skip-btn"><?php echo esc_html(__('Skip & Deactivate', 'reels-wp')); ?></button>
-                        <button class="reelswp-btn reelswp-submit-btn"><?php echo esc_html(__('Submit & Deactivate', 'reels-wp')); ?></button>
+                        <button class="reelswp-btn reelswp-skip-btn"><?php echo esc_html(__('Skip & Deactivate', 'ecomm-reels')); ?></button>
+                        <button class="reelswp-btn reelswp-submit-btn"><?php echo esc_html(__('Submit & Deactivate', 'ecomm-reels')); ?></button>
                     </div>
                 </div>
             </div>
         </div>
-        <?php
+<?php
     }
 
     /**
      * Collect comprehensive feedback data
      */
-    private function reelswp_collect_feedback_data($reason, $message, $anonymous = false) {
+    private function reelswp_collect_feedback_data($reason, $message, $anonymous = false)
+    {
         global $wpdb;
-        
+
         // Basic plugin and server info
         $plugin_data = array(
             'deactivated_plugin' => array(
@@ -143,7 +148,7 @@ class reelswp_feedback {
             'wp_memory_limit' => ini_get('memory_limit'),
             'php_version' => phpversion(),
             'mysql_version' => $wpdb->db_version(),
-            'server_software' => isset($_SERVER['SERVER_SOFTWARE']) ? sanitize_text_field( wp_unslash( $_SERVER['SERVER_SOFTWARE'] ) ) : 'N/A'
+            'server_software' => isset($_SERVER['SERVER_SOFTWARE']) ? sanitize_text_field(wp_unslash($_SERVER['SERVER_SOFTWARE'])) : 'N/A'
         );
 
         // Theme and plugins data
@@ -177,7 +182,8 @@ class reelswp_feedback {
     /**
      * Get active theme information
      */
-    private function reelswp_get_active_theme() {
+    private function reelswp_get_active_theme()
+    {
         $theme = wp_get_theme();
         return array(
             'name' => $theme->get('Name'),
@@ -189,7 +195,8 @@ class reelswp_feedback {
     /**
      * Get active plugins list
      */
-    private function reelswp_get_active_plugins() {
+    private function reelswp_get_active_plugins()
+    {
         if (!function_exists('get_plugins')) {
             include_once ABSPATH . 'wp-admin/includes/plugin.php';
         }
@@ -211,28 +218,30 @@ class reelswp_feedback {
     /**
      * Get site domain
      */
-    private function reelswp_get_site_domain() {
+    private function reelswp_get_site_domain()
+    {
         return wp_parse_url(get_site_url(), PHP_URL_HOST);
     }
 
-    function reelswp_submit_deactivation_response() {
-        if ( ! current_user_can( 'manage_options' ) ) {
-            wp_send_json_error( 'Insufficient permissions' );
+    function reelswp_submit_deactivation_response()
+    {
+        if (! current_user_can('manage_options')) {
+            wp_send_json_error('Insufficient permissions');
         }
 
-        if ( ! isset( $_POST['_wpnonce'] ) || ! wp_verify_nonce( sanitize_key( wp_unslash( $_POST['_wpnonce'] ) ) , 'reelswp_deactivate_plugin' ) ) {
-            wp_send_json_error( 'Security check failed' );
+        if (! isset($_POST['_wpnonce']) || ! wp_verify_nonce(sanitize_key(wp_unslash($_POST['_wpnonce'])), 'reelswp_deactivate_plugin')) {
+            wp_send_json_error('Security check failed');
         }
 
         // Get the submitted data from JavaScript
-        $reason = isset( $_POST['reason'] ) ? sanitize_text_field( wp_unslash( $_POST['reason'] ) ) : 'other';
-        $message = isset( $_POST['message'] ) ? sanitize_textarea_field( wp_unslash( $_POST['message'] ) ) : 'N/A';
+        $reason = isset($_POST['reason']) ? sanitize_text_field(wp_unslash($_POST['reason'])) : 'other';
+        $message = isset($_POST['message']) ? sanitize_textarea_field(wp_unslash($_POST['message'])) : 'N/A';
         $anonymous = isset($_POST['anonymous']) && $_POST['anonymous'] === '1';
 
         // Map reasons to expected API values
         $reason_map = array(
             'temp' => 'temporary_deactivation',
-            'setup' => 'setup_difficult', 
+            'setup' => 'setup_difficult',
             'e-issues' => 'elementor_issues',
             'documentation' => 'lack_documentation',
             'features' => 'missing_features',
@@ -270,13 +279,12 @@ class reelswp_feedback {
                 'Content-Type' => 'application/json; charset=utf-8',
                 'Accept'       => 'application/json',
             ),
-            'body'    => wp_json_encode( $api_data ),
-        );         
+            'body'    => wp_json_encode($api_data),
+        );
 
-        $response = wp_remote_post( $this->feedback_url, $args );
+        $response = wp_remote_post($this->feedback_url, $args);
 
-        wp_send_json_success( 'Feedback submitted successfully' );
-
+        wp_send_json_success('Feedback submitted successfully');
     }
 }
 

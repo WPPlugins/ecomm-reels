@@ -27,8 +27,8 @@ class Ecommreels_Story_Admin
     public function ecommreels_admin_menu()
     {
         add_menu_page(
-            __('ReelsWP', 'reels-wp'),
-            __('ReelsWP', 'reels-wp'),
+            __('ReelsWP', 'ecomm-reels'),
+            __('ReelsWP', 'ecomm-reels'),
             'manage_options',
             'reels-wp-groups',
             [$this, 'reelswp_admin_root'],
@@ -37,8 +37,8 @@ class Ecommreels_Story_Admin
 
         add_submenu_page(
             'reels-wp-groups',
-            __('ReelsWP - All Groups', 'reels-wp'),
-            __('All Groups', 'reels-wp'),
+            __('ReelsWP - All Groups', 'ecomm-reels'),
+            __('All Groups', 'ecomm-reels'),
             'manage_options',
             'reels-wp-groups',
             [$this, 'reelswp_admin_root']
@@ -46,8 +46,8 @@ class Ecommreels_Story_Admin
 
         add_submenu_page(
             'reels-wp-groups',
-            __('ReelsWP - All Reels', 'reels-wp'),
-            __('All Reels', 'reels-wp'),
+            __('ReelsWP - All Reels', 'ecomm-reels'),
+            __('All Reels', 'ecomm-reels'),
             'manage_options',
             'reels-wp',
             [$this, 'ecommreels_reels_redirect']
@@ -55,8 +55,8 @@ class Ecommreels_Story_Admin
 
         add_submenu_page(
             'reels-wp-groups',
-            __('Settings', 'reels-wp'),
-            __('Settings', 'reels-wp'),
+            __('Settings', 'ecomm-reels'),
+            __('Settings', 'ecomm-reels'),
             'manage_options',
             'ecomm-reels-settings',
             [$this, 'ecommreels_settings_redirect']
@@ -128,7 +128,7 @@ class Ecommreels_Story_Admin
         $id = intval($atts['id']);
 
         if ($id <= 0) {
-            return '<p>' . esc_html__('Invalid reel ID.', 'reels-wp') . '</p>';
+            return '<p>' . esc_html__('Invalid reel ID.', 'ecomm-reels') . '</p>';
         }
 
         return '<div class="ecommreels-short-code" id="ecommreels-short-code-' . esc_attr($id) . '" data-id="' . esc_attr($id) . '"></div>';
@@ -146,7 +146,7 @@ class Ecommreels_Story_Admin
         $id = intval($atts['id']);
 
         if ($id <= 0) {
-            return '<p>' . esc_html__('Invalid reel ID.', 'reels-wp') . '</p>';
+            return '<p>' . esc_html__('Invalid reel ID.', 'ecomm-reels') . '</p>';
         }
 
         return '<div class="reelswp-reel-short-code" id="reelswp-reel-short-code-' . esc_attr($id) . '" data-id="' . esc_attr($id) . '"></div>';
@@ -164,7 +164,7 @@ class Ecommreels_Story_Admin
         $id = intval($atts['id']);
 
         if ($id <= 0) {
-            return '<p>' . esc_html__('Invalid group ID.', 'reels-wp') . '</p>';
+            return '<p>' . esc_html__('Invalid group ID.', 'ecomm-reels') . '</p>';
         }
 
         return '<div class="reelswp-group-short-code" id="reelswp-group-short-code-' . esc_attr($id) . '" data-id="' . esc_attr($id) . '"></div>';
