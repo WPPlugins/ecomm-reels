@@ -1,5 +1,29 @@
 # Changelog
 
+## [3.3.0](https://github.com/dstudio-asia/reels-wp/compare/v3.2.6...v3.3.0) (2025-11-27)
+
+
+### Features
+
+* add reel preview modal and integrate navigation improvements ([00f01ed](https://github.com/dstudio-asia/reels-wp/commit/00f01ed7608352f2627cdddbb048705a402a626e))
+* add reels view components and improve existing reels integration ([ef187bd](https://github.com/dstudio-asia/reels-wp/commit/ef187bd8f6cfd2725dce67e21db0df60011e8121))
+* add scroll lock for preview and player modals ([578d20d](https://github.com/dstudio-asia/reels-wp/commit/578d20d9be990bad32ae00653ebdcb00cd18cb35))
+* add scroll lock for preview and player modals ([6af235f](https://github.com/dstudio-asia/reels-wp/commit/6af235f267cf2073f42e35fc792cee9e7a02930e))
+* add tooltip title for add-reel action button ([382cc0c](https://github.com/dstudio-asia/reels-wp/commit/382cc0c0877ba2ffbcec3a46f56051496e81b096))
+* conditionally render next/prev buttons in reel preview ([a0ecc9e](https://github.com/dstudio-asia/reels-wp/commit/a0ecc9e9c218e53febd60ff21fd5ac4e2b0cd1d5))
+* improve reels list UI and lazy load thumbs ([0e67dcf](https://github.com/dstudio-asia/reels-wp/commit/0e67dcf08a134e2a83c501637d04e618e62465ac))
+* update reel selection UI with styled overlay control ([14ee089](https://github.com/dstudio-asia/reels-wp/commit/14ee089c826060d77a77cc29ea334b83eb320b17))
+
+
+### Bug Fixes
+
+* adjust translate-x style on story title container ([11831fb](https://github.com/dstudio-asia/reels-wp/commit/11831fb88cf718736ce263b7f50ca751a2d36370))
+* adjust translate-x style on story title container ([c14d593](https://github.com/dstudio-asia/reels-wp/commit/c14d593ef503ae713bb43dc9ef671f23f98a3d29))
+* correct translate-x utility in file indicator bar ([80710e9](https://github.com/dstudio-asia/reels-wp/commit/80710e9ec0e98f5d1bae4468950e326971b980c3))
+* correct translate-x utility in file indicator bar ([37d8daf](https://github.com/dstudio-asia/reels-wp/commit/37d8daf62d9e62b0793e370066fcb64937c74db8))
+* enforce translate utilities on navigation buttons ([f40f35b](https://github.com/dstudio-asia/reels-wp/commit/f40f35badea0c3891f78ea3dbb610525803af550))
+* enforce translate utilities on navigation buttons ([4881272](https://github.com/dstudio-asia/reels-wp/commit/4881272650a267d7088ecf0b2d6c7e903955005d))
+
 ## [3.2.6](https://github.com/dstudio-asia/reels-wp/compare/v3.2.5...v3.2.6) (2025-11-26)
 
 
