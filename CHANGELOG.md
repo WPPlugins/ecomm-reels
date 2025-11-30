@@ -1,5 +1,14 @@
 # Changelog
 
+## [3.3.1](https://github.com/dstudio-asia/reels-wp/compare/v3.3.0...v3.3.1) (2025-11-30)
+
+
+### Features
+
+* add pro placeholder popover and utilities ([ccef9be](https://github.com/dstudio-asia/reels-wp/commit/ccef9be2fb3607f34b870ed4ce3c35139fb229bf))
+* add pro upgrade popovers to switches and layouts ([689ec7f](https://github.com/dstudio-asia/reels-wp/commit/689ec7f7738d447194d9682a667754c379405048))
+* refactor button creation UI and add custom link component ([677fd6d](https://github.com/dstudio-asia/reels-wp/commit/677fd6dfc61b5fbbdbf37689d688cea5cbaa90bc))
+
 ## [3.3.0](https://github.com/dstudio-asia/reels-wp/compare/v3.2.6...v3.3.0) (2025-11-27)
 
 
