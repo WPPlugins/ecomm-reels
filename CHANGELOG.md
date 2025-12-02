@@ -1,5 +1,15 @@
 # Changelog
 
+## [3.3.2](https://github.com/dstudio-asia/reels-wp/compare/v3.3.1...v3.3.2) (2025-12-02)
+
+
+### Bug Fixes
+
+* correct next/prev button sizing and visibility styles ([6dc607d](https://github.com/dstudio-asia/reels-wp/commit/6dc607d0da0d196073bad586dd269f57115e17f3))
+* correct next/prev button sizing and visibility styles ([9b2c741](https://github.com/dstudio-asia/reels-wp/commit/9b2c7417d22404db5e036adcf0a717fc8816f671))
+* correct text color enforcement on next/prev button ([5d756e0](https://github.com/dstudio-asia/reels-wp/commit/5d756e0a760598aec9347a5e32f3e0c438fa7c3d))
+* enforce background utilities on next/prev button ([debe479](https://github.com/dstudio-asia/reels-wp/commit/debe4793d6a9c38b06fb312559752da370004d25))
+
 ## [3.3.1](https://github.com/dstudio-asia/reels-wp/compare/v3.3.0...v3.3.1) (2025-11-30)
 
 
