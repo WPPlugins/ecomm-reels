@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.3.3](https://github.com/dstudio-asia/reels-wp/compare/v3.3.2...v3.3.3) (2025-12-03)
+
+
+### Features
+
+* add hover effect options and update styles system ([5706acf](https://github.com/dstudio-asia/reels-wp/commit/5706acfd2876f18e95ad6859e0bb8deb2b7c5ac4))
+* add hover effect options and update styles system ([0c0841d](https://github.com/dstudio-asia/reels-wp/commit/0c0841d1cb552ca83519de332403a3a27bc2ba7c))
+
 ## [3.3.2](https://github.com/dstudio-asia/reels-wp/compare/v3.3.1...v3.3.2) (2025-12-02)
 
 
