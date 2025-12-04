@@ -1,5 +1,15 @@
 # Changelog
 
+## [3.3.4](https://github.com/dstudio-asia/reels-wp/compare/v3.3.3...v3.3.4) (2025-12-04)
+
+
+### Bug Fixes
+
+* remove unnecessary inline-block class in reel title ([3458e18](https://github.com/dstudio-asia/reels-wp/commit/3458e1855c430972befaa3eabce0b549800a13cd))
+* remove unnecessary inline-block class in reel title ([e4aa57c](https://github.com/dstudio-asia/reels-wp/commit/e4aa57c833441bfc0723fd76c3389ff99ac95186))
+* remove unnecessary mediaUploader cleanup handlers ([cd8c14e](https://github.com/dstudio-asia/reels-wp/commit/cd8c14ed9bff6838529acdb9163cb9b148f3587c))
+* remove unnecessary mediaUploader cleanup handlers ([e4aba71](https://github.com/dstudio-asia/reels-wp/commit/e4aba718f90be73a1cbf74a7512c2677b1b53911))
+
 ## [3.3.3](https://github.com/dstudio-asia/reels-wp/compare/v3.3.2...v3.3.3) (2025-12-03)
 
 
