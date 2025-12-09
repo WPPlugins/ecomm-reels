@@ -19,6 +19,7 @@ class Ecommreels_Story_Admin
         add_shortcode('ecommreels-reel', [$this, 'ecommreels_shortcode']);
         add_shortcode('reelswp-group', [$this, 'reelswp_group_shortcode']);
         add_shortcode('reelswp-reel', [$this, 'reelswp_reel_shortcode']);
+        add_action('wp_ajax_reelswp_upload_cropped_image', [$this, 'reelswp_upload_cropped_image']);
     }
 
     /**
@@ -114,6 +115,16 @@ class Ecommreels_Story_Admin
                 'currentStoryUrl' => home_url('/wp-admin/admin.php?page=my-reels&story='),
             ]
         );
+
+        wp_localize_script(
+            'ecommreels-ecomm-reels-build-script',
+            'reelswp_media_api',
+            [
+                'ajax_url' => admin_url('admin-ajax.php'),
+                'nonce'    => wp_create_nonce('reelswp_nonce'),
+                'action'   => 'reelswp_upload_cropped_image',
+            ]
+        );
     }
 
     /**
@@ -168,6 +179,28 @@ class Ecommreels_Story_Admin
         }
 
         return '<div class="reelswp-group-short-code" id="reelswp-group-short-code-' . esc_attr($id) . '" data-id="' . esc_attr($id) . '"></div>';
+    }
+
+
+    public function reelswp_upload_cropped_image()
+    {
+        if (!isset($_POST['nonce']) || !wp_verify_nonce($_POST['nonce'], 'reelswp_nonce')) {
+            wp_send_json_error('Invalid nonce');
+        }
+
+        if (!function_exists('wp_handle_upload')) {
+            require_once ABSPATH . 'wp-admin/includes/file.php';
+        }
+
+        $uploaded_file = $_FILES['file'];
+        $upload_overrides = ['test_form' => false];
+        $move_file = wp_handle_upload($uploaded_file, $upload_overrides);
+
+        if ($move_file && !isset($move_file['error'])) {
+            wp_send_json_success(['url' => $move_file['url']]);
+        } else {
+            wp_send_json_error($move_file['error']);
+        }
     }
 }
 

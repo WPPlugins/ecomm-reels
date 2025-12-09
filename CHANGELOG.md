@@ -1,5 +1,14 @@
 # Changelog
 
+## [3.3.5](https://github.com/dstudio-asia/reels-wp/compare/v3.3.4...v3.3.5) (2025-12-09)
+
+
+### Features
+
+* switch to blob-based cropping and upload flow ([ffd3d89](https://github.com/dstudio-asia/reels-wp/commit/ffd3d89357f894697c7375208891c767c600f27b))
+* switch to blob-based cropping and upload flow ([689a9dc](https://github.com/dstudio-asia/reels-wp/commit/689a9dcd3c56d71eb1c2a5b0550b9e4ac7731fc4))
+* switch to blob-based cropping and upload flow ([32c5d6a](https://github.com/dstudio-asia/reels-wp/commit/32c5d6a1d6f15bb4d5943b234c55de21f2ea0093))
+
 ## [3.3.4](https://github.com/dstudio-asia/reels-wp/compare/v3.3.3...v3.3.4) (2025-12-04)
 
 
