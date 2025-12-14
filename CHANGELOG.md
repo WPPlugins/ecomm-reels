@@ -1,5 +1,20 @@
 # Changelog
 
+## [3.3.6](https://github.com/dstudio-asia/reels-wp/compare/v3.3.5...v3.3.6) (2025-12-14)
+
+
+### Features
+
+* **create-story:** add tabs-based text editor and improve color sele… ([86c1a4c](https://github.com/dstudio-asia/reels-wp/commit/86c1a4c87dbd9189718d830a5600e76fd169587a))
+* **create-story:** add tabs-based text editor and improve color selector layout ([c11e608](https://github.com/dstudio-asia/reels-wp/commit/c11e608305b56d434d977024fb94bff3aa834e84))
+* **ui:** add stacked layout and update button styles ([7fe2562](https://github.com/dstudio-asia/reels-wp/commit/7fe2562c719d704b951d1397e0edd96983ca9b03))
+
+
+### Bug Fixes
+
+* **create-story:** clamp reel title to single line ([b4d2bc3](https://github.com/dstudio-asia/reels-wp/commit/b4d2bc34fff2f410731bdec79f7dce415ae722cf))
+* **create-story:** clamp reel title to single line ([0777ab5](https://github.com/dstudio-asia/reels-wp/commit/0777ab5cdf969df5d83371b72c040886185fce76))
+
 ## [3.3.5](https://github.com/dstudio-asia/reels-wp/compare/v3.3.4...v3.3.5) (2025-12-09)
 
 
