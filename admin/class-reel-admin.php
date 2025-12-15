@@ -95,7 +95,16 @@ class Ecommreels_Story_Admin
 
         wp_enqueue_media();
 
-        if (!class_exists('ReelsWPPro_Main')) {
+        $is_pro_active = class_exists('ReelsWPPro_Main');
+        $is_pro_license_active = false;
+        if ($is_pro_active && class_exists('EcommreelsPro_Story_Admin') && method_exists('EcommreelsPro_Story_Admin', 'get_license_status')) {
+            $pro_admin = new EcommreelsPro_Story_Admin();
+            if ($pro_admin->get_license_status()) {
+                $is_pro_license_active = true;
+            }
+        }
+
+        if (!$is_pro_license_active) {
             wp_enqueue_script(
                 'ecommreels-ecomm-reels-build-script',
                 ECOMMREELS_ASSETS . 'build/index.js',
@@ -113,6 +122,9 @@ class Ecommreels_Story_Admin
                 'apiBase' => rest_url('wp-reels/v1/'),
                 'createStoryNonce' => wp_create_nonce('ecommreels_action'),
                 'currentStoryUrl' => home_url('/wp-admin/admin.php?page=my-reels&story='),
+                'isProActive' => $is_pro_active,
+                'isLicenseActive' => $is_pro_license_active,
+                'license_page' => home_url() . '/wp-admin/admin.php?page=ecomm-reels-license'
             ]
         );
 

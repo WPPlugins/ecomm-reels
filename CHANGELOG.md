@@ -1,5 +1,17 @@
 # Changelog
 
+## [3.3.7](https://github.com/dstudio-asia/reels-wp/compare/v3.3.6...v3.3.7) (2025-12-15)
+
+
+### Features
+
+* GATE FREE BUILD AND UPDATE PRO UPGRADE CTA ([56fb393](https://github.com/dstudio-asia/reels-wp/commit/56fb39342af00efb3112cb5d81bb7a7ad28582b1))
+
+
+### Bug Fixes
+
+* SAFELY CHECK PRO LICENSE STATUS METHOD ([eb48627](https://github.com/dstudio-asia/reels-wp/commit/eb48627dee8a355352811a378189a0029816fc57))
+
 ## [3.3.6](https://github.com/dstudio-asia/reels-wp/compare/v3.3.5...v3.3.6) (2025-12-14)
 
 
