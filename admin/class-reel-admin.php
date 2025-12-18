@@ -95,6 +95,13 @@ class Ecommreels_Story_Admin
 
         wp_enqueue_media();
 
+        wp_enqueue_style(
+            'ecommreels-fonts',
+            ECOMMREELS_ASSETS . 'public/global.css',
+            [],
+            WP_REELS_VER
+        );
+
         $is_pro_active = class_exists('ReelsWPPro_Main');
         $is_pro_license_active = false;
         if ($is_pro_active && class_exists('EcommreelsPro_Story_Admin') && method_exists('EcommreelsPro_Story_Admin', 'get_license_status')) {
@@ -112,6 +119,12 @@ class Ecommreels_Story_Admin
                 WP_REELS_VER,
                 true
             );
+            // wp_enqueue_style(
+            //     'ecommreels-ecomm-reels-build-styles',
+            //     ECOMMREELS_ASSETS . 'build/index.css',
+            //     [],
+            //     WP_REELS_VER
+            // );
         }
         wp_localize_script(
             'ecommreels-ecomm-reels-build-script',

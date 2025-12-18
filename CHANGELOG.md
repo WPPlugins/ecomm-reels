@@ -1,5 +1,30 @@
 # Changelog
 
+## [3.3.8](https://github.com/dstudio-asia/reels-wp/compare/v3.3.7...v3.3.8) (2025-12-18)
+
+
+### Features
+
+* add custom font support for story text ([0541807](https://github.com/dstudio-asia/reels-wp/commit/0541807650f055fc7bc9070114f73cfa3053c569))
+* add custom font support for story text ([5e19df6](https://github.com/dstudio-asia/reels-wp/commit/5e19df6b888cfdb973a5582919a25fde1dfed43f))
+* add global styles and scope admin css ([f01dbf5](https://github.com/dstudio-asia/reels-wp/commit/f01dbf58d92ab4d44b732cc58b13aa71f80884a4))
+* add global styles and scope admin css ([8397a69](https://github.com/dstudio-asia/reels-wp/commit/8397a69ef03caabdd32febc59ab3c5f2ee6c707f))
+
+
+### Bug Fixes
+
+* align default font family handling ([7af8684](https://github.com/dstudio-asia/reels-wp/commit/7af86845fa8a2de040b68a7ed83c26fa36afb705))
+* align default font family handling ([e07a6cd](https://github.com/dstudio-asia/reels-wp/commit/e07a6cde701bc3941818ae842697f96a281c94b6))
+* set default font family to none ([2dbd8de](https://github.com/dstudio-asia/reels-wp/commit/2dbd8de65f327eaaa54a15ff4e575368be3d7e32))
+* set default font family to none ([213e90f](https://github.com/dstudio-asia/reels-wp/commit/213e90f0fa6ba25aee4eb93d4ac152a0d1846661))
+* UPDATE CSS SCOPE SELECTOR FOR ADMIN APP ([426dbc2](https://github.com/dstudio-asia/reels-wp/commit/426dbc2f4bd0b029c1187d8304d0817432b0ae53))
+
+
+### Reverts
+
+* remove prefixed css build and styles ([f6e14c0](https://github.com/dstudio-asia/reels-wp/commit/f6e14c0dd76074da0d3539f346987f34f8e5274c))
+* remove prefixed css build and styles ([6bad942](https://github.com/dstudio-asia/reels-wp/commit/6bad942bd699189e1067ca6db51227d8d8e8e835))
+
 ## [3.3.7](https://github.com/dstudio-asia/reels-wp/compare/v3.3.6...v3.3.7) (2025-12-15)
 
 

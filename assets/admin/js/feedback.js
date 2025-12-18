@@ -1,8 +1,8 @@
-(function($){
-    $(function () {
+(function($) {
+    window.ReelsWP_initDeactivationHandler = function(config) {
         var $document = $(document),
-            $deactivationPopUp = $('.reelswp-deactivation-popup'),
-            plugin_slug = 'ecomm-reels';
+            $deactivationPopUp = $(config.popupSelector),
+            plugin_slug = config.pluginSlug;
 
         if ($deactivationPopUp.length < 1)
             return;
@@ -18,7 +18,7 @@
         });
 
         // Close modal
-        $document.on('click', '.reelswp-deactivation-popup .reelswp-close, .reelswp-deactivation-popup .dashicons, .reelswp-deactivation-popup', function (event) {
+        $document.on('click', config.popupSelector + ' .reelswp-close, ' + config.popupSelector + ' .dashicons, ' + config.popupSelector, function (event) {
             if (this === event.target) {
                 $deactivationPopUp.addClass('reelswp-hidden');
                 $('body').removeClass('reelswp-modal-open');
@@ -26,7 +26,7 @@
         });
 
         // Handle radio button changes
-        $document.on('change', '.reelswp-deactivation-popup .reelswp-radio', function () {
+        $document.on('change', config.popupSelector + ' .reelswp-radio', function () {
             var $this = $(this);
             var value = $this.val();
             var name = $this.attr('name');
@@ -48,7 +48,7 @@
         });
 
         // Handle Skip & Deactivate button
-        $document.on('click', '.reelswp-deactivation-popup .reelswp-skip-btn', function (event) {
+        $document.on('click', config.popupSelector + ' .reelswp-skip-btn', function (event) {
             event.preventDefault();
             
             // Simply redirect to deactivation URL without sending feedback
@@ -58,7 +58,7 @@
         });
 
         // Handle Submit & Deactivate button
-        $document.on('click', '.reelswp-deactivation-popup .reelswp-submit-btn', function (event) {
+        $document.on('click', config.popupSelector + ' .reelswp-submit-btn', function (event) {
             event.preventDefault();
 
             var $this = $(this),
@@ -76,7 +76,7 @@
                 url: ajaxurl,
                 method: 'POST',
                 data: {
-                    'action': plugin_slug + '_reelswp_submit_deactivation_response',
+                    'action':  plugin_slug + config.actionName,
                     '_wpnonce': reelswp_ajax.nonce,
                     'reason': reason,
                     'message': message,
@@ -98,6 +98,14 @@
                 }
             });
         });
+    };
 
+    $(function () {
+        window.ReelsWP_initDeactivationHandler({
+            popupSelector: '.reelswp-deactivation-popup',
+            pluginSlug: 'ecomm-reels',
+            actionName: '_reelswp_submit_deactivation_response'
+        });
     });
+
 })(jQuery);

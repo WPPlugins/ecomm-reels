@@ -34,6 +34,12 @@ class Ecommreels_Story_Public
             }
 
             if ($has_any_shortcode) {
+                wp_enqueue_style(
+                    'ecommreels-fonts',
+                    ECOMMREELS_ASSETS . 'public/global.css',
+                    [],
+                    WP_REELS_VER
+                );
                 // Enqueue main script
                 if (!class_exists('ReelsWPPro_Main')) {
                     wp_enqueue_script(
@@ -43,6 +49,12 @@ class Ecommreels_Story_Public
                         WP_REELS_VER,
                         true
                     );
+                    // wp_enqueue_style(
+                    //     'ecommreels-ecomm-reels-build-styles',
+                    //     ECOMMREELS_ASSETS . 'build/index.css',
+                    //     [],
+                    //     WP_REELS_VER
+                    // );
                 }
                 $nonce = wp_create_nonce('wp_rest');
                 // Pass all needed API data at once
