@@ -1,5 +1,27 @@
 # Changelog
 
+## [3.4.0](https://github.com/dstudio-asia/reels-wp/compare/v3.3.8...v3.4.0) (2025-12-25)
+
+
+### Features
+
+* add block ([6a1321c](https://github.com/dstudio-asia/reels-wp/commit/6a1321c975dfb17eaed857d7b1c387478dcd1614))
+* add block ([779feb1](https://github.com/dstudio-asia/reels-wp/commit/779feb128392a82cdae49ab082e138c6c6968d91))
+* add block ([656b2ce](https://github.com/dstudio-asia/reels-wp/commit/656b2cea6edaf6c80bb6c6740bf5f724f19a7254))
+* add elementor widget integration for reels wp ([6402c00](https://github.com/dstudio-asia/reels-wp/commit/6402c00755fec942eaa58a67b6a23107a7c075c9))
+* add elementor widget integration for reels wp ([57f229c](https://github.com/dstudio-asia/reels-wp/commit/57f229cf0cc399c83e5cc6e7c197b2e7331d2515))
+* add elementor widget integration for reels wp ([219b13d](https://github.com/dstudio-asia/reels-wp/commit/219b13d82a503d27595ac4f98147eefddc207fe0))
+* Add search support to groups API and widget ([c64936a](https://github.com/dstudio-asia/reels-wp/commit/c64936a9a32bb750a81f136bf3c9ca736d72448b))
+* **block:** add custom block icon and load all groups ([29f9627](https://github.com/dstudio-asia/reels-wp/commit/29f962755fdca0e4fe02513b591ae375045c37ff))
+* **block:** switch to combobox control and simplify editor assets ([e638f3b](https://github.com/dstudio-asia/reels-wp/commit/e638f3b610ec725aee7bf5206a47af671d32ca65))
+* enhance elementor reels widget editor ux and branding ([1bef4ce](https://github.com/dstudio-asia/reels-wp/commit/1bef4cec334f9fa38d53129769febf0905ef9263))
+* improve elementor widget ux for empty reel group ([6066859](https://github.com/dstudio-asia/reels-wp/commit/606685926da5a42885ad23ed182ecc71a1d046f8))
+* Load all reel groups for Elementor widget ([46650de](https://github.com/dstudio-asia/reels-wp/commit/46650def5dc3cb9ee567ceee84553ed73cd9187d))
+* Refine ReelsWP Gutenberg block and project structure ([5e92aed](https://github.com/dstudio-asia/reels-wp/commit/5e92aedc81bc6a54e9ed34fc7298ac67c6daea76))
+* use SELECT2 control for reel group selection ([e4ef2c8](https://github.com/dstudio-asia/reels-wp/commit/e4ef2c8f3fd28baf1be7410f2972081c0af12266))
+* use SELECT2 control for reel group selection ([6a64325](https://github.com/dstudio-asia/reels-wp/commit/6a643250afde0a9a2eee52b2e0db390a47fa8194))
+* use SELECT2 control for reel group selection ([6b490bf](https://github.com/dstudio-asia/reels-wp/commit/6b490bf4fb758630a4a5aa1bc6e4d770df3d3d1f))
+
 ## [3.3.8](https://github.com/dstudio-asia/reels-wp/compare/v3.3.7...v3.3.8) (2025-12-18)
 
 

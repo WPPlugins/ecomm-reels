@@ -66,6 +66,7 @@ class GroupsController extends WP_REST_Controller
         'page' => (int) ($req['page'] ?? 1),
         'orderby' => $req['orderby'] ?? 'id', // allow: id, group_name
         'order' => $req['order'] ?? 'ASC',   // ASC|DESC
+        'search' => $req['q'] ?? '',
       ];
 
       $result = $this->repo->get_list($args);

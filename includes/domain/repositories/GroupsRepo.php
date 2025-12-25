@@ -20,16 +20,27 @@ class GroupsRepo extends BaseRepo
 
 		$order = (strtoupper($args['order'] ?? 'ASC') === 'DESC') ? 'DESC' : 'ASC';
 
-		$total = (int) $this->wpdb->get_var("SELECT COUNT(*) FROM {$this->p}reels_groups");
+		// Get the search term from args and sanitize it
+		$search = isset($args['search']) ? '%' . $this->wpdb->esc_like($args['search']) . '%' : '';
 
-		$sql = $this->wpdb->prepare(
-			"SELECT id, slug, group_name, styles_json, created_by, created_at
-		 FROM {$this->p}reels_groups
-		 ORDER BY {$orderby} {$order}
-		 LIMIT %d OFFSET %d",
-			$per_page,
-			$offset
-		);
+		// Total count query with optional search filter
+		$total_query = "SELECT COUNT(*) FROM {$this->p}reels_groups";
+		if ($search) {
+			$total_query .= " WHERE group_name LIKE %s";
+		}
+		$total = (int) $this->wpdb->get_var($this->wpdb->prepare($total_query, $search));
+
+		// Select query with optional search filter
+		$sql = "SELECT id, slug, group_name, styles_json, created_by, created_at
+            FROM {$this->p}reels_groups";
+		if ($search) {
+			$sql .= " WHERE group_name LIKE %s";
+		}
+		$sql .= " ORDER BY {$orderby} {$order}
+              LIMIT %d OFFSET %d";
+
+		// Prepare and execute the query
+		$sql = $this->wpdb->prepare($sql, $search, $per_page, $offset);
 		$items = $this->wpdb->get_results($sql, ARRAY_A);
 
 		foreach ($items as &$r) {
@@ -37,6 +48,7 @@ class GroupsRepo extends BaseRepo
 			unset($r['styles_json']);
 		}
 
+		// Calculate total pages
 		$total_pages = (int) ceil($total / $per_page);
 
 		return [
@@ -47,6 +59,7 @@ class GroupsRepo extends BaseRepo
 			'per_page' => $per_page,
 		];
 	}
+
 
 	public function get_by_id(int $id): ?array
 	{

@@ -2,7 +2,7 @@
 /*
  * Plugin Name:       ReelsWP – Shoppable Videos & UGC Carousels for WooCommerce
  * Description:       Add user-generated videos or images to your website to give customers a better look at products and shop directly from the videos or images.
- * Version:           3.3.8
+ * Version:           3.4.0
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Debuggers Studio
@@ -19,7 +19,7 @@ define('ECOMMREELS_FILE', __FILE__);
 define('ECOMMREELS_PATH', plugin_dir_path(__FILE__));
 define('ECOMMREELS_ASSETS', plugins_url('/', __FILE__));
 define('ECOMMREELS_FILE_PREFIX', 'class-');
-define('WP_REELS_VER', '3.3.8');
+define('WP_REELS_VER', '3.4.0');
 
 // 1) Composer autoloader (optional, guarded)
 $autoload = ECOMMREELS_PATH . 'vendor/autoload.php';
@@ -36,6 +36,7 @@ require_once ECOMMREELS_PATH . 'includes/class-db.php';
 require_once ECOMMREELS_PATH . 'includes/class-upgrader.php';
 
 require_once ECOMMREELS_PATH . 'includes/class-feedback.php';
+require_once ECOMMREELS_PATH . 'includes/block/class-block.php';
 // 3) Activation: fresh installs create schema
 register_activation_hook(ECOMMREELS_FILE, ['WP_Reels_DB', 'activate']);
 
@@ -59,3 +60,10 @@ add_action('plugins_loaded', function () {
 
 // 6) If class-api.php needs bootstrapping, do it here (example)
 // add_action('plugins_loaded', ['WP_Reels_API', 'init'], 9);
+
+// 7) Elementor integration
+add_action('plugins_loaded', function () {
+    if (did_action('elementor/loaded')) {
+        require_once ECOMMREELS_PATH . 'includes/elementor/class-elementor-init.php';
+    }
+});
