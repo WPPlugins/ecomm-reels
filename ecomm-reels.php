@@ -1,8 +1,8 @@
 <?php
 /*
- * Plugin Name:       ReelsWP – Shoppable Videos & UGC Carousels for WooCommerce
+ * Plugin Name:       ReelsWP - Shoppable Reels & Video Carousels
  * Description:       Add user-generated videos or images to your website to give customers a better look at products and shop directly from the videos or images.
- * Version:           3.4.0
+ * Version:           4.0.0
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Debuggers Studio
@@ -19,7 +19,7 @@ define('ECOMMREELS_FILE', __FILE__);
 define('ECOMMREELS_PATH', plugin_dir_path(__FILE__));
 define('ECOMMREELS_ASSETS', plugins_url('/', __FILE__));
 define('ECOMMREELS_FILE_PREFIX', 'class-');
-define('WP_REELS_VER', '3.4.0');
+define('WP_REELS_VER', '4.0.0');
 
 // 1) Composer autoloader (optional, guarded)
 $autoload = ECOMMREELS_PATH . 'vendor/autoload.php';
@@ -42,7 +42,7 @@ register_activation_hook(ECOMMREELS_FILE, ['WP_Reels_DB', 'activate']);
 
 // 4) i18n
 // add_action('init', function () {
-//     load_plugin_textdomain('reels-wp', false, dirname(plugin_basename(ECOMMREELS_FILE)) . '/languages');
+//     load_plugin_textdomain('reelswp', false, dirname(plugin_basename(ECOMMREELS_FILE)) . '/languages');
 // }, 1);
 
 // Bootstrap the router so it can hook into rest_api_init:

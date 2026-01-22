@@ -104,7 +104,7 @@ class TrackingController extends WP_REST_Controller
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
         'error'   => 'get_failed',
-        'message' => $e->getMessage(),
+        'message' => 'Request failed. Please try again.',
       ], 500));
     }
   }
@@ -132,7 +132,7 @@ class TrackingController extends WP_REST_Controller
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
         'error'   => 'increment_failed',
-        'message' => $e->getMessage(),
+        'message' => 'Request failed. Please try again.',
       ], 500));
     }
   }
@@ -147,7 +147,7 @@ class TrackingController extends WP_REST_Controller
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
         'error'   => 'increment_failed',
-        'message' => $e->getMessage(),
+        'message' => 'Request failed. Please try again.',
       ], 500));
     }
   }
@@ -161,7 +161,7 @@ class TrackingController extends WP_REST_Controller
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
         'error'   => 'stats_failed',
-        'message' => $e->getMessage(),
+        'message' => 'Request failed. Please try again.',
       ], 500));
     }
   }

@@ -35,6 +35,8 @@ class WP_Reels_DB
         id BIGINT UNSIGNED AUTO_INCREMENT,
         story_uuid CHAR(36) NOT NULL,
         title VARCHAR(255) NULL,
+        thumbnail TEXT NULL,
+        links LONGTEXT NULL,
         view_count BIGINT UNSIGNED NOT NULL DEFAULT 0,
         created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
         updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
@@ -63,9 +65,6 @@ class WP_Reels_DB
         wp_media_id BIGINT UNSIGNED NULL,
         url TEXT NOT NULL,
         mime_type VARCHAR(100) NOT NULL,
-        text_properties LONGTEXT NULL,
-        button_properties LONGTEXT NULL,
-        image_properties LONGTEXT NULL,
         created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
         updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
         UNIQUE KEY uq_file_uuid (file_uuid),
@@ -122,3 +121,4 @@ class WP_Reels_DB
         }
     }
 }
+

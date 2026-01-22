@@ -1,0 +1,6 @@
+#wpwrap #wpcontent:has(#ecommreels-admin-app) {
+  padding-left: 0 !important;
+}
+html[dir="rtl"] #wpwrap #wpcontent:has(#ecommreels-admin-app) {
+  padding-right: 0 !important;
+}

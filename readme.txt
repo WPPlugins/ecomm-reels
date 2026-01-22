@@ -1,10 +1,10 @@
-=== ReelsWP – Shoppable Videos & UGC Carousels for WooCommerce ===
+=== ReelsWP - Shoppable Reels & Video Carousels ===
 Contributors: debuggersstudio
 Tags: Shoppable video, UGC, reels, video carousel, product video
 Requires at least: 5.8
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 3.4.0
+Stable tag: 4.0.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,38 +12,45 @@ Add user-generated videos or images to your website to give customers a better l
 
 == Description ==
 
-The ReelsWP WordPress plugin lets you add shoppable videos and images to your website’s homepage and product pages, which makes it easier for customers to interact with your products.
+Create Insta-style reels and stories with ReelsWP and add them anywhere on your wordpress site. Add fast, mobile-friendly grid and carousels video layouts to your homepage and product pages. With ReelsWP, you can tag products or add custom call-to-action links to boost sales.Turn Reels, TikToks, and UGC into high-impact shoppable videos that drive conversions. Highlight creator content with stronger social proof, and track clicks, views from every video.
 
-Using Reels on your home, product, shop or any other pages improves the shopping experience by letting you to show your products from different angles and in real-life scenarios through several videos and Images.
+[Plugin Demo](https://reelswp.com/) | [Documentation](https://reelswp.com/docs/) | [Get Pro for Advanced Features](https://reelswp.com/pricing/?utm_source=wordpress.org&utm_medium=plugin_listing&utm_campaign=reelswp_pricing)
 
-This WordPress plugin also lets customers shop directly from the videos and Images, making the buying process smoother. With many customization options, you can add Creative elements like captions, images, and calls-to-action, to  match the videos with your brand’s style. 
+10X your WooCommerce store engagement and build powerful social proof using TikTok style shoppable videos, Instagram Reels, Stories, and UGC video galleries.
 
-ReelsWP comes with lots of features that help you create interesting content and give your customers the experience they deserve.
+## Everything You Need to Build UGC Carousels on WordPress
 
-[Plugin Demo](https://reelswp.com/) | [Documentation](https://reelswp.com/docs/)
+* Grid layout to display videos in a clean, responsive grid
+* Carousel layout to embed shoppable Instagram-like Reels & Stories
+* Marquee Reels layout (Pro) for infinite, auto-scrolling video playlists
+* Stacked Reels layout (Pro) for interactive and shoppable video experience
+* Full style customization including shape, colors, typography, size, and spacing
+* Swipe-based preview video player with horizontal and vertical (Pro) support
+* Video play control options including play on click, auto play (Pro), and play on hover (Pro)
+* Drag and drop (Pro) reordering to easily rearrange Reels and keep content fresh
+* Custom CTA links inside videos like Buy Now, Learn More, and Add to Cart
+* Product tagging inside videos (Pro) for instant shoppable experience
+* Support for UGC videos with tagged products to boost conversions
+* Video view counter to show social proof on Reels and Stories
+* Elementor page builder support with dedicated ReelsWP widget
+* Gutenberg block editor support with built-in ReelsWP block
+* WooCommerce compatibility for seamless eCommerce integration
 
 
-## ReelsWP Features:
+## How to Create Reels with ReelsWP
 
-* **UGC (User Generated Content)** : Showcase user generated images or videos directly on your website. With UGC, you can build trust and authenticity. This allows potential customers to see how other people are actually using your products in their everyday lives.
-* **Shoppable Videos** : Make shopping even easier by adding shoppable videos directly on your website. Customers can click on items in the video and purchase them instantly directly from the video.      
-* **Group Stories** : This feature lets you add multiple images or videos into one story, which makes it simple to showcase more products or share different details all in one spot.
-* **Add Text** : Easily add text to your videos or images to share key information, highlight product benefits, or call out special offers. You can customize the text style to match your brand’s look.
-* **Add Image** : You can add images to your stories to show more details about your product. It’s great for showing close-ups or extra details such as product description of your product.
-* **Add Button** : Add interactive buttons to your videos or images to guide customers. Use them for actions like "Buy Now," "Learn More," or "Add to Cart" to make shopping straightforward and engaging.
-* **Button Interaction Counter** : Track how many times customers click your buttons. This feature gives you insights into what works best, helping you refine your content for better results.
-* **Story View** : Keep track of how many people view your reels or stories. Use these insights to understand what grabs attention and create content that keeps your customers engaged.
+1. Upload your video Reels to your WordPress website using ReelsWP.
+2. Create a Reel widget and select the videos you want to display as a grid or carousel.
+3. Click Save and ReelsWP will automatically generate a shortcode.
+4. Paste the shortcode anywhere on your website to show shoppable videos.
+5. If you are using Gutenberg or Elementor, simply use the dedicated ReelsWP block or widget and select the playlist you want to display.
 
-## Benefits of ReelsWP:
+## Performance Recommendations & Compatibility
 
-* Add shoppable videos and User generated images or videos to your website to showcase your products in better ways. 
-* Customers can buy products directly from the videos if they find something they like.
-* You can customize story shapes, borders, colors, and spacing according to your need.
-* With user generated images or videos you can show how your product looks in real-life so customers can connect with your products.
-* Fully compatible with all WordPress themes and plugins.
-* Designed for optimal performance, ensuring your website runs quickly without any issues.
-* Simple to install and manage.
-* Offer a modern, video-first shopping experience that meets the expectations of today’s online shoppers.
+For the best performance, we recommend compressing your videos before uploading and using modern video formats like WebM. The plugin is optimized for speed with lazy loading and smart caching, fully compatible with popular caching and CDN solutions, and built with a mobile-first, responsive design to ensure smooth performance across all devices.
+
+If you are facing any issues or have suggestions or feedback, please share them on our [support forum](https://wordpress.org/support/plugin/ecomm-reels/).
+
 
 == Frequently Asked Questions ==
 
@@ -82,11 +89,20 @@ To add reels or story videos to your website, you can use the WordPress plugin R
 
 == Screenshots ==
 
-1. Shoppable Videos
-2. Group Stories
+1. Grid Layout
+2. Product Page
 3. Group Category
+4. Product Reels
+5. Grid Layout Light
+6. Product Reel Carousel 
+7. Autoplay Video
 
 == Changelog ==
+
+= 4.0.0 =
+- Removed support for image-based reels. Existing image-based reels will no longer render on the frontend. Admins can update these reels to use videos instead.
+- Removed the ability to add sub-images and text in reels to simplify reel creation.
+- Updated the user interface for a fresh and improved experience.
 
 = 3.4.0 =
 - New: Introduced an Elementor widget and a custom block that allow users to search and select reel groups directly.

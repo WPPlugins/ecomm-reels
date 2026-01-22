@@ -116,7 +116,7 @@ class StoriesController extends WP_REST_Controller
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
         'error'   => 'get_failed',
-        'message' => $e->getMessage(),
+        'message' => 'Request failed. Please try again.',
       ], 500));
     }
   }
@@ -129,11 +129,12 @@ class StoriesController extends WP_REST_Controller
       if (!$story) {
         return new WP_Error('story_not_found', 'Invalid story ID', ['status' => 404]);
       }
+
       return rest_ensure_response(new WP_REST_Response($story, 200));
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
         'error'   => 'get_failed',
-        'message' => $e->getMessage(),
+        'message' => 'Request failed. Please try again.',
       ], 500));
     }
   }
@@ -178,7 +179,7 @@ class StoriesController extends WP_REST_Controller
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
         'error'   => 'set_stories_failed',
-        'message' => $e->getMessage(),
+        'message' => 'Request failed. Please try again.',
       ], 500));
     }
   }
@@ -200,7 +201,7 @@ class StoriesController extends WP_REST_Controller
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
         'error'   => 'delete_failed',
-        'message' => $e->getMessage(),
+        'message' => 'Request failed. Please try again.',
       ], 500));
     }
   }

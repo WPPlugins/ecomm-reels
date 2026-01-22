@@ -41,7 +41,7 @@ class reelswp_feedback
                 <div class="reelswp-body">
                     <div class="reelswp-title-wrap">
                         <div class="reelswp-img-wrap">
-                            <img src="<?php echo esc_url(ECOMMREELS_ASSETS . 'assets/images/logo.webp'); ?>" alt="Reels WP">
+                            <img src="<?php echo esc_url(ECOMMREELS_ASSETS . 'assets/images/logo.webp'); ?>" alt="ReelsWP">
                         </div>
                         <?php echo esc_html(__('Goodbyes are always hard', 'ecomm-reels')); ?>
                     </div>

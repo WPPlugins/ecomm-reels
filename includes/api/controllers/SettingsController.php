@@ -62,7 +62,7 @@ class SettingsController extends WP_REST_Controller
         } catch (\Throwable $e) {
             return rest_ensure_response(new WP_REST_Response([
                 'error'   => 'get_failed',
-                'message' => $e->getMessage(),
+                'message' => 'Request failed. Please try again.',
             ], 500));
         }
     }
@@ -87,7 +87,7 @@ class SettingsController extends WP_REST_Controller
         } catch (\Throwable $e) {
             return rest_ensure_response(new WP_REST_Response([
                 'error'   => 'update_failed',
-                'message' => $e->getMessage(),
+                'message' => 'Request failed. Please try again.',
             ], 500));
         }
     }

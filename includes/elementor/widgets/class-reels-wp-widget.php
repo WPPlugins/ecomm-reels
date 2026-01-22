@@ -9,7 +9,7 @@ use Elementor\Plugin;
 use Elementor\Widget_Base;
 
 /**
- * Elementor Reels WP Widget.
+ * Elementor ReelsWP Widget.
  *
  * Elementor widget for displaying a group of reels.
  *
@@ -21,7 +21,7 @@ class Reels_WP_Widget extends Widget_Base
     /**
      * Get widget name.
      *
-     * Retrieve Reels WP widget name.
+     * Retrieve ReelsWP widget name.
      *
      * @since 1.0.0
      * @access public
@@ -35,7 +35,7 @@ class Reels_WP_Widget extends Widget_Base
     /**
      * Get widget title.
      *
-     * Retrieve Reels WP widget title.
+     * Retrieve ReelsWP widget title.
      *
      * @since 1.0.0
      * @access public
@@ -49,7 +49,7 @@ class Reels_WP_Widget extends Widget_Base
     /**
      * Get widget icon.
      *
-     * Retrieve Reels WP widget icon.
+     * Retrieve ReelsWP widget icon.
      *
      * @since 1.0.0
      * @access public
@@ -63,7 +63,7 @@ class Reels_WP_Widget extends Widget_Base
     /**
      * Get widget categories.
      *
-     * Retrieve the list of categories the Reels WP widget belongs to.
+     * Retrieve the list of categories the ReelsWP widget belongs to.
      *
      * @since 1.0.0
      * @access public
@@ -103,7 +103,7 @@ class Reels_WP_Widget extends Widget_Base
     }
 
     /**
-     * Register Reels WP widget controls.
+     * Register ReelsWP widget controls.
      *
      * Add input fields to allow the user to customize the widget settings.
      *
@@ -152,7 +152,7 @@ class Reels_WP_Widget extends Widget_Base
     }
 
     /**
-     * Render Reels WP widget output on the frontend.
+     * Render ReelsWP widget output on the frontend.
      *
      * Written in PHP and used to generate the final HTML.
      *

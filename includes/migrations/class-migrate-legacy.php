@@ -99,18 +99,13 @@ class WP_Reels_Migrate_Legacy
                 ], ['%d', '%d']);
             }
 
+            $links_by_uuid = [];
+
             foreach (($s['files'] ?? []) as $f) {
                 $file_uuid = !empty($f['_id']) ? $f['_id'] : wp_generate_uuid4();
 
                 // Collect property arrays
-                $textProps    = $f['textProperties']    ?? []; // if you had them
                 $buttonProps  = $f['buttonProperties']  ?? [];
-                $imageProps   = $f['imageProperties']   ?? [];
-
-                // Encode to JSON (null if empty to save space)
-                $textJson     = !empty($textProps) ? wp_json_encode($textProps) : null;
-                $buttonJson   = !empty($buttonProps) ? wp_json_encode($buttonProps) : null;
-                $imageJson    = !empty($imageProps) ? wp_json_encode($imageProps) : null;
 
                 $wpdb->replace("{$p}reels_files", [
                     'story_id'               => $story_id,
@@ -118,26 +113,25 @@ class WP_Reels_Migrate_Legacy
                     'wp_media_id'            => isset($f['id']) ? (int) $f['id'] : null,
                     'url'                    => $f['url'] ?? '',
                     'mime_type'              => $f['type'] ?? 'application/octet-stream',
-                    'text_properties'     => $textJson,
-                    'button_properties' => $buttonJson,
-                    'image_properties'  => $imageJson,
                 ], [
                     '%d',
                     '%s',
                     '%d',
                     '%s',
                     '%s',
-                    '%s',
-                    '%s',
-                    '%s'
                 ]);
 
                 if (!empty($buttonProps)) {
                     foreach ($buttonProps as $button) {
-                        if (empty($button['_id'])) {
+                        $link = self::normalize_link($button);
+                        if ($link) {
+                            $links_by_uuid[$link['btn_uuid']] = $link;
+                        }
+
+                        if (empty($button['_id']) && empty($button['btn_uuid'])) {
                             continue;
                         }
-                        $button_uuid = $button['_id'];
+                        $button_uuid = !empty($button['btn_uuid']) ? $button['btn_uuid'] : $button['_id'];
                         $table = "{$p}reels_button_clicks";
 
                         $wpdb->insert(
@@ -157,6 +151,37 @@ class WP_Reels_Migrate_Legacy
                     }
                 }
             }
+
+            if (!empty($links_by_uuid)) {
+                $wpdb->update(
+                    "{$p}reels_stories",
+                    ['links' => wp_json_encode(array_values($links_by_uuid))],
+                    ['id' => $story_id],
+                    ['%s'],
+                    ['%d']
+                );
+            }
         }
+    }
+
+    private static function normalize_link(array $button): ?array
+    {
+        $btn_uuid = $button['btn_uuid'] ?? $button['_id'] ?? null;
+        if (!$btn_uuid) {
+            return null;
+        }
+
+        return [
+            'btn_type' => $button['btn_type'] ?? 'custom',
+            'btn_uuid' => $btn_uuid,
+            'buttonText' => $button['buttonText'] ?? null,
+            'buttonUrl' => $button['buttonUrl'] ?? null,
+            'openInNewTab' => isset($button['openInNewTab']) ? (bool) $button['openInNewTab'] : true,
+            'campaignName' => $button['campaignName'] ?? null,
+            'textColor' => $button['textColor'] ?? null,
+            'bgColor' => $button['bgColor'] ?? null,
+            'btnScale' => isset($button['btnScale']) ? (float) $button['btnScale'] : 1,
+            'clickCount' => isset($button['clickCount']) ? (int) $button['clickCount'] : 0,
+        ];
     }
 }

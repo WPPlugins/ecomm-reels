@@ -22,17 +22,21 @@ class StoriesRepo extends BaseRepo
 	{
 		$uuid  = !empty($in['story_uuid']) ? sanitize_text_field($in['story_uuid']) : wp_generate_uuid4();
 		$title = isset($in['title']) ? sanitize_text_field($in['title']) : null;
+		$thumbnail = array_key_exists('thumbnail', $in) ? esc_url_raw($in['thumbnail']) : null;
+		$links = array_key_exists('links', $in) ? $this->normalize_links($in['links']) : null;
 
 		$this->wpdb->insert("{$this->p}reels_stories", [
 			'story_uuid'  => $uuid,
 			'title'       => $title,
+			'thumbnail'   => $thumbnail,
+			'links'       => $links,
 			'view_count'  => 0,
-		], ['%s', '%s', '%d']);
+		], ['%s', '%s', '%s', '%s', '%d']);
 
-		$story_id = (int)$this->wpdb->insert_id;
+		$story_id = (int) $this->wpdb->insert_id;
 
 		if (!empty($in['group_id'])) {
-			$this->add_to_group($story_id, (int)$in['group_id']);
+			$this->add_to_group($story_id, (int) $in['group_id']);
 		}
 
 		return [
@@ -52,6 +56,14 @@ class StoriesRepo extends BaseRepo
 				$fields[$k] = $in[$k];
 				$fmts[] = $fmt;
 			}
+		}
+		if (array_key_exists('thumbnail', $in)) {
+			$fields['thumbnail'] = $in['thumbnail'] !== null ? esc_url_raw($in['thumbnail']) : null;
+			$fmts[] = '%s';
+		}
+		if (array_key_exists('links', $in)) {
+			$fields['links'] = $this->normalize_links($in['links']);
+			$fmts[] = '%s';
 		}
 		if ($fields) {
 			$this->wpdb->update("{$this->p}reels_stories", $fields, ['id' => $id], $fmts, ['%d']);
@@ -74,7 +86,7 @@ class StoriesRepo extends BaseRepo
 		);
 		$story = $this->wpdb->get_row($sql, ARRAY_A);
 		if ($story) {
-			$story['files'] = $this->files_repo->get_files_by_story($id);
+			return $this->hydrate_story($story);
 		}
 		return $story;
 	}
@@ -109,7 +121,7 @@ class StoriesRepo extends BaseRepo
 		$stories = $this->wpdb->get_results($sql, ARRAY_A);
 
 		foreach ($stories as &$story) {
-			$story['files'] = $this->files_repo->get_files_by_story($story['id']);
+			$story = $this->hydrate_story($story);
 		}
 
 		return $stories;
@@ -117,10 +129,6 @@ class StoriesRepo extends BaseRepo
 
 	public function get_all(?string $search_term = null, array $args = []): array
 	{
-		$per_page = max(1, (int) ($args['per_page'] ?? 50));
-		$page = max(1, (int) ($args['page'] ?? 1));
-		$offset = ($page - 1) * $per_page;
-
 		$where_clauses = [];
 		$params = [];
 
@@ -128,6 +136,28 @@ class StoriesRepo extends BaseRepo
 			$where_clauses[] = "title LIKE %s";
 			$params[] = '%' . $this->wpdb->esc_like($search_term) . '%';
 		}
+
+		return $this->_get_stories_paginated($where_clauses, $params, $args);
+	}
+
+	public function get_all_not_in_group(int $group_id, ?string $search_term = null, array $args = []): array
+	{
+		$where_clauses = ["id NOT IN (SELECT story_id FROM {$this->p}reels_groups_stories WHERE group_id = %d)"];
+		$params = [$group_id];
+
+		if ($search_term) {
+			$where_clauses[] = "title LIKE %s";
+			$params[] = '%' . $this->wpdb->esc_like($search_term) . '%';
+		}
+
+		return $this->_get_stories_paginated($where_clauses, $params, $args);
+	}
+
+	private function _get_stories_paginated(array $where_clauses, array $params, array $args): array
+	{
+		$per_page = max(1, (int) ($args['per_page'] ?? 50));
+		$page = max(1, (int) ($args['page'] ?? 1));
+		$offset = ($page - 1) * $per_page;
 
 		$where_sql = '';
 		if (!empty($where_clauses)) {
@@ -146,7 +176,7 @@ class StoriesRepo extends BaseRepo
 		$stories = $this->wpdb->get_results($query, ARRAY_A);
 
 		foreach ($stories as &$story) {
-			$story['files'] = $this->files_repo->get_files_by_story($story['id']);
+			$story = $this->hydrate_story($story);
 		}
 
 		$total_pages = (int) ceil($total / $per_page);
@@ -158,44 +188,26 @@ class StoriesRepo extends BaseRepo
 		];
 	}
 
-	public function get_all_not_in_group(int $group_id, ?string $search_term = null, array $args = []): array
+	private function hydrate_story(array $story): array
 	{
-		$per_page = max(1, (int) ($args['per_page'] ?? 50));
-		$page = max(1, (int) ($args['page'] ?? 1));
-		$offset = ($page - 1) * $per_page;
+		$story = $this->normalize_story($story);
+		$files = $this->files_repo->get_files_by_story($story['id']);
+		$story['files'] = is_array($files) && !empty($files)
+			? [reset($files)]
+			: [];
 
-		$where_clauses = ["id NOT IN (SELECT story_id FROM {$this->p}reels_groups_stories WHERE group_id = %d)"];
-		$params = [$group_id];
-
-		if ($search_term) {
-			$where_clauses[] = "title LIKE %s";
-			$params[] = '%' . $this->wpdb->esc_like($search_term) . '%';
+		if (!empty($story['links']) && is_array($story['links'])) {
+			$first_custom_link = null;
+			foreach ($story['links'] as $link) {
+				if (isset($link['btn_type']) && $link['btn_type'] === 'custom') {
+					$first_custom_link = $link;
+					break;
+				}
+			}
+			$story['links'] = $first_custom_link ? [$first_custom_link] : [];
 		}
 
-		$where_sql = " WHERE " . implode(' AND ', $where_clauses);
-
-		$total_sql = "SELECT COUNT(*) FROM {$this->p}reels_stories" . $where_sql;
-		$total_query = $this->wpdb->prepare($total_sql, ...$params);
-		$total = (int) $this->wpdb->get_var($total_query);
-
-		$sql = "SELECT * FROM {$this->p}reels_stories" . $where_sql . " ORDER BY id DESC LIMIT %d OFFSET %d";
-		$params[] = $per_page;
-		$params[] = $offset;
-
-		$query = $this->wpdb->prepare($sql, ...$params);
-		$stories = $this->wpdb->get_results($query, ARRAY_A);
-
-		foreach ($stories as &$story) {
-			$story['files'] = $this->files_repo->get_files_by_story($story['id']);
-		}
-
-		$total_pages = (int) ceil($total / $per_page);
-
-		return [
-			'items' => $stories,
-			'total' => $total,
-			'total_pages' => $total_pages,
-		];
+		return $story;
 	}
 
 	public static function increment_view(int $id): void
@@ -234,4 +246,25 @@ class StoriesRepo extends BaseRepo
 		$number = (int) end($parts);
 		return $base_name . ' ' . ($number + 1);
 	}
+
+	private function normalize_story(array $story): array
+	{
+		$raw_links = $story['links'] ?? null;
+		$story['links'] = $raw_links ? json_decode($raw_links, true) : [];
+		return $story;
+	}
+
+	private function normalize_links($links): ?string
+	{
+		if ($links === null) {
+			return null;
+		}
+
+		if (is_array($links) && empty($links)) {
+			return null;
+		}
+
+		return wp_json_encode($links);
+	}
 }
+

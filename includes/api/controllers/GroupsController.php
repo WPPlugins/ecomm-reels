@@ -64,8 +64,8 @@ class GroupsController extends WP_REST_Controller
       $args = [
         'per_page' => (int) ($req['per_page'] ?? 50),
         'page' => (int) ($req['page'] ?? 1),
-        'orderby' => $req['orderby'] ?? 'id', // allow: id, group_name
-        'order' => $req['order'] ?? 'ASC',   // ASC|DESC
+        'orderby' => $req['orderby'] ?? 'id',
+        'order' => $req['order'] ?? 'DESC',
         'search' => $req['q'] ?? '',
       ];
 
@@ -86,7 +86,7 @@ class GroupsController extends WP_REST_Controller
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
         'error' => 'list_failed',
-        'message' => $e->getMessage(),
+        'message' => 'Request failed. Please try again.',
       ], 500));
     }
   }
@@ -108,7 +108,7 @@ class GroupsController extends WP_REST_Controller
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
         'error' => 'upsert_failed',
-        'message' => $e->getMessage(),
+        'message' => 'Request failed. Please try again.',
       ], 500));
     }
   }
@@ -122,7 +122,7 @@ class GroupsController extends WP_REST_Controller
     } catch (\Throwable $e) {
       return rest_ensure_response(new WP_REST_Response([
         'error' => 'delete_failed',
-        'message' => $e->getMessage(),
+        'message' => 'Request failed. Please try again.',
       ], 500));
     }
   }

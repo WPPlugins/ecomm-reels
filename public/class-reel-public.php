@@ -15,14 +15,6 @@ class Ecommreels_Story_Public
 
     public function ecommreels_public_scripts()
     {
-        // Always register scripts and styles so they are available for dependencies.
-        wp_register_style(
-            'ecommreels-fonts',
-            ECOMMREELS_ASSETS . 'public/global.css',
-            [],
-            WP_REELS_VER
-        );
-
         if (!class_exists('ReelsWPPro_Main')) {
             wp_register_script(
                 'ecommreels-ecomm-reels-build-script',

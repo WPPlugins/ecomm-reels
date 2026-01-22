@@ -38,13 +38,21 @@ class Ecommreels_Story_Admin
 
         add_submenu_page(
             'reels-wp-groups',
-            __('ReelsWP - All Groups', 'ecomm-reels'),
-            __('All Groups', 'ecomm-reels'),
+            __('ReelsWP - All Widgets', 'ecomm-reels'),
+            __('All Widgets', 'ecomm-reels'),
             'manage_options',
             'reels-wp-groups',
             [$this, 'reelswp_admin_root']
         );
 
+        add_submenu_page(
+            'reels-wp-groups',
+            __('ReelsWP - Create Reels', 'ecomm-reels'),
+            __('Create Widget', 'ecomm-reels'),
+            'manage_options',
+            'manage-group',
+            [$this, 'ecommreels_create_widget_redirect']
+        );
         add_submenu_page(
             'reels-wp-groups',
             __('ReelsWP - All Reels', 'ecomm-reels'),
@@ -75,6 +83,12 @@ class Ecommreels_Story_Admin
         wp_safe_redirect(admin_url('admin.php?page=reels-wp-groups#/?view=all-reels'));
         exit;
     }
+
+    public function ecommreels_create_widget_redirect()
+    {
+        wp_safe_redirect(admin_url('admin.php?page=reels-wp-groups#/?view=manage-group'));
+        exit;
+    }
     /**
      * Displays the story list page.
      */
@@ -92,15 +106,16 @@ class Ecommreels_Story_Admin
         if ($current_screen && strpos($current_screen->base, 'reels-wp') === false) {
             return;
         }
-
-        wp_enqueue_media();
+        $style_src = ECOMMREELS_ASSETS . 'assets/admin/css/admin.css';
 
         wp_enqueue_style(
-            'ecommreels-fonts',
-            ECOMMREELS_ASSETS . 'public/global.css',
-            [],
+            'ecommreels-ecomm-reels-pro-admin-styles',
+            $style_src,
+            null,
             WP_REELS_VER
         );
+
+        wp_enqueue_media();
 
         $is_pro_active = class_exists('ReelsWPPro_Main');
         $is_pro_license_active = false;
