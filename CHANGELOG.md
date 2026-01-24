@@ -1,5 +1,14 @@
 # Changelog
 
+## [4.0.1](https://github.com/dstudio-asia/reels-wp/compare/v4.0.0...v4.0.1) (2026-01-24)
+
+
+### Features
+
+* **admin:** add dismiss JS for “Rate Us” banner and enqueue assets ([a016618](https://github.com/dstudio-asia/reels-wp/commit/a01661863fb5aac939412cfc61a974c54ae4e75c))
+* **admin:** add rate us banner and bump version to 4.0.1 ([dc9de3c](https://github.com/dstudio-asia/reels-wp/commit/dc9de3c592b31cde3f4a67f793fae8f519535950))
+* **release:** package plugin with root folder and bump to 4.0.0 ([094beba](https://github.com/dstudio-asia/reels-wp/commit/094bebaf302aa8938a2db0562bb7610b6cf08ab4))
+
 ## [4.0.0](https://github.com/dstudio-asia/reels-wp/compare/v3.4.0...v4.0.0) (2026-01-22)
 
 

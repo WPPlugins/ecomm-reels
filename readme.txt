@@ -4,7 +4,7 @@ Tags: Shoppable video, UGC, reels, video carousel, product video
 Requires at least: 5.8
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 4.0.0
+Stable tag: 4.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,7 +14,7 @@ Add user-generated videos or images to your website to give customers a better l
 
 Create Insta-style reels and stories with ReelsWP and add them anywhere on your wordpress site. Add fast, mobile-friendly grid and carousels video layouts to your homepage and product pages. With ReelsWP, you can tag products or add custom call-to-action links to boost sales.Turn Reels, TikToks, and UGC into high-impact shoppable videos that drive conversions. Highlight creator content with stronger social proof, and track clicks, views from every video.
 
-[Plugin Demo](https://reelswp.com/) | [Documentation](https://reelswp.com/docs/) | [Get Pro for Advanced Features](https://reelswp.com/pricing/?utm_source=wordpress.org&utm_medium=plugin_listing&utm_campaign=reelswp_pricing)
+[Plugin Demo](https://reelswp.com/?utm_source=wordpress.org&utm_medium=plugin_page&utm_campaign=reelswp_demo) | [Documentation](https://reelswp.com/docs/?utm_source=wordpress.org&utm_medium=plugin_page&utm_campaign=reelswp_docs) | [Get Pro for Advanced Features](https://reelswp.com/pricing/?utm_source=wordpress.org&utm_medium=plugin_listing&utm_campaign=reelswp_pricing)
 
 10X your WooCommerce store engagement and build powerful social proof using TikTok style shoppable videos, Instagram Reels, Stories, and UGC video galleries.
 
@@ -99,79 +99,88 @@ To add reels or story videos to your website, you can use the WordPress plugin R
 
 == Changelog ==
 
-= 4.0.0 =
-- Removed support for image-based reels. Existing image-based reels will no longer render on the frontend. Admins can update these reels to use videos instead.
-- Removed the ability to add sub-images and text in reels to simplify reel creation.
-- Updated the user interface for a fresh and improved experience.
+= 4.0.1 - 2026-01-23 =
+- New: Add “Rate Us” banner.
 
-= 3.4.0 =
+= 4.0.0 - 2026-01-22 =
+= BREAKING CHANGE =
+- New: Removed support for image-based reels. Existing image-based reels will no longer render on the frontend. Admins can update these reels to use videos instead.
+- New: Add thumbnail adding functionality to reel.
+- New: Removed the ability to add sub-images and text in reels to simplify reel creation.
+- New: Add thumbnail appearance control to choose predefined layout.
+- New: Add Play on hover option as play behavior.
+- New: Add player appearance control to choose from predefined layout.
+- New: Add player slide direction control.
+- Tweak: Updated the user interface for a fresh and improved experience.
+
+= 3.4.0 - 2025-12-25 =
 - New: Introduced an Elementor widget and a custom block that allow users to search and select reel groups directly.
 
-= 3.3.8 =
+= 3.3.8 - 2025-12-18 =
 - New: Introduced text style options to customize reel text appearance.
 
-= 3.3.7 =
+= 3.3.7 - 2025-12-15 =
 - Fix: Refined the "Upgrade to Pro" modal for better usability and behavior.
 
-= 3.3.6 =
+= 3.3.6 - 2025-12-14 =
 - Tweak: Improved the "Add Text" user interface.
 
-= 3.3.5 =
+= 3.3.5 - 2025-12-09 =
 - Tweak: Improved image handling by uploading cropped images to the WP Media Library and saving the media URL in the database.
 
-= 3.3.4 =
+= 3.3.4 - 2025-12-04 =
 - Fix: Resolved an issue where files could not be selected.
 
-= 3.3.3 =
+= 3.3.3 - 2025-12-03 =
 - New: Add new hover effect.
 
-= 3.3.2 =
+= 3.3.2 - 2025-12-02 =
 - Fix: Fix Previous and next button style.
 
-= 3.3.1 =
+= 3.3.1 - 2025-11-30 =
 - New: Add pro features placeholder.
 
-= 3.3.0 =
+= 3.3.0 - 2025-11-27 =
 - New: Added reel preview functionality on the All Reels page, allowing admins to quickly view any reel.
 - New: Introduced a card-style reel layout on the Update Group page, giving admins a clearer visual representation of the reels they are adding.
 
-= 3.2.6 =
+= 3.2.6 - 2025-11-26 =
 - Fix: Correctly render links based on their assigned type.
 
-= 3.2.5 =
+= 3.2.5 - 2025-11-25 =
 - Fix: Fix plugin files
 
-= 3.2.2 =
+= 3.2.2 - 2025-11-25 =
 - Feat: Add search functionality in all reels page
 
-= 3.2.1 =
+= 3.2.1 - 2025-11-20 =
 - Fix: Fix rtl issues
 
-= 3.2.0 =
+= 3.2.0 - 2025-11-19 =
 - NEW: Added draggable resize handles for text elements
 - NEW: Added drag-to-resize support for Action Button
 
-= 3.1.4 =
+= 3.1.4 - 2025-11-17 =
 - NEW: Added tab-style layout for layout customization options.
 - NEW: Added thumbnail layout selection option.
 - NEW: Added control to hide/show the view count.
 - FIX: Resolved issue where stories were not appearing on the frontend.
 
-= 3.1.3 =
+= 3.1.3 - 2025-11-16 =
 - New: Add shortcode to Manage Group page
 
-= 3.1.2 =
+= 3.1.2 - 2025-11-15 =
 - Fix: Fix navigation while removing reel from group
 
-= 3.1.1 =
+= 3.1.1 - 2025-11-11 =
 - New: Add a separate page to show all reels
 
-= 3.0.0 =
+= 3.0.0 - 2025-11-05 =
 - New: Make the story reusable
 - Tweak: Update the UI
 - Breaking Change: Please clear cache and review integrations after upgrading
 
-= 2.0.0 =
+= 2.0.0 - 2025-09-18 =
 - New: Fully refactored codebase for improved performance and maintainability
 - New: Enhanced backend to follow WordPress coding standards
 - New: Completely redesigned UI for a modern experience
