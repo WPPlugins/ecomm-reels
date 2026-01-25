@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.0.2](https://github.com/dstudio-asia/reels-wp/compare/v4.0.1...v4.0.2) (2026-01-25)
+
+
+### Features
+
+* **ui:** add debounced search to reel groups ([9a4f8fa](https://github.com/dstudio-asia/reels-wp/commit/9a4f8faf7213931e3d8a3f2abec2e958a340899f))
+
 ## [4.0.1](https://github.com/dstudio-asia/reels-wp/compare/v4.0.0...v4.0.1) (2026-01-24)
 
 
