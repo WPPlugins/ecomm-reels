@@ -1,10 +1,10 @@
 === ReelsWP - Shoppable Reels & Video Carousels ===
 Contributors: debuggersstudio
-Tags: Shoppable video, UGC, reels, video carousel, product video
+Tags: Shoppable video, video gallery, reels, video carousel, product video
 Requires at least: 5.8
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 4.0.2
+Stable tag: 4.0.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,9 +12,7 @@ Add user-generated videos or images to your website to give customers a better l
 
 == Description ==
 
-Create Insta style reels and stories with ReelsWP and add them anywhere on your WordPress site. Add fast, mobile friendly video grid and carousel layouts to your homepage, blog or news articles, and product pages.
-
-With ReelsWP, you can tag products or add custom call-to-action links to boost sales.Turn Reels, TikToks, and UGC into high-impact shoppable videos that drive conversions. Highlight creator content with stronger social proof, and track clicks, views from every video.
+Create Insta style reels and stories with ReelsWP and add them anywhere on your WordPress site. Add fast, mobile friendly video grid and carousel layouts to your homepage, blog or news articles, and product pages. With ReelsWP, you can tag products or add custom call-to-action links to boost sales.Turn Reels, TikToks, and UGC into high-impact shoppable videos that drive conversions. Highlight creator content with stronger social proof, and track clicks, views from every video.
 
 [Plugin Demo](https://reelswp.com/?utm_source=wordpress.org&utm_medium=plugin_page&utm_campaign=reelswp_demo) | [Documentation](https://reelswp.com/docs/?utm_source=wordpress.org&utm_medium=plugin_page&utm_campaign=reelswp_docs) | [Get Pro for Advanced Features](https://reelswp.com/pricing/?utm_source=wordpress.org&utm_medium=plugin_listing&utm_campaign=reelswp_pricing)
 
@@ -101,10 +99,13 @@ To add reels or story videos to your website, you can use the WordPress plugin R
 
 == Changelog ==
 
+= 4.0.3 - 2026-01-26 =
+- New: Add a clear search button to the Search Widgets and Search Reels fields.
+
 = 4.0.2 - 2026-01-25 =
 - New: Add search functionality in the Reel Widgets table.
 
-= 4.0.2 - 2026-01-24 =
+= 4.0.1 - 2026-01-24 =
 - New: Add “Rate Us” banner.
 
 = 4.0.0 - 2026-01-22 =

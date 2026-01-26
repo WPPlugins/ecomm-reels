@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.0.3](https://github.com/dstudio-asia/reels-wp/compare/v4.0.2...v4.0.3) (2026-01-26)
+
+
+### Features
+
+* **ui:** add clear button to all reels search ([a2fa204](https://github.com/dstudio-asia/reels-wp/commit/a2fa204849ee1db4b14c15480c4331f730a9f933))
+* **ui:** add clear button to reel groups search ([94b3718](https://github.com/dstudio-asia/reels-wp/commit/94b3718e18359a26674268ed113ebdbe41b9c3ed))
+
 ## [4.0.2](https://github.com/dstudio-asia/reels-wp/compare/v4.0.1...v4.0.2) (2026-01-25)
 
 
