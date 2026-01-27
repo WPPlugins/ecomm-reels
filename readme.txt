@@ -4,7 +4,7 @@ Tags: Shoppable video, video gallery, reels, video carousel, product video
 Requires at least: 5.8
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 4.0.3
+Stable tag: 4.0.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -98,6 +98,9 @@ To add reels or story videos to your website, you can use the WordPress plugin R
 7. Autoplay Video
 
 == Changelog ==
+
+= 4.0.4 - 2026-01-27 =
+- Fix: Fixed videos opening in the native iOS player unexpectedly.
 
 = 4.0.3 - 2026-01-26 =
 - New: Add a clear search button to the Search Widgets and Search Reels fields.

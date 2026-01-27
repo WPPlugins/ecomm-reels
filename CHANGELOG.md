@@ -1,5 +1,14 @@
 # Changelog
 
+## [4.0.4](https://github.com/dstudio-asia/reels-wp/compare/v4.0.3...v4.0.4) (2026-01-27)
+
+
+### Bug Fixes
+
+* **player:** improve loader sizing and video playback handling ([11cd145](https://github.com/dstudio-asia/reels-wp/commit/11cd1459e3127d826bb03ece61e6ee0e6ff7f66a))
+* **player:** remove border radius on mobile layout ([ca9dd37](https://github.com/dstudio-asia/reels-wp/commit/ca9dd37b4ecbe47a49142b8f5c3e0add829653fd))
+* **release:** bump version to 4.0.4 ([6125760](https://github.com/dstudio-asia/reels-wp/commit/6125760eb05535e4563ef0170f11f3574ca2320c))
+
 ## [4.0.3](https://github.com/dstudio-asia/reels-wp/compare/v4.0.2...v4.0.3) (2026-01-26)
 
 
