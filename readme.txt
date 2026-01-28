@@ -1,10 +1,10 @@
-=== ReelsWP - Shoppable Reels & Video Carousels ===
+=== ReelsWp - Shoppable Videos & Vertical Reels Carousels ===
 Contributors: debuggersstudio
 Tags: Shoppable video, video gallery, reels, video carousel, product video
 Requires at least: 5.8
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 4.0.4
+Stable tag: 4.0.5
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,7 +16,7 @@ Create Insta style reels and stories with ReelsWP and add them anywhere on your 
 
 [Plugin Demo](https://reelswp.com/?utm_source=wordpress.org&utm_medium=plugin_page&utm_campaign=reelswp_demo) | [Documentation](https://reelswp.com/docs/?utm_source=wordpress.org&utm_medium=plugin_page&utm_campaign=reelswp_docs) | [Get Pro for Advanced Features](https://reelswp.com/pricing/?utm_source=wordpress.org&utm_medium=plugin_listing&utm_campaign=reelswp_pricing)
 
-10X your WooCommerce store engagement and build powerful social proof using TikTok style shoppable videos, Instagram Reels, Stories, and UGC video galleries.
+Boost engagement and conversions on your Woocommerce  store with shoppable videos. Use the ReelsWP video player widget to create vertical reels, stories, and short form UGC video carousels that build powerful social proof and 10X your sales.
 
 ## Everything You Need to Build UGC Carousels on WordPress
 
@@ -98,6 +98,9 @@ To add reels or story videos to your website, you can use the WordPress plugin R
 7. Autoplay Video
 
 == Changelog ==
+
+= 4.0.5 - 2026-01-28 =
+- New: Added functionality and customization controls to display the widget title on the frontend.
 
 = 4.0.4 - 2026-01-27 =
 - Fix: Fixed videos opening in the native iOS player unexpectedly.

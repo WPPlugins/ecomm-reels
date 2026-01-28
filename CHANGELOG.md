@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.0.5](https://github.com/dstudio-asia/reels-wp/compare/v4.0.4...v4.0.5) (2026-01-28)
+
+
+### Features
+
+* **ui:** add widget title appearance customization panel ([f0c7f41](https://github.com/dstudio-asia/reels-wp/commit/f0c7f411bcce3c372216919732f0dc0c5baa0228))
+* **ui:** render group title with customizable styles ([579efbc](https://github.com/dstudio-asia/reels-wp/commit/579efbc93a98d700928c79b0a52626e70c8cc039))
+
 ## [4.0.4](https://github.com/dstudio-asia/reels-wp/compare/v4.0.3...v4.0.4) (2026-01-27)
 
 
