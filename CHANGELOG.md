@@ -1,5 +1,14 @@
 # Changelog
 
+## [4.0.6](https://github.com/dstudio-asia/reels-wp/compare/v4.0.5...v4.0.6) (2026-01-29)
+
+
+### Features
+
+* **player:** support title-only appearance in video player ([8406ed4](https://github.com/dstudio-asia/reels-wp/commit/8406ed477357bfd22626ce8a1567d8bd34a454d3))
+* **ui:** add player appearance control and state ([a453729](https://github.com/dstudio-asia/reels-wp/commit/a45372991b396417792ea97a1123585927647407))
+* **ui:** add title-only player appearance option ([f6f11e2](https://github.com/dstudio-asia/reels-wp/commit/f6f11e2bc0db5742893f78d9283196884eecdcf8))
+
 ## [4.0.5](https://github.com/dstudio-asia/reels-wp/compare/v4.0.4...v4.0.5) (2026-01-28)
 
 
