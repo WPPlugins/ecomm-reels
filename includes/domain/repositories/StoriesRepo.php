@@ -197,16 +197,9 @@ class StoriesRepo extends BaseRepo
 			: [];
 
 		if (!empty($story['links']) && is_array($story['links'])) {
-			$first_custom_link = null;
-			foreach ($story['links'] as $link) {
-				if (isset($link['btn_type']) && $link['btn_type'] === 'custom') {
-					$first_custom_link = $link;
-					break;
-				}
-			}
-			$story['links'] = $first_custom_link ? [$first_custom_link] : [];
+			$first_link = reset($story['links']);
+			$story['links'] = $first_link ? [$first_link] : [];
 		}
-
 		return $story;
 	}
 
@@ -267,4 +260,3 @@ class StoriesRepo extends BaseRepo
 		return wp_json_encode($links);
 	}
 }
-

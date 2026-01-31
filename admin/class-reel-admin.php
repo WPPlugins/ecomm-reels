@@ -134,36 +134,27 @@ class Ecommreels_Story_Admin
                 WP_REELS_VER,
                 true
             );
-            // wp_enqueue_style(
-            //     'ecommreels-ecomm-reels-build-styles',
-            //     ECOMMREELS_ASSETS . 'build/index.css',
-            //     [],
-            //     WP_REELS_VER
-            // );
         }
-        wp_localize_script(
-            'ecommreels-ecomm-reels-build-script',
-            'ecommreelsInfo',
-            [
-                'url' => esc_url_raw(rest_url()),
-                'nonce' => wp_create_nonce('wp_rest'),
-                'apiBase' => rest_url('wp-reels/v1/'),
-                'createStoryNonce' => wp_create_nonce('ecommreels_action'),
-                'currentStoryUrl' => home_url('/wp-admin/admin.php?page=my-reels&story='),
-                'isProActive' => $is_pro_active,
-                'isLicenseActive' => $is_pro_license_active,
-                'license_page' => home_url() . '/wp-admin/admin.php?page=ecomm-reels-license'
-            ]
-        );
+        $localized_data = [
+            'url' => esc_url_raw(rest_url()),
+            'nonce' => wp_create_nonce('wp_rest'),
+            'apiBase' => rest_url('wp-reels/v1/'),
+            'createStoryNonce' => wp_create_nonce('ecommreels_action'),
+            'currentStoryUrl' => home_url('/wp-admin/admin.php?page=my-reels&story='),
+            'isProActive' => $is_pro_active,
+            'isLicenseActive' => $is_pro_license_active,
+            'license_page' => home_url() . '/wp-admin/admin.php?page=ecomm-reels-license'
+        ];
+
+        if (class_exists('WooCommerce')) {
+            $localized_data['store_api_nonce'] = wp_create_nonce('wc_store_api');
+            $localized_data['nonce']        = wp_create_nonce('wp_rest');
+        }
 
         wp_localize_script(
             'ecommreels-ecomm-reels-build-script',
-            'reelswp_media_api',
-            [
-                'ajax_url' => admin_url('admin-ajax.php'),
-                'nonce'    => wp_create_nonce('reelswp_nonce'),
-                'action'   => 'reelswp_upload_cropped_image',
-            ]
+            'ecommreelsInfo',
+            $localized_data
         );
     }
 

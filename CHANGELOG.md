@@ -1,5 +1,20 @@
 # Changelog
 
+## [4.0.7](https://github.com/dstudio-asia/reels-wp/compare/v4.0.6...v4.0.7) (2026-01-31)
+
+
+### Features
+
+* **links:** add product tagging and unified link management ([2111b1d](https://github.com/dstudio-asia/reels-wp/commit/2111b1dd3a437232d26b4c91b3111416d6eb2e0b))
+* **ui:** add product card component and link handling ([2af533d](https://github.com/dstudio-asia/reels-wp/commit/2af533d558415317ed97fdf63146afa95670000c))
+
+
+### Bug Fixes
+
+* **player:** use ManageLinks and clamp reel title ([e951a06](https://github.com/dstudio-asia/reels-wp/commit/e951a0679e969f5e7cda3396bac55e85fd28bbb1))
+* **ui:** improve range input styling and refactor input component ([cb8861c](https://github.com/dstudio-asia/reels-wp/commit/cb8861c5ce373a2fd30e3f8c15d26dc453966558))
+* **ui:** scope button styles and add dialog close action ([e376136](https://github.com/dstudio-asia/reels-wp/commit/e376136f287921261c9db2151f62b4ae7b6ec6e9))
+
 ## [4.0.6](https://github.com/dstudio-asia/reels-wp/compare/v4.0.5...v4.0.6) (2026-01-29)
 
 
