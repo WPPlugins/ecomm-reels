@@ -1,5 +1,17 @@
 # Changelog
 
+## [4.0.8](https://github.com/dstudio-asia/reels-wp/compare/v4.0.7...v4.0.8) (2026-02-01)
+
+
+### Features
+
+* **ui:** add placeholder toggle for add-to-cart option ([cfe46e4](https://github.com/dstudio-asia/reels-wp/commit/cfe46e4a7e20652f4b826cd8922bed2d8c34a36a))
+
+
+### Bug Fixes
+
+* **ui:** adjust added link layout and wrapper styles ([2a70ebf](https://github.com/dstudio-asia/reels-wp/commit/2a70ebfae32145cff5f0064d4917eab0fc289caf))
+
 ## [4.0.7](https://github.com/dstudio-asia/reels-wp/compare/v4.0.6...v4.0.7) (2026-01-31)
 
 

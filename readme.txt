@@ -4,7 +4,7 @@ Tags: Shoppable video, video gallery, reels, video carousel, product video
 Requires at least: 5.8
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 4.0.7
+Stable tag: 4.0.8
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -29,7 +29,7 @@ Boost engagement and conversions on your Woocommerce  store with shoppable video
 * Video play control options including play on click, auto play (Pro), and play on hover (Pro)
 * Drag and drop (Pro) reordering to easily rearrange Reels and keep content fresh
 * Custom CTA links inside videos like Buy Now, Learn More, and Add to Cart
-* Product tagging inside videos (Pro) for instant shoppable experience
+* Product tagging inside videos for instant shoppable experience
 * Support for UGC videos with tagged products to boost conversions
 * Video view counter to show social proof on Reels and Stories
 * Elementor page builder support with dedicated ReelsWP widget
@@ -98,6 +98,9 @@ To add reels or story videos to your website, you can use the WordPress plugin R
 7. Autoplay Video
 
 == Changelog ==
+
+= 4.0.8 - 2026-02-01 =
+- Fix: Fixed button styling issues for improved consistency and appearance.
 
 = 4.0.7 - 2026-01-31 =
 - New: Added Product linking functionality to the reels.
