@@ -1,5 +1,16 @@
 # Changelog
 
+## [4.0.9](https://github.com/dstudio-asia/reels-wp/compare/v4.0.8...v4.0.9) (2026-02-02)
+
+
+### Bug Fixes
+
+* button default height change to 48px ([67001bb](https://github.com/dstudio-asia/reels-wp/commit/67001bb077fda79ec2a1cfc089ab3e393075fa25))
+* fix script ([8f556d2](https://github.com/dstudio-asia/reels-wp/commit/8f556d2a069f062b2d09f381592c760d4fd08508))
+* prevent meta row overflow on small widths ([acf5407](https://github.com/dstudio-asia/reels-wp/commit/acf54071d2d28e53a0890b132cb3ef3e82b72d01))
+* prevent product card overflow and adjust added link height ([5b87b10](https://github.com/dstudio-asia/reels-wp/commit/5b87b1002c46861f2c0dd518605223324296937f))
+* reduce minimum height to match layout ([d821f18](https://github.com/dstudio-asia/reels-wp/commit/d821f1837c49fcc944bfe84ab5a32499a86bb456))
+
 ## [4.0.8](https://github.com/dstudio-asia/reels-wp/compare/v4.0.7...v4.0.8) (2026-02-01)
 
 
