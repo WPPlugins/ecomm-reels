@@ -1,5 +1,23 @@
 # Changelog
 
+## [4.0.10](https://github.com/dstudio-asia/reels-wp/compare/v4.0.9...v4.0.10) (2026-02-03)
+
+
+### Features
+
+* add docs icon to reels admin header ([96bf574](https://github.com/dstudio-asia/reels-wp/commit/96bf574fe97ed6f20dba640307e070f4b91ef7f6))
+* add docs link in ReelGroups ([bedd6ad](https://github.com/dstudio-asia/reels-wp/commit/bedd6ad981ab7da917974a73020eda6f2b074765))
+* add docs link in ReelsGroups ([72dcc4c](https://github.com/dstudio-asia/reels-wp/commit/72dcc4caae409c18f6656bcec92f7f7d3cdf28c9))
+* **ui:** show reel title when overlay has no links ([190aa0c](https://github.com/dstudio-asia/reels-wp/commit/190aa0c7d15575c8537e8ab81161d28cb8cd3861))
+
+
+### Bug Fixes
+
+* make admin navbar responsive ([df89baf](https://github.com/dstudio-asia/reels-wp/commit/df89bafe12de11c5f41b75e4bd51ed22571e5b34))
+* remove duplicate navbar gap styles ([2220be9](https://github.com/dstudio-asia/reels-wp/commit/2220be947c18ea04f782549698d57c7c131260da))
+* **ui:** remove strikethrough from discounted product price ([c916ed0](https://github.com/dstudio-asia/reels-wp/commit/c916ed0db0aa0872b0285fea8679f6c8f8114f48))
+* use descriptive class name for docs link ([f0947a3](https://github.com/dstudio-asia/reels-wp/commit/f0947a3c3e0a6b3a4c561e27c13d876ec4fefe4b))
+
 ## [4.0.9](https://github.com/dstudio-asia/reels-wp/compare/v4.0.8...v4.0.9) (2026-02-02)
 
 
