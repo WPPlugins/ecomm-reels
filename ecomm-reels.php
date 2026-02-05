@@ -2,7 +2,7 @@
 /*
  * Plugin Name:       ReelsWp - Shoppable Videos & Vertical Reels Carousels
  * Description:       Create Insta style reels and stories with ReelsWP and add them anywhere on your WordPress site. Add fast, mobile friendly video grid and carousel layouts to your homepage, blog or news articles, and product pages.
- * Version:           4.0.10
+ * Version:           4.0.11
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Debuggers Studio
@@ -19,7 +19,7 @@ define('ECOMMREELS_FILE', __FILE__);
 define('ECOMMREELS_PATH', plugin_dir_path(__FILE__));
 define('ECOMMREELS_ASSETS', plugins_url('/', __FILE__));
 define('ECOMMREELS_FILE_PREFIX', 'class-');
-define('WP_REELS_VER', '4.0.10');
+define('WP_REELS_VER', '4.0.11');
 
 // 1) Composer autoloader (optional, guarded)
 $autoload = ECOMMREELS_PATH . 'vendor/autoload.php';

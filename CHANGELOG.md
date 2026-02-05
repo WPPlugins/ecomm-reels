@@ -1,5 +1,23 @@
 # Changelog
 
+## [4.0.11](https://github.com/dstudio-asia/reels-wp/compare/v4.0.10...v4.0.11) (2026-02-05)
+
+
+### Features
+
+* add bulk delete for selected reels ([9a7beb2](https://github.com/dstudio-asia/reels-wp/commit/9a7beb29f8072707188bb8c776aeed35c1d3c4c6))
+* add bulk delete for selected reels ([e2dfdca](https://github.com/dstudio-asia/reels-wp/commit/e2dfdcaa9eb3d280659f87b10762b9f4fbef7dc1))
+* add danger outline button style for bulk delete ([a64cd70](https://github.com/dstudio-asia/reels-wp/commit/a64cd702b7ac072fccaf624dd8d9d3020c40c815))
+* add danger outline button style for bulk delete ([114056c](https://github.com/dstudio-asia/reels-wp/commit/114056c9807186b9d01ba983a4886bbd69612184))
+* **ui:** add responsive size and gap controls ([6769ac0](https://github.com/dstudio-asia/reels-wp/commit/6769ac0967b6be5c0fbf10845a817a44c927f79e))
+* **ui:** add responsive thumbnail size and gap support ([12a4bfd](https://github.com/dstudio-asia/reels-wp/commit/12a4bfd9edc0ae3268dfdfd7180888772b9de8a6))
+
+
+### Bug Fixes
+
+* **player:** move modal backdrop styles to CSS ([e5ddd91](https://github.com/dstudio-asia/reels-wp/commit/e5ddd9170ce06840bc9cf177d84f91b401da5104))
+* remove unused bulk delete code ([8ae4d6d](https://github.com/dstudio-asia/reels-wp/commit/8ae4d6d18316dc5a707504c5779f827b8358bdb7))
+
 ## [4.0.10](https://github.com/dstudio-asia/reels-wp/compare/v4.0.9...v4.0.10) (2026-02-03)
 
 
