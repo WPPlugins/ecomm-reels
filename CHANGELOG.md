@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.0.12](https://github.com/dstudio-asia/reels-wp/compare/v4.0.11...v4.0.12) (2026-02-07)
+
+
+### Bug Fixes
+
+* improve admin create widget page responsive layout ([eb0f6cb](https://github.com/dstudio-asia/reels-wp/commit/eb0f6cbe083771b2e9a3a3d17eb1162b8b6a0b89))
+* improve admin create widget page responsive layout ([12eb5cc](https://github.com/dstudio-asia/reels-wp/commit/12eb5ccc485d5c1f9e3c66ce432fb2a9f3bccbdd))
+
 ## [4.0.11](https://github.com/dstudio-asia/reels-wp/compare/v4.0.10...v4.0.11) (2026-02-05)
 
 
