@@ -1,5 +1,22 @@
 # Changelog
 
+## [4.0.13](https://github.com/dstudio-asia/reels-wp/compare/v4.0.12...v4.0.13) (2026-02-08)
+
+
+### Features
+
+* **appearance:** add "none" option and unify link rendering logic ([3678fa4](https://github.com/dstudio-asia/reels-wp/commit/3678fa426e66811b5444295abd3ed6de8dde4315))
+
+
+### Bug Fixes
+
+* improve Manage Widget navbar responsiveness ([8fbeb9b](https://github.com/dstudio-asia/reels-wp/commit/8fbeb9bbe5be10a88ffd9410f484ffc5e9b2e4ad))
+* improve mobile side panel overlay and UI layering ([a257274](https://github.com/dstudio-asia/reels-wp/commit/a257274058f0889152febf97a62c3c67303d836d))
+* improve side panel overlay and dropdown layering ([b3d6b64](https://github.com/dstudio-asia/reels-wp/commit/b3d6b64f168c2e09dc78f89a7b98b5936bc90156))
+* keep color selector popover above UI ([7b5e43a](https://github.com/dstudio-asia/reels-wp/commit/7b5e43a305ddc7614fa5778e02aa1433375a275b))
+* keep color selector popover above UI ([033d521](https://github.com/dstudio-asia/reels-wp/commit/033d5219cd07a3b636c66aaf139b2683c9b6a8ba))
+* **ui:** show reel title when overlay has no links ([88f6e86](https://github.com/dstudio-asia/reels-wp/commit/88f6e86e8af49fb1effbc28b22fa12126351b511))
+
 ## [4.0.12](https://github.com/dstudio-asia/reels-wp/compare/v4.0.11...v4.0.12) (2026-02-07)
 
 
