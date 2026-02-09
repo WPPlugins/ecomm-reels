@@ -1,5 +1,21 @@
 # Changelog
 
+## [4.0.14](https://github.com/dstudio-asia/reels-wp/compare/v4.0.13...v4.0.14) (2026-02-09)
+
+
+### Features
+
+* **ui:** add disable preview toggle to preview controls ([918ac6b](https://github.com/dstudio-asia/reels-wp/commit/918ac6b04878b502ee106edaf190c5fa667a8d63))
+
+
+### Bug Fixes
+
+* normalize z-index layers across UI components ([56ca3a8](https://github.com/dstudio-asia/reels-wp/commit/56ca3a813be6167b6fc6dd53646beaa9191c80a5))
+* normalize z-index layers across UI components ([b39d669](https://github.com/dstudio-asia/reels-wp/commit/b39d6697c2522bcce6ba6c4f1dec7ee5c9657678))
+* **reels:** stabilize reel list refresh and selection flow ([3698eb5](https://github.com/dstudio-asia/reels-wp/commit/3698eb5bb5452a2bb7b8f4481e9811d6ff9828be))
+* **ui:** adjust thumbnail layout for large border radius ([45b5976](https://github.com/dstudio-asia/reels-wp/commit/45b59764ce3bd6aff039f928518e056efc7a6a87))
+* **ui:** prevent links from rendering on non-rectangle thumbnails ([2fa6571](https://github.com/dstudio-asia/reels-wp/commit/2fa657115f7cb9cb7be60ac61627b32c00dd5277))
+
 ## [4.0.13](https://github.com/dstudio-asia/reels-wp/compare/v4.0.12...v4.0.13) (2026-02-08)
 
 
