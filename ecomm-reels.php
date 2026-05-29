@@ -2,7 +2,7 @@
 /*
  * Plugin Name:       ReelsWP – Shoppable Videos & UGC Carousels for WooCommerce
  * Description:       Add user-generated videos or images to your website to give customers a better look at products and shop directly from the videos or images.
- * Version:           3.0.0
+ * Version:           3.0.1
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            Debuggers Studio
