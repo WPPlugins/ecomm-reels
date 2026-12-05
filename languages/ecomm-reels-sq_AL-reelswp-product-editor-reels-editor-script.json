@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-05-06 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "sq_AL",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "Change store default": [
+        "Ndrysho parazgjedhjen e dyqanit"
+      ],
+      "Choose reels and order": [
+        "Zgjidh reels dhe rendin"
+      ],
+      "Display": [
+        "Shfaqja"
+      ],
+      "More display options": [
+        "Më shumë opsione shfaqjeje"
+      ],
+      "Move down": [
+        "Zhvendos poshtë"
+      ],
+      "Move up": [
+        "Zhvendos lart"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "Asnjë reel ReelsWP nuk është lidhur ende me këtë produkt."
+      ],
+      "No media, not shown": [
+        "Pa media, nuk shfaqet"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "Shortcodes dhe blloqet e ReelsWP mund të shfaqin ende reels në varësi të rregullave të vendosjes."
+      ],
+      "Show all linked reels": [
+        "Shfaq të gjitha reels e lidhura"
+      ],
+      "Tag this product in a reel": [
+        "Etiketo këtë produkt në një reel"
+      ]
+    }
+  }
+}

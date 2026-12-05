@@ -1,0 +1,1052 @@
+msgid ""
+msgstr "Project-Id-Version: ecomm-reels\n"
+"POT-Creation-Date: 2026-03-18 00:00+0000\n"
+"PO-Revision-Date: 2026-04-15 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1 ? 0 : ((n%100 > 19 || (n%100 == 0 && n != 0)) ? 2 : 1));\n"
+"X-Generator: Codex\n"
+""
+
+#: admin/class-reel-admin.php:31 admin/class-reel-admin.php:32
+msgid "ReelsWP"
+msgstr "ReelsWP"
+
+#: admin/class-reel-admin.php:41
+msgid "ReelsWP - All Widgets"
+msgstr "ReelsWP - Toate widgeturile"
+
+#: admin/class-reel-admin.php:42
+msgid "All Widgets"
+msgstr "Toate widgeturile"
+
+#: admin/class-reel-admin.php:50
+msgid "ReelsWP - Create Reels"
+msgstr "ReelsWP - Creează reeluri"
+
+#: admin/class-reel-admin.php:51
+msgid "Create Widget"
+msgstr "Creează widget"
+
+#: admin/class-reel-admin.php:58
+msgid "ReelsWP - All Reels"
+msgstr "ReelsWP - Toate reelurile"
+
+#: admin/class-reel-admin.php:59
+msgid "All Reels"
+msgstr "Toate reelurile"
+
+#: admin/class-reel-admin.php:67 admin/class-reel-admin.php:68
+msgid "Settings"
+msgstr "Setări"
+
+#: includes/class-feedback.php:46
+msgid "Goodbyes are always hard"
+msgstr "Despărțirile sunt întotdeauna grele"
+
+#: includes/class-feedback.php:49
+msgid "Would you quickly give us your reason for doing so?"
+msgstr "Ne puteți spune pe scurt motivul?"
+
+#: includes/class-feedback.php:54
+msgid "Temporary deactivation"
+msgstr "Dezactivare temporară"
+
+#: includes/class-feedback.php:58
+msgid "Set up is too difficult"
+msgstr "Configurarea este prea dificilă"
+
+#: includes/class-feedback.php:62
+msgid "Causes issues with Elementor"
+msgstr "Provoacă probleme cu Elementor"
+
+#: includes/class-feedback.php:66
+msgid "Lack of documentation"
+msgstr "Lipsă de documentație"
+
+#: includes/class-feedback.php:70
+msgid "Not the features I wanted"
+msgstr "Nu are funcțiile pe care le doream"
+
+#: includes/class-feedback.php:74
+msgid "Found a better plugin"
+msgstr "Am găsit un plugin mai bun"
+
+#: includes/class-feedback.php:78
+msgid "Incompatible with theme or plugin"
+msgstr "Incompatibil cu tema sau pluginul"
+
+#: includes/class-feedback.php:82
+msgid "Other"
+msgstr "Altul"
+
+#: includes/class-feedback.php:86
+msgid "What was the difficult part?"
+msgstr "Care a fost partea dificilă?"
+
+#: includes/class-feedback.php:87
+msgid "What was the issue?"
+msgstr "Care a fost problema?"
+
+#: includes/class-feedback.php:88
+msgid "What can we describe more?"
+msgstr "Ce putem descrie mai detaliat?"
+
+#: includes/class-feedback.php:89
+msgid "How could we improve?"
+msgstr "Cum am putea îmbunătăți?"
+
+#: includes/class-feedback.php:90
+msgid "Can you mention it?"
+msgstr "Puteți să o menționați?"
+
+#: includes/class-feedback.php:91
+msgid "With what plugin or theme is incompatible?"
+msgstr "Cu ce plugin sau temă este incompatibil?"
+
+#: includes/class-feedback.php:92
+msgid "Please specify:"
+msgstr "Vă rugăm să specificați:"
+
+#: includes/class-feedback.php:96
+msgid "Tell us more about your reason..."
+msgstr "Spuneți-ne mai multe despre motivul dvs...."
+
+#: includes/class-feedback.php:100
+msgid "Would you like to share your e-mail and elements usage with us so that we can write you back?"
+msgstr "Doriți să ne împărtășiți e-mailul și modul în care folosiți Elementor, pentru a vă putea răspunde?"
+
+#: includes/class-feedback.php:105
+msgid "No, I'd like to stay anonymous"
+msgstr "Nu, aș dori să rămân anonim"
+
+#: includes/class-feedback.php:110
+msgid "Skip & Deactivate"
+msgstr "Omite și dezactivează"
+
+#: includes/class-feedback.php:111
+msgid "Submit & Deactivate"
+msgstr "Trimite și dezactivează"
+
+#: src/pages/Settings.tsx
+msgid "View Count Rate Limiting"
+msgstr "Limită vizualizări"
+
+#: src/pages/Settings.tsx
+msgid "Out-of-Stock Visibility"
+msgstr "Vizibilitate stoc"
+
+#: src/pages/Settings.tsx
+msgid "Dashboard"
+msgstr "Panou de control"
+
+#: src/pages/Settings.tsx
+msgid "Unable to load settings. Please refresh the page and try again."
+msgstr "Nu s-au putut încărca setările. Reîmprospătați pagina și încercați din nou."
+
+#: src/pages/Settings.tsx
+msgid "Prevent analytics inflation by limiting how frequently video views are counted per user."
+msgstr "Preveniți umflarea statisticilor limitând frecvența cu care sunt contorizate vizualizările video per utilizator."
+
+#: src/pages/Settings.tsx
+msgid "View Limit"
+msgstr "Limită de vizualizări"
+
+#: src/pages/Settings.tsx
+msgid "Maximum number of views allowed before cooling off."
+msgstr "Numărul maxim de vizualizări permise înainte de perioada de pauză."
+
+#: src/pages/Settings.tsx
+msgid "views"
+msgstr "vizualiz."
+
+#: src/pages/Settings.tsx
+msgid "Time Interval"
+msgstr "Interval de timp"
+
+#: src/pages/Settings.tsx
+msgid "Duration to wait before another view from the same user is counted."
+msgstr "Timpul de așteptare înainte de a contoriza o altă vizualizare de la același utilizator."
+
+#: src/pages/Settings.tsx
+msgid "minutes"
+msgstr "minute"
+
+#: src/pages/Settings.tsx
+msgid "You have unsaved changes. Leave this page without saving?"
+msgstr "Aveți modificări nesalvate. Părăsiți pagina fără a salva?"
+
+#: src/pages/Settings.tsx
+msgid "Please enter valid numbers."
+msgstr "Vă rugăm să introduceți numere valide."
+
+#: src/pages/Settings.tsx
+msgid "Settings updated successfully."
+msgstr "Setările au fost actualizate cu succes."
+
+#: src/pages/Settings.tsx
+msgid "Something went wrong. Try again later!"
+msgstr "Ceva nu a funcționat. Vă rugăm să încercați din nou mai târziu!"
+
+#: src/pages/Settings.tsx
+msgid "PRO"
+msgstr "PRO"
+
+#: src/pages/Settings.tsx
+msgid "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate."
+msgstr "Ascundeți automat reel-urile video când produsele asociate se epuizează sau afișați articolele epuizate cu un buton dezactivat."
+
+#: src/all-groups
+msgid "Widget Name"
+msgstr "Nume widget"
+
+#: src/all-groups
+msgid "Duplicate Widget"
+msgstr "Duplicare widget"
+
+#: src/all-groups
+msgid "Export Widget"
+msgstr "Export widget"
+
+#: src/all-groups
+msgid "Import Widget"
+msgstr "Import widget"
+
+#: src/all-groups
+msgid "Delete Widget"
+msgstr "Șterge widget"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this widget?"
+msgstr "Sigur doriți să ștergeți acest widget?"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this item?"
+msgstr "Sigur doriți să ștergeți acest element?"
+
+#: src/all-groups
+msgid "Widget deleted successfully!"
+msgstr "Widget șters cu succes!"
+
+#: src/all-groups
+msgid "Failed to delete widget."
+msgstr "Ștergerea widgetului a eșuat."
+
+#: src/all-groups
+msgid "Group duplicated successfully!"
+msgstr "Grup duplicat cu succes!"
+
+#: src/all-groups
+msgid "Failed to duplicate group."
+msgstr "Duplicarea grupului a eșuat."
+
+#: src/all-groups
+msgid "Widget exported successfully!"
+msgstr "Widget exportat cu succes!"
+
+#: src/all-groups
+msgid "Failed to export widget."
+msgstr "Exportul widgetului a eșuat."
+
+#: src/all-groups
+msgid "Widget imported successfully!"
+msgstr "Widget importat cu succes!"
+
+#: src/all-groups
+msgid "Failed to import widget."
+msgstr "Importul widgetului a eșuat."
+
+#: src/all-groups
+msgid "Import Reel Widget"
+msgstr "Import widget Reel"
+
+#: src/all-groups
+msgid "Choose a JSON file or drag it here"
+msgstr "Alegeți un fișier JSON sau trageți-l aici"
+
+#: src/all-groups
+msgid "Exported from ReelsWP Pro"
+msgstr "Exportat din ReelsWP Pro"
+
+#: src/all-groups
+msgid "Please upload a valid .json file."
+msgstr "Vă rugăm să încărcați un fișier .json valid."
+
+#: src/all-groups
+msgid "Invalid file format. This is not a valid ReelsWP Pro widget export."
+msgstr "Format de fișier nevalid. Acesta nu este un export valid ReelsWP Pro."
+
+#: src/all-groups
+msgid "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites."
+msgstr "Nepotrivire de versiune: Fișierul provine din ReelsWP Pro v%1$s, dar acest site rulează v%2$s. Actualizați pluginul pe ambele site-uri."
+
+#: src/all-groups
+msgid "Change File"
+msgstr "Schimbă fișierul"
+
+#: src/all-groups
+msgid "reel"
+msgstr "reel"
+
+#: src/all-groups
+msgid "reels"
+msgstr "reels"
+
+#: src/all-groups
+msgid "Ready to import."
+msgstr "Gata de import."
+
+#: src/all-groups
+msgid "Update Media Domain"
+msgstr "Actualizare domeniu media"
+
+#: src/all-groups
+msgid "Replace source domain for self-hosted videos and thumbnails"
+msgstr "Înlocuiți domeniul sursă pentru videoclipuri și miniaturi găzduite local"
+
+#: src/all-groups
+msgid "Source domain (e.g. https://oldsite.com)"
+msgstr "Domeniu sursă (de ex. https://oldsite.com)"
+
+#: src/all-groups
+msgid "Destination domain (e.g. https://newsite.com)"
+msgstr "Domeniu destinație (de ex. https://newsite.com)"
+
+#: src/all-groups
+msgid "Update All"
+msgstr "Actualizează tot"
+
+#: src/all-groups
+msgid "Updated %d media URL(s)."
+msgstr "S-au actualizat %d URL-uri media."
+
+#: src/all-groups
+msgid "Review Media URLs"
+msgstr "Revizuire URL-uri media"
+
+#: src/all-groups
+msgid "Video URL"
+msgstr "URL video"
+
+#: src/all-groups
+msgid "Thumbnail URL"
+msgstr "URL miniatură"
+
+#: src/all-groups
+msgid "Cancel"
+msgstr "Anulează"
+
+#: src/all-groups
+msgid "Importing..."
+msgstr "Se importă..."
+
+#: src/all-groups
+msgid "Please enter valid domains."
+msgstr "Vă rugăm să introduceți domenii valide."
+
+#: src/all-groups
+msgid "No widget data to import."
+msgstr "Nu există date de widget de importat."
+
+#: src/all-groups
+msgid "Failed to read JSON file."
+msgstr "Citirea fișierului JSON a eșuat."
+
+#: src/all-groups
+msgid "Error reading file from disk."
+msgstr "Eroare la citirea fișierului de pe disc."
+
+#: src/all-groups
+msgid "Untitled Reel"
+msgstr "Reel fără titlu"
+
+#: src/manage-group
+msgid "Manage Widget"
+msgstr "Gestionează widget"
+
+#: src/manage-group
+msgid "Enter group title"
+msgstr "Introduceți titlul grupului"
+
+#: src/manage-group
+msgid "Customization"
+msgstr "Personalizare"
+
+#: src/manage-group
+msgid "Customize your widget however you like"
+msgstr "Personalizați widgetul după preferințe"
+
+#: src/manage-group
+msgid "Customize title appearance"
+msgstr "Personalizează aspectul titlului"
+
+#: src/manage-group
+msgid "Title Color"
+msgstr "Culoare titlu"
+
+#: src/manage-group
+msgid "Font size"
+msgstr "Dimensiune font"
+
+#: src/manage-group
+msgid "Alignment"
+msgstr "Aliniere"
+
+#: src/manage-group
+msgid "Align Left"
+msgstr "Aliniere la stânga"
+
+#: src/manage-group
+msgid "Align Center"
+msgstr "Aliniere la centru"
+
+#: src/manage-group
+msgid "Align Right"
+msgstr "Aliniere la dreapta"
+
+#: src/manage-group
+msgid "Hidden"
+msgstr "Ascuns"
+
+#: src/manage-group
+msgid "Ok"
+msgstr "OK"
+
+#: src/manage-group
+msgid "Thumbnail"
+msgstr "Miniatură"
+
+#: src/manage-group
+msgid "Preview"
+msgstr "Previzualizare"
+
+#: src/manage-group
+msgid "Layout"
+msgstr "Aspect"
+
+#: src/manage-group
+msgid "Styles"
+msgstr "Stiluri"
+
+#: src/manage-group
+msgid "Visual Effects"
+msgstr "Efecte vizuale"
+
+#: src/manage-group
+msgid "Advanced Options"
+msgstr "Opțiuni avansate"
+
+#: src/manage-group
+msgid "Shape"
+msgstr "Formă"
+
+#: src/manage-group
+msgid "Rectangle"
+msgstr "Dreptunghi"
+
+#: src/manage-group
+msgid "Circle"
+msgstr "Cerc"
+
+#: src/manage-group
+msgid "Template"
+msgstr "Șablon"
+
+#: src/manage-group
+msgid "Carousel"
+msgstr "Carusel"
+
+#: src/manage-group
+msgid "Grid"
+msgstr "Grilă"
+
+#: src/manage-group
+msgid "Marquee"
+msgstr "Text derulant"
+
+#: src/manage-group
+msgid "Stacked"
+msgstr "Suprapus"
+
+#: src/manage-group
+msgid "Popup"
+msgstr "Fereastră pop-up"
+
+#: src/manage-group
+msgid "Position"
+msgstr "Poziție"
+
+#: src/manage-group
+msgid "Left"
+msgstr "Stânga"
+
+#: src/manage-group
+msgid "Right"
+msgstr "Dreapta"
+
+#: src/manage-group
+msgid "Enable Dragging"
+msgstr "Activează tragerea"
+
+#: src/manage-group
+msgid "Show Popup"
+msgstr "Afișează pop-up"
+
+#: src/manage-group
+msgid "Initial Page Load"
+msgstr "Încărcare inițială a paginii"
+
+#: src/manage-group
+msgid "After Some Time"
+msgstr "După un timp"
+
+#: src/manage-group
+msgid "After Scrolling Distance"
+msgstr "După derulare"
+
+#: src/manage-group
+msgid "Delay (seconds)"
+msgstr "Întârziere (secunde)"
+
+#: src/manage-group
+msgid "Scroll (%)"
+msgstr "Derulare (%)"
+
+#: src/manage-group
+msgid "Infinite Loop"
+msgstr "Buclă infinită"
+
+#: src/manage-group
+msgid "Autoplay"
+msgstr "Redare automată"
+
+#: src/manage-group
+msgid "Interval (sec)"
+msgstr "Interval (sec)"
+
+#: src/manage-group
+msgid "Grayscale Side Cards"
+msgstr "Carduri laterale în nuanțe de gri"
+
+#: src/manage-group
+msgid "Appearance"
+msgstr "Aspect"
+
+#: src/manage-group
+msgid "Overlay"
+msgstr "Suprapunere"
+
+#: src/manage-group
+msgid "Modern"
+msgstr "Modern"
+
+#: src/manage-group
+msgid "Classic"
+msgstr "Clasic"
+
+#: src/manage-group
+msgid "Only Title"
+msgstr "Doar titlu"
+
+#: src/manage-group
+msgid "None"
+msgstr "Niciunul"
+
+#: src/manage-group
+msgid "Reel Title"
+msgstr "Titlu reel"
+
+#: src/manage-group
+msgid "Lazy Load Videos"
+msgstr "Încărcare lentă a videoclipurilor"
+
+#: src/manage-group
+msgid "Show Ratings"
+msgstr "Afișează evaluări"
+
+#: src/manage-group
+msgid "Show Views"
+msgstr "Afișează vizualizări"
+
+#: src/manage-group
+msgid "Loop"
+msgstr "Repetare"
+
+#: src/manage-group
+msgid "Show Play Button"
+msgstr "Afișează butonul de redare"
+
+#: src/manage-group
+msgid "Play Icon Size"
+msgstr "Dimensiune pictogramă redare"
+
+#: src/manage-group
+msgid "Show Add to Cart"
+msgstr "Afișează Adaugă în coș"
+
+#: src/manage-group
+msgid "Button Text"
+msgstr "Text buton"
+
+#: src/manage-group
+msgid "Add to cart"
+msgstr "Adaugă în coș"
+
+#: src/manage-group
+msgid "View cart"
+msgstr "Vizualizează coșul"
+
+#: src/manage-group
+msgid "Adding..."
+msgstr "Se adaugă..."
+
+#: src/manage-group
+msgid "Product thumbnail"
+msgstr "Miniatură produs"
+
+#: src/manage-group
+msgid "Border Width"
+msgstr "Grosime chenar"
+
+#: src/manage-group
+msgid "Border Color"
+msgstr "Culoare chenar"
+
+#: src/manage-group
+msgid "Background Color"
+msgstr "Culoare fundal"
+
+#: src/manage-group
+msgid "Border Radius"
+msgstr "Rază colțuri"
+
+#: src/manage-group
+msgid "Stacked Buttons"
+msgstr "Butoane suprapuse"
+
+#: src/manage-group
+msgid "Carousel Buttons"
+msgstr "Butoane carusel"
+
+#: src/manage-group
+msgid "Button Colors"
+msgstr "Culori butoane"
+
+#: src/manage-group
+msgid "Normal"
+msgstr "Normal"
+
+#: src/manage-group
+msgid "Hover"
+msgstr "La trecerea cursorului"
+
+#: src/manage-group
+msgid "Background"
+msgstr "Fundal"
+
+#: src/manage-group
+msgid "Icon Color"
+msgstr "Culoare pictogramă"
+
+#: src/manage-group
+msgid "View Count Colors"
+msgstr "Culori contor vizualizări"
+
+#: src/manage-group
+msgid "Text & Icon Color"
+msgstr "Culoare text și pictogramă"
+
+#: src/manage-group
+msgid "Hover Effect"
+msgstr "Efect la trecerea cursorului"
+
+#: src/manage-group
+msgid "Hover effect"
+msgstr "Efect la trecerea cursorului"
+
+#: src/manage-group
+msgid "zoom in"
+msgstr "Mărire"
+
+#: src/manage-group
+msgid "zoom out"
+msgstr "Micșorare"
+
+#: src/manage-group
+msgid "Play with Sound"
+msgstr "Redare cu sunet"
+
+#: src/manage-group
+msgid "Button Shape"
+msgstr "Formă buton"
+
+#: src/manage-group
+msgid "Slide Direction"
+msgstr "Direcție glisare"
+
+#: src/manage-group
+msgid "Horizontal"
+msgstr "Orizontal"
+
+#: src/manage-group
+msgid "Vertical"
+msgstr "Vertical"
+
+#: src/manage-group
+msgid "Disable"
+msgstr "Dezactivează"
+
+#: src/manage-group
+msgid "Enable"
+msgstr "Activează"
+
+#: src/manage-group
+msgid "Play on Hover"
+msgstr "Redare la trecerea cursorului"
+
+#: src/manage-group
+msgid "Size"
+msgstr "Dimensiune"
+
+#: src/manage-group
+msgid "Gap"
+msgstr "Spațiu"
+
+#: src/manage-group
+msgid "Column Gap"
+msgstr "Spațiu între coloane"
+
+#: src/manage-group
+msgid "Inside"
+msgstr "În interior"
+
+#: src/manage-group
+msgid "Outside"
+msgstr "În exterior"
+
+#: src/manage-group
+msgid "Attached videos"
+msgstr "Videoclipuri atașate"
+
+#: src/manage-group
+msgid "These reels will be shown in this reel widget"
+msgstr "Aceste reels vor fi afișate în acest widget"
+
+#: src/manage-group
+msgid "Drag to Sort"
+msgstr "Trageți pentru a sorta"
+
+#: src/manage-group
+msgid "All reels"
+msgstr "Toate reels"
+
+#: src/manage-group
+msgid "Choose reels to attach in this widget"
+msgstr "Alegeți reels de atașat la acest widget"
+
+#: src/manage-group
+msgid "Search reels..."
+msgstr "Căutare reels..."
+
+#: src/manage-group
+msgid "No reels are available to add."
+msgstr "Nu există reels disponibile pentru adăugare."
+
+#: src/manage-group
+msgid "Click to add this reel"
+msgstr "Faceți clic pentru a adăuga acest reel"
+
+#: src/manage-group
+msgid "Reel #%d"
+msgstr "Reel #%d"
+
+#: src/manage-group
+msgid "Edit Story"
+msgstr "Editează reel"
+
+#: src/manage-group
+msgid "Remove Story"
+msgstr "Elimină reel"
+
+#: src/manage-group
+msgid "Close preview"
+msgstr "Închide previzualizarea"
+
+#: src/manage-group
+msgid "Disable Preview"
+msgstr "Dezactivează previzualizarea"
+
+#: src/manage-group
+msgid "No preview available"
+msgstr "Previzualizarea nu este disponibilă"
+
+#: src/manage-group
+msgid "No reels available for preview."
+msgstr "Nu există reels disponibile pentru previzualizare."
+
+#: src/manage-group
+msgid "No media"
+msgstr "Fără media"
+
+#: src/manage-group
+msgid "Reel preview"
+msgstr "Previzualizare reel"
+
+#: src/manage-group
+msgid "YouTube preview"
+msgstr "Previzualizare YouTube"
+
+#: src/manage-group
+msgid "Vimeo preview"
+msgstr "Previzualizare Vimeo"
+
+#: src/manage-group
+msgid "Invalid YouTube video"
+msgstr "Videoclip YouTube nevalid"
+
+#: src/manage-group
+msgid "Invalid Vimeo video"
+msgstr "Videoclip Vimeo nevalid"
+
+#: src/manage-group
+msgid "This is simply a"
+msgstr "Aceasta este doar o"
+
+#: src/manage-group
+msgid "representation intended to show how the preview will appear to end users."
+msgstr "reprezentare vizuală pentru a arăta cum va apărea previzualizarea pentru utilizatori."
+
+#: src/manage-group
+msgid "No reels have been added to this widget yet. Select some from the list to get started."
+msgstr "Nu au fost adăugate încă reels la acest widget. Selectați câteva din listă pentru a începe."
+
+#: src/manage-group
+msgid "Use Global Setting (Default)"
+msgstr "Utilizează setarea globală (implicit)"
+
+#: src/manage-group
+msgid "Always Hide Out-of-Stock"
+msgstr "Ascunde întotdeauna stocul epuizat"
+
+#: src/manage-group
+msgid "Never Hide Out-of-Stock"
+msgstr "Nu ascunde niciodată stocul epuizat"
+
+#: src/manage-group
+msgid "Storefront: Reels with sold-out items are hidden"
+msgstr "Magazin: Reels cu articole epuizate sunt ascunse"
+
+#: src/manage-group
+msgid "Storefront: Sold-out cards are hidden from reels"
+msgstr "Magazin: Cardurile epuizate sunt ascunse din reels"
+
+#: src/manage-group
+msgid "Storefront: Cards hidden if any item is sold out"
+msgstr "Magazin: Carduri ascunse dacă vreun articol este epuizat"
+
+#: src/manage-group
+msgid "Storefront: Sold-out items show disabled button"
+msgstr "Magazin: Articolele epuizate afișează un buton dezactivat"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out cards hidden"
+msgstr "Magazin: Toate reels vizibile, cardurile epuizate ascunse"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, cards hidden if sold out"
+msgstr "Magazin: Toate reels vizibile, carduri ascunse dacă sunt epuizate"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out items show disabled button"
+msgstr "Magazin: Toate reels vizibile, articolele epuizate afișează buton dezactivat"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "(opens in a new tab)"
+msgstr "(se deschide într-o filă nouă)"
+
+#: src/pages/Settings.tsx
+msgid "Automatically display linked reels on WooCommerce product pages by default."
+msgstr "Afișează automat reels-urile asociate pe paginile de produs WooCommerce în mod implicit."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Change store default"
+msgstr "Schimbă valoarea implicită a magazinului"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Choose reels and order"
+msgstr "Alege reels-urile și ordinea"
+
+#: includes/product-reels/product-editor/class-template.php
+msgid "Choose whether and where this product’s reels show on its page, and which ones in what order."
+msgstr "Alege dacă și unde se afișează reels-urile acestui produs pe pagina sa și care dintre ele, în ce ordine."
+
+#: src/pages/Settings.tsx
+msgid "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults."
+msgstr "Setări implicite de afișare pentru reels-urile asociate produselor WooCommerce. Produsele individuale pot suprascrie aceste valori implicite."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Display"
+msgstr "Afișare"
+
+#: includes/product-reels/class-display.php
+msgid "Hide"
+msgstr "Ascunde"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "More display options"
+msgstr "Mai multe opțiuni de afișare"
+
+#: src/product-editor/index.tsx
+msgid "Move down"
+msgstr "Mută în jos"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move down: %s"
+msgstr "Mută în jos: %s"
+
+#: src/product-editor/index.tsx
+msgid "Move up"
+msgstr "Mută în sus"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move up: %s"
+msgstr "Mută în sus: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No ReelsWP reels link to this product yet."
+msgstr "Niciun reel ReelsWP nu este încă asociat cu acest produs."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No media, not shown"
+msgstr "Fără conținut media, nu se afișează"
+
+#: includes/product-reels/class-products-list.php
+msgid "Off (store default)"
+msgstr "Dezactivat (implicit în magazin)"
+
+#: includes/product-reels/class-display.php src/pages/Settings.tsx
+msgid "Playback"
+msgstr "Redare"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product ID."
+msgstr "ID produs."
+
+#: src/pages/Settings.tsx
+msgid "Product Page Reels"
+msgstr "Reels pe pagina de produs"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product not found."
+msgstr "Produsul nu a fost găsit."
+
+#: includes/product-reels/class-renderer.php
+msgid "Reel: %s"
+msgstr "Reel: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Reels"
+msgstr "Reels"
+
+#: includes/product-reels/class-product-metabox.php includes/product-reels/class-products-list.php includes/product-reels/product-editor/class-template.php
+msgid "ReelsWP Reels"
+msgstr "ReelsWP Reels"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "ReelsWP shortcodes and blocks may still show reels depending on placement rules."
+msgstr "Shortcode-urile și blocurile ReelsWP pot afișa în continuare reels în funcție de regulile de plasare."
+
+#: src/pages/Settings.tsx
+msgid "Select playback"
+msgstr "Selectează redarea"
+
+#: src/pages/Settings.tsx
+msgid "Select position"
+msgstr "Selectează poziția"
+
+#: includes/product-reels/class-display.php
+msgid "Show"
+msgstr "Afișează"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Show all linked reels"
+msgstr "Afișează toate reels-urile asociate"
+
+#: includes/product-reels/class-display.php
+msgid "Show on this product"
+msgstr "Afișează pe acest produs"
+
+#: src/pages/Settings.tsx
+msgid "Show reels on product pages"
+msgstr "Afișează reels pe paginile de produs"
+
+#: includes/product-reels/class-display.php
+msgid "Shown"
+msgstr "Afișat"
+
+#: includes/product-reels/class-products-list.php
+msgid "Shown (store default off)"
+msgstr "Afișat (implicitul magazinului este dezactivat)"
+
+#: includes/product-reels/class-display.php
+msgid "Store default (%s)"
+msgstr "Implicit în magazin (%s)"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Tag this product in a reel"
+msgstr "Etichetează acest produs într-un reel"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Tap to play"
+msgstr "Atinge pentru a reda"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the Add to cart button"
+msgstr "Sub butonul Adaugă în coș"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the product images"
+msgstr "Sub imaginile produsului"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "View on product page"
+msgstr "Vezi pe pagina de produs"
+
+#: includes/product-reels/class-product-meta.php
+msgid "Whether, where, and how ReelsWP reels show on this product page; \"default\" follows ReelsWP > Settings."
+msgstr "Dacă, unde și cum se afișează reels-urile ReelsWP pe această pagină de produs; \"default\" urmează ReelsWP > Setări."
+
+#: includes/product-reels/class-product-meta.php
+msgid "Which ReelsWP reels show on this product page, and their order."
+msgstr "Ce reels ReelsWP se afișează pe această pagină de produs și ordinea lor."
+
+#: includes/product-reels/class-products-list.php
+msgid "— No change —"
+msgstr "— Fără modificări —"
+
+#: includes/product-reels/class-products-list.php
+msgid "%d reel"
+msgid_plural "%d reels"
+msgstr[0] "%d reel"
+msgstr[1] "%d reels"
+msgstr[2] "%d reels"
+
+#: src/product-editor/block.json
+msgid "Set whether and where ReelsWP reels show on this product page, and choose and order them."
+msgstr "Alege dacă și unde se afișează reels-urile ReelsWP pe această pagină de produs, apoi selectează-le și ordonează-le."
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce Inactive"
+msgstr "WC inactiv"
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce is not active."
+msgstr "WooCommerce nu este activ."
+
+#: src/pages/Settings.tsx
+msgid "Please install and activate WooCommerce to enable product page reels."
+msgstr "Instalați și activați WooCommerce pentru a permite Reels pe pagina de produs."

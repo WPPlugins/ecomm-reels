@@ -1,0 +1,1175 @@
+msgid ""
+msgstr "Project-Id-Version: ecommreels\n"
+"POT-Creation-Date: 2024-11-26 11:13+0600\n"
+"PO-Revision-Date: 2026-05-12 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: Croatian\n"
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.3.2\n"
+""
+
+#: admin/class-reel-admin.php:31 admin/class-reel-admin.php:32
+msgid "ReelsWP"
+msgstr "ReelsWP"
+
+#: admin/class-reel-admin.php:41
+msgid "ReelsWP - All Widgets"
+msgstr "ReelsWP - Svi widgeti"
+
+#: admin/class-reel-admin.php:42
+msgid "All Widgets"
+msgstr "Svi widgeti"
+
+#: admin/class-reel-admin.php:50
+msgid "ReelsWP - Create Reels"
+msgstr "ReelsWP - Kreiraj reele"
+
+#: admin/class-reel-admin.php:51
+msgid "Create Widget"
+msgstr "Kreiraj widget"
+
+#: admin/class-reel-admin.php:58
+msgid "ReelsWP - All Reels"
+msgstr "ReelsWP - Svi reeli"
+
+#: admin/class-reel-admin.php:59
+msgid "All Reels"
+msgstr "Svi reeli"
+
+#: admin/class-story-admin.php:26 admin/class-story-admin.php:27
+#: admin/class-story-admin.php:36 admin/class-story-admin.php:37
+msgid "ecommreels"
+msgstr "ecommreels"
+
+#: admin/class-story-admin.php:45 admin/class-story-admin.php:46
+msgid "Add New Reel"
+msgstr "Dodaj novi reel"
+
+#: admin/class-story-admin.php:54 admin/class-story-admin.php:55
+msgid "Settings"
+msgstr "Postavke"
+
+#: admin/class-story-admin.php:71
+msgid "You are not allowed to access this page."
+msgstr "Nemate dozvolu za pristup ovoj stranici."
+
+#: admin/class-story-admin.php:139
+msgid "Settings saved."
+msgstr "Postavke spremljene."
+
+#: admin/class-story-admin.php:190
+msgid "Invalid reel ID."
+msgstr "Nevažeći reel ID."
+
+#: api/class-create-story.php:45 api/class-delete-story.php:35
+msgid "Unauthorized request"
+msgstr "Neautorizirani zahtjev"
+
+#: api/class-create-story.php:51
+msgid "User not authenticated"
+msgstr "Korisnik nije autentificiran"
+
+#: api/class-create-story.php:64
+msgid "Missing required fields"
+msgstr "Nedostaju obavezna polja"
+
+#: api/class-create-story.php:70
+msgid "Invalid JSON data for group_stories"
+msgstr "Nevažeći JSON podaci za group_stories"
+
+#: api/class-create-story.php:92
+msgid "Error updating story"
+msgstr "Pogreška pri ažuriranju priče"
+
+#: api/class-create-story.php:97
+msgid "Story updated successfully"
+msgstr "Priča je uspješno ažurirana"
+
+#: api/class-create-story.php:113
+msgid "Error creating story"
+msgstr "Pogreška pri kreiranju priče"
+
+#: api/class-create-story.php:118
+msgid "Story created successfully"
+msgstr "Priča je uspješno kreirana"
+
+#: api/class-delete-story.php:40
+msgid "Permission denied"
+msgstr "Pristup odbijen"
+
+#: api/class-delete-story.php:50 api/class-story-views.php:54
+msgid "Story not found"
+msgstr "Priča nije pronađena"
+
+#: api/class-delete-story.php:60
+msgid "Error deleting story"
+msgstr "Pogreška pri brisanju priče"
+
+#: api/class-delete-story.php:63
+msgid "Story deleted successfully"
+msgstr "Priča je uspješno obrisana"
+
+#: api/class-single-story-info.php:29
+msgid "Invalid story ID"
+msgstr "Nevažeći ID priče"
+
+#: api/class-single-story-info.php:40 api/class-stories-info.php:31
+#: api/class-story-views.php:43
+msgid "No stories found"
+msgstr "Nema pronađenih priča"
+
+#: api/class-single-story-info.php:47 api/class-store-clicks.php:61
+#: api/class-story-views.php:48
+msgid "Invalid JSON format in group_stories"
+msgstr "Nevažeći JSON format u group_stories"
+
+#: api/class-single-story-info.php:51
+msgid "Stories or styles are missing in the data"
+msgstr "Priče ili stilovi nedostaju u podacima"
+
+#: api/class-store-clicks.php:40
+msgid "Rate limit exceeded for this story. Please try again later."
+msgstr "Prekoračeno ograničenje brzine za ovu priču. Molimo pokušajte ponovno kasnije."
+
+#: api/class-store-clicks.php:52
+msgid "Group not found"
+msgstr "Grupa nije pronađena"
+
+#: api/class-store-clicks.php:68
+msgid "Story not found or no updates were made."
+msgstr "Priča nije pronađena ili nisu napravljena ažuriranja."
+
+#: api/class-store-clicks.php:83
+msgid "Database error"
+msgstr "Pogreška baze podataka"
+
+#: api/class-store-clicks.php:88
+msgid "Click saved"
+msgstr "Klik spremljen"
+
+#: api/class-story-views.php:34
+msgid "Invalid group ID"
+msgstr "Nevažeći ID grupe"
+
+#: api/class-story-views.php:38
+msgid "You have reached the view limit"
+msgstr "Dostigli ste ograničenje pregleda"
+
+#: api/class-story-views.php:68
+msgid "Database update failed"
+msgstr "Ažuriranje baze podataka nije uspjelo"
+
+#: api/class-story-views.php:73
+msgid "Story views updated successfully"
+msgstr "Pregledi priče su uspješno ažurirani"
+
+#: includes/class-feedback.php:46
+msgid "Goodbyes are always hard"
+msgstr "Rastanci su uvijek teški"
+
+#: includes/class-feedback.php:49
+msgid "Would you quickly give us your reason for doing so?"
+msgstr "Možete li nam ukratko navesti razlog za to?"
+
+#: includes/class-feedback.php:54
+msgid "Temporary deactivation"
+msgstr "Privremena deaktivacija"
+
+#: includes/class-feedback.php:58
+msgid "Set up is too difficult"
+msgstr "Postavljanje je preteško"
+
+#: includes/class-feedback.php:62
+msgid "Causes issues with Elementor"
+msgstr "Uzrokuje probleme s Elementorom"
+
+#: includes/class-feedback.php:66
+msgid "Lack of documentation"
+msgstr "Nedostatak dokumentacije"
+
+#: includes/class-feedback.php:70
+msgid "Not the features I wanted"
+msgstr "Nisu značajke koje sam želio"
+
+#: includes/class-feedback.php:74
+msgid "Found a better plugin"
+msgstr "Pronašao sam bolji dodatak"
+
+#: includes/class-feedback.php:78
+msgid "Incompatible with theme or plugin"
+msgstr "Nekompatibilno s temom ili dodatkom"
+
+#: includes/class-feedback.php:82
+msgid "Other"
+msgstr "Drugo"
+
+#: includes/class-feedback.php:86
+msgid "What was the difficult part?"
+msgstr "Što je bio težak dio?"
+
+#: includes/class-feedback.php:87
+msgid "What was the issue?"
+msgstr "U čemu je bio problem?"
+
+#: includes/class-feedback.php:88
+msgid "What can we describe more?"
+msgstr "Što možemo detaljnije opisati?"
+
+#: includes/class-feedback.php:89
+msgid "How could we improve?"
+msgstr "Kako bismo mogli poboljšati?"
+
+#: includes/class-feedback.php:90
+msgid "Can you mention it?"
+msgstr "Možete li to spomenuti?"
+
+#: includes/class-feedback.php:91
+msgid "With what plugin or theme is incompatible?"
+msgstr "S kojim dodatkom ili temom je nekompatibilno?"
+
+#: includes/class-feedback.php:92
+msgid "Please specify:"
+msgstr "Molimo navedite:"
+
+#: includes/class-feedback.php:96
+msgid "Tell us more about your reason..."
+msgstr "Recite nam više o svom razlogu..."
+
+#: includes/class-feedback.php:100
+msgid "Would you like to share your e-mail and elements usage with us so that we can write you back?"
+msgstr "Želite li podijeliti svoju e-poštu i korištenje elemenata s nama kako bismo vam mogli odgovoriti?"
+
+#: includes/class-feedback.php:105
+msgid "No, I'd like to stay anonymous"
+msgstr "Ne, želim ostati anoniman"
+
+#: includes/class-feedback.php:110
+msgid "Skip & Deactivate"
+msgstr "Preskoči i deaktiviraj"
+
+#: includes/class-feedback.php:111
+msgid "Submit & Deactivate"
+msgstr "Pošalji i deaktiviraj"
+
+#: src/pages/Settings.tsx
+msgid "View Count Rate Limiting"
+msgstr "Ograničenje pregleda"
+
+#: src/pages/Settings.tsx
+msgid "Out-of-Stock Visibility"
+msgstr "Vidljivost zaliha"
+
+#: src/pages/Settings.tsx
+msgid "Dashboard"
+msgstr "Nadzorna ploča"
+
+#: src/pages/Settings.tsx
+msgid "Unable to load settings. Please refresh the page and try again."
+msgstr "Nije moguće učitati postavke. Osvježite stranicu i pokušajte ponovno."
+
+#: src/pages/Settings.tsx
+msgid "Prevent analytics inflation by limiting how frequently video views are counted per user."
+msgstr "Spriječite napuhavanje analitike ograničavanjem učestalosti brojanja pregleda videozapisa po korisniku."
+
+#: src/pages/Settings.tsx
+msgid "View Limit"
+msgstr "Ograničenje pregleda"
+
+#: src/pages/Settings.tsx
+msgid "Maximum number of views allowed before cooling off."
+msgstr "Maksimalan broj pregleda dopušten prije razdoblja čekanja."
+
+#: src/pages/Settings.tsx
+msgid "views"
+msgstr "pregleda"
+
+#: src/pages/Settings.tsx
+msgid "Time Interval"
+msgstr "Vremenski interval"
+
+#: src/pages/Settings.tsx
+msgid "Duration to wait before another view from the same user is counted."
+msgstr "Vrijeme čekanja prije nego što se uračuna novi pregled istog korisnika."
+
+#: src/pages/Settings.tsx
+msgid "minutes"
+msgstr "minuta"
+
+#: src/pages/Settings.tsx
+msgid "You have unsaved changes. Leave this page without saving?"
+msgstr "Imate nespremljene promjene. Želite li napustiti stranicu bez spremanja?"
+
+#: src/pages/Settings.tsx
+msgid "Please enter valid numbers."
+msgstr "Unesite valjane brojeve."
+
+#: src/pages/Settings.tsx
+msgid "Settings updated successfully."
+msgstr "Postavke su uspješno ažurirane."
+
+#: src/pages/Settings.tsx
+msgid "Something went wrong. Try again later!"
+msgstr "Nešto je pošlo po zlu. Pokušajte ponovno kasnije!"
+
+#: src/pages/Settings.tsx
+msgid "PRO"
+msgstr "PRO"
+
+#: src/pages/Settings.tsx
+msgid "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate."
+msgstr "Automatski sakrijte video reels kada označeni proizvodi budu rasprodani ili prikažite rasprodane artikle s onemogućenim gumbom."
+
+#: src/all-groups
+msgid "Widget Name"
+msgstr "Naziv widgeta"
+
+#: src/all-groups
+msgid "Duplicate Widget"
+msgstr "Dupliciraj widget"
+
+#: src/all-groups
+msgid "Export Widget"
+msgstr "Izvezi widget"
+
+#: src/all-groups
+msgid "Import Widget"
+msgstr "Uvezi widget"
+
+#: src/all-groups
+msgid "Delete Widget"
+msgstr "Obriši widget"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this widget?"
+msgstr "Jeste li sigurni da želite obrisati ovaj widget?"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this item?"
+msgstr "Jeste li sigurni da želite obrisati ovu stavku?"
+
+#: src/all-groups
+msgid "Widget deleted successfully!"
+msgstr "Widget je uspješno obrisan!"
+
+#: src/all-groups
+msgid "Failed to delete widget."
+msgstr "Brisanje widgeta nije uspjelo."
+
+#: src/all-groups
+msgid "Group duplicated successfully!"
+msgstr "Grupa je uspješno duplicirana!"
+
+#: src/all-groups
+msgid "Failed to duplicate group."
+msgstr "Dupliciranje grupe nije uspjelo."
+
+#: src/all-groups
+msgid "Widget exported successfully!"
+msgstr "Widget je uspješno izvezen!"
+
+#: src/all-groups
+msgid "Failed to export widget."
+msgstr "Izvoz widgeta nije uspio."
+
+#: src/all-groups
+msgid "Widget imported successfully!"
+msgstr "Widget je uspješno uvezen!"
+
+#: src/all-groups
+msgid "Failed to import widget."
+msgstr "Uvoz widgeta nije uspio."
+
+#: src/all-groups
+msgid "Import Reel Widget"
+msgstr "Uvezi Reel widget"
+
+#: src/all-groups
+msgid "Choose a JSON file or drag it here"
+msgstr "Odaberite JSON datoteku ili je povucite ovdje"
+
+#: src/all-groups
+msgid "Exported from ReelsWP Pro"
+msgstr "Izvezeno iz ReelsWP Pro"
+
+#: src/all-groups
+msgid "Please upload a valid .json file."
+msgstr "Učitajte valjanu .json datoteku."
+
+#: src/all-groups
+msgid "Invalid file format. This is not a valid ReelsWP Pro widget export."
+msgstr "Nevažeći format. Ovo nije valjani izvoz ReelsWP Pro widgeta."
+
+#: src/all-groups
+msgid "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites."
+msgstr "Neslaganje verzija: Datoteka je izvezena iz ReelsWP Pro v%1$s, ali ova stranica koristi v%2$s. Ažurirajte ReelsWP Pro na objema web stranicama."
+
+#: src/all-groups
+msgid "Change File"
+msgstr "Promijeni datoteku"
+
+#: src/all-groups
+msgid "reel"
+msgstr "reel"
+
+#: src/all-groups
+msgid "reels"
+msgstr "reels"
+
+#: src/all-groups
+msgid "Ready to import."
+msgstr "Spremno za uvoz."
+
+#: src/all-groups
+msgid "Update Media Domain"
+msgstr "Ažuriraj domenu medija"
+
+#: src/all-groups
+msgid "Replace source domain for self-hosted videos and thumbnails"
+msgstr "Zamijenite izvornu domenu za lokalno hostirane videozapise i sličice"
+
+#: src/all-groups
+msgid "Source domain (e.g. https://oldsite.com)"
+msgstr "Izvorna domena (npr. https://oldsite.com)"
+
+#: src/all-groups
+msgid "Destination domain (e.g. https://newsite.com)"
+msgstr "Ciljna domena (npr. https://newsite.com)"
+
+#: src/all-groups
+msgid "Update All"
+msgstr "Ažuriraj sve"
+
+#: src/all-groups
+msgid "Updated %d media URL(s)."
+msgstr "Ažurirano %d medijskih URL-ova."
+
+#: src/all-groups
+msgid "Review Media URLs"
+msgstr "Pregledaj medijske URL-ove"
+
+#: src/all-groups
+msgid "Video URL"
+msgstr "URL videozapisa"
+
+#: src/all-groups
+msgid "Thumbnail URL"
+msgstr "URL sličice"
+
+#: src/all-groups
+msgid "Cancel"
+msgstr "Odustani"
+
+#: src/all-groups
+msgid "Importing..."
+msgstr "Uvoz u tijeku..."
+
+#: src/all-groups
+msgid "Please enter valid domains."
+msgstr "Unesite valjane domene."
+
+#: src/all-groups
+msgid "No widget data to import."
+msgstr "Nema podataka o widgetu za uvoz."
+
+#: src/all-groups
+msgid "Failed to read JSON file."
+msgstr "Čitanje JSON datoteke nije uspjelo."
+
+#: src/all-groups
+msgid "Error reading file from disk."
+msgstr "Pogreška pri čitanju datoteke s diska."
+
+#: src/all-groups
+msgid "Untitled Reel"
+msgstr "Neimenovani reel"
+
+#: src/manage-group
+msgid "Manage Widget"
+msgstr "Upravljanje widgetom"
+
+#: src/manage-group
+msgid "Enter group title"
+msgstr "Unesite naslov grupe"
+
+#: src/manage-group
+msgid "Customization"
+msgstr "Prilagodba"
+
+#: src/manage-group
+msgid "Customize your widget however you like"
+msgstr "Prilagodite widget po želji"
+
+#: src/manage-group
+msgid "Customize title appearance"
+msgstr "Prilagodi izgled naslova"
+
+#: src/manage-group
+msgid "Title Color"
+msgstr "Boja naslova"
+
+#: src/manage-group
+msgid "Font size"
+msgstr "Veličina fonta"
+
+#: src/manage-group
+msgid "Alignment"
+msgstr "Poravnanje"
+
+#: src/manage-group
+msgid "Align Left"
+msgstr "Poravnaj lijevo"
+
+#: src/manage-group
+msgid "Align Center"
+msgstr "Centriraj"
+
+#: src/manage-group
+msgid "Align Right"
+msgstr "Poravnaj desno"
+
+#: src/manage-group
+msgid "Hidden"
+msgstr "Skriveno"
+
+#: src/manage-group
+msgid "Ok"
+msgstr "U redu"
+
+#: src/manage-group
+msgid "Thumbnail"
+msgstr "Sličica"
+
+#: src/manage-group
+msgid "Preview"
+msgstr "Pregled"
+
+#: src/manage-group
+msgid "Layout"
+msgstr "Izgled"
+
+#: src/manage-group
+msgid "Styles"
+msgstr "Stilovi"
+
+#: src/manage-group
+msgid "Visual Effects"
+msgstr "Vizualni efekti"
+
+#: src/manage-group
+msgid "Advanced Options"
+msgstr "Napredne opcije"
+
+#: src/manage-group
+msgid "Shape"
+msgstr "Oblik"
+
+#: src/manage-group
+msgid "Rectangle"
+msgstr "Pravokutnik"
+
+#: src/manage-group
+msgid "Circle"
+msgstr "Krug"
+
+#: src/manage-group
+msgid "Template"
+msgstr "Predložak"
+
+#: src/manage-group
+msgid "Carousel"
+msgstr "Vrtuljak"
+
+#: src/manage-group
+msgid "Grid"
+msgstr "Mreža"
+
+#: src/manage-group
+msgid "Marquee"
+msgstr "Pomični tekst"
+
+#: src/manage-group
+msgid "Stacked"
+msgstr "Složeno"
+
+#: src/manage-group
+msgid "Popup"
+msgstr "Skočni prozor"
+
+#: src/manage-group
+msgid "Position"
+msgstr "Pozicija"
+
+#: src/manage-group
+msgid "Left"
+msgstr "Lijevo"
+
+#: src/manage-group
+msgid "Right"
+msgstr "Desno"
+
+#: src/manage-group
+msgid "Enable Dragging"
+msgstr "Omogući povlačenje"
+
+#: src/manage-group
+msgid "Show Popup"
+msgstr "Prikaži skočni prozor"
+
+#: src/manage-group
+msgid "Initial Page Load"
+msgstr "Početno učitavanje stranice"
+
+#: src/manage-group
+msgid "After Some Time"
+msgstr "Nakon nekog vremena"
+
+#: src/manage-group
+msgid "After Scrolling Distance"
+msgstr "Nakon pomicanja stranice"
+
+#: src/manage-group
+msgid "Delay (seconds)"
+msgstr "Odgoda (sekunde)"
+
+#: src/manage-group
+msgid "Scroll (%)"
+msgstr "Pomicanje (%)"
+
+#: src/manage-group
+msgid "Infinite Loop"
+msgstr "Beskonačna petlja"
+
+#: src/manage-group
+msgid "Autoplay"
+msgstr "Automatska reprodukcija"
+
+#: src/manage-group
+msgid "Interval (sec)"
+msgstr "Interval (sek)"
+
+#: src/manage-group
+msgid "Grayscale Side Cards"
+msgstr "Bočne kartice u sivim tonovima"
+
+#: src/manage-group
+msgid "Appearance"
+msgstr "Izgled"
+
+#: src/manage-group
+msgid "Overlay"
+msgstr "Prekrivanje"
+
+#: src/manage-group
+msgid "Modern"
+msgstr "Moderno"
+
+#: src/manage-group
+msgid "Classic"
+msgstr "Klasično"
+
+#: src/manage-group
+msgid "Only Title"
+msgstr "Samo naslov"
+
+#: src/manage-group
+msgid "None"
+msgstr "Nijedan"
+
+#: src/manage-group
+msgid "Reel Title"
+msgstr "Naslov reela"
+
+#: src/manage-group
+msgid "Lazy Load Videos"
+msgstr "Odgođeno učitavanje videozapisa"
+
+#: src/manage-group
+msgid "Show Ratings"
+msgstr "Prikaži ocjene"
+
+#: src/manage-group
+msgid "Show Views"
+msgstr "Prikaži preglede"
+
+#: src/manage-group
+msgid "Loop"
+msgstr "Ponavljanje"
+
+#: src/manage-group
+msgid "Show Play Button"
+msgstr "Prikaži gumb za reprodukciju"
+
+#: src/manage-group
+msgid "Play Icon Size"
+msgstr "Veličina ikone reprodukcije"
+
+#: src/manage-group
+msgid "Show Add to Cart"
+msgstr "Prikaži Dodaj u košaricu"
+
+#: src/manage-group
+msgid "Button Text"
+msgstr "Tekst gumba"
+
+#: src/manage-group
+msgid "Add to cart"
+msgstr "Dodaj u košaricu"
+
+#: src/manage-group
+msgid "View cart"
+msgstr "Pregledaj košaricu"
+
+#: src/manage-group
+msgid "Adding..."
+msgstr "Dodavanje..."
+
+#: src/manage-group
+msgid "Product thumbnail"
+msgstr "Sličica proizvoda"
+
+#: src/manage-group
+msgid "Border Width"
+msgstr "Širina obruba"
+
+#: src/manage-group
+msgid "Border Color"
+msgstr "Boja obruba"
+
+#: src/manage-group
+msgid "Background Color"
+msgstr "Boja pozadine"
+
+#: src/manage-group
+msgid "Border Radius"
+msgstr "Zaobljenost obruba"
+
+#: src/manage-group
+msgid "Stacked Buttons"
+msgstr "Gumbi složenog prikaza"
+
+#: src/manage-group
+msgid "Carousel Buttons"
+msgstr "Gumbi vrtuljka"
+
+#: src/manage-group
+msgid "Button Colors"
+msgstr "Boje gumba"
+
+#: src/manage-group
+msgid "Normal"
+msgstr "Normalno"
+
+#: src/manage-group
+msgid "Hover"
+msgstr "Lebdenje"
+
+#: src/manage-group
+msgid "Background"
+msgstr "Pozadina"
+
+#: src/manage-group
+msgid "Icon Color"
+msgstr "Boja ikone"
+
+#: src/manage-group
+msgid "View Count Colors"
+msgstr "Boje brojača pregleda"
+
+#: src/manage-group
+msgid "Text & Icon Color"
+msgstr "Boja teksta i ikone"
+
+#: src/manage-group
+msgid "Hover Effect"
+msgstr "Efekt lebdenja"
+
+#: src/manage-group
+msgid "Hover effect"
+msgstr "Efekt lebdenja"
+
+#: src/manage-group
+msgid "zoom in"
+msgstr "Povećaj"
+
+#: src/manage-group
+msgid "zoom out"
+msgstr "Smanji"
+
+#: src/manage-group
+msgid "Play with Sound"
+msgstr "Reproduciraj sa zvukom"
+
+#: src/manage-group
+msgid "Button Shape"
+msgstr "Oblik gumba"
+
+#: src/manage-group
+msgid "Slide Direction"
+msgstr "Smjer klizanja"
+
+#: src/manage-group
+msgid "Horizontal"
+msgstr "Vodoravno"
+
+#: src/manage-group
+msgid "Vertical"
+msgstr "Okomito"
+
+#: src/manage-group
+msgid "Disable"
+msgstr "Onemogući"
+
+#: src/manage-group
+msgid "Enable"
+msgstr "Omogući"
+
+#: src/manage-group
+msgid "Play on Hover"
+msgstr "Reproduciraj pri lebdenju"
+
+#: src/manage-group
+msgid "Size"
+msgstr "Veličina"
+
+#: src/manage-group
+msgid "Gap"
+msgstr "Razmak"
+
+#: src/manage-group
+msgid "Column Gap"
+msgstr "Razmak stupaca"
+
+#: src/manage-group
+msgid "Inside"
+msgstr "Unutra"
+
+#: src/manage-group
+msgid "Outside"
+msgstr "Izvana"
+
+#: src/manage-group
+msgid "Attached videos"
+msgstr "Povezani videozapisi"
+
+#: src/manage-group
+msgid "These reels will be shown in this reel widget"
+msgstr "Ovi reels će biti prikazani u ovom widgetu"
+
+#: src/manage-group
+msgid "Drag to Sort"
+msgstr "Povucite za sortiranje"
+
+#: src/manage-group
+msgid "All reels"
+msgstr "Svi reels"
+
+#: src/manage-group
+msgid "Choose reels to attach in this widget"
+msgstr "Odaberite reels za povezivanje s ovim widgetom"
+
+#: src/manage-group
+msgid "Search reels..."
+msgstr "Pretraži reels..."
+
+#: src/manage-group
+msgid "No reels are available to add."
+msgstr "Nema dostupnih reels za dodavanje."
+
+#: src/manage-group
+msgid "Click to add this reel"
+msgstr "Kliknite za dodavanje ovog reela"
+
+#: src/manage-group
+msgid "Reel #%d"
+msgstr "Reel #%d"
+
+#: src/manage-group
+msgid "Edit Story"
+msgstr "Uredi reel"
+
+#: src/manage-group
+msgid "Remove Story"
+msgstr "Ukloni reel"
+
+#: src/manage-group
+msgid "Close preview"
+msgstr "Zatvori pregled"
+
+#: src/manage-group
+msgid "Disable Preview"
+msgstr "Onemogući pregled"
+
+#: src/manage-group
+msgid "No preview available"
+msgstr "Pregled nije dostupan"
+
+#: src/manage-group
+msgid "No reels available for preview."
+msgstr "Nema dostupnih reels za pregled."
+
+#: src/manage-group
+msgid "No media"
+msgstr "Nema medija"
+
+#: src/manage-group
+msgid "Reel preview"
+msgstr "Pregled reela"
+
+#: src/manage-group
+msgid "YouTube preview"
+msgstr "YouTube pregled"
+
+#: src/manage-group
+msgid "Vimeo preview"
+msgstr "Vimeo pregled"
+
+#: src/manage-group
+msgid "Invalid YouTube video"
+msgstr "Nevažeći YouTube videozapis"
+
+#: src/manage-group
+msgid "Invalid Vimeo video"
+msgstr "Nevažeći Vimeo videozapis"
+
+#: src/manage-group
+msgid "This is simply a"
+msgstr "Ovo je samo"
+
+#: src/manage-group
+msgid "representation intended to show how the preview will appear to end users."
+msgstr "vizualni prikaz kako će pregled izgledati krajnjim korisnicima."
+
+#: src/manage-group
+msgid "No reels have been added to this widget yet. Select some from the list to get started."
+msgstr "Još nema dodanih reels u ovaj widget. Odaberite nekoliko s popisa za početak."
+
+#: src/manage-group
+msgid "Use Global Setting (Default)"
+msgstr "Koristi globalnu postavku (zadano)"
+
+#: src/manage-group
+msgid "Always Hide Out-of-Stock"
+msgstr "Uvijek sakrij rasprodano"
+
+#: src/manage-group
+msgid "Never Hide Out-of-Stock"
+msgstr "Nikada ne sakrivaj rasprodano"
+
+#: src/manage-group
+msgid "Storefront: Reels with sold-out items are hidden"
+msgstr "Trgovina: Reels s rasprodanim artiklima su skriveni"
+
+#: src/manage-group
+msgid "Storefront: Sold-out cards are hidden from reels"
+msgstr "Trgovina: Rasprodane kartice su skrivene iz reels"
+
+#: src/manage-group
+msgid "Storefront: Cards hidden if any item is sold out"
+msgstr "Trgovina: Kartice su skrivene ako je bilo koji artikl rasprodan"
+
+#: src/manage-group
+msgid "Storefront: Sold-out items show disabled button"
+msgstr "Trgovina: Rasprodani artikli prikazuju onemogućeni gumb"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out cards hidden"
+msgstr "Trgovina: Svi reels vidljivi, rasprodane kartice skrivene"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, cards hidden if sold out"
+msgstr "Trgovina: Svi reels vidljivi, kartice skrivene ako su rasprodane"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out items show disabled button"
+msgstr "Trgovina: Svi reels vidljivi, rasprodani artikli imaju onemogućen gumb"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "(opens in a new tab)"
+msgstr "(otvara se u novoj kartici)"
+
+#: src/pages/Settings.tsx
+msgid "Automatically display linked reels on WooCommerce product pages by default."
+msgstr "Automatski prikaži povezane reels na stranicama WooCommerce proizvoda prema zadanim postavkama."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Change store default"
+msgstr "Promijeni zadano trgovine"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Choose reels and order"
+msgstr "Odaberi reels i redoslijed"
+
+#: includes/product-reels/product-editor/class-template.php
+msgid "Choose whether and where this product’s reels show on its page, and which ones in what order."
+msgstr "Odaberite hoće li se i gdje reels ovog proizvoda prikazivati na njegovoj stranici te koji i kojim redoslijedom."
+
+#: src/pages/Settings.tsx
+msgid "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults."
+msgstr "Zadane postavke prikaza za reels povezane s WooCommerce proizvodima. Pojedinačni proizvodi mogu nadjačati te zadane postavke."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Display"
+msgstr "Prikaz"
+
+#: includes/product-reels/class-display.php
+msgid "Hide"
+msgstr "Sakrij"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "More display options"
+msgstr "Više mogućnosti prikaza"
+
+#: src/product-editor/index.tsx
+msgid "Move down"
+msgstr "Pomakni prema dolje"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move down: %s"
+msgstr "Pomakni prema dolje: %s"
+
+#: src/product-editor/index.tsx
+msgid "Move up"
+msgstr "Pomakni prema gore"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move up: %s"
+msgstr "Pomakni prema gore: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No ReelsWP reels link to this product yet."
+msgstr "S ovim proizvodom još nisu povezani ReelsWP reels."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No media, not shown"
+msgstr "Nema medija, ne prikazuje se"
+
+#: includes/product-reels/class-products-list.php
+msgid "Off (store default)"
+msgstr "Isključeno (zadano trgovine)"
+
+#: includes/product-reels/class-display.php src/pages/Settings.tsx
+msgid "Playback"
+msgstr "Reprodukcija"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product ID."
+msgstr "ID proizvoda."
+
+#: src/pages/Settings.tsx
+msgid "Product Page Reels"
+msgstr "Reels na stranici proizvoda"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product not found."
+msgstr "Proizvod nije pronađen."
+
+#: includes/product-reels/class-renderer.php
+msgid "Reel: %s"
+msgstr "Reel: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Reels"
+msgstr "Reels"
+
+#: includes/product-reels/class-product-metabox.php includes/product-reels/class-products-list.php includes/product-reels/product-editor/class-template.php
+msgid "ReelsWP Reels"
+msgstr "ReelsWP Reels"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "ReelsWP shortcodes and blocks may still show reels depending on placement rules."
+msgstr "ReelsWP shortcodeovi i blokovi mogu i dalje prikazivati reels ovisno o pravilima postavljanja."
+
+#: src/pages/Settings.tsx
+msgid "Select playback"
+msgstr "Odaberi reprodukciju"
+
+#: src/pages/Settings.tsx
+msgid "Select position"
+msgstr "Odaberi položaj"
+
+#: includes/product-reels/class-display.php
+msgid "Show"
+msgstr "Prikaži"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Show all linked reels"
+msgstr "Prikaži sve povezane reels"
+
+#: includes/product-reels/class-display.php
+msgid "Show on this product"
+msgstr "Prikaži na ovom proizvodu"
+
+#: src/pages/Settings.tsx
+msgid "Show reels on product pages"
+msgstr "Prikaži reels na stranicama proizvoda"
+
+#: includes/product-reels/class-display.php
+msgid "Shown"
+msgstr "Prikazano"
+
+#: includes/product-reels/class-products-list.php
+msgid "Shown (store default off)"
+msgstr "Prikazano (zadano trgovine isključeno)"
+
+#: includes/product-reels/class-display.php
+msgid "Store default (%s)"
+msgstr "Zadano trgovine (%s)"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Tag this product in a reel"
+msgstr "Označi ovaj proizvod u reel"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Tap to play"
+msgstr "Dodirnite za reprodukciju"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the Add to cart button"
+msgstr "Ispod gumba Dodaj u košaricu"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the product images"
+msgstr "Ispod slika proizvoda"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "View on product page"
+msgstr "Prikaži na stranici proizvoda"
+
+#: includes/product-reels/class-product-meta.php
+msgid "Whether, where, and how ReelsWP reels show on this product page; \"default\" follows ReelsWP > Settings."
+msgstr "Hoće li se, gdje i kako ReelsWP reels prikazivati na ovoj stranici proizvoda; \"default\" slijedi ReelsWP > Postavke."
+
+#: includes/product-reels/class-product-meta.php
+msgid "Which ReelsWP reels show on this product page, and their order."
+msgstr "Koji se ReelsWP reels prikazuju na ovoj stranici proizvoda i njihov redoslijed."
+
+#: includes/product-reels/class-products-list.php
+msgid "— No change —"
+msgstr "— Bez promjene —"
+
+#: includes/product-reels/class-products-list.php
+msgid "%d reel"
+msgid_plural "%d reels"
+msgstr[0] "%d reel"
+msgstr[1] "%d reels"
+msgstr[2] "%d reels"
+
+#: src/product-editor/block.json
+msgid "Set whether and where ReelsWP reels show on this product page, and choose and order them."
+msgstr "Odaberite hoće li se i gdje ReelsWP reels prikazivati na ovoj stranici proizvoda te ih odaberite i poredajte."
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce Inactive"
+msgstr "WC nije aktivan"
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce is not active."
+msgstr "WooCommerce nije aktivan."
+
+#: src/pages/Settings.tsx
+msgid "Please install and activate WooCommerce to enable product page reels."
+msgstr "Instalirajte i aktivirajte WooCommerce kako biste omogućili Reels na stranici proizvoda."

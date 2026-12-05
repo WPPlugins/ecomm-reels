@@ -1,0 +1,29 @@
+.reelswp-product-reels--row {
+	margin: 16px 0;
+}
+
+.reelswp-product-reels--fallback {
+	display: none;
+}
+
+.reelswp-gallery-reel {
+	position: relative;
+	aspect-ratio: var(--reelswp-gallery-ratio, 1 / 1);
+	overflow: hidden;
+	background: #000;
+}
+
+.reelswp-gallery-reel__poster {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.reelswp-product-reels--gallery {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}

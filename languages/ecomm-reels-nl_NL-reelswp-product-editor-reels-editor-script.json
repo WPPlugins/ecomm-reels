@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-03-11 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "nl_NL",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "Change store default": [
+        "Standaardwaarde van winkel wijzigen"
+      ],
+      "Choose reels and order": [
+        "Reels en volgorde kiezen"
+      ],
+      "Display": [
+        "Weergave"
+      ],
+      "More display options": [
+        "Meer weergaveopties"
+      ],
+      "Move down": [
+        "Omlaag verplaatsen"
+      ],
+      "Move up": [
+        "Omhoog verplaatsen"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "Er zijn nog geen ReelsWP-reels aan dit product gekoppeld."
+      ],
+      "No media, not shown": [
+        "Geen media, niet getoond"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "ReelsWP-shortcodes en -blokken kunnen, afhankelijk van de plaatsingsregels, nog steeds reels tonen."
+      ],
+      "Show all linked reels": [
+        "Alle gekoppelde reels tonen"
+      ],
+      "Tag this product in a reel": [
+        "Dit product in een reel taggen"
+      ]
+    }
+  }
+}

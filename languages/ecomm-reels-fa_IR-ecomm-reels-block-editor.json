@@ -1,0 +1,31 @@
+{
+  "translation-revision-date": "2026-04-18 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "fa_IR",
+        "plural-forms": "nplurals=2; plural=n > 1;"
+      },
+      "Failed to fetch reel groups.": [
+        "دریافت گروه‌های ریل ناموفق بود."
+      ],
+      "Select a Group": [
+        "یک گروه انتخاب کنید"
+      ],
+      "No matches": [
+        "موردی یافت نشد"
+      ],
+      "No groups found": [
+        "هیچ گروهی یافت نشد"
+      ],
+      "Reel Group": [
+        "گروه ریل"
+      ],
+      "The selected reel group will be visible on the live page. Please save and view the page to see the final result.": [
+        "گروه ریل انتخاب‌شده در صفحه زنده نمایش داده می‌شود. لطفا صفحه را ذخیره کنید و نتیجه نهایی را مشاهده کنید."
+      ]
+    }
+  }
+}

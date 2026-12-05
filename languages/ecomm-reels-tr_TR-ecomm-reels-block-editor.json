@@ -1,0 +1,31 @@
+{
+  "translation-revision-date": "2026-03-09 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "tr_TR",
+        "plural-forms": "nplurals=2; plural=n > 1;"
+      },
+      "Failed to fetch reel groups.": [
+        "Reel grupları alınamadı."
+      ],
+      "Select a Group": [
+        "Bir Grup Seçin"
+      ],
+      "No matches": [
+        "Eşleşme yok"
+      ],
+      "No groups found": [
+        "Grup bulunamadı"
+      ],
+      "Reel Group": [
+        "Reel Grubu"
+      ],
+      "The selected reel group will be visible on the live page. Please save and view the page to see the final result.": [
+        "Seçilen reel grubu canlı sayfada görünecektir. Lütfen sayfayı kaydedin ve nihai sonucu görmek için görüntüleyin."
+      ]
+    }
+  }
+}

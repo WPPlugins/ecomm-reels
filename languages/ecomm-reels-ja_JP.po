@@ -1,0 +1,1050 @@
+msgid ""
+msgstr "Project-Id-Version: ecomm-reels\n"
+"POT-Creation-Date: 2026-03-18 00:00+0000\n"
+"PO-Revision-Date: 2026-04-12 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ja_JP\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Codex\n"
+""
+
+#: admin/class-reel-admin.php:31 admin/class-reel-admin.php:32
+msgid "ReelsWP"
+msgstr "ReelsWP"
+
+#: admin/class-reel-admin.php:41
+msgid "ReelsWP - All Widgets"
+msgstr "ReelsWP - すべてのウィジェット"
+
+#: admin/class-reel-admin.php:42
+msgid "All Widgets"
+msgstr "すべてのウィジェット"
+
+#: admin/class-reel-admin.php:50
+msgid "ReelsWP - Create Reels"
+msgstr "ReelsWP - リールを作成"
+
+#: admin/class-reel-admin.php:51
+msgid "Create Widget"
+msgstr "ウィジェットを作成"
+
+#: admin/class-reel-admin.php:58
+msgid "ReelsWP - All Reels"
+msgstr "ReelsWP - すべてのリール"
+
+#: admin/class-reel-admin.php:59
+msgid "All Reels"
+msgstr "すべてのリール"
+
+#: admin/class-reel-admin.php:67 admin/class-reel-admin.php:68
+msgid "Settings"
+msgstr "設定"
+
+#: includes/class-feedback.php:46
+msgid "Goodbyes are always hard"
+msgstr "別れはいつもつらいものです"
+
+#: includes/class-feedback.php:49
+msgid "Would you quickly give us your reason for doing so?"
+msgstr "差し支えなければ、その理由を簡単に教えていただけますか？"
+
+#: includes/class-feedback.php:54
+msgid "Temporary deactivation"
+msgstr "一時的に無効化する"
+
+#: includes/class-feedback.php:58
+msgid "Set up is too difficult"
+msgstr "設定が難しすぎる"
+
+#: includes/class-feedback.php:62
+msgid "Causes issues with Elementor"
+msgstr "Elementor と競合や問題が発生する"
+
+#: includes/class-feedback.php:66
+msgid "Lack of documentation"
+msgstr "ドキュメントが不足している"
+
+#: includes/class-feedback.php:70
+msgid "Not the features I wanted"
+msgstr "必要な機能がなかった"
+
+#: includes/class-feedback.php:74
+msgid "Found a better plugin"
+msgstr "もっと良いプラグインを見つけた"
+
+#: includes/class-feedback.php:78
+msgid "Incompatible with theme or plugin"
+msgstr "テーマまたは他のプラグインと互換性がない"
+
+#: includes/class-feedback.php:82
+msgid "Other"
+msgstr "その他"
+
+#: includes/class-feedback.php:86
+msgid "What was the difficult part?"
+msgstr "どの部分が難しかったですか？"
+
+#: includes/class-feedback.php:87
+msgid "What was the issue?"
+msgstr "どのような問題がありましたか？"
+
+#: includes/class-feedback.php:88
+msgid "What can we describe more?"
+msgstr "どの点をもっと詳しく説明すべきですか？"
+
+#: includes/class-feedback.php:89
+msgid "How could we improve?"
+msgstr "どのように改善できると思いますか？"
+
+#: includes/class-feedback.php:90
+msgid "Can you mention it?"
+msgstr "具体的に教えていただけますか？"
+
+#: includes/class-feedback.php:91
+msgid "With what plugin or theme is incompatible?"
+msgstr "どのプラグインまたはテーマと互換性がありませんか？"
+
+#: includes/class-feedback.php:92
+msgid "Please specify:"
+msgstr "具体的にご記入ください:"
+
+#: includes/class-feedback.php:96
+msgid "Tell us more about your reason..."
+msgstr "理由をもう少し詳しくお聞かせください..."
+
+#: includes/class-feedback.php:100
+msgid "Would you like to share your e-mail and elements usage with us so that we can write you back?"
+msgstr "こちらから返信できるよう、メールアドレスと Elementor の利用状況を共有していただけますか？"
+
+#: includes/class-feedback.php:105
+msgid "No, I'd like to stay anonymous"
+msgstr "いいえ、匿名のままでいたいです"
+
+#: includes/class-feedback.php:110
+msgid "Skip & Deactivate"
+msgstr "スキップして無効化"
+
+#: includes/class-feedback.php:111
+msgid "Submit & Deactivate"
+msgstr "送信して無効化"
+
+#: src/pages/Settings.tsx
+msgid "View Count Rate Limiting"
+msgstr "閲覧制限"
+
+#: src/pages/Settings.tsx
+msgid "Out-of-Stock Visibility"
+msgstr "在庫表示"
+
+#: src/pages/Settings.tsx
+msgid "Dashboard"
+msgstr "ダッシュボード"
+
+#: src/pages/Settings.tsx
+msgid "Unable to load settings. Please refresh the page and try again."
+msgstr "設定を読み込めませんでした。ページを更新して再試行してください。"
+
+#: src/pages/Settings.tsx
+msgid "Prevent analytics inflation by limiting how frequently video views are counted per user."
+msgstr "ユーザーあたりの動画閲覧数のカウント頻度を制限して、統計の水増しを防ぎます。"
+
+#: src/pages/Settings.tsx
+msgid "View Limit"
+msgstr "閲覧制限"
+
+#: src/pages/Settings.tsx
+msgid "Maximum number of views allowed before cooling off."
+msgstr "クールダウンまでの最大閲覧数。"
+
+#: src/pages/Settings.tsx
+msgid "views"
+msgstr "回"
+
+#: src/pages/Settings.tsx
+msgid "Time Interval"
+msgstr "時間間隔"
+
+#: src/pages/Settings.tsx
+msgid "Duration to wait before another view from the same user is counted."
+msgstr "同じユーザーからの次の閲覧がカウントされるまでの待機時間。"
+
+#: src/pages/Settings.tsx
+msgid "minutes"
+msgstr "分"
+
+#: src/pages/Settings.tsx
+msgid "You have unsaved changes. Leave this page without saving?"
+msgstr "保存されていない変更があります。保存せずにこのページを離れますか？"
+
+#: src/pages/Settings.tsx
+msgid "Please enter valid numbers."
+msgstr "有効な数値を入力してください。"
+
+#: src/pages/Settings.tsx
+msgid "Settings updated successfully."
+msgstr "設定が正常に更新されました。"
+
+#: src/pages/Settings.tsx
+msgid "Something went wrong. Try again later!"
+msgstr "問題が発生しました。後でもう一度お試しください！"
+
+#: src/pages/Settings.tsx
+msgid "PRO"
+msgstr "PRO"
+
+#: src/pages/Settings.tsx
+msgid "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate."
+msgstr "タグ付けされた商品が在庫切れになった際に動画リールを自動的に非表示にするか、無効化ボタン付きで売り切れ商品を表示してストアの正確性を保ちます。"
+
+#: src/all-groups
+msgid "Widget Name"
+msgstr "ウィジェット名"
+
+#: src/all-groups
+msgid "Duplicate Widget"
+msgstr "ウィジェットを複製"
+
+#: src/all-groups
+msgid "Export Widget"
+msgstr "ウィジェットをエクスポート"
+
+#: src/all-groups
+msgid "Import Widget"
+msgstr "ウィジェットをインポート"
+
+#: src/all-groups
+msgid "Delete Widget"
+msgstr "ウィジェットを削除"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this widget?"
+msgstr "このウィジェットを削除してもよろしいですか？"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this item?"
+msgstr "この項目を削除してもよろしいですか？"
+
+#: src/all-groups
+msgid "Widget deleted successfully!"
+msgstr "ウィジェットを正常に削除しました！"
+
+#: src/all-groups
+msgid "Failed to delete widget."
+msgstr "ウィジェットの削除に失敗しました。"
+
+#: src/all-groups
+msgid "Group duplicated successfully!"
+msgstr "グループを正常に複製しました！"
+
+#: src/all-groups
+msgid "Failed to duplicate group."
+msgstr "グループの複製に失敗しました。"
+
+#: src/all-groups
+msgid "Widget exported successfully!"
+msgstr "ウィジェットを正常にエクスポートしました！"
+
+#: src/all-groups
+msgid "Failed to export widget."
+msgstr "ウィジェットのエクスポートに失敗しました。"
+
+#: src/all-groups
+msgid "Widget imported successfully!"
+msgstr "ウィジェットを正常にインポートしました！"
+
+#: src/all-groups
+msgid "Failed to import widget."
+msgstr "ウィジェットのインポートに失敗しました。"
+
+#: src/all-groups
+msgid "Import Reel Widget"
+msgstr "リールウィジェットをインポート"
+
+#: src/all-groups
+msgid "Choose a JSON file or drag it here"
+msgstr "JSONファイルを選択するか、ここにドラッグしてください"
+
+#: src/all-groups
+msgid "Exported from ReelsWP Pro"
+msgstr "ReelsWP Proからエクスポート済み"
+
+#: src/all-groups
+msgid "Please upload a valid .json file."
+msgstr "有効な.jsonファイルをアップロードしてください。"
+
+#: src/all-groups
+msgid "Invalid file format. This is not a valid ReelsWP Pro widget export."
+msgstr "無効なファイル形式です。有効なReelsWP Proエクスポートではありません。"
+
+#: src/all-groups
+msgid "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites."
+msgstr "バージョンの不一致：このファイルはReelsWP Pro v%1$sからエクスポートされましたが、当サイトはv%2$sです。両サイトで最新版に更新してください。"
+
+#: src/all-groups
+msgid "Change File"
+msgstr "ファイルを変更"
+
+#: src/all-groups
+msgid "reel"
+msgstr "リール"
+
+#: src/all-groups
+msgid "reels"
+msgstr "リール"
+
+#: src/all-groups
+msgid "Ready to import."
+msgstr "インポートの準備ができました。"
+
+#: src/all-groups
+msgid "Update Media Domain"
+msgstr "メディアドメインを更新"
+
+#: src/all-groups
+msgid "Replace source domain for self-hosted videos and thumbnails"
+msgstr "セルフホスト動画およびサムネイルの移行元ドメインを置換"
+
+#: src/all-groups
+msgid "Source domain (e.g. https://oldsite.com)"
+msgstr "移行元ドメイン（例：https://oldsite.com）"
+
+#: src/all-groups
+msgid "Destination domain (e.g. https://newsite.com)"
+msgstr "移行先ドメイン（例：https://newsite.com）"
+
+#: src/all-groups
+msgid "Update All"
+msgstr "すべて更新"
+
+#: src/all-groups
+msgid "Updated %d media URL(s)."
+msgstr "%d件のメディアURLを更新しました。"
+
+#: src/all-groups
+msgid "Review Media URLs"
+msgstr "メディアURLを確認"
+
+#: src/all-groups
+msgid "Video URL"
+msgstr "動画URL"
+
+#: src/all-groups
+msgid "Thumbnail URL"
+msgstr "サムネイルURL"
+
+#: src/all-groups
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: src/all-groups
+msgid "Importing..."
+msgstr "インポート中..."
+
+#: src/all-groups
+msgid "Please enter valid domains."
+msgstr "有効なドメインを入力してください。"
+
+#: src/all-groups
+msgid "No widget data to import."
+msgstr "インポートするウィジェットデータがありません。"
+
+#: src/all-groups
+msgid "Failed to read JSON file."
+msgstr "JSONファイルの読み込みに失敗しました。"
+
+#: src/all-groups
+msgid "Error reading file from disk."
+msgstr "ディスクからのファイル読み込みエラーです。"
+
+#: src/all-groups
+msgid "Untitled Reel"
+msgstr "無題のリール"
+
+#: src/manage-group
+msgid "Manage Widget"
+msgstr "ウィジェットを管理"
+
+#: src/manage-group
+msgid "Enter group title"
+msgstr "グループタイトルを入力"
+
+#: src/manage-group
+msgid "Customization"
+msgstr "カスタマイズ"
+
+#: src/manage-group
+msgid "Customize your widget however you like"
+msgstr "お好みに合わせてウィジェットをカスタマイズ"
+
+#: src/manage-group
+msgid "Customize title appearance"
+msgstr "タイトルの外観をカスタマイズ"
+
+#: src/manage-group
+msgid "Title Color"
+msgstr "タイトルの色"
+
+#: src/manage-group
+msgid "Font size"
+msgstr "フォントサイズ"
+
+#: src/manage-group
+msgid "Alignment"
+msgstr "配置"
+
+#: src/manage-group
+msgid "Align Left"
+msgstr "左揃え"
+
+#: src/manage-group
+msgid "Align Center"
+msgstr "中央揃え"
+
+#: src/manage-group
+msgid "Align Right"
+msgstr "右揃え"
+
+#: src/manage-group
+msgid "Hidden"
+msgstr "非表示"
+
+#: src/manage-group
+msgid "Ok"
+msgstr "OK"
+
+#: src/manage-group
+msgid "Thumbnail"
+msgstr "サムネイル"
+
+#: src/manage-group
+msgid "Preview"
+msgstr "プレビュー"
+
+#: src/manage-group
+msgid "Layout"
+msgstr "レイアウト"
+
+#: src/manage-group
+msgid "Styles"
+msgstr "スタイル"
+
+#: src/manage-group
+msgid "Visual Effects"
+msgstr "視覚効果"
+
+#: src/manage-group
+msgid "Advanced Options"
+msgstr "高度なオプション"
+
+#: src/manage-group
+msgid "Shape"
+msgstr "形状"
+
+#: src/manage-group
+msgid "Rectangle"
+msgstr "長方形"
+
+#: src/manage-group
+msgid "Circle"
+msgstr "円形"
+
+#: src/manage-group
+msgid "Template"
+msgstr "テンプレート"
+
+#: src/manage-group
+msgid "Carousel"
+msgstr "カルーセル"
+
+#: src/manage-group
+msgid "Grid"
+msgstr "グリッド"
+
+#: src/manage-group
+msgid "Marquee"
+msgstr "マーキー"
+
+#: src/manage-group
+msgid "Stacked"
+msgstr "スタック"
+
+#: src/manage-group
+msgid "Popup"
+msgstr "ポップアップ"
+
+#: src/manage-group
+msgid "Position"
+msgstr "位置"
+
+#: src/manage-group
+msgid "Left"
+msgstr "左"
+
+#: src/manage-group
+msgid "Right"
+msgstr "右"
+
+#: src/manage-group
+msgid "Enable Dragging"
+msgstr "ドラッグを有効化"
+
+#: src/manage-group
+msgid "Show Popup"
+msgstr "ポップアップを表示"
+
+#: src/manage-group
+msgid "Initial Page Load"
+msgstr "最初のページ読み込み時"
+
+#: src/manage-group
+msgid "After Some Time"
+msgstr "一定時間経過後"
+
+#: src/manage-group
+msgid "After Scrolling Distance"
+msgstr "スクロール後"
+
+#: src/manage-group
+msgid "Delay (seconds)"
+msgstr "遅延（秒）"
+
+#: src/manage-group
+msgid "Scroll (%)"
+msgstr "スクロール（%）"
+
+#: src/manage-group
+msgid "Infinite Loop"
+msgstr "無限ループ"
+
+#: src/manage-group
+msgid "Autoplay"
+msgstr "自動再生"
+
+#: src/manage-group
+msgid "Interval (sec)"
+msgstr "間隔（秒）"
+
+#: src/manage-group
+msgid "Grayscale Side Cards"
+msgstr "サイドカードをグレースケール化"
+
+#: src/manage-group
+msgid "Appearance"
+msgstr "外観"
+
+#: src/manage-group
+msgid "Overlay"
+msgstr "オーバーレイ"
+
+#: src/manage-group
+msgid "Modern"
+msgstr "モダン"
+
+#: src/manage-group
+msgid "Classic"
+msgstr "クラシック"
+
+#: src/manage-group
+msgid "Only Title"
+msgstr "タイトルのみ"
+
+#: src/manage-group
+msgid "None"
+msgstr "なし"
+
+#: src/manage-group
+msgid "Reel Title"
+msgstr "リールタイトル"
+
+#: src/manage-group
+msgid "Lazy Load Videos"
+msgstr "動画の遅延読み込み"
+
+#: src/manage-group
+msgid "Show Ratings"
+msgstr "評価を表示"
+
+#: src/manage-group
+msgid "Show Views"
+msgstr "再生回数を表示"
+
+#: src/manage-group
+msgid "Loop"
+msgstr "ループ"
+
+#: src/manage-group
+msgid "Show Play Button"
+msgstr "再生ボタンを表示"
+
+#: src/manage-group
+msgid "Play Icon Size"
+msgstr "再生アイコンのサイズ"
+
+#: src/manage-group
+msgid "Show Add to Cart"
+msgstr "カートに追加を表示"
+
+#: src/manage-group
+msgid "Button Text"
+msgstr "ボタンテキスト"
+
+#: src/manage-group
+msgid "Add to cart"
+msgstr "カートに追加"
+
+#: src/manage-group
+msgid "View cart"
+msgstr "カートを表示"
+
+#: src/manage-group
+msgid "Adding..."
+msgstr "追加中..."
+
+#: src/manage-group
+msgid "Product thumbnail"
+msgstr "商品のサムネイル"
+
+#: src/manage-group
+msgid "Border Width"
+msgstr "ボーダーの太さ"
+
+#: src/manage-group
+msgid "Border Color"
+msgstr "ボーダー色"
+
+#: src/manage-group
+msgid "Background Color"
+msgstr "背景色"
+
+#: src/manage-group
+msgid "Border Radius"
+msgstr "角丸半径"
+
+#: src/manage-group
+msgid "Stacked Buttons"
+msgstr "スタックボタン"
+
+#: src/manage-group
+msgid "Carousel Buttons"
+msgstr "カルーセルボタン"
+
+#: src/manage-group
+msgid "Button Colors"
+msgstr "ボタンの色"
+
+#: src/manage-group
+msgid "Normal"
+msgstr "通常"
+
+#: src/manage-group
+msgid "Hover"
+msgstr "ホバー時"
+
+#: src/manage-group
+msgid "Background"
+msgstr "背景"
+
+#: src/manage-group
+msgid "Icon Color"
+msgstr "アイコン色"
+
+#: src/manage-group
+msgid "View Count Colors"
+msgstr "再生回数表示の色"
+
+#: src/manage-group
+msgid "Text & Icon Color"
+msgstr "テキストとアイコンの色"
+
+#: src/manage-group
+msgid "Hover Effect"
+msgstr "ホバーエフェクト"
+
+#: src/manage-group
+msgid "Hover effect"
+msgstr "ホバーエフェクト"
+
+#: src/manage-group
+msgid "zoom in"
+msgstr "ズームイン"
+
+#: src/manage-group
+msgid "zoom out"
+msgstr "ズームアウト"
+
+#: src/manage-group
+msgid "Play with Sound"
+msgstr "音声ありで再生"
+
+#: src/manage-group
+msgid "Button Shape"
+msgstr "ボタンの形状"
+
+#: src/manage-group
+msgid "Slide Direction"
+msgstr "スライド方向"
+
+#: src/manage-group
+msgid "Horizontal"
+msgstr "水平"
+
+#: src/manage-group
+msgid "Vertical"
+msgstr "垂直"
+
+#: src/manage-group
+msgid "Disable"
+msgstr "無効"
+
+#: src/manage-group
+msgid "Enable"
+msgstr "有効"
+
+#: src/manage-group
+msgid "Play on Hover"
+msgstr "ホバー時に再生"
+
+#: src/manage-group
+msgid "Size"
+msgstr "サイズ"
+
+#: src/manage-group
+msgid "Gap"
+msgstr "間隔"
+
+#: src/manage-group
+msgid "Column Gap"
+msgstr "列の間隔"
+
+#: src/manage-group
+msgid "Inside"
+msgstr "内側"
+
+#: src/manage-group
+msgid "Outside"
+msgstr "外側"
+
+#: src/manage-group
+msgid "Attached videos"
+msgstr "添付された動画"
+
+#: src/manage-group
+msgid "These reels will be shown in this reel widget"
+msgstr "これらのリールがこのウィジェットで表示されます"
+
+#: src/manage-group
+msgid "Drag to Sort"
+msgstr "ドラッグして並べ替え"
+
+#: src/manage-group
+msgid "All reels"
+msgstr "すべてのリール"
+
+#: src/manage-group
+msgid "Choose reels to attach in this widget"
+msgstr "このウィジェットに追加するリールを選択"
+
+#: src/manage-group
+msgid "Search reels..."
+msgstr "リールを検索..."
+
+#: src/manage-group
+msgid "No reels are available to add."
+msgstr "追加可能なリールがありません。"
+
+#: src/manage-group
+msgid "Click to add this reel"
+msgstr "クリックしてこのリールを追加"
+
+#: src/manage-group
+msgid "Reel #%d"
+msgstr "リール #%d"
+
+#: src/manage-group
+msgid "Edit Story"
+msgstr "リールを編集"
+
+#: src/manage-group
+msgid "Remove Story"
+msgstr "リールを削除"
+
+#: src/manage-group
+msgid "Close preview"
+msgstr "プレビューを閉じる"
+
+#: src/manage-group
+msgid "Disable Preview"
+msgstr "プレビューを無効化"
+
+#: src/manage-group
+msgid "No preview available"
+msgstr "プレビューを利用できません"
+
+#: src/manage-group
+msgid "No reels available for preview."
+msgstr "プレビュー可能なリールがありません。"
+
+#: src/manage-group
+msgid "No media"
+msgstr "メディアなし"
+
+#: src/manage-group
+msgid "Reel preview"
+msgstr "リールプレビュー"
+
+#: src/manage-group
+msgid "YouTube preview"
+msgstr "YouTubeプレビュー"
+
+#: src/manage-group
+msgid "Vimeo preview"
+msgstr "Vimeoプレビュー"
+
+#: src/manage-group
+msgid "Invalid YouTube video"
+msgstr "無効なYouTube動画です"
+
+#: src/manage-group
+msgid "Invalid Vimeo video"
+msgstr "無効なVimeo動画です"
+
+#: src/manage-group
+msgid "This is simply a"
+msgstr "これはあくまで"
+
+#: src/manage-group
+msgid "representation intended to show how the preview will appear to end users."
+msgstr "エンドユーザーにプレビューがどのように表示されるかを示す視覚的な表現です。"
+
+#: src/manage-group
+msgid "No reels have been added to this widget yet. Select some from the list to get started."
+msgstr "このウィジェットにはまだリールが追加されていません。リストから選択して開始してください。"
+
+#: src/manage-group
+msgid "Use Global Setting (Default)"
+msgstr "全体設定を使用（デフォルト）"
+
+#: src/manage-group
+msgid "Always Hide Out-of-Stock"
+msgstr "在庫切れを常に非表示"
+
+#: src/manage-group
+msgid "Never Hide Out-of-Stock"
+msgstr "在庫切れでも非表示にしない"
+
+#: src/manage-group
+msgid "Storefront: Reels with sold-out items are hidden"
+msgstr "ストアフロント：売り切れ商品を含むリールは非表示です"
+
+#: src/manage-group
+msgid "Storefront: Sold-out cards are hidden from reels"
+msgstr "ストアフロント：売り切れのカードはリール内で非表示です"
+
+#: src/manage-group
+msgid "Storefront: Cards hidden if any item is sold out"
+msgstr "ストアフロント：いずれかの商品が売り切れの場合はカードを非表示にします"
+
+#: src/manage-group
+msgid "Storefront: Sold-out items show disabled button"
+msgstr "ストアフロント：売り切れ商品は無効化されたボタンを表示します"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out cards hidden"
+msgstr "ストアフロント：全リール表示、売り切れカードは非表示"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, cards hidden if sold out"
+msgstr "ストアフロント：全リール表示、売り切れ時はカードを非表示"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out items show disabled button"
+msgstr "ストアフロント：全リール表示、売り切れ商品は無効ボタンを表示"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "(opens in a new tab)"
+msgstr "(新しいタブで開きます)"
+
+#: src/pages/Settings.tsx
+msgid "Automatically display linked reels on WooCommerce product pages by default."
+msgstr "WooCommerce の商品ページにリンクされたリールをデフォルトで自動表示します。"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Change store default"
+msgstr "ストアのデフォルトを変更"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Choose reels and order"
+msgstr "リールと順序を選択"
+
+#: includes/product-reels/product-editor/class-template.php
+msgid "Choose whether and where this product’s reels show on its page, and which ones in what order."
+msgstr "この商品のリールを商品ページに表示するかどうか、表示する場所、および表示するリールと順序を選択します。"
+
+#: src/pages/Settings.tsx
+msgid "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults."
+msgstr "WooCommerce 商品にリンクされたリールのデフォルト表示設定です。商品ごとにこのデフォルトを上書きできます。"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Display"
+msgstr "表示"
+
+#: includes/product-reels/class-display.php
+msgid "Hide"
+msgstr "非表示"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "More display options"
+msgstr "その他の表示オプション"
+
+#: src/product-editor/index.tsx
+msgid "Move down"
+msgstr "下へ移動"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move down: %s"
+msgstr "下へ移動: %s"
+
+#: src/product-editor/index.tsx
+msgid "Move up"
+msgstr "上へ移動"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move up: %s"
+msgstr "上へ移動: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No ReelsWP reels link to this product yet."
+msgstr "この商品にリンクされた ReelsWP のリールはまだありません。"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No media, not shown"
+msgstr "メディアなし、非表示"
+
+#: includes/product-reels/class-products-list.php
+msgid "Off (store default)"
+msgstr "オフ (ストアのデフォルト)"
+
+#: includes/product-reels/class-display.php src/pages/Settings.tsx
+msgid "Playback"
+msgstr "再生"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product ID."
+msgstr "商品 ID。"
+
+#: src/pages/Settings.tsx
+msgid "Product Page Reels"
+msgstr "商品ページのリール"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product not found."
+msgstr "商品が見つかりません。"
+
+#: includes/product-reels/class-renderer.php
+msgid "Reel: %s"
+msgstr "リール: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Reels"
+msgstr "リール"
+
+#: includes/product-reels/class-product-metabox.php includes/product-reels/class-products-list.php includes/product-reels/product-editor/class-template.php
+msgid "ReelsWP Reels"
+msgstr "ReelsWP リール"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "ReelsWP shortcodes and blocks may still show reels depending on placement rules."
+msgstr "ReelsWP のショートコードとブロックは、配置ルールに応じてリールを表示する場合があります。"
+
+#: src/pages/Settings.tsx
+msgid "Select playback"
+msgstr "再生方法を選択"
+
+#: src/pages/Settings.tsx
+msgid "Select position"
+msgstr "位置を選択"
+
+#: includes/product-reels/class-display.php
+msgid "Show"
+msgstr "表示"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Show all linked reels"
+msgstr "リンクされたすべてのリールを表示"
+
+#: includes/product-reels/class-display.php
+msgid "Show on this product"
+msgstr "この商品に表示"
+
+#: src/pages/Settings.tsx
+msgid "Show reels on product pages"
+msgstr "商品ページにリールを表示"
+
+#: includes/product-reels/class-display.php
+msgid "Shown"
+msgstr "表示中"
+
+#: includes/product-reels/class-products-list.php
+msgid "Shown (store default off)"
+msgstr "表示中 (ストアのデフォルトはオフ)"
+
+#: includes/product-reels/class-display.php
+msgid "Store default (%s)"
+msgstr "ストアのデフォルト (%s)"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Tag this product in a reel"
+msgstr "この商品をリールにタグ付け"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Tap to play"
+msgstr "タップして再生"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the Add to cart button"
+msgstr "カートに追加ボタンの下"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the product images"
+msgstr "商品画像の下"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "View on product page"
+msgstr "商品ページで表示"
+
+#: includes/product-reels/class-product-meta.php
+msgid "Whether, where, and how ReelsWP reels show on this product page; \"default\" follows ReelsWP > Settings."
+msgstr "ReelsWP のリールをこの商品ページで表示するかどうか、場所、方法。\"default\" は ReelsWP > 設定に従います。"
+
+#: includes/product-reels/class-product-meta.php
+msgid "Which ReelsWP reels show on this product page, and their order."
+msgstr "この商品ページに表示する ReelsWP のリールとその順序。"
+
+#: includes/product-reels/class-products-list.php
+msgid "— No change —"
+msgstr "— 変更なし —"
+
+#: includes/product-reels/class-products-list.php
+msgid "%d reel"
+msgid_plural "%d reels"
+msgstr[0] "%d 件のリール"
+
+#: src/product-editor/block.json
+msgid "Set whether and where ReelsWP reels show on this product page, and choose and order them."
+msgstr "ReelsWP のリールをこの商品ページで表示するかどうかと場所を選択し、リールを選択して並べ替えます。"
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce Inactive"
+msgstr "WC無効"
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce is not active."
+msgstr "WooCommerceが有効化されていません。"
+
+#: src/pages/Settings.tsx
+msgid "Please install and activate WooCommerce to enable product page reels."
+msgstr "商品ページのリールを有効にするには、WooCommerceをインストールして有効化してください。"

@@ -1,0 +1,1052 @@
+msgid ""
+msgstr "Project-Id-Version: ecomm-reels\n"
+"POT-Creation-Date: 2026-03-18 00:00+0000\n"
+"PO-Revision-Date: 2026-04-30 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uk_UA\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Codex\n"
+""
+
+#: admin/class-reel-admin.php:31 admin/class-reel-admin.php:32
+msgid "ReelsWP"
+msgstr "ReelsWP"
+
+#: admin/class-reel-admin.php:41
+msgid "ReelsWP - All Widgets"
+msgstr "ReelsWP - Усі віджети"
+
+#: admin/class-reel-admin.php:42
+msgid "All Widgets"
+msgstr "Усі віджети"
+
+#: admin/class-reel-admin.php:50
+msgid "ReelsWP - Create Reels"
+msgstr "ReelsWP - Створити Reels"
+
+#: admin/class-reel-admin.php:51
+msgid "Create Widget"
+msgstr "Створити віджет"
+
+#: admin/class-reel-admin.php:58
+msgid "ReelsWP - All Reels"
+msgstr "ReelsWP - Усі Reels"
+
+#: admin/class-reel-admin.php:59
+msgid "All Reels"
+msgstr "Усі Reels"
+
+#: admin/class-reel-admin.php:67 admin/class-reel-admin.php:68
+msgid "Settings"
+msgstr "Налаштування"
+
+#: includes/class-feedback.php:46
+msgid "Goodbyes are always hard"
+msgstr "Прощатися завжди важко"
+
+#: includes/class-feedback.php:49
+msgid "Would you quickly give us your reason for doing so?"
+msgstr "Не могли б ви швидко вказати причину деактивації?"
+
+#: includes/class-feedback.php:54
+msgid "Temporary deactivation"
+msgstr "Тимчасова деактивація"
+
+#: includes/class-feedback.php:58
+msgid "Set up is too difficult"
+msgstr "Налаштування занадто складне"
+
+#: includes/class-feedback.php:62
+msgid "Causes issues with Elementor"
+msgstr "Викликає проблеми з Elementor"
+
+#: includes/class-feedback.php:66
+msgid "Lack of documentation"
+msgstr "Відсутність документації"
+
+#: includes/class-feedback.php:70
+msgid "Not the features I wanted"
+msgstr "Немає потрібних функцій"
+
+#: includes/class-feedback.php:74
+msgid "Found a better plugin"
+msgstr "Знайшов кращий плагін"
+
+#: includes/class-feedback.php:78
+msgid "Incompatible with theme or plugin"
+msgstr "Несумісний з темою або плагіном"
+
+#: includes/class-feedback.php:82
+msgid "Other"
+msgstr "Інше"
+
+#: includes/class-feedback.php:86
+msgid "What was the difficult part?"
+msgstr "Що саме було складним?"
+
+#: includes/class-feedback.php:87
+msgid "What was the issue?"
+msgstr "У чому була проблема?"
+
+#: includes/class-feedback.php:88
+msgid "What can we describe more?"
+msgstr "Що ми можемо описати докладніше?"
+
+#: includes/class-feedback.php:89
+msgid "How could we improve?"
+msgstr "Як ми можемо покращити плагін?"
+
+#: includes/class-feedback.php:90
+msgid "Can you mention it?"
+msgstr "Можете вказати?"
+
+#: includes/class-feedback.php:91
+msgid "With what plugin or theme is incompatible?"
+msgstr "З яким плагіном або темою він несумісний?"
+
+#: includes/class-feedback.php:92
+msgid "Please specify:"
+msgstr "Будь ласка, уточніть:"
+
+#: includes/class-feedback.php:96
+msgid "Tell us more about your reason..."
+msgstr "Розкажіть нам більше про причину..."
+
+#: includes/class-feedback.php:100
+msgid "Would you like to share your e-mail and elements usage with us so that we can write you back?"
+msgstr "Хочете поділитися своєю електронною поштою та інформацією про використання елементів, щоб ми могли вам відповісти?"
+
+#: includes/class-feedback.php:105
+msgid "No, I'd like to stay anonymous"
+msgstr "Ні, я хочу залишитися анонімним"
+
+#: includes/class-feedback.php:110
+msgid "Skip & Deactivate"
+msgstr "Пропустити та деактивувати"
+
+#: includes/class-feedback.php:111
+msgid "Submit & Deactivate"
+msgstr "Надіслати та деактивувати"
+
+#: src/pages/Settings.tsx
+msgid "View Count Rate Limiting"
+msgstr "Ліміт переглядів"
+
+#: src/pages/Settings.tsx
+msgid "Out-of-Stock Visibility"
+msgstr "Видимість залишків"
+
+#: src/pages/Settings.tsx
+msgid "Dashboard"
+msgstr "Панель керування"
+
+#: src/pages/Settings.tsx
+msgid "Unable to load settings. Please refresh the page and try again."
+msgstr "Не вдалося завантажити налаштування. Оновіть сторінку та спробуйте ще раз."
+
+#: src/pages/Settings.tsx
+msgid "Prevent analytics inflation by limiting how frequently video views are counted per user."
+msgstr "Запобігайте накрутці статистики, обмежуючи частоту зарахування переглядів відео для одного користувача."
+
+#: src/pages/Settings.tsx
+msgid "View Limit"
+msgstr "Ліміт переглядів"
+
+#: src/pages/Settings.tsx
+msgid "Maximum number of views allowed before cooling off."
+msgstr "Максимальна кількість переглядів до періоду очікування."
+
+#: src/pages/Settings.tsx
+msgid "views"
+msgstr "переглядів"
+
+#: src/pages/Settings.tsx
+msgid "Time Interval"
+msgstr "Інтервал часу"
+
+#: src/pages/Settings.tsx
+msgid "Duration to wait before another view from the same user is counted."
+msgstr "Час очікування перед зарахуванням наступного перегляду від того самого користувача."
+
+#: src/pages/Settings.tsx
+msgid "minutes"
+msgstr "хвилин"
+
+#: src/pages/Settings.tsx
+msgid "You have unsaved changes. Leave this page without saving?"
+msgstr "У вас є незбережені зміни. Залишити цю сторінку без збереження?"
+
+#: src/pages/Settings.tsx
+msgid "Please enter valid numbers."
+msgstr "Будь ласка, введіть дійсні числа."
+
+#: src/pages/Settings.tsx
+msgid "Settings updated successfully."
+msgstr "Налаштування успішно оновлено."
+
+#: src/pages/Settings.tsx
+msgid "Something went wrong. Try again later!"
+msgstr "Щось пішло не так. Спробуйте пізніше!"
+
+#: src/pages/Settings.tsx
+msgid "PRO"
+msgstr "PRO"
+
+#: src/pages/Settings.tsx
+msgid "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate."
+msgstr "Автоматично приховуйте відео-рілс, коли позначені товари розпродані, або відображайте розпродані товари з неактивною кнопкою."
+
+#: src/all-groups
+msgid "Widget Name"
+msgstr "Назва віджета"
+
+#: src/all-groups
+msgid "Duplicate Widget"
+msgstr "Дублювати віджет"
+
+#: src/all-groups
+msgid "Export Widget"
+msgstr "Експортувати віджет"
+
+#: src/all-groups
+msgid "Import Widget"
+msgstr "Імпортувати віджет"
+
+#: src/all-groups
+msgid "Delete Widget"
+msgstr "Видалити віджет"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this widget?"
+msgstr "Ви дійсно бажаєте видалити цей віджет?"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this item?"
+msgstr "Ви дійсно бажаєте видалити цей елемент?"
+
+#: src/all-groups
+msgid "Widget deleted successfully!"
+msgstr "Віджет успішно видалено!"
+
+#: src/all-groups
+msgid "Failed to delete widget."
+msgstr "Не вдалося видалити віджет."
+
+#: src/all-groups
+msgid "Group duplicated successfully!"
+msgstr "Групу успішно продубльовано!"
+
+#: src/all-groups
+msgid "Failed to duplicate group."
+msgstr "Не вдалося продублювати групу."
+
+#: src/all-groups
+msgid "Widget exported successfully!"
+msgstr "Віджет успішно експортовано!"
+
+#: src/all-groups
+msgid "Failed to export widget."
+msgstr "Не вдалося експортувати віджет."
+
+#: src/all-groups
+msgid "Widget imported successfully!"
+msgstr "Віджет успішно імпортовано!"
+
+#: src/all-groups
+msgid "Failed to import widget."
+msgstr "Не вдалося імпортувати віджет."
+
+#: src/all-groups
+msgid "Import Reel Widget"
+msgstr "Імпортувати Reel-віджет"
+
+#: src/all-groups
+msgid "Choose a JSON file or drag it here"
+msgstr "Виберіть файл JSON або перетягніть його сюди"
+
+#: src/all-groups
+msgid "Exported from ReelsWP Pro"
+msgstr "Експортовано з ReelsWP Pro"
+
+#: src/all-groups
+msgid "Please upload a valid .json file."
+msgstr "Будь ласка, завантажте дійсний файл .json."
+
+#: src/all-groups
+msgid "Invalid file format. This is not a valid ReelsWP Pro widget export."
+msgstr "Недійсний формат. Це некоректний експорт віджета ReelsWP Pro."
+
+#: src/all-groups
+msgid "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites."
+msgstr "Невідповідність версій: файл експортовано з ReelsWP Pro v%1$s, але на цьому сайті встановлено v%2$s. Будь ласка, оновіть ReelsWP Pro на обох сайтах."
+
+#: src/all-groups
+msgid "Change File"
+msgstr "Змінити файл"
+
+#: src/all-groups
+msgid "reel"
+msgstr "рілс"
+
+#: src/all-groups
+msgid "reels"
+msgstr "рілсів"
+
+#: src/all-groups
+msgid "Ready to import."
+msgstr "Готово до імпорту."
+
+#: src/all-groups
+msgid "Update Media Domain"
+msgstr "Оновити домен медіа"
+
+#: src/all-groups
+msgid "Replace source domain for self-hosted videos and thumbnails"
+msgstr "Замінити вихідний домен для локальних відео та мініатюр"
+
+#: src/all-groups
+msgid "Source domain (e.g. https://oldsite.com)"
+msgstr "Вихідний домен (напр. https://oldsite.com)"
+
+#: src/all-groups
+msgid "Destination domain (e.g. https://newsite.com)"
+msgstr "Цільовий домен (напр. https://newsite.com)"
+
+#: src/all-groups
+msgid "Update All"
+msgstr "Оновити все"
+
+#: src/all-groups
+msgid "Updated %d media URL(s)."
+msgstr "Оновлено %d URL медіафайлів."
+
+#: src/all-groups
+msgid "Review Media URLs"
+msgstr "Перевірити URL медіа"
+
+#: src/all-groups
+msgid "Video URL"
+msgstr "URL відео"
+
+#: src/all-groups
+msgid "Thumbnail URL"
+msgstr "URL мініатюри"
+
+#: src/all-groups
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: src/all-groups
+msgid "Importing..."
+msgstr "Імпортування..."
+
+#: src/all-groups
+msgid "Please enter valid domains."
+msgstr "Будь ласка, введіть дійсні домени."
+
+#: src/all-groups
+msgid "No widget data to import."
+msgstr "Немає даних віджета для імпорту."
+
+#: src/all-groups
+msgid "Failed to read JSON file."
+msgstr "Не вдалося прочитати файл JSON."
+
+#: src/all-groups
+msgid "Error reading file from disk."
+msgstr "Помилка читання файлу з диска."
+
+#: src/all-groups
+msgid "Untitled Reel"
+msgstr "Рілс без назви"
+
+#: src/manage-group
+msgid "Manage Widget"
+msgstr "Керування віджетом"
+
+#: src/manage-group
+msgid "Enter group title"
+msgstr "Введіть назву групи"
+
+#: src/manage-group
+msgid "Customization"
+msgstr "Налаштування"
+
+#: src/manage-group
+msgid "Customize your widget however you like"
+msgstr "Налаштуйте віджет на свій смак"
+
+#: src/manage-group
+msgid "Customize title appearance"
+msgstr "Налаштувати вигляд заголовка"
+
+#: src/manage-group
+msgid "Title Color"
+msgstr "Колір заголовка"
+
+#: src/manage-group
+msgid "Font size"
+msgstr "Розмір шрифту"
+
+#: src/manage-group
+msgid "Alignment"
+msgstr "Вирівнювання"
+
+#: src/manage-group
+msgid "Align Left"
+msgstr "По лівому краю"
+
+#: src/manage-group
+msgid "Align Center"
+msgstr "По центру"
+
+#: src/manage-group
+msgid "Align Right"
+msgstr "По правому краю"
+
+#: src/manage-group
+msgid "Hidden"
+msgstr "Приховано"
+
+#: src/manage-group
+msgid "Ok"
+msgstr "ОК"
+
+#: src/manage-group
+msgid "Thumbnail"
+msgstr "Мініатюра"
+
+#: src/manage-group
+msgid "Preview"
+msgstr "Попередній перегляд"
+
+#: src/manage-group
+msgid "Layout"
+msgstr "Макет"
+
+#: src/manage-group
+msgid "Styles"
+msgstr "Стилі"
+
+#: src/manage-group
+msgid "Visual Effects"
+msgstr "Візуальні ефекти"
+
+#: src/manage-group
+msgid "Advanced Options"
+msgstr "Розширені параметри"
+
+#: src/manage-group
+msgid "Shape"
+msgstr "Форма"
+
+#: src/manage-group
+msgid "Rectangle"
+msgstr "Прямокутник"
+
+#: src/manage-group
+msgid "Circle"
+msgstr "Коло"
+
+#: src/manage-group
+msgid "Template"
+msgstr "Шаблон"
+
+#: src/manage-group
+msgid "Carousel"
+msgstr "Карусель"
+
+#: src/manage-group
+msgid "Grid"
+msgstr "Сітка"
+
+#: src/manage-group
+msgid "Marquee"
+msgstr "Рухомий рядок"
+
+#: src/manage-group
+msgid "Stacked"
+msgstr "Стопка"
+
+#: src/manage-group
+msgid "Popup"
+msgstr "Спливаюче вікно"
+
+#: src/manage-group
+msgid "Position"
+msgstr "Позиція"
+
+#: src/manage-group
+msgid "Left"
+msgstr "Зліва"
+
+#: src/manage-group
+msgid "Right"
+msgstr "Справа"
+
+#: src/manage-group
+msgid "Enable Dragging"
+msgstr "Увімкнути перетягування"
+
+#: src/manage-group
+msgid "Show Popup"
+msgstr "Показувати спливаюче вікно"
+
+#: src/manage-group
+msgid "Initial Page Load"
+msgstr "При першому завантаженні сторінки"
+
+#: src/manage-group
+msgid "After Some Time"
+msgstr "Через певний час"
+
+#: src/manage-group
+msgid "After Scrolling Distance"
+msgstr "Після прокручування"
+
+#: src/manage-group
+msgid "Delay (seconds)"
+msgstr "Затримка (секунди)"
+
+#: src/manage-group
+msgid "Scroll (%)"
+msgstr "Прокрутка (%)"
+
+#: src/manage-group
+msgid "Infinite Loop"
+msgstr "Нескінченний цикл"
+
+#: src/manage-group
+msgid "Autoplay"
+msgstr "Автовідтворення"
+
+#: src/manage-group
+msgid "Interval (sec)"
+msgstr "Інтервал (сек)"
+
+#: src/manage-group
+msgid "Grayscale Side Cards"
+msgstr "Ч/б бічні картки"
+
+#: src/manage-group
+msgid "Appearance"
+msgstr "Оформлення"
+
+#: src/manage-group
+msgid "Overlay"
+msgstr "Накладання"
+
+#: src/manage-group
+msgid "Modern"
+msgstr "Модерн"
+
+#: src/manage-group
+msgid "Classic"
+msgstr "Класичний"
+
+#: src/manage-group
+msgid "Only Title"
+msgstr "Тільки заголовок"
+
+#: src/manage-group
+msgid "None"
+msgstr "Немає"
+
+#: src/manage-group
+msgid "Reel Title"
+msgstr "Назва рілса"
+
+#: src/manage-group
+msgid "Lazy Load Videos"
+msgstr "Ліниве завантаження відео"
+
+#: src/manage-group
+msgid "Show Ratings"
+msgstr "Показувати рейтинги"
+
+#: src/manage-group
+msgid "Show Views"
+msgstr "Показувати перегляди"
+
+#: src/manage-group
+msgid "Loop"
+msgstr "Зациклити"
+
+#: src/manage-group
+msgid "Show Play Button"
+msgstr "Показувати кнопку відтворення"
+
+#: src/manage-group
+msgid "Play Icon Size"
+msgstr "Розмір іконки відтворення"
+
+#: src/manage-group
+msgid "Show Add to Cart"
+msgstr "Показувати Додати в кошик"
+
+#: src/manage-group
+msgid "Button Text"
+msgstr "Текст кнопки"
+
+#: src/manage-group
+msgid "Add to cart"
+msgstr "В кошик"
+
+#: src/manage-group
+msgid "View cart"
+msgstr "Переглянути кошик"
+
+#: src/manage-group
+msgid "Adding..."
+msgstr "Додавання..."
+
+#: src/manage-group
+msgid "Product thumbnail"
+msgstr "Мініатюра товару"
+
+#: src/manage-group
+msgid "Border Width"
+msgstr "Ширина рамки"
+
+#: src/manage-group
+msgid "Border Color"
+msgstr "Колір рамки"
+
+#: src/manage-group
+msgid "Background Color"
+msgstr "Колір фону"
+
+#: src/manage-group
+msgid "Border Radius"
+msgstr "Скруглення кутів"
+
+#: src/manage-group
+msgid "Stacked Buttons"
+msgstr "Кнопки стопки"
+
+#: src/manage-group
+msgid "Carousel Buttons"
+msgstr "Кнопки каруселі"
+
+#: src/manage-group
+msgid "Button Colors"
+msgstr "Кольори кнопок"
+
+#: src/manage-group
+msgid "Normal"
+msgstr "Звичайний"
+
+#: src/manage-group
+msgid "Hover"
+msgstr "При наведенні"
+
+#: src/manage-group
+msgid "Background"
+msgstr "Фон"
+
+#: src/manage-group
+msgid "Icon Color"
+msgstr "Колір іконки"
+
+#: src/manage-group
+msgid "View Count Colors"
+msgstr "Кольори лічильника переглядів"
+
+#: src/manage-group
+msgid "Text & Icon Color"
+msgstr "Колір тексту та іконки"
+
+#: src/manage-group
+msgid "Hover Effect"
+msgstr "Ефект при наведенні"
+
+#: src/manage-group
+msgid "Hover effect"
+msgstr "Ефект при наведенні"
+
+#: src/manage-group
+msgid "zoom in"
+msgstr "Наблизити"
+
+#: src/manage-group
+msgid "zoom out"
+msgstr "Віддалити"
+
+#: src/manage-group
+msgid "Play with Sound"
+msgstr "Відтворювати зі звуком"
+
+#: src/manage-group
+msgid "Button Shape"
+msgstr "Форма кнопки"
+
+#: src/manage-group
+msgid "Slide Direction"
+msgstr "Напрямок слайда"
+
+#: src/manage-group
+msgid "Horizontal"
+msgstr "Горизонтально"
+
+#: src/manage-group
+msgid "Vertical"
+msgstr "Вертикально"
+
+#: src/manage-group
+msgid "Disable"
+msgstr "Вимкнути"
+
+#: src/manage-group
+msgid "Enable"
+msgstr "Увімкнути"
+
+#: src/manage-group
+msgid "Play on Hover"
+msgstr "Відтворювати при наведенні"
+
+#: src/manage-group
+msgid "Size"
+msgstr "Розмір"
+
+#: src/manage-group
+msgid "Gap"
+msgstr "Відступ"
+
+#: src/manage-group
+msgid "Column Gap"
+msgstr "Відступ колонок"
+
+#: src/manage-group
+msgid "Inside"
+msgstr "Всередині"
+
+#: src/manage-group
+msgid "Outside"
+msgstr "Зовні"
+
+#: src/manage-group
+msgid "Attached videos"
+msgstr "Прикріплені відео"
+
+#: src/manage-group
+msgid "These reels will be shown in this reel widget"
+msgstr "Ці рілси будуть відображатися в цьому віджеті"
+
+#: src/manage-group
+msgid "Drag to Sort"
+msgstr "Перетягніть для сортування"
+
+#: src/manage-group
+msgid "All reels"
+msgstr "Всі рілси"
+
+#: src/manage-group
+msgid "Choose reels to attach in this widget"
+msgstr "Виберіть рілси для прикріплення до цього віджета"
+
+#: src/manage-group
+msgid "Search reels..."
+msgstr "Пошук рілсів..."
+
+#: src/manage-group
+msgid "No reels are available to add."
+msgstr "Немає доступних рілсів для додавання."
+
+#: src/manage-group
+msgid "Click to add this reel"
+msgstr "Натисніть, щоб додати цей рілс"
+
+#: src/manage-group
+msgid "Reel #%d"
+msgstr "Рілс #%d"
+
+#: src/manage-group
+msgid "Edit Story"
+msgstr "Редагувати рілс"
+
+#: src/manage-group
+msgid "Remove Story"
+msgstr "Видалити рілс"
+
+#: src/manage-group
+msgid "Close preview"
+msgstr "Закрити перегляд"
+
+#: src/manage-group
+msgid "Disable Preview"
+msgstr "Вимкнути попередній перегляд"
+
+#: src/manage-group
+msgid "No preview available"
+msgstr "Попередній перегляд недоступний"
+
+#: src/manage-group
+msgid "No reels available for preview."
+msgstr "Немає рілсів для попереднього перегляду."
+
+#: src/manage-group
+msgid "No media"
+msgstr "Немає медіа"
+
+#: src/manage-group
+msgid "Reel preview"
+msgstr "Перегляд рілса"
+
+#: src/manage-group
+msgid "YouTube preview"
+msgstr "Перегляд YouTube"
+
+#: src/manage-group
+msgid "Vimeo preview"
+msgstr "Перегляд Vimeo"
+
+#: src/manage-group
+msgid "Invalid YouTube video"
+msgstr "Недійсне відео YouTube"
+
+#: src/manage-group
+msgid "Invalid Vimeo video"
+msgstr "Недійсне відео Vimeo"
+
+#: src/manage-group
+msgid "This is simply a"
+msgstr "Це виключно візуальне"
+
+#: src/manage-group
+msgid "representation intended to show how the preview will appear to end users."
+msgstr "відображення того, як перегляд виглядатиме для кінцевих користувачів."
+
+#: src/manage-group
+msgid "No reels have been added to this widget yet. Select some from the list to get started."
+msgstr "До цього віджета ще не додано жодного рілса. Виберіть декілька зі списку, щоб почати."
+
+#: src/manage-group
+msgid "Use Global Setting (Default)"
+msgstr "Глобальне налаштування (за замовчуванням)"
+
+#: src/manage-group
+msgid "Always Hide Out-of-Stock"
+msgstr "Завжди приховувати за відсутності на складі"
+
+#: src/manage-group
+msgid "Never Hide Out-of-Stock"
+msgstr "Ніколи не приховувати за відсутності на складі"
+
+#: src/manage-group
+msgid "Storefront: Reels with sold-out items are hidden"
+msgstr "Вітрина: рілси з розпроданими товарами приховані"
+
+#: src/manage-group
+msgid "Storefront: Sold-out cards are hidden from reels"
+msgstr "Вітрина: розпродані картки приховані з рілсів"
+
+#: src/manage-group
+msgid "Storefront: Cards hidden if any item is sold out"
+msgstr "Вітрина: картки приховані, якщо хоча б один товар розпродано"
+
+#: src/manage-group
+msgid "Storefront: Sold-out items show disabled button"
+msgstr "Вітрина: розпродані товари показують вимкнену кнопку"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out cards hidden"
+msgstr "Вітрина: всі рілси видимі, розпродані картки приховані"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, cards hidden if sold out"
+msgstr "Вітрина: всі рілси видимі, картки приховані при розпродажі"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out items show disabled button"
+msgstr "Вітрина: всі рілси видимі, розпродані товари показують вимкнену кнопку"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "(opens in a new tab)"
+msgstr "(відкривається в новій вкладці)"
+
+#: src/pages/Settings.tsx
+msgid "Automatically display linked reels on WooCommerce product pages by default."
+msgstr "Автоматично показувати пов’язані рілси на сторінках товарів WooCommerce за замовчуванням."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Change store default"
+msgstr "Змінити стандартне налаштування магазину"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Choose reels and order"
+msgstr "Вибрати рілси й порядок"
+
+#: includes/product-reels/product-editor/class-template.php
+msgid "Choose whether and where this product’s reels show on its page, and which ones in what order."
+msgstr "Виберіть, чи й де показувати рілси цього товару на його сторінці, а також які саме й у якому порядку."
+
+#: src/pages/Settings.tsx
+msgid "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults."
+msgstr "Стандартні налаштування відображення для рілсів, пов’язаних із товарами WooCommerce. Окремі товари можуть перевизначати ці стандартні значення."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Display"
+msgstr "Відображення"
+
+#: includes/product-reels/class-display.php
+msgid "Hide"
+msgstr "Приховати"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "More display options"
+msgstr "Більше параметрів відображення"
+
+#: src/product-editor/index.tsx
+msgid "Move down"
+msgstr "Перемістити вниз"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move down: %s"
+msgstr "Перемістити вниз: %s"
+
+#: src/product-editor/index.tsx
+msgid "Move up"
+msgstr "Перемістити вгору"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move up: %s"
+msgstr "Перемістити вгору: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No ReelsWP reels link to this product yet."
+msgstr "Із цим товаром ще не пов’язано жодного рілсу ReelsWP."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No media, not shown"
+msgstr "Немає медіа, не показується"
+
+#: includes/product-reels/class-products-list.php
+msgid "Off (store default)"
+msgstr "Вимкнено (стандартно в магазині)"
+
+#: includes/product-reels/class-display.php src/pages/Settings.tsx
+msgid "Playback"
+msgstr "Відтворення"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product ID."
+msgstr "ID товару."
+
+#: src/pages/Settings.tsx
+msgid "Product Page Reels"
+msgstr "Рілси на сторінці товару"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product not found."
+msgstr "Товар не знайдено."
+
+#: includes/product-reels/class-renderer.php
+msgid "Reel: %s"
+msgstr "Рілс: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Reels"
+msgstr "Рілси"
+
+#: includes/product-reels/class-product-metabox.php includes/product-reels/class-products-list.php includes/product-reels/product-editor/class-template.php
+msgid "ReelsWP Reels"
+msgstr "Рілси ReelsWP"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "ReelsWP shortcodes and blocks may still show reels depending on placement rules."
+msgstr "Шорткоди й блоки ReelsWP можуть і далі показувати рілси залежно від правил розміщення."
+
+#: src/pages/Settings.tsx
+msgid "Select playback"
+msgstr "Вибрати відтворення"
+
+#: src/pages/Settings.tsx
+msgid "Select position"
+msgstr "Вибрати позицію"
+
+#: includes/product-reels/class-display.php
+msgid "Show"
+msgstr "Показати"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Show all linked reels"
+msgstr "Показати всі пов’язані рілси"
+
+#: includes/product-reels/class-display.php
+msgid "Show on this product"
+msgstr "Показувати на цьому товарі"
+
+#: src/pages/Settings.tsx
+msgid "Show reels on product pages"
+msgstr "Показувати рілси на сторінках товарів"
+
+#: includes/product-reels/class-display.php
+msgid "Shown"
+msgstr "Показується"
+
+#: includes/product-reels/class-products-list.php
+msgid "Shown (store default off)"
+msgstr "Показується (стандартно в магазині вимкнено)"
+
+#: includes/product-reels/class-display.php
+msgid "Store default (%s)"
+msgstr "Стандартно в магазині (%s)"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Tag this product in a reel"
+msgstr "Позначити цей товар у рілсі"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Tap to play"
+msgstr "Торкніться, щоб відтворити"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the Add to cart button"
+msgstr "Під кнопкою «Додати до кошика»"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the product images"
+msgstr "Під зображеннями товару"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "View on product page"
+msgstr "Переглянути на сторінці товару"
+
+#: includes/product-reels/class-product-meta.php
+msgid "Whether, where, and how ReelsWP reels show on this product page; \"default\" follows ReelsWP > Settings."
+msgstr "Чи, де й як рілси ReelsWP показуються на цій сторінці товару; «default» означає дотримуватися ReelsWP > Налаштування."
+
+#: includes/product-reels/class-product-meta.php
+msgid "Which ReelsWP reels show on this product page, and their order."
+msgstr "Які рілси ReelsWP показуються на цій сторінці товару та їхній порядок."
+
+#: includes/product-reels/class-products-list.php
+msgid "— No change —"
+msgstr "— Без змін —"
+
+#: includes/product-reels/class-products-list.php
+msgid "%d reel"
+msgid_plural "%d reels"
+msgstr[0] "%d рілс"
+msgstr[1] "%d рілси"
+msgstr[2] "%d рілсів"
+
+#: src/product-editor/block.json
+msgid "Set whether and where ReelsWP reels show on this product page, and choose and order them."
+msgstr "Виберіть, чи й де рілси ReelsWP показувати на цій сторінці товару, а потім виберіть і впорядкуйте їх."
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce Inactive"
+msgstr "WC неактивний"
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce is not active."
+msgstr "WooCommerce не активовано."
+
+#: src/pages/Settings.tsx
+msgid "Please install and activate WooCommerce to enable product page reels."
+msgstr "Будь ласка, встановіть та активуйте WooCommerce для роботи рілсів на сторінці товару."

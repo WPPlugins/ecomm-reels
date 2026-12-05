@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-03-15 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "fi_FI",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "Change store default": [
+        "Muuta kaupan oletusta"
+      ],
+      "Choose reels and order": [
+        "Valitse reels-videot ja järjestys"
+      ],
+      "Display": [
+        "Näyttö"
+      ],
+      "More display options": [
+        "Lisää näyttöasetuksia"
+      ],
+      "Move down": [
+        "Siirrä alas"
+      ],
+      "Move up": [
+        "Siirrä ylös"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "Tähän tuotteeseen ei ole vielä linkitetty ReelsWP-reels-videoita."
+      ],
+      "No media, not shown": [
+        "Ei mediaa, ei näytetä"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "ReelsWP-shortkoodit ja -lohkot voivat edelleen näyttää reels-videoita sijoitussäännöistä riippuen."
+      ],
+      "Show all linked reels": [
+        "Näytä kaikki linkitetyt reels-videot"
+      ],
+      "Tag this product in a reel": [
+        "Merkitse tämä tuote reels-videossa"
+      ]
+    }
+  }
+}

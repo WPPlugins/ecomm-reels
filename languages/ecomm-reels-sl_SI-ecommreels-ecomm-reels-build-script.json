@@ -1,0 +1,1090 @@
+{
+  "translation-revision-date": "2026-05-07 16:00+0600",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "sl_SI",
+        "plural-forms": "nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3);"
+      },
+      "%d reels deleted successfully!": [
+        "%d Reelov je bilo uspesno izbrisanih!"
+      ],
+      "%d reels failed to delete.": [
+        "%d Reelov ni bilo mogoce izbrisati."
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "%d videoposnetkov se morda ne bo zanesljivo predvajalo v iOS/macOS Safari. Priporocena oblika: MP4 (H.264/AAC)."
+      ],
+      "Action": [
+        "Dejanje"
+      ],
+      "Add": [
+        "Dodaj"
+      ],
+      "Active": [
+        "Aktivno"
+      ],
+      "Add Custom Link": [
+        "Dodaj povezavo po meri"
+      ],
+      "Custom Videos": [
+        "Videoposnetki po meri"
+      ],
+      "Add Another": [
+        "Dodaj se enega"
+      ],
+      "Add Hosted Videos": [
+        "Dodaj gostovane videoposnetke"
+      ],
+      "Add Reel": [
+        "Dodaj Reel"
+      ],
+      "Add Videos": [
+        "Dodaj videoposnetke"
+      ],
+      "Add Vimeo Videos": [
+        "Dodaj Vimeo videoposnetke"
+      ],
+      "Tag Products": [
+        "Oznaci izdelke"
+      ],
+      "All Reels": [
+        "Vsi Reeli"
+      ],
+      "All Widgets": [
+        "Vsi gradniki"
+      ],
+      "All reels": [
+        "Vsi reeli"
+      ],
+      "Autoplay": [
+        "Samodejno predvajanje"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "Ali ste prepricani, da zelite odstraniti %d Reelov?"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "Ali ste prepricani, da zelite odstraniti ta Reel?"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "Ali ste prepricani, da zelite odstraniti to datoteko?"
+      ],
+      "Attached videos": [
+        "Pripeti videoposnetki"
+      ],
+      "A valid url is required!": [
+        "Zahtevan je veljaven URL!"
+      ],
+      "Back": [
+        "Nazaj"
+      ],
+      "Border Color": [
+        "Barva obrobe"
+      ],
+      "Border Radius": [
+        "Polmer zaokrožitve"
+      ],
+      "Border Width": [
+        "Širina obrobe"
+      ],
+      "Breadcrumb": [
+        "Drobtinice"
+      ],
+      "Button Text": [
+        "Besedilo gumba"
+      ],
+      "Button text is required!": [
+        "Besedilo gumba je obvezno!"
+      ],
+      "Campaign Name": [
+        "Ime kampanje"
+      ],
+      "Campaign name is required!": [
+        "Ime kampanje je obvezno!"
+      ],
+      "Choose from Media": [
+        "Izberi iz medijev"
+      ],
+      "Choose reels to attach in this widget": [
+        "Izberite reele za pripenjanje v ta gradnik"
+      ],
+      "Circle": [
+        "Krog"
+      ],
+      "Classic": [
+        "Klasično"
+      ],
+      "Click here to upload videos": [
+        "Kliknite tukaj za nalaganje videoposnetkov"
+      ],
+      "Click to add this reel": [
+        "Kliknite za dodajanje tega reela"
+      ],
+      "Click or Drag and drop files here": [
+        "Kliknite ali povlecite in spustite datoteke sem"
+      ],
+      "Clear": [
+        "Pocisti"
+      ],
+      "Close preview": [
+        "Zapri predogled"
+      ],
+      "Close dialog": [
+        "Zapri pogovorno okno"
+      ],
+      "Close upload source picker": [
+        "Zapri izbiro vira nalaganja"
+      ],
+      "Copied!": [
+        "Kopirano!"
+      ],
+      "Copy": [
+        "Kopiraj"
+      ],
+      "Create Widget": [
+        "Ustvari gradnik"
+      ],
+      "Group created successfully!": [
+        "Skupina je bila uspesno ustvarjena!"
+      ],
+      "Reel deleted successfully!": [
+        "Reel je bil uspesno izbrisan!"
+      ],
+      "Invalid product.": [
+        "Neveljaven izdelek."
+      ],
+      "Product added to cart!": [
+        "Izdelek je dodan v kosarico!"
+      ],
+      "Failed to add to cart: %s": [
+        "Dodajanje v kosarico ni uspelo: %s"
+      ],
+      "Failed to add to cart. Please try again.": [
+        "Dodajanje v kosarico ni uspelo. Poskusite znova."
+      ],
+      "Changes saved successfully!": [
+        "Spremembe so bile uspesno shranjene!"
+      ],
+      "Group deleted successfully!": [
+        "Skupina je bila uspesno izbrisana!"
+      ],
+      "Failed to delete group.": [
+        "Brisanje skupine ni uspelo."
+      ],
+      "Story updated successfully!": [
+        "Zgodba je bila uspesno posodobljena!"
+      ],
+      "Story created successfully!": [
+        "Zgodba je bila uspesno ustvarjena!"
+      ],
+      "Please enter valid numbers.": [
+        "Vnesite veljavne številke."
+      ],
+      "Settings updated successfully.": [
+        "Nastavitve so bile uspešno posodobljene."
+      ],
+      "useVideoPlayer must be used inside PublicStoryContext": [
+        "useVideoPlayer must be used inside PublicStoryContext"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!"
+      ],
+      "Customization": [
+        "Prilagoditev"
+      ],
+      "Customize title appearance": [
+        "Prilagodi videz naslova"
+      ],
+      "Customize your widget however you like": [
+        "Prilagodite gradnik po svojih željah"
+      ],
+      "custom-class": [
+        "razred-po-meri"
+      ],
+      "Custom class": [
+        "Razred po meri"
+      ],
+      "Dashboard": [
+        "Nadzorna plosca"
+      ],
+      "Delete Group": [
+        "Izbrisi skupino"
+      ],
+      "Delete": [
+        "Izbrisi"
+      ],
+      "Delete Selected": [
+        "Izbrisi izbrane"
+      ],
+      "Disable Preview": [
+        "Onemogoči predogled"
+      ],
+      "Documentation": [
+        "Dokumentacija"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "Display Reels in a stacked layout for an interactive and shoppable video experience!"
+      ],
+      "Edit Reel": [
+        "Uredi Reel"
+      ],
+      "Edit Story": [
+        "Uredi reel"
+      ],
+      "Enter group title": [
+        "Vnesite naslov skupine"
+      ],
+      "Enter reel title": [
+        "Vnesite naslov Reela"
+      ],
+      "e.g Buy Now": [
+        "npr. Kupi zdaj"
+      ],
+      "e.g https://example.com": [
+        "npr. https://example.com"
+      ],
+      "e.g Summer sale": [
+        "npr. Poletna razprodaja"
+      ],
+      "Widget Name": [
+        "Ime gradnika"
+      ],
+      "Group": [
+        "Skupina"
+      ],
+      "Gap": [
+        "Razmik"
+      ],
+      "Hover Effect": [
+        "Učinek ob prehodu"
+      ],
+      "Horizontal": [
+        "Vodoravno"
+      ],
+      "Hosted Videos": [
+        "Gostovani videoposnetki"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels."
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback."
+      ],
+      "Drag to Sort": [
+        "Povlecite za razvrščanje"
+      ],
+      "Enable": [
+        "Omogoči"
+      ],
+      "Play on Hover": [
+        "Predvajaj ob prehodu"
+      ],
+      "Inside": [
+        "Znotraj"
+      ],
+      "Outside": [
+        "Zunaj"
+      ],
+      "Drop files here...": [
+        "Spustite datoteke sem..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "Enable autoplay for videos on your product and pages, capturing users' attention instantly!"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!"
+      ],
+      "Layout": [
+        "Postavitev"
+      ],
+      "Left": [
+        "Levo"
+      ],
+      "Right": [
+        "Desno"
+      ],
+      "Initial Page Load": [
+        "Začetno nalaganje strani"
+      ],
+      "After Some Time": [
+        "Čez nekaj časa"
+      ],
+      "After Scrolling Distance": [
+        "Po drsenju"
+      ],
+      "Manage Widget": [
+        "Upravljanje gradnika"
+      ],
+      "Media library is not available.": [
+        "Knjiznica medijev ni na voljo."
+      ],
+      "Modern": [
+        "Sodobno"
+      ],
+      "Multiple Videos": [
+        "Vec videoposnetkov"
+      ],
+      "Multiple Links": [
+        "Vec povezav"
+      ],
+      "No preview available": [
+        "Predogled ni na voljo"
+      ],
+      "No reels are available to add.": [
+        "Ni na voljo reelov za dodajanje."
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "V ta gradnik se ni dodan noben Reel. Za zacetek izberite nekaj s seznama na levi."
+      ],
+      "No reels available for preview.": [
+        "Ni reelov za predogled."
+      ],
+      "No Stats available for this group": [
+        "Za to skupino ni statistike"
+      ],
+      "No": [
+        "Ne"
+      ],
+      "No Video": [
+        "Ni videa"
+      ],
+      "No.": [
+        "St."
+      ],
+      "None": [
+        "Brez"
+      ],
+      "Ok": [
+        "V redu"
+      ],
+      "Open in new tab": [
+        "Odpri v novem zavihku"
+      ],
+      "Overlay": [
+        "Prekrivanje"
+      ],
+      "Only Title": [
+        "Samo naslov"
+      ],
+      "Play with Sound": [
+        "Predvajaj z zvokom"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching."
+      ],
+      "Product thumbnail": [
+        "Sličica izdelka"
+      ],
+      "Product": [
+        "Izdelek"
+      ],
+      "Products": [
+        "Izdelki"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Preview": [
+        "Predogled"
+      ],
+      "Preview Reel": [
+        "Predogled Reela"
+      ],
+      "Rectangle": [
+        "Pravokotnik"
+      ],
+      "View Limit": [
+        "Omejitev ogledov"
+      ],
+      "Rate Us": [
+        "Ocenite nas"
+      ],
+      "Reels": [
+        "Reeli"
+      ],
+      "View Count Settings": [
+        "Nastavitve stevila ogledov"
+      ],
+      "Link": [
+        "Povezava"
+      ],
+      "Links": [
+        "Povezave"
+      ],
+      "Reel preview": [
+        "Predogled reela"
+      ],
+      "Reel Widgets": [
+        "Gradniki Reelov"
+      ],
+      "Remove Reel": [
+        "Odstrani Reel"
+      ],
+      "Remove Story": [
+        "Odstrani reel"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "vizualni prikaz, kako bo predogled videti končnim uporabnikom."
+      ],
+      "Save": [
+        "Shrani"
+      ],
+      "Search products...": [
+        "Isci izdelke..."
+      ],
+      "Search reels...": [
+        "Išči reele..."
+      ],
+      "Search widgets...": [
+        "Isci gradnike..."
+      ],
+      "Size": [
+        "Velikost"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!"
+      ],
+      "Shape": [
+        "Oblika"
+      ],
+      "Play Icon Size": [
+        "Velikost ikone za predvajanje"
+      ],
+      "Position": [
+        "Položaj"
+      ],
+      "Loop": [
+        "Ponavljaj"
+      ],
+      "Title Color": [
+        "Barva naslova"
+      ],
+      "Font size": [
+        "Velikost pisave"
+      ],
+      "Show Popup": [
+        "Prikaži pojavno okno"
+      ],
+      "Delay (seconds)": [
+        "Zakasnitev (sekunde)"
+      ],
+      "Scroll (%)": [
+        "Drsenje (%)"
+      ],
+      "Hover effect": [
+        "Učinek ob prehodu"
+      ],
+      "Reel #%d": [
+        "Reel #%d"
+      ],
+      "No media": [
+        "Ni medijev"
+      ],
+      "Align Left": [
+        "Poravnaj levo"
+      ],
+      "Align Center": [
+        "Poravnaj na sredino"
+      ],
+      "Align Right": [
+        "Poravnaj desno"
+      ],
+      "Hidden": [
+        "Skrito"
+      ],
+      "Alignment": [
+        "Poravnava"
+      ],
+      "Column Gap": [
+        "Razmik med stolpci"
+      ],
+      "Vimeo preview": [
+        "Predogled Vimeo"
+      ],
+      "Show Add to Cart": [
+        "Prikaži Dodaj v košarico"
+      ],
+      "Show Play Button": [
+        "Prikaži gumb za predvajanje"
+      ],
+      "Show Ratings": [
+        "Prikaži ocene"
+      ],
+      "Show Views": [
+        "Prikaži oglede"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions."
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!"
+      ],
+      "Select image or video files": [
+        "Izberite slikovne ali video datoteke"
+      ],
+      "Select Products": [
+        "Izberi izdelke"
+      ],
+      "Select video": [
+        "Izberi video"
+      ],
+      "Select videos": [
+        "Izberi videoposnetke"
+      ],
+      "Select all": [
+        "Izberi vse"
+      ],
+      "Settings": [
+        "Nastavitve"
+      ],
+      "Short Code": [
+        "Kratka koda"
+      ],
+      "Side Panel": [
+        "Stranska plosca"
+      ],
+      "Something went wrong. Please try again later!": [
+        "Nekaj je slo narobe. Poskusite znova pozneje!"
+      ],
+      "Something went wrong. Try again later!": [
+        "Prišlo je do napake. Poskusite znova kasneje!"
+      ],
+      "Something went wrong. Please try again.": [
+        "Nekaj je slo narobe. Poskusite znova."
+      ],
+      "Statistics": [
+        "Statistika"
+      ],
+      "Story Title": [
+        "Naslov zgodbe"
+      ],
+      "Click": [
+        "Klik"
+      ],
+      "Styles": [
+        "Slogi"
+      ],
+      "This is simply a": [
+        "To je zgolj"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "Turn off previews for a cleaner look and a more focused browsing experience!"
+      ],
+      "Template": [
+        "Predloga"
+      ],
+      "These reels will be shown in this reel widget": [
+        "Ti reeli bodo prikazani v tem gradniku"
+      ],
+      "Thumbnail": [
+        "Sličica"
+      ],
+      "Time Interval (minutes)": [
+        "Casovni interval (minute)"
+      ],
+      "Total View": [
+        "Skupni ogledi"
+      ],
+      "Unable to load settings. Please try again.": [
+        "Nastavitev ni mogoce naloziti. Poskusite znova."
+      ],
+      "Update Reel": [
+        "Posodobi Reel"
+      ],
+      "Update Stories": [
+        "Posodobi zgodbe"
+      ],
+      "Upload": [
+        "Nalozi"
+      ],
+      "Upload image": [
+        "Nalozi sliko"
+      ],
+      "Upload video": [
+        "Nalozi video"
+      ],
+      "Upload another video": [
+        "Nalozi se en video"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "Nalozite iz knjiznice medijev ali prilepite povezave Vimeo."
+      ],
+      "Upload videos": [
+        "Nalozi videoposnetke"
+      ],
+      "Upgrade to Pro": [
+        "Nadgradi na Pro"
+      ],
+      "Url": [
+        "URL"
+      ],
+      "Add to cart": [
+        "Dodaj v košarico"
+      ],
+      "Adding...": [
+        "Dodajanje..."
+      ],
+      "View cart": [
+        "Ogled košarice"
+      ],
+      "Use this file": [
+        "Uporabi to datoteko"
+      ],
+      "Vertical": [
+        "Navpično"
+      ],
+      "marquee": [
+        "marquee"
+      ],
+      "carousel": [
+        "vrtiljak"
+      ],
+      "grid": [
+        "mreza"
+      ],
+      "popup": [
+        "pojavno okno"
+      ],
+      "stacked": [
+        "zlozeno"
+      ],
+      "zoom in": [
+        "Približaj"
+      ],
+      "zoom out": [
+        "Oddalji"
+      ],
+      "Vimeo Videos": [
+        "Vimeo videoposnetki"
+      ],
+      "Vimeo thumbnail preview": [
+        "Predogled slicice Vimeo"
+      ],
+      "Vimeo video preview": [
+        "Predogled videa Vimeo"
+      ],
+      "Vimeo video": [
+        "Vimeo video"
+      ],
+      "Invalid Vimeo URL": [
+        "Neveljaven Vimeo URL"
+      ],
+      "Invalid Vimeo video": [
+        "Neveljaven videoposnetek Vimeo"
+      ],
+      "Play video": [
+        "Predvajaj video"
+      ],
+      "Pause video": [
+        "Premor videa"
+      ],
+      "No products are available to add.": [
+        "Ni izdelkov za dodajanje."
+      ],
+      "Product #%d": [
+        "Izdelek #%d"
+      ],
+      "No file selected.": [
+        "Izbrana ni nobena datoteka."
+      ],
+      "Please add valid video URLs.": [
+        "Dodajte veljavne URL-je videoposnetkov."
+      ],
+      "Please add valid Vimeo video URLs.": [
+        "Dodajte veljavne Vimeo video URL-je."
+      ],
+      "Custom Video URL": [
+        "URL videa po meri"
+      ],
+      "Custom Video URLs": [
+        "URL-ji videov po meri"
+      ],
+      "For smooth playback across all browsers, use MP4 video URLs.": [
+        "Za gladko predvajanje v vseh brskalnikih uporabite MP4 video URL-je."
+      ],
+      "Video URL %d": [
+        "Video URL %d"
+      ],
+      "https://example.com/my-custom-video-url.mp4": [
+        "https://example.com/my-custom-video-url.mp4"
+      ],
+      "https://vimeo.com/123456789": [
+        "https://vimeo.com/123456789"
+      ],
+      "Remove Hosted URL %d": [
+        "Odstrani gostovani URL %d"
+      ],
+      "Remove Vimeo URL %d": [
+        "Odstrani Vimeo URL %d"
+      ],
+      "Enter a valid video URL.": [
+        "Vnesite veljaven video URL."
+      ],
+      "Enter a valid Vimeo video URL.": [
+        "Vnesite veljaven Vimeo video URL."
+      ],
+      "Continue": [
+        "Nadaljuj"
+      ],
+      "Add Vimeo video links": [
+        "Dodaj povezave Vimeo videov"
+      ],
+      "Yes": [
+        "Da"
+      ],
+      "You did not create any reel group yet!": [
+        "Niste se ustvarili nobene skupine Reelov!"
+      ],
+      "You did not have any reel yet.": [
+        "Nimate se nobenega Reela."
+      ],
+      "You did not select any product!": [
+        "Niste izbrali nobenega izdelka!"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "Imate neshranjene spremembe. Želite zapustiti stran brez shranjevanja?"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!"
+      ],
+      "Slide Direction": [
+        "Smer drsenja"
+      ],
+      "Appearance": [
+        "Videz"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging."
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize."
+      ],
+      "Add YouTube Shorts links": [
+        "Dodaj povezave YouTube Shorts"
+      ],
+      "Youtube Shorts URL": [
+        "URL za Youtube Shorts"
+      ],
+      "Add YouTube Shorts": [
+        "Dodaj YouTube Shorts"
+      ],
+      "Youtube Shorts": [
+        "Youtube Shorts"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content."
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "Ali ste prepricani, da zelite izbrisati ta widget?"
+      ],
+      "View Count Rate Limiting": [
+        "Omejitev ogledov"
+      ],
+      "Out-of-Stock Visibility": [
+        "Vidnost zaloge"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "Nastavitev ni bilo mogoče naložiti. Osvežite stran in poskusite znova."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "Preprečite umetno povečanje analitike z omejitvijo pogostosti štetja ogledov videa na uporabnika."
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "Največje dovoljeno število ogledov pred obdobjem ohlajanja."
+      ],
+      "views": [
+        "ogledov"
+      ],
+      "Time Interval": [
+        "Časovni interval"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "Čas čakanja, preden se šteje nov ogled istega uporabnika."
+      ],
+      "minutes": [
+        "minut"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "Samodejno skrijte video reels, ko označeni izdelki niso več na zalogi, ali prikažite razprodane izdelke z onemogočenim gumbom."
+      ],
+      "Duplicate Widget": [
+        "Podvoji gradnik"
+      ],
+      "Export Widget": [
+        "Izvozi gradnik"
+      ],
+      "Import Widget": [
+        "Uvozi gradnik"
+      ],
+      "Delete Widget": [
+        "Izbriši gradnik"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "Ali ste prepričani, da želite izbrisati ta gradnik?"
+      ],
+      "Are you sure you want to delete this item?": [
+        "Ali ste prepričani, da želite izbrisati ta element?"
+      ],
+      "Widget deleted successfully!": [
+        "Gradnik je bil uspešno izbrisan!"
+      ],
+      "Failed to delete widget.": [
+        "Gradnika ni bilo mogoče izbrisati."
+      ],
+      "Group duplicated successfully!": [
+        "Skupina je bila uspešno podvojena!"
+      ],
+      "Failed to duplicate group.": [
+        "Skupine ni bilo mogoče podvojiti."
+      ],
+      "Widget exported successfully!": [
+        "Gradnik je bil uspešno izvožen!"
+      ],
+      "Failed to export widget.": [
+        "Gradnika ni bilo mogoče izvoziti."
+      ],
+      "Widget imported successfully!": [
+        "Gradnik je bil uspešno uvožen!"
+      ],
+      "Failed to import widget.": [
+        "Gradnika ni bilo mogoče uvoziti."
+      ],
+      "Import Reel Widget": [
+        "Uvozi Reel gradnik"
+      ],
+      "Choose a JSON file or drag it here": [
+        "Izberite datoteko JSON ali jo povlecite sem"
+      ],
+      "Exported from ReelsWP Pro": [
+        "Izvoženo iz ReelsWP Pro"
+      ],
+      "Please upload a valid .json file.": [
+        "Naložite veljavno datoteko .json."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "Neveljavna oblika datoteke. To ni veljaven izvoz ReelsWP Pro."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "Neujemanje različic: Datoteka je bila izvožena iz ReelsWP Pro v%1$s, vendar to spletno mesto uporablja v%2$s. Posodobite vtičnik na obeh straneh."
+      ],
+      "Change File": [
+        "Spremeni datoteko"
+      ],
+      "reel": [
+        "reel"
+      ],
+      "reels": [
+        "reels"
+      ],
+      "Ready to import.": [
+        "Pripravljeno za uvoz."
+      ],
+      "Update Media Domain": [
+        "Posodobi domeno medijev"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "Zamenjajte izvorno domeno za lokalno gostovane videoposnetke in sličice"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "Izvorna domena (npr. https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "Ciljna domena (npr. https://newsite.com)"
+      ],
+      "Update All": [
+        "Posodobi vse"
+      ],
+      "Updated %d media URL(s).": [
+        "Posodobljenih %d medijskih URL-jev."
+      ],
+      "Review Media URLs": [
+        "Preglejte medijske URL-je"
+      ],
+      "Video URL": [
+        "URL videoposnetka"
+      ],
+      "Thumbnail URL": [
+        "URL sličice"
+      ],
+      "Cancel": [
+        "Prekliči"
+      ],
+      "Importing...": [
+        "Uvažanje..."
+      ],
+      "Please enter valid domains.": [
+        "Vnesite veljavne domene."
+      ],
+      "No widget data to import.": [
+        "Ni podatkov gradnika za uvoz."
+      ],
+      "Failed to read JSON file.": [
+        "Branje datoteke JSON ni uspelo."
+      ],
+      "Error reading file from disk.": [
+        "Napaka pri branju datoteke z diska."
+      ],
+      "Untitled Reel": [
+        "Neimenovan reel"
+      ],
+      "Visual Effects": [
+        "Vizualni učinki"
+      ],
+      "Advanced Options": [
+        "Napredne možnosti"
+      ],
+      "Carousel": [
+        "Vrtiljak"
+      ],
+      "Grid": [
+        "Mreža"
+      ],
+      "Marquee": [
+        "Tekoči trak"
+      ],
+      "Stacked": [
+        "Zloženo"
+      ],
+      "Popup": [
+        "Pojavno okno"
+      ],
+      "Enable Dragging": [
+        "Omogoči vlečenje"
+      ],
+      "Infinite Loop": [
+        "Neskončna zanka"
+      ],
+      "Interval (sec)": [
+        "Interval (sek)"
+      ],
+      "Grayscale Side Cards": [
+        "Stranske kartice v sivinah"
+      ],
+      "Reel Title": [
+        "Naslov reela"
+      ],
+      "Lazy Load Videos": [
+        "Leno nalaganje videoposnetkov"
+      ],
+      "Background Color": [
+        "Barva ozadja"
+      ],
+      "Stacked Buttons": [
+        "Gumbi za sklad"
+      ],
+      "Carousel Buttons": [
+        "Gumbi vrtiljaka"
+      ],
+      "Button Colors": [
+        "Barve gumbov"
+      ],
+      "Normal": [
+        "Običajno"
+      ],
+      "Hover": [
+        "Ob prehodu"
+      ],
+      "Background": [
+        "Ozadje"
+      ],
+      "Icon Color": [
+        "Barva ikone"
+      ],
+      "View Count Colors": [
+        "Barve števca ogledov"
+      ],
+      "Text & Icon Color": [
+        "Barva besedila in ikone"
+      ],
+      "Button Shape": [
+        "Oblika gumba"
+      ],
+      "Disable": [
+        "Onemogoči"
+      ],
+      "YouTube preview": [
+        "Predogled YouTube"
+      ],
+      "Invalid YouTube video": [
+        "Neveljaven videoposnetek YouTube"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "V ta gradnik še ni bil dodan noben reel. Izberite nekaj reelov s seznama za začetek."
+      ],
+      "Use Global Setting (Default)": [
+        "Uporabi globalno nastavitev (privzeto)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "Vedno skrij razprodano"
+      ],
+      "Never Hide Out-of-Stock": [
+        "Nikoli ne skrij razprodanega"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "Trgovina: Reeli z razprodanimi artikli so skriti"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "Trgovina: Razprodane kartice so skrite iz reelov"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "Trgovina: Kartice so skrite, če je kateri koli artikel razprodan"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "Trgovina: Razprodani artikli prikazujejo onemogočen gumb"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "Trgovina: Vsi reeli vidni, razprodane kartice skrite"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "Trgovina: Vsi reeli vidni, kartice skrite ob razprodaji"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "Trgovina: Vsi reeli vidni, razprodani artikli prikazujejo onemogočen gumb"
+      ],
+      "Product Page Reels": [
+        "Reels na strani izdelka"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "Privzete nastavitve prikaza za reels, povezane z izdelki WooCommerce. Posamezni izdelki lahko te privzete nastavitve preglasijo."
+      ],
+      "Show reels on product pages": [
+        "Prikaži reels na straneh izdelkov"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "Privzeto samodejno prikaži povezane reels na straneh izdelkov WooCommerce."
+      ],
+      "Select position": [
+        "Izberi položaj"
+      ],
+      "Under the product images": [
+        "Pod slikami izdelka"
+      ],
+      "Under the Add to cart button": [
+        "Pod gumbom Dodaj v košarico"
+      ],
+      "Playback": [
+        "Predvajanje"
+      ],
+      "Select playback": [
+        "Izberi predvajanje"
+      ],
+      "Tap to play": [
+        "Dotaknite se za predvajanje"
+      ],
+      "WooCommerce Inactive": [
+        "WC ni aktiven"
+      ],
+      "WooCommerce is not active.": [
+        "WooCommerce ni aktiven."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "Namestite in aktivirajte WooCommerce, da omogočite Reels na strani izdelka."
+      ]
+    }
+  }
+}

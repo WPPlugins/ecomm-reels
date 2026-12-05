@@ -1,0 +1,31 @@
+{
+  "translation-revision-date": "2026-03-08 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "it_IT",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "Failed to fetch reel groups.": [
+        "Impossibile recuperare i gruppi di reel."
+      ],
+      "Select a Group": [
+        "Seleziona un gruppo"
+      ],
+      "No matches": [
+        "Nessuna corrispondenza"
+      ],
+      "No groups found": [
+        "Nessun gruppo trovato"
+      ],
+      "Reel Group": [
+        "Gruppo di reel"
+      ],
+      "The selected reel group will be visible on the live page. Please save and view the page to see the final result.": [
+        "Il gruppo di reel selezionato sarà visibile nella pagina live. Salva e visualizza la pagina per vedere il risultato finale."
+      ]
+    }
+  }
+}

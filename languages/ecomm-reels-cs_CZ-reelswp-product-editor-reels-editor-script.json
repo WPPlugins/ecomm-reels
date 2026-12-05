@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-05-10 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "cs_CZ",
+        "plural-forms": "nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;"
+      },
+      "Change store default": [
+        "Změnit výchozí nastavení obchodu"
+      ],
+      "Choose reels and order": [
+        "Vybrat reels a pořadí"
+      ],
+      "Display": [
+        "Zobrazení"
+      ],
+      "More display options": [
+        "Další možnosti zobrazení"
+      ],
+      "Move down": [
+        "Přesunout dolů"
+      ],
+      "Move up": [
+        "Přesunout nahoru"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "S tímto produktem zatím nejsou propojeny žádné reels ReelsWP."
+      ],
+      "No media, not shown": [
+        "Žádná média, nezobrazuje se"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "Shortkódy a bloky ReelsWP mohou v závislosti na pravidlech umístění stále zobrazovat reels."
+      ],
+      "Show all linked reels": [
+        "Zobrazit všechny propojené reels"
+      ],
+      "Tag this product in a reel": [
+        "Označit tento produkt v reel"
+      ]
+    }
+  }
+}

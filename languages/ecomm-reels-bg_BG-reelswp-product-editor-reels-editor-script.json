@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-03-11 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "bg_BG",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "Change store default": [
+        "Промяна на настройката по подразбиране за магазина"
+      ],
+      "Choose reels and order": [
+        "Избор на reels и ред"
+      ],
+      "Display": [
+        "Показване"
+      ],
+      "More display options": [
+        "Още опции за показване"
+      ],
+      "Move down": [
+        "Преместване надолу"
+      ],
+      "Move up": [
+        "Преместване нагоре"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "Все още няма свързани ReelsWP reels с този продукт."
+      ],
+      "No media, not shown": [
+        "Няма медия, не се показва"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "Shortcodes и блокове на ReelsWP може все още да показват reels в зависимост от правилата за позициониране."
+      ],
+      "Show all linked reels": [
+        "Показване на всички свързани reels"
+      ],
+      "Tag this product in a reel": [
+        "Отбелязване на този продукт в reel"
+      ]
+    }
+  }
+}

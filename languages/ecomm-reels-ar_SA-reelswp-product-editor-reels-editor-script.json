@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-03-12 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "ar_SA",
+        "plural-forms": "nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;"
+      },
+      "Change store default": [
+        "تغيير الافتراضي للمتجر"
+      ],
+      "Choose reels and order": [
+        "اختيار الريلز والترتيب"
+      ],
+      "Display": [
+        "العرض"
+      ],
+      "More display options": [
+        "خيارات عرض إضافية"
+      ],
+      "Move down": [
+        "نقل لأسفل"
+      ],
+      "Move up": [
+        "نقل لأعلى"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "لا توجد ريلز ReelsWP مرتبطة بهذا المنتج بعد."
+      ],
+      "No media, not shown": [
+        "لا توجد وسائط، لا يتم العرض"
+      ],
+      "Reels": [
+        "ريلز"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "قد تعرض اختصارات وكتل ReelsWP الريلز وفقًا لقواعد الموضع."
+      ],
+      "Show all linked reels": [
+        "عرض جميع الريلز المرتبطة"
+      ],
+      "Tag this product in a reel": [
+        "وسم هذا المنتج في ريل"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1090 @@
+{
+  "translation-revision-date": "2026-03-15 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "fi_FI",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "%d reels deleted successfully!": [
+        "%d reels poistettiin onnistuneesti!"
+      ],
+      "%d reels failed to delete.": [
+        "%d reelsin poistaminen epäonnistui."
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "%d videon toisto ei välttämättä toimi luotettavasti Safari-selaimessa iOS/macOS-laitteilla. Suositeltu formaatti: MP4 (H.264/AAC)."
+      ],
+      "Action": [
+        "Toiminto"
+      ],
+      "Add": [
+        "Lisää"
+      ],
+      "Active": [
+        "Aktiivinen"
+      ],
+      "Add Custom Link": [
+        "Lisää mukautettu linkki"
+      ],
+      "Custom Videos": [
+        "Mukautetut videot"
+      ],
+      "Add Another": [
+        "Lisää toinen"
+      ],
+      "Add Hosted Videos": [
+        "Lisää hostatut videot"
+      ],
+      "Add Reel": [
+        "Lisää reel"
+      ],
+      "Add Videos": [
+        "Lisää videoita"
+      ],
+      "Add Vimeo Videos": [
+        "Lisää Vimeo-videoita"
+      ],
+      "Tag Products": [
+        "Merkitse tuotteet"
+      ],
+      "All Reels": [
+        "Kaikki reelsit"
+      ],
+      "All Widgets": [
+        "Kaikki widgetit"
+      ],
+      "All reels": [
+        "Kaikki reelit"
+      ],
+      "Autoplay": [
+        "Automaattinen toisto"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "Haluatko varmasti poistaa %d reelsiä?"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "Haluatko varmasti poistaa tämän reelin?"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "Haluatko varmasti poistaa tämän tiedoston?"
+      ],
+      "Attached videos": [
+        "Liitetyt videot"
+      ],
+      "A valid url is required!": [
+        "Kelvollinen URL-osoite vaaditaan!"
+      ],
+      "Back": [
+        "Takaisin"
+      ],
+      "Border Color": [
+        "Reunuksen väri"
+      ],
+      "Border Radius": [
+        "Reunan pyöristys"
+      ],
+      "Border Width": [
+        "Reunuksen leveys"
+      ],
+      "Breadcrumb": [
+        "Murupolku"
+      ],
+      "Button Text": [
+        "Painikkeen teksti"
+      ],
+      "Button text is required!": [
+        "Painikkeen teksti on pakollinen!"
+      ],
+      "Campaign Name": [
+        "Kampanjan nimi"
+      ],
+      "Campaign name is required!": [
+        "Kampanjan nimi on pakollinen!"
+      ],
+      "Choose from Media": [
+        "Valitse mediakirjastosta"
+      ],
+      "Choose reels to attach in this widget": [
+        "Valitse tähän widgettiin liitettävät reelit"
+      ],
+      "Circle": [
+        "Ympyrä"
+      ],
+      "Classic": [
+        "Klassinen"
+      ],
+      "Click here to upload videos": [
+        "Klikkaa tästä ladataksesi videoita"
+      ],
+      "Click to add this reel": [
+        "Napsauta lisätäksesi tämän reelin"
+      ],
+      "Click or Drag and drop files here": [
+        "Klikkaa tai vedä ja pudota tiedostot tähän"
+      ],
+      "Clear": [
+        "Tyhjennä"
+      ],
+      "Close preview": [
+        "Sulje esikatselu"
+      ],
+      "Close dialog": [
+        "Sulje valintaikkuna"
+      ],
+      "Close upload source picker": [
+        "Sulje latauslähteen valitsin"
+      ],
+      "Copied!": [
+        "Kopioitu!"
+      ],
+      "Copy": [
+        "Kopioi"
+      ],
+      "Create Widget": [
+        "Luo widget"
+      ],
+      "Group created successfully!": [
+        "Ryhmä luotiin onnistuneesti!"
+      ],
+      "Reel deleted successfully!": [
+        "Reel poistettiin onnistuneesti!"
+      ],
+      "Invalid product.": [
+        "Virheellinen tuote."
+      ],
+      "Product added to cart!": [
+        "Tuote lisättiin ostoskoriin!"
+      ],
+      "Failed to add to cart: %s": [
+        "Lisäys ostoskoriin epäonnistui: %s"
+      ],
+      "Failed to add to cart. Please try again.": [
+        "Lisäys ostoskoriin epäonnistui. Yritä uudelleen."
+      ],
+      "Changes saved successfully!": [
+        "Muutokset tallennettiin onnistuneesti!"
+      ],
+      "Group deleted successfully!": [
+        "Ryhmä poistettiin onnistuneesti!"
+      ],
+      "Failed to delete group.": [
+        "Ryhmän poistaminen epäonnistui."
+      ],
+      "Story updated successfully!": [
+        "Story päivitettiin onnistuneesti!"
+      ],
+      "Story created successfully!": [
+        "Story luotiin onnistuneesti!"
+      ],
+      "Please enter valid numbers.": [
+        "Anna kelvolliset numerot."
+      ],
+      "Settings updated successfully.": [
+        "Asetukset päivitettiin onnistuneesti."
+      ],
+      "useVideoPlayer must be used inside PublicStoryContext": [
+        "useVideoPlayeria on käytettävä PublicStoryContextin sisällä"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "Luo loputtomia, automaattisesti vieriviä videosoittolistoja Marquee-asettelumallilla loputonta sitoutumista varten!"
+      ],
+      "Customization": [
+        "Mukauttaminen"
+      ],
+      "Customize title appearance": [
+        "Mukauta otsikon ulkoasua"
+      ],
+      "Customize your widget however you like": [
+        "Mukauta widgettiäsi haluamallasi tavalla"
+      ],
+      "custom-class": [
+        "mukautettu-luokka"
+      ],
+      "Custom class": [
+        "Mukautettu luokka"
+      ],
+      "Dashboard": [
+        "Hallintapaneeli"
+      ],
+      "Delete Group": [
+        "Poista ryhmä"
+      ],
+      "Delete": [
+        "Poista"
+      ],
+      "Delete Selected": [
+        "Poista valitut"
+      ],
+      "Disable Preview": [
+        "Poista esikatselu käytöstä"
+      ],
+      "Documentation": [
+        "Dokumentaatio"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "Näytä reelsit pinottuna asetteluna interaktiivista ja ostettavaa videokokemusta varten!"
+      ],
+      "Edit Reel": [
+        "Muokkaa reeliä"
+      ],
+      "Edit Story": [
+        "Muokkaa reeliä"
+      ],
+      "Enter group title": [
+        "Kirjoita ryhmän otsikko"
+      ],
+      "Enter reel title": [
+        "Anna reelin otsikko"
+      ],
+      "e.g Buy Now": [
+        "esim. Osta nyt"
+      ],
+      "e.g https://example.com": [
+        "esim. https://example.com"
+      ],
+      "e.g Summer sale": [
+        "esim. Kesäale"
+      ],
+      "Widget Name": [
+        "Widgetin nimi"
+      ],
+      "Group": [
+        "Ryhmä"
+      ],
+      "Gap": [
+        "Väli"
+      ],
+      "Hover Effect": [
+        "Osoitustehoste"
+      ],
+      "Horizontal": [
+        "Vaakasuora"
+      ],
+      "Hosted Videos": [
+        "Hostatut videot"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "Lisää ulkoisessa tallennuksessa tai CDN:ssä hostattuja videoita antamalla vain videon URL-osoite, jolloin reelsien toisto on nopeaa ja joustavaa."
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "Hallitse, näkyvätkö tuotearviot vai eivät, jotta voit pitää reelsit siisteinä tai korostaa asiakaspalautetta."
+      ],
+      "Drag to Sort": [
+        "Järjestä vetämällä"
+      ],
+      "Enable": [
+        "Ota käyttöön"
+      ],
+      "Play on Hover": [
+        "Toista osoitettaessa"
+      ],
+      "Inside": [
+        "Sisällä"
+      ],
+      "Outside": [
+        "Ulkopuolella"
+      ],
+      "Drop files here...": [
+        "Pudota tiedostot tähän..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "Ota videoiden automaattinen toisto käyttöön tuotteissasi ja sivuillasi, jotta käyttäjien huomio kiinnittyy heti!"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "Järjestä parhaat reelsisi helposti uudelleen, jotta sisältö pysyy tuoreena ja oikeassa järjestyksessä!"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "Piilota katselukerrat poistaaksesi häiriötekijät ja tarjotaksesi siistimmän ja keskittyneemmän visuaalisen kokemuksen!"
+      ],
+      "Layout": [
+        "Asettelu"
+      ],
+      "Left": [
+        "Vasen"
+      ],
+      "Right": [
+        "Oikea"
+      ],
+      "Initial Page Load": [
+        "Sivun ensimmäinen lataus"
+      ],
+      "After Some Time": [
+        "Tietyn ajan kuluttua"
+      ],
+      "After Scrolling Distance": [
+        "Vierityksen jälkeen"
+      ],
+      "Manage Widget": [
+        "Hallitse widgettiä"
+      ],
+      "Media library is not available.": [
+        "Mediakirjasto ei ole käytettävissä."
+      ],
+      "Modern": [
+        "Moderni"
+      ],
+      "Multiple Videos": [
+        "Useita videoita"
+      ],
+      "Multiple Links": [
+        "Useita linkkejä"
+      ],
+      "No preview available": [
+        "Ei esikatselua saatavilla"
+      ],
+      "No reels are available to add.": [
+        "Ei lisättävissä olevia reelejä."
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "Tähän widgetiin ei ole vielä lisätty reelsejä. Valitse muutama vasemmalla olevasta listasta aloittaaksesi."
+      ],
+      "No reels available for preview.": [
+        "Ei reelejä esikatseltavissa."
+      ],
+      "No Stats available for this group": [
+        "Tälle ryhmälle ei ole tilastoja saatavilla"
+      ],
+      "No": [
+        "Ei"
+      ],
+      "No Video": [
+        "Ei videota"
+      ],
+      "No.": [
+        "Nro"
+      ],
+      "None": [
+        "Ei mitään"
+      ],
+      "Ok": [
+        "OK"
+      ],
+      "Open in new tab": [
+        "Avaa uudessa välilehdessä"
+      ],
+      "Overlay": [
+        "Päällekkäinen"
+      ],
+      "Only Title": [
+        "Vain otsikko"
+      ],
+      "Play with Sound": [
+        "Toista äänellä"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "Toista esikatselu oletuksena äänellä. Käyttäjät voivat silti mykistää tai ottaa äänen käyttöön milloin tahansa katselun aikana."
+      ],
+      "Product thumbnail": [
+        "Tuotteen pikkukuva"
+      ],
+      "Product": [
+        "Tuote"
+      ],
+      "Products": [
+        "Tuotteet"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Preview": [
+        "Esikatselu"
+      ],
+      "Preview Reel": [
+        "Esikatsele reeliä"
+      ],
+      "Rectangle": [
+        "Suorakulmio"
+      ],
+      "View Limit": [
+        "Katselurajoitus"
+      ],
+      "Rate Us": [
+        "Arvioi meidät"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "View Count Settings": [
+        "Katselukertojen määrän asetukset"
+      ],
+      "Link": [
+        "Linkki"
+      ],
+      "Links": [
+        "Linkit"
+      ],
+      "Reel preview": [
+        "Reelin esikatselu"
+      ],
+      "Reel Widgets": [
+        "Reel-widgetit"
+      ],
+      "Remove Reel": [
+        "Poista reel"
+      ],
+      "Remove Story": [
+        "Poista reel"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "visuaalinen esitys siitä, miltä esikatselu näyttää loppukäyttäjille."
+      ],
+      "Save": [
+        "Tallenna"
+      ],
+      "Search products...": [
+        "Etsi tuotteita..."
+      ],
+      "Search reels...": [
+        "Etsi reelejä..."
+      ],
+      "Search widgets...": [
+        "Etsi widgetejä..."
+      ],
+      "Size": [
+        "Koko"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "Esittele reelsit ponnahdusikkunassa herättääksesi huomiota ja tarjotaksesi mukaansatempaavan videokokemuksen missä tahansa sivustollasi!"
+      ],
+      "Shape": [
+        "Muoto"
+      ],
+      "Play Icon Size": [
+        "Toistokuvakkeen koko"
+      ],
+      "Position": [
+        "Sijainti"
+      ],
+      "Loop": [
+        "Silmukka"
+      ],
+      "Title Color": [
+        "Otsikon väri"
+      ],
+      "Font size": [
+        "Fonttikoko"
+      ],
+      "Show Popup": [
+        "Näytä ponnahdusikkuna"
+      ],
+      "Delay (seconds)": [
+        "Viive (sekuntia)"
+      ],
+      "Scroll (%)": [
+        "Vieritys (%)"
+      ],
+      "Hover effect": [
+        "Osoitustehoste"
+      ],
+      "Reel #%d": [
+        "Reel #%d"
+      ],
+      "No media": [
+        "Ei mediaa"
+      ],
+      "Align Left": [
+        "Tasaa vasemmalle"
+      ],
+      "Align Center": [
+        "Keskitä"
+      ],
+      "Align Right": [
+        "Tasaa oikealle"
+      ],
+      "Hidden": [
+        "Piilotettu"
+      ],
+      "Alignment": [
+        "Tasaus"
+      ],
+      "Column Gap": [
+        "Sarakkeiden väli"
+      ],
+      "Vimeo preview": [
+        "Vimeo-esikatselu"
+      ],
+      "Show Add to Cart": [
+        "Näytä Lisää ostoskoriin"
+      ],
+      "Show Play Button": [
+        "Näytä toistopainike"
+      ],
+      "Show Ratings": [
+        "Näytä arvostelut"
+      ],
+      "Show Views": [
+        "Näytä katselukerrat"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "Näytä selkeä Lisää ostoskoriin -painike merkityllä tuotteellasi kannustaaksesi nopeisiin ostoihin ja lisätäksesi konversioita."
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "Avaa mahdollisuus lisätä useita mukautettuja linkkejä ja ohjata käyttäjiä saumattomasti videoista sivuillesi!"
+      ],
+      "Select image or video files": [
+        "Valitse kuva- tai videotiedostoja"
+      ],
+      "Select Products": [
+        "Valitse tuotteet"
+      ],
+      "Select video": [
+        "Valitse video"
+      ],
+      "Select videos": [
+        "Valitse videot"
+      ],
+      "Select all": [
+        "Valitse kaikki"
+      ],
+      "Settings": [
+        "Asetukset"
+      ],
+      "Short Code": [
+        "Lyhytkoodi"
+      ],
+      "Side Panel": [
+        "Sivupaneeli"
+      ],
+      "Something went wrong. Please try again later!": [
+        "Jokin meni pieleen. Yritä myöhemmin uudelleen!"
+      ],
+      "Something went wrong. Try again later!": [
+        "Jokin meni pieleen. Yritä myöhemmin uudelleen!"
+      ],
+      "Something went wrong. Please try again.": [
+        "Jokin meni pieleen. Yritä uudelleen."
+      ],
+      "Statistics": [
+        "Tilastot"
+      ],
+      "Story Title": [
+        "Storyn otsikko"
+      ],
+      "Click": [
+        "Klikkaus"
+      ],
+      "Styles": [
+        "Tyylit"
+      ],
+      "This is simply a": [
+        "Tämä on vain"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "Poista esikatselut käytöstä saadaksesi siistimmän ilmeen ja keskittyneemmän selauskokemuksen!"
+      ],
+      "Template": [
+        "Malli"
+      ],
+      "These reels will be shown in this reel widget": [
+        "Nämä reels-videot näytetään tässä widgetissä"
+      ],
+      "Thumbnail": [
+        "Pikkukuva"
+      ],
+      "Time Interval (minutes)": [
+        "Aikaväli (minuuttia)"
+      ],
+      "Total View": [
+        "Katselukertoja yhteensä"
+      ],
+      "Unable to load settings. Please try again.": [
+        "Asetusten lataaminen epäonnistui. Yritä uudelleen."
+      ],
+      "Update Reel": [
+        "Päivitä reel"
+      ],
+      "Update Stories": [
+        "Päivitä storyt"
+      ],
+      "Upload": [
+        "Lataa"
+      ],
+      "Upload image": [
+        "Lataa kuva"
+      ],
+      "Upload video": [
+        "Lataa video"
+      ],
+      "Upload another video": [
+        "Lataa toinen video"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "Lataa mediakirjastosta tai liitä Vimeo-linkkejä."
+      ],
+      "Upload videos": [
+        "Lataa videoita"
+      ],
+      "Upgrade to Pro": [
+        "Päivitä Pro-versioon"
+      ],
+      "Url": [
+        "URL"
+      ],
+      "Add to cart": [
+        "Lisää ostoskoriin"
+      ],
+      "Adding...": [
+        "Lisätään..."
+      ],
+      "View cart": [
+        "Näytä ostoskori"
+      ],
+      "Use this file": [
+        "Käytä tätä tiedostoa"
+      ],
+      "Vertical": [
+        "Pystysuora"
+      ],
+      "marquee": [
+        "marquee"
+      ],
+      "carousel": [
+        "karuselli"
+      ],
+      "grid": [
+        "ruudukko"
+      ],
+      "popup": [
+        "ponnahdusikkuna"
+      ],
+      "stacked": [
+        "pinottu"
+      ],
+      "zoom in": [
+        "Lähennä"
+      ],
+      "zoom out": [
+        "Loitonna"
+      ],
+      "Vimeo Videos": [
+        "Vimeo-videot"
+      ],
+      "Vimeo thumbnail preview": [
+        "Vimeo-pikkukuvan esikatselu"
+      ],
+      "Vimeo video preview": [
+        "Vimeo-videon esikatselu"
+      ],
+      "Vimeo video": [
+        "Vimeo-video"
+      ],
+      "Invalid Vimeo URL": [
+        "Virheellinen Vimeo-URL"
+      ],
+      "Invalid Vimeo video": [
+        "Virheellinen Vimeo-video"
+      ],
+      "Play video": [
+        "Toista video"
+      ],
+      "Pause video": [
+        "Keskeytä video"
+      ],
+      "No products are available to add.": [
+        "Lisättäviä tuotteita ei ole saatavilla."
+      ],
+      "Product #%d": [
+        "Tuote #%d"
+      ],
+      "No file selected.": [
+        "Tiedostoa ei ole valittu."
+      ],
+      "Please add valid video URLs.": [
+        "Lisää kelvollisia video-URL-osoitteita."
+      ],
+      "Please add valid Vimeo video URLs.": [
+        "Lisää kelvollisia Vimeo-video-URL-osoitteita."
+      ],
+      "Custom Video URL": [
+        "Mukautettu video-URL"
+      ],
+      "Custom Video URLs": [
+        "Mukautetut video-URL-osoitteet"
+      ],
+      "For smooth playback across all browsers, use MP4 video URLs.": [
+        "Käytä MP4-video-URL-osoitteita sujuvaan toistoon kaikissa selaimissa."
+      ],
+      "Video URL %d": [
+        "Video-URL %d"
+      ],
+      "https://example.com/my-custom-video-url.mp4": [
+        "https://example.com/my-custom-video-url.mp4"
+      ],
+      "https://vimeo.com/123456789": [
+        "https://vimeo.com/123456789"
+      ],
+      "Remove Hosted URL %d": [
+        "Poista hostattu URL %d"
+      ],
+      "Remove Vimeo URL %d": [
+        "Poista Vimeo-URL %d"
+      ],
+      "Enter a valid video URL.": [
+        "Anna kelvollinen video-URL."
+      ],
+      "Enter a valid Vimeo video URL.": [
+        "Anna kelvollinen Vimeo-video-URL."
+      ],
+      "Continue": [
+        "Jatka"
+      ],
+      "Add Vimeo video links": [
+        "Lisää Vimeo-videolinkkejä"
+      ],
+      "Yes": [
+        "Kyllä"
+      ],
+      "You did not create any reel group yet!": [
+        "Et ole vielä luonut yhtään reel-ryhmää!"
+      ],
+      "You did not have any reel yet.": [
+        "Sinulla ei ole vielä yhtään reeliä."
+      ],
+      "You did not select any product!": [
+        "Et valinnut yhtään tuotetta!"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "Sinulla on tallentamattomia muutoksia. Haluatko poistua tallentamatta?"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "Tarjoa mobile-first-kokemus pystysuunnassa vierivillä reelseillä widgetissäsi paremman sitoutumisen ja loputtoman vierityksen saavuttamiseksi!"
+      ],
+      "Slide Direction": [
+        "Liu'un suunta"
+      ],
+      "Appearance": [
+        "Ulkoasu"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "Anna reelisi tuotekortille tyylikäs, moderni ulkoasu, joka tuntuu raikkaalta, siistiltä ja visuaalisesti houkuttelevalta."
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "Anna reelisi tuotekortille ajaton, klassinen ulkoasu, joka tuntuu tutulta, yksinkertaiselta ja helposti tunnistettavalta."
+      ],
+      "Add YouTube Shorts links": [
+        "Lisää YouTube Shorts -linkkejä"
+      ],
+      "Youtube Shorts URL": [
+        "YouTube Shorts -URL"
+      ],
+      "Add YouTube Shorts": [
+        "Lisää YouTube Shorts"
+      ],
+      "Youtube Shorts": [
+        "YouTube Shorts"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "Lisää YouTube Shorts helposti antamalla videon URL-osoite. Näin video toistuu saumattomasti reeleissäsi ja lisää sitoutumista lyhytvideoihin."
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "Haluatko varmasti poistaa tämän widgetin?"
+      ],
+      "View Count Rate Limiting": [
+        "Katselurajoitus"
+      ],
+      "Out-of-Stock Visibility": [
+        "Varastonäkyvyys"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "Asetuksia ei voitu ladata. Päivitä sivu ja yritä uudelleen."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "Estä tilastojen keinotekoinen kasvu rajoittamalla sitä, kuinka usein videon katselukerrat lasketaan käyttäjää kohden."
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "Suurin sallittu katselumäärä ennen jäähdytysaikaa."
+      ],
+      "views": [
+        "katselua"
+      ],
+      "Time Interval": [
+        "Aikaväli"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "Aika, joka on odotettava ennen kuin saman käyttäjän uusi katselukerta lasketaan."
+      ],
+      "minutes": [
+        "minuuttia"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "Piilota videoreelit automaattisesti, kun merkityt tuotteet loppuvat, tai näytä loppuunmyydyt tuotteet passiivisella painikkeella."
+      ],
+      "Duplicate Widget": [
+        "Kopioi widgetti"
+      ],
+      "Export Widget": [
+        "Vie widgetti"
+      ],
+      "Import Widget": [
+        "Tuo widgetti"
+      ],
+      "Delete Widget": [
+        "Poista widgetti"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "Haluatko varmasti poistaa tämän widgetin?"
+      ],
+      "Are you sure you want to delete this item?": [
+        "Haluatko varmasti poistaa tämän kohteen?"
+      ],
+      "Widget deleted successfully!": [
+        "Widgetti poistettu onnistuneesti!"
+      ],
+      "Failed to delete widget.": [
+        "Widgetin poistaminen epäonnistui."
+      ],
+      "Group duplicated successfully!": [
+        "Ryhmä kopioitu onnistuneesti!"
+      ],
+      "Failed to duplicate group.": [
+        "Ryhmän kopiointi epäonnistui."
+      ],
+      "Widget exported successfully!": [
+        "Widgetti viety onnistuneesti!"
+      ],
+      "Failed to export widget.": [
+        "Widgetin vienti epäonnistui."
+      ],
+      "Widget imported successfully!": [
+        "Widgetti tuotu onnistuneesti!"
+      ],
+      "Failed to import widget.": [
+        "Widgetin tuonti epäonnistui."
+      ],
+      "Import Reel Widget": [
+        "Tuo Reel-widgetti"
+      ],
+      "Choose a JSON file or drag it here": [
+        "Valitse JSON-tiedosto tai vedä se tähän"
+      ],
+      "Exported from ReelsWP Pro": [
+        "Viety ReelsWP Prosta"
+      ],
+      "Please upload a valid .json file.": [
+        "Lataa kelvollinen .json-tiedosto."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "Virheellinen tiedostomuoto. Tämä ei ole kelvollinen ReelsWP Pro -vienti."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "Versioristiriita: Tiedosto vietiin versiosta v%1$s, mutta tämä sivusto käyttää versiota v%2$s. Päivitä ReelsWP Pro molemmilla sivustoilla."
+      ],
+      "Change File": [
+        "Vaihda tiedosto"
+      ],
+      "reel": [
+        "reel"
+      ],
+      "reels": [
+        "reels"
+      ],
+      "Ready to import.": [
+        "Valmis tuotavaksi."
+      ],
+      "Update Media Domain": [
+        "Päivitä mediadomene"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "Korvaa lähdedomain omalla palvelimella sijaitseville videoille ja pikkukuville"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "Lähdedomene (esim. https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "Kohdedomene (esim. https://newsite.com)"
+      ],
+      "Update All": [
+        "Päivitä kaikki"
+      ],
+      "Updated %d media URL(s).": [
+        "Päivitetty %d median URL-osoitetta."
+      ],
+      "Review Media URLs": [
+        "Tarkista median URL-osoitteet"
+      ],
+      "Video URL": [
+        "Videon URL"
+      ],
+      "Thumbnail URL": [
+        "Pikkukuvan URL"
+      ],
+      "Cancel": [
+        "Peruuta"
+      ],
+      "Importing...": [
+        "Tuodaan..."
+      ],
+      "Please enter valid domains.": [
+        "Syötä kelvolliset verkkotunnukset."
+      ],
+      "No widget data to import.": [
+        "Ei tuotavia widget-tietoja."
+      ],
+      "Failed to read JSON file.": [
+        "JSON-tiedoston lukeminen epäonnistui."
+      ],
+      "Error reading file from disk.": [
+        "Virhe luettaessa tiedostoa levyltä."
+      ],
+      "Untitled Reel": [
+        "Nimetön reel"
+      ],
+      "Visual Effects": [
+        "Visuaaliset tehosteet"
+      ],
+      "Advanced Options": [
+        "Lisäasetukset"
+      ],
+      "Carousel": [
+        "Karuselli"
+      ],
+      "Grid": [
+        "Ruudukko"
+      ],
+      "Marquee": [
+        "Vierivä teksti"
+      ],
+      "Stacked": [
+        "Pinottu"
+      ],
+      "Popup": [
+        "Ponnahdusikkuna"
+      ],
+      "Enable Dragging": [
+        "Ota raahaaminen käyttöön"
+      ],
+      "Infinite Loop": [
+        "Loputon silmukka"
+      ],
+      "Interval (sec)": [
+        "Aikaväli (sek)"
+      ],
+      "Grayscale Side Cards": [
+        "Harmaasävyiset sivukortit"
+      ],
+      "Reel Title": [
+        "Reelin otsikko"
+      ],
+      "Lazy Load Videos": [
+        "Videoiden laiska lataus"
+      ],
+      "Background Color": [
+        "Taustaväri"
+      ],
+      "Stacked Buttons": [
+        "Pinotut painikkeet"
+      ],
+      "Carousel Buttons": [
+        "Karusellipainikkeet"
+      ],
+      "Button Colors": [
+        "Painikkeiden värit"
+      ],
+      "Normal": [
+        "Normaali"
+      ],
+      "Hover": [
+        "Osoitettaessa"
+      ],
+      "Background": [
+        "Tausta"
+      ],
+      "Icon Color": [
+        "Kuvakkeen väri"
+      ],
+      "View Count Colors": [
+        "Katselukertojen värit"
+      ],
+      "Text & Icon Color": [
+        "Tekstin ja kuvakkeen väri"
+      ],
+      "Button Shape": [
+        "Painikkeen muoto"
+      ],
+      "Disable": [
+        "Poista käytöstä"
+      ],
+      "YouTube preview": [
+        "YouTube-esikatselu"
+      ],
+      "Invalid YouTube video": [
+        "Virheellinen YouTube-video"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "Tähän widgettiin ei ole vielä lisätty reelejä. Aloita valitsemalla muutama luettelosta."
+      ],
+      "Use Global Setting (Default)": [
+        "Käytä yleistä asetusta (oletus)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "Piilota aina loppuneet"
+      ],
+      "Never Hide Out-of-Stock": [
+        "Älä koskaan piilota loppuneita"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "Kauppa: Loppuneita tuotteita sisältävät reelit on piilotettu"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "Kauppa: Loppuneet kortit on piilotettu reeleistä"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "Kauppa: Kortit piilotetaan, jos jokin tuote on loppu"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "Kauppa: Loppuneissa tuotteissa näkyy poistettu painike"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "Kauppa: Kaikki reelit näkyvissä, loppuneet kortit piilotettu"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "Kauppa: Kaikki reelit näkyvissä, kortit piilotetaan jos loppu"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "Kauppa: Kaikki reelit näkyvissä, loppuneissa tuotteissa poistettu painike"
+      ],
+      "Product Page Reels": [
+        "Tuotesivun reels-videot"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "Reels-videoiden oletusnäyttöasetukset WooCommerce-tuotteisiin linkitettynä. Yksittäiset tuotteet voivat ohittaa nämä oletukset."
+      ],
+      "Show reels on product pages": [
+        "Näytä reels-videot tuotesivuilla"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "Näytä linkitetyt reels-videot automaattisesti WooCommerce-tuotesivuilla oletuksena."
+      ],
+      "Select position": [
+        "Valitse sijainti"
+      ],
+      "Under the product images": [
+        "Tuotekuvien alla"
+      ],
+      "Under the Add to cart button": [
+        "Lisää ostoskoriin -painikkeen alla"
+      ],
+      "Playback": [
+        "Toisto"
+      ],
+      "Select playback": [
+        "Valitse toisto"
+      ],
+      "Tap to play": [
+        "Napauta toistaaksesi"
+      ],
+      "WooCommerce Inactive": [
+        "WC ei aktiivinen"
+      ],
+      "WooCommerce is not active.": [
+        "WooCommerce ei ole käytössä."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "Asenna ja aktivoi WooCommerce ottaaksesi käyttöön tuotesivun reels-videot."
+      ]
+    }
+  }
+}

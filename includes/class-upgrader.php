@@ -15,11 +15,11 @@ class WP_Reels_Upgrader
     {
         $installed = get_option(self::OPT_VERSION);
         if ($installed === WP_REELS_VER) {
+            self::ensure_files_source_column();
             return; // up-to-date
         }
 
         global $wpdb;
-        $p = $wpdb->prefix;
 
         $stories_table_name = $wpdb->prefix . 'reels_stories';
         $stories_table_exists = $wpdb->get_var($wpdb->prepare("SHOW TABLES LIKE %s", $stories_table_name));
@@ -87,6 +87,23 @@ class WP_Reels_Upgrader
         update_option(self::OPT_VERSION, WP_REELS_VER, true);
     }
 
+    private static function ensure_files_source_column(): void
+    {
+        global $wpdb;
+
+        $files_table = $wpdb->prefix . 'reels_files';
+        $files_table_exists = $wpdb->get_var($wpdb->prepare("SHOW TABLES LIKE %s", $files_table));
+        if (!$files_table_exists) {
+            WP_Reels_DB::create_or_update_tables();
+            return;
+        }
+
+        $source_column_exists = $wpdb->get_var($wpdb->prepare("SHOW COLUMNS FROM {$files_table} LIKE %s", 'source'));
+        if (!$source_column_exists) {
+            WP_Reels_DB::create_or_update_tables();
+        }
+    }
+
     private static function run_legacy3_migration_if_needed(): void
     {
         global $wpdb;
@@ -120,12 +137,19 @@ class WP_Reels_Upgrader
     {
         global $wpdb;
 
-        $files_table = $wpdb->prefix . 'reels_files';
-        $button_column_exists = $wpdb->get_var($wpdb->prepare("SHOW COLUMNS FROM {$files_table} LIKE %s", 'button_properties'));
-
         $legacy3_status = get_option(WP_Reels_Migrate_Legacy3::OPT_MIG3_STAT);
         $is_legacy3_migration_running = $legacy3_status && in_array($legacy3_status, ['pending', 'error_runtime']);
+        if ($is_legacy3_migration_running) {
+            return true;
+        }
 
-        return (bool) ($is_legacy3_migration_running || $button_column_exists);
+        $files_table = $wpdb->prefix . 'reels_files';
+        $files_table_exists = $wpdb->get_var($wpdb->prepare("SHOW TABLES LIKE %s", $files_table));
+        if (!$files_table_exists) {
+            return false;
+        }
+
+        $button_column_exists = $wpdb->get_var($wpdb->prepare("SHOW COLUMNS FROM {$files_table} LIKE %s", 'button_properties'));
+        return (bool) $button_column_exists;
     }
 }

@@ -78,7 +78,14 @@ class StoriesRepo extends BaseRepo
 		return $id;
 	}
 
-	public function get_by_id(int $id): ?array
+	/**
+	 * Fetch one story.
+	 *
+	 * @param int  $id         Story ID.
+	 * @param bool $all_links  Keep every link instead of only the first one.
+	 * @return array|null
+	 */
+	public function get_by_id(int $id, bool $all_links = false): ?array
 	{
 		$sql = $this->wpdb->prepare(
 			"SELECT * FROM {$this->p}reels_stories WHERE id = %d",
@@ -86,7 +93,7 @@ class StoriesRepo extends BaseRepo
 		);
 		$story = $this->wpdb->get_row($sql, ARRAY_A);
 		if ($story) {
-			return $this->hydrate_story($story);
+			return $this->hydrate_story($story, $all_links);
 		}
 		return $story;
 	}
@@ -165,8 +172,9 @@ class StoriesRepo extends BaseRepo
 		}
 
 		$total_sql = "SELECT COUNT(*) FROM {$this->p}reels_stories" . $where_sql;
-		$total_query = $this->wpdb->prepare($total_sql, ...$params);
-		$total = (int) $this->wpdb->get_var($total_query);
+		$total = !empty($params)
+			? (int) $this->wpdb->get_var($this->wpdb->prepare($total_sql, ...$params))
+			: (int) $this->wpdb->get_var($total_sql);
 
 		$sql = "SELECT * FROM {$this->p}reels_stories" . $where_sql . " ORDER BY id DESC LIMIT %d OFFSET %d";
 		$params[] = $per_page;
@@ -188,7 +196,7 @@ class StoriesRepo extends BaseRepo
 		];
 	}
 
-	private function hydrate_story(array $story): array
+	private function hydrate_story(array $story, bool $all_links = false): array
 	{
 		$story = $this->normalize_story($story);
 		$files = $this->files_repo->get_files_by_story($story['id']);
@@ -196,7 +204,7 @@ class StoriesRepo extends BaseRepo
 			? [reset($files)]
 			: [];
 
-		if (!empty($story['links']) && is_array($story['links'])) {
+		if (!$all_links && !empty($story['links']) && is_array($story['links'])) {
 			$first_link = reset($story['links']);
 			$story['links'] = $first_link ? [$first_link] : [];
 		}

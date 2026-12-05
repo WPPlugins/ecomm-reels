@@ -1,0 +1,19 @@
+{
+  "translation-revision-date": "2026-05-02 10:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "zh_TW",
+        "plural-forms": "nplurals=1; plural=0;"
+      },
+      "Failed to fetch reel groups.": ["無法獲取 Reel 群組。"],
+      "Select a Group": ["選擇一個群組"],
+      "No matches": ["無相符項目"],
+      "No groups found": ["找不到群組"],
+      "Reel Group": ["Reel 群組"],
+      "The selected reel group will be visible on the live page. Please save and view the page to see the final result.": ["所選的 Reel 群組將在實際頁面上顯示。請儲存並查看頁面以查看最終結果。"]
+    }
+  }
+}

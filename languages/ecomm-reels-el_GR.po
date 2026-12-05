@@ -1,0 +1,1051 @@
+msgid ""
+msgstr "Project-Id-Version: ecommreels\n"
+"POT-Creation-Date: 2024-11-26 11:13+0600\n"
+"PO-Revision-Date: 2024-11-26 11:13+0600\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: el_GR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.3.2\n"
+""
+
+#: admin/class-reel-admin.php:31 admin/class-reel-admin.php:32
+msgid "ReelsWP"
+msgstr "ReelsWP"
+
+#: admin/class-reel-admin.php:41
+msgid "ReelsWP - All Widgets"
+msgstr "ReelsWP - Όλα τα Widget"
+
+#: admin/class-reel-admin.php:42
+msgid "All Widgets"
+msgstr "Όλα τα Widget"
+
+#: admin/class-reel-admin.php:50
+msgid "ReelsWP - Create Reels"
+msgstr "ReelsWP - Δημιουργία Reel"
+
+#: admin/class-reel-admin.php:51
+msgid "Create Widget"
+msgstr "Δημιουργία Widget"
+
+#: admin/class-reel-admin.php:58
+msgid "ReelsWP - All Reels"
+msgstr "ReelsWP - Όλα τα Reel"
+
+#: admin/class-reel-admin.php:59
+msgid "All Reels"
+msgstr "Όλα τα Reel"
+
+#: admin/class-story-admin.php:54 admin/class-story-admin.php:55
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+#: includes/class-feedback.php:46
+msgid "Goodbyes are always hard"
+msgstr "Οι αποχαιρετισμοί είναι πάντα δύσκολοι"
+
+#: includes/class-feedback.php:49
+msgid "Would you quickly give us your reason for doing so?"
+msgstr "Θα μπορούσατε να μας πείτε γρήγορα τον λόγο;"
+
+#: includes/class-feedback.php:54
+msgid "Temporary deactivation"
+msgstr "Προσωρινή απενεργοποίηση"
+
+#: includes/class-feedback.php:58
+msgid "Set up is too difficult"
+msgstr "Η εγκατάσταση είναι πολύ δύσκολη"
+
+#: includes/class-feedback.php:62
+msgid "Causes issues with Elementor"
+msgstr "Προκαλεί προβλήματα με το Elementor"
+
+#: includes/class-feedback.php:66
+msgid "Lack of documentation"
+msgstr "Έλλειψη τεκμηρίωσης"
+
+#: includes/class-feedback.php:70
+msgid "Not the features I wanted"
+msgstr "Δεν είναι τα χαρακτηριστικά που ήθελα"
+
+#: includes/class-feedback.php:74
+msgid "Found a better plugin"
+msgstr "Βρήκα ένα καλύτερο πρόσθετο"
+
+#: includes/class-feedback.php:78
+msgid "Incompatible with theme or plugin"
+msgstr "Ασύμβατο με το θέμα ή το πρόσθετο"
+
+#: includes/class-feedback.php:82
+msgid "Other"
+msgstr "Άλλο"
+
+#: includes/class-feedback.php:86
+msgid "What was the difficult part?"
+msgstr "Ποιο ήταν το δύσκολο κομμάτι;"
+
+#: includes/class-feedback.php:87
+msgid "What was the issue?"
+msgstr "Ποιο ήταν το πρόβλημα;"
+
+#: includes/class-feedback.php:88
+msgid "What can we describe more?"
+msgstr "Τι θα μπορούσαμε να περιγράψουμε περισσότερο;"
+
+#: includes/class-feedback.php:89
+msgid "How could we improve?"
+msgstr "Πώς θα μπορούσαμε να βελτιωθούμε;"
+
+#: includes/class-feedback.php:90
+msgid "Can you mention it?"
+msgstr "Μπορείτε να το αναφέρετε;"
+
+#: includes/class-feedback.php:91
+msgid "With what plugin or theme is incompatible?"
+msgstr "Με ποιο πρόσθετο ή θέμα είναι ασύμβατο;"
+
+#: includes/class-feedback.php:92
+msgid "Please specify:"
+msgstr "Παρακαλώ διευκρινίστε:"
+
+#: includes/class-feedback.php:96
+msgid "Tell us more about your reason..."
+msgstr "Πείτε μας περισσότερα για τον λόγο σας..."
+
+#: includes/class-feedback.php:100
+msgid "Would you like to share your e-mail and elements usage with us so that we can write you back?"
+msgstr "Θα θέλατε να μοιραστείτε το email σας και τη χρήση των στοιχείων μαζί μας για να επικοινωνήσουμε μαζί σας;"
+
+#: includes/class-feedback.php:105
+msgid "No, I'd like to stay anonymous"
+msgstr "Όχι, θα ήθελα να παραμείνω ανώνυμος"
+
+#: includes/class-feedback.php:110
+msgid "Skip & Deactivate"
+msgstr "Παράλειψη & Απενεργοποίηση"
+
+#: includes/class-feedback.php:111
+msgid "Submit & Deactivate"
+msgstr "Υποβολή & Απενεργοποίηση"
+
+#: src/pages/Settings.tsx
+msgid "View Count Rate Limiting"
+msgstr "Όριο προβολών"
+
+#: src/pages/Settings.tsx
+msgid "Out-of-Stock Visibility"
+msgstr "Ορατότητα αποθέματος"
+
+#: src/pages/Settings.tsx
+msgid "Dashboard"
+msgstr "Πίνακας Ελέγχου"
+
+#: src/pages/Settings.tsx
+msgid "Unable to load settings. Please refresh the page and try again."
+msgstr "Δεν ήταν δυνατή η φόρτωση των ρυθμίσεων. Παρακαλούμε ανανεώστε τη σελίδα και δοκιμάστε ξανά."
+
+#: src/pages/Settings.tsx
+msgid "Prevent analytics inflation by limiting how frequently video views are counted per user."
+msgstr "Αποτρέψτε την τεχνητή διόγκωση των στατιστικών περιορίζοντας τη συχνότητα καταμέτρησης προβολών ανά χρήστη."
+
+#: src/pages/Settings.tsx
+msgid "View Limit"
+msgstr "Όριο προβολών"
+
+#: src/pages/Settings.tsx
+msgid "Maximum number of views allowed before cooling off."
+msgstr "Μέγιστος επιτρεπόμενος αριθμός προβολών πριν από την περίοδο αναμονής."
+
+#: src/pages/Settings.tsx
+msgid "views"
+msgstr "προβολές"
+
+#: src/pages/Settings.tsx
+msgid "Time Interval"
+msgstr "Χρονικό διάστημα"
+
+#: src/pages/Settings.tsx
+msgid "Duration to wait before another view from the same user is counted."
+msgstr "Χρόνος αναμονής πριν υπολογιστεί άλλη μία προβολή από τον ίδιο χρήστη."
+
+#: src/pages/Settings.tsx
+msgid "minutes"
+msgstr "λεπτά"
+
+#: src/pages/Settings.tsx
+msgid "You have unsaved changes. Leave this page without saving?"
+msgstr "Έχετε μη αποθηκευμένες αλλαγές. Θέλετε να αποχωρήσετε χωρίς αποθήκευση;"
+
+#: src/pages/Settings.tsx
+msgid "Please enter valid numbers."
+msgstr "Παρακαλούμε εισάγετε έγκυρους αριθμούς."
+
+#: src/pages/Settings.tsx
+msgid "Settings updated successfully."
+msgstr "Οι ρυθμίσεις ενημερώθηκαν με επιτυχία."
+
+#: src/pages/Settings.tsx
+msgid "Something went wrong. Try again later!"
+msgstr "Κάτι πήγε στραβά. Παρακαλούμε δοκιμάστε ξανά αργότερα!"
+
+#: src/pages/Settings.tsx
+msgid "PRO"
+msgstr "PRO"
+
+#: src/pages/Settings.tsx
+msgid "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate."
+msgstr "Αποκρύψτε αυτόματα τα video reels όταν εξαντληθούν τα συνδεδεμένα προϊόντα ή εμφανίστε τα με απενεργοποιημένο κουμπί."
+
+#: src/all-groups
+msgid "Widget Name"
+msgstr "Όνομα widget"
+
+#: src/all-groups
+msgid "Duplicate Widget"
+msgstr "Αντιγραφή widget"
+
+#: src/all-groups
+msgid "Export Widget"
+msgstr "Εξαγωγή widget"
+
+#: src/all-groups
+msgid "Import Widget"
+msgstr "Εισαγωγή widget"
+
+#: src/all-groups
+msgid "Delete Widget"
+msgstr "Διαγραφή widget"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this widget?"
+msgstr "Είστε σίγουροι ότι θέλετε να διαγράψετε αυτό το widget;"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this item?"
+msgstr "Είστε σίγουροι ότι θέλετε να διαγράψετε αυτό το στοιχείο;"
+
+#: src/all-groups
+msgid "Widget deleted successfully!"
+msgstr "Το widget διαγράφηκε με επιτυχία!"
+
+#: src/all-groups
+msgid "Failed to delete widget."
+msgstr "Αποτυχία διαγραφής του widget."
+
+#: src/all-groups
+msgid "Group duplicated successfully!"
+msgstr "Η ομάδα αντιγράφηκε με επιτυχία!"
+
+#: src/all-groups
+msgid "Failed to duplicate group."
+msgstr "Αποτυχία αντιγραφής της ομάδας."
+
+#: src/all-groups
+msgid "Widget exported successfully!"
+msgstr "Το widget εξήχθη με επιτυχία!"
+
+#: src/all-groups
+msgid "Failed to export widget."
+msgstr "Αποτυχία εξαγωγής του widget."
+
+#: src/all-groups
+msgid "Widget imported successfully!"
+msgstr "Το widget εισήχθη με επιτυχία!"
+
+#: src/all-groups
+msgid "Failed to import widget."
+msgstr "Αποτυχία εισαγωγής του widget."
+
+#: src/all-groups
+msgid "Import Reel Widget"
+msgstr "Εισαγωγή Reel Widget"
+
+#: src/all-groups
+msgid "Choose a JSON file or drag it here"
+msgstr "Επιλέξτε ένα αρχείο JSON ή σύρετέ το εδώ"
+
+#: src/all-groups
+msgid "Exported from ReelsWP Pro"
+msgstr "Εξήχθη από το ReelsWP Pro"
+
+#: src/all-groups
+msgid "Please upload a valid .json file."
+msgstr "Παρακαλούμε ανεβάστε ένα έγκυρο αρχείο .json."
+
+#: src/all-groups
+msgid "Invalid file format. This is not a valid ReelsWP Pro widget export."
+msgstr "Μη έγκυρη μορφή αρχείου. Δεν είναι έγκυρη εξαγωγή widget ReelsWP Pro."
+
+#: src/all-groups
+msgid "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites."
+msgstr "Αναντιστοιχία εκδόσεων: Το αρχείο εξήχθη από ReelsWP Pro v%1$s, αλλά αυτός ο ιστότοπος εκτελεί v%2$s. Ενημερώστε το ReelsWP Pro και στους δύο ιστότοπους."
+
+#: src/all-groups
+msgid "Change File"
+msgstr "Αλλαγή αρχείου"
+
+#: src/all-groups
+msgid "reel"
+msgstr "reel"
+
+#: src/all-groups
+msgid "reels"
+msgstr "reels"
+
+#: src/all-groups
+msgid "Ready to import."
+msgstr "Έτοιμο για εισαγωγή."
+
+#: src/all-groups
+msgid "Update Media Domain"
+msgstr "Ενημέρωση τομέα πολυμέσων"
+
+#: src/all-groups
+msgid "Replace source domain for self-hosted videos and thumbnails"
+msgstr "Αντικαταστήστε τον τομέα προέλευσης για αυτοφιλοξενούμενα βίντεο και μικρογραφίες"
+
+#: src/all-groups
+msgid "Source domain (e.g. https://oldsite.com)"
+msgstr "Τομέας προέλευσης (π.χ. https://oldsite.com)"
+
+#: src/all-groups
+msgid "Destination domain (e.g. https://newsite.com)"
+msgstr "Τομέας προορισμού (π.χ. https://newsite.com)"
+
+#: src/all-groups
+msgid "Update All"
+msgstr "Ενημέρωση όλων"
+
+#: src/all-groups
+msgid "Updated %d media URL(s)."
+msgstr "Ενημερώθηκαν %d διευθύνσεις URL πολυμέσων."
+
+#: src/all-groups
+msgid "Review Media URLs"
+msgstr "Έλεγχος διευθύνσεων URL πολυμέσων"
+
+#: src/all-groups
+msgid "Video URL"
+msgstr "URL βίντεο"
+
+#: src/all-groups
+msgid "Thumbnail URL"
+msgstr "URL μικρογραφίας"
+
+#: src/all-groups
+msgid "Cancel"
+msgstr "Ακύρωση"
+
+#: src/all-groups
+msgid "Importing..."
+msgstr "Εισαγωγή..."
+
+#: src/all-groups
+msgid "Please enter valid domains."
+msgstr "Παρακαλούμε εισάγετε έγκυρους τομείς."
+
+#: src/all-groups
+msgid "No widget data to import."
+msgstr "Δεν υπάρχουν δεδομένα widget προς εισαγωγή."
+
+#: src/all-groups
+msgid "Failed to read JSON file."
+msgstr "Αποτυχία ανάγνωσης του αρχείου JSON."
+
+#: src/all-groups
+msgid "Error reading file from disk."
+msgstr "Σφάλμα ανάγνωσης αρχείου από το δίσκο."
+
+#: src/all-groups
+msgid "Untitled Reel"
+msgstr "Reel χωρίς τίτλο"
+
+#: src/manage-group
+msgid "Manage Widget"
+msgstr "Διαχείριση widget"
+
+#: src/manage-group
+msgid "Enter group title"
+msgstr "Εισαγάγετε τίτλο ομάδας"
+
+#: src/manage-group
+msgid "Customization"
+msgstr "Προσαρμογή"
+
+#: src/manage-group
+msgid "Customize your widget however you like"
+msgstr "Προσαρμόστε το widget όπως θέλετε"
+
+#: src/manage-group
+msgid "Customize title appearance"
+msgstr "Προσαρμογή εμφάνισης τίτλου"
+
+#: src/manage-group
+msgid "Title Color"
+msgstr "Χρώμα τίτλου"
+
+#: src/manage-group
+msgid "Font size"
+msgstr "Μέγεθος γραμματοσειράς"
+
+#: src/manage-group
+msgid "Alignment"
+msgstr "Στοίχιση"
+
+#: src/manage-group
+msgid "Align Left"
+msgstr "Στοίχιση αριστερά"
+
+#: src/manage-group
+msgid "Align Center"
+msgstr "Στοίχιση στο κέντρο"
+
+#: src/manage-group
+msgid "Align Right"
+msgstr "Στοίχιση δεξιά"
+
+#: src/manage-group
+msgid "Hidden"
+msgstr "Κρυφό"
+
+#: src/manage-group
+msgid "Ok"
+msgstr "OK"
+
+#: src/manage-group
+msgid "Thumbnail"
+msgstr "Μικρογραφία"
+
+#: src/manage-group
+msgid "Preview"
+msgstr "Προεπισκόπηση"
+
+#: src/manage-group
+msgid "Layout"
+msgstr "Διάταξη"
+
+#: src/manage-group
+msgid "Styles"
+msgstr "Στυλ"
+
+#: src/manage-group
+msgid "Visual Effects"
+msgstr "Οπτικά εφέ"
+
+#: src/manage-group
+msgid "Advanced Options"
+msgstr "Σύνθετες επιλογές"
+
+#: src/manage-group
+msgid "Shape"
+msgstr "Σχήμα"
+
+#: src/manage-group
+msgid "Rectangle"
+msgstr "Ορθογώνιο"
+
+#: src/manage-group
+msgid "Circle"
+msgstr "Κύκλος"
+
+#: src/manage-group
+msgid "Template"
+msgstr "Πρότυπο"
+
+#: src/manage-group
+msgid "Carousel"
+msgstr "Καρουσέλ"
+
+#: src/manage-group
+msgid "Grid"
+msgstr "Πλέγμα"
+
+#: src/manage-group
+msgid "Marquee"
+msgstr "Marquee"
+
+#: src/manage-group
+msgid "Stacked"
+msgstr "Στοίβα"
+
+#: src/manage-group
+msgid "Popup"
+msgstr "Αναδυόμενο"
+
+#: src/manage-group
+msgid "Position"
+msgstr "Θέση"
+
+#: src/manage-group
+msgid "Left"
+msgstr "Αριστερά"
+
+#: src/manage-group
+msgid "Right"
+msgstr "Δεξιά"
+
+#: src/manage-group
+msgid "Enable Dragging"
+msgstr "Ενεργοποίηση μεταφοράς"
+
+#: src/manage-group
+msgid "Show Popup"
+msgstr "Εμφάνιση αναδυόμενου"
+
+#: src/manage-group
+msgid "Initial Page Load"
+msgstr "Αρχική φόρτωση σελίδας"
+
+#: src/manage-group
+msgid "After Some Time"
+msgstr "Μετά από λίγο χρόνο"
+
+#: src/manage-group
+msgid "After Scrolling Distance"
+msgstr "Μετά από κύλιση"
+
+#: src/manage-group
+msgid "Delay (seconds)"
+msgstr "Καθυστέρηση (δευτερόλεπτα)"
+
+#: src/manage-group
+msgid "Scroll (%)"
+msgstr "Κύλιση (%)"
+
+#: src/manage-group
+msgid "Infinite Loop"
+msgstr "Άπειρος βρόχος"
+
+#: src/manage-group
+msgid "Autoplay"
+msgstr "Αυτόματη αναπαραγωγή"
+
+#: src/manage-group
+msgid "Interval (sec)"
+msgstr "Διάστημα (δευτ)"
+
+#: src/manage-group
+msgid "Grayscale Side Cards"
+msgstr "Πλευρικές κάρτες σε κλίμακα του γκρι"
+
+#: src/manage-group
+msgid "Appearance"
+msgstr "Εμφάνιση"
+
+#: src/manage-group
+msgid "Overlay"
+msgstr "Επικάλυψη"
+
+#: src/manage-group
+msgid "Modern"
+msgstr "Μοντέρνο"
+
+#: src/manage-group
+msgid "Classic"
+msgstr "Κλασικό"
+
+#: src/manage-group
+msgid "Only Title"
+msgstr "Μόνο τίτλος"
+
+#: src/manage-group
+msgid "None"
+msgstr "Κανένα"
+
+#: src/manage-group
+msgid "Reel Title"
+msgstr "Τίτλος reel"
+
+#: src/manage-group
+msgid "Lazy Load Videos"
+msgstr "Lazy load βίντεο"
+
+#: src/manage-group
+msgid "Show Ratings"
+msgstr "Εμφάνιση αξιολογήσεων"
+
+#: src/manage-group
+msgid "Show Views"
+msgstr "Εμφάνιση προβολών"
+
+#: src/manage-group
+msgid "Loop"
+msgstr "Επανάληψη"
+
+#: src/manage-group
+msgid "Show Play Button"
+msgstr "Εμφάνιση κουμπιού αναπαραγωγής"
+
+#: src/manage-group
+msgid "Play Icon Size"
+msgstr "Μέγεθος εικονιδίου αναπαραγωγής"
+
+#: src/manage-group
+msgid "Show Add to Cart"
+msgstr "Εμφάνιση Προσθήκη στο καλάθι"
+
+#: src/manage-group
+msgid "Button Text"
+msgstr "Κείμενο κουμπιού"
+
+#: src/manage-group
+msgid "Add to cart"
+msgstr "Προσθήκη στο καλάθι"
+
+#: src/manage-group
+msgid "View cart"
+msgstr "Προβολή καλαθιού"
+
+#: src/manage-group
+msgid "Adding..."
+msgstr "Προσθήκη..."
+
+#: src/manage-group
+msgid "Product thumbnail"
+msgstr "Μικρογραφία προϊόντος"
+
+#: src/manage-group
+msgid "Border Width"
+msgstr "Πλάτος περιγράμματος"
+
+#: src/manage-group
+msgid "Border Color"
+msgstr "Χρώμα περιγράμματος"
+
+#: src/manage-group
+msgid "Background Color"
+msgstr "Χρώμα φόντου"
+
+#: src/manage-group
+msgid "Border Radius"
+msgstr "Ακτίνα καμπυλότητας"
+
+#: src/manage-group
+msgid "Stacked Buttons"
+msgstr "Κουμπιά στοίβας"
+
+#: src/manage-group
+msgid "Carousel Buttons"
+msgstr "Κουμπιά καρουσέλ"
+
+#: src/manage-group
+msgid "Button Colors"
+msgstr "Χρώματα κουμπιών"
+
+#: src/manage-group
+msgid "Normal"
+msgstr "Κανονικό"
+
+#: src/manage-group
+msgid "Hover"
+msgstr "Κατά την κατάδειξη"
+
+#: src/manage-group
+msgid "Background"
+msgstr "Φόντο"
+
+#: src/manage-group
+msgid "Icon Color"
+msgstr "Χρώμα εικονιδίου"
+
+#: src/manage-group
+msgid "View Count Colors"
+msgstr "Χρώματα μετρητή προβολών"
+
+#: src/manage-group
+msgid "Text & Icon Color"
+msgstr "Χρώμα κειμένου και εικονιδίου"
+
+#: src/manage-group
+msgid "Hover Effect"
+msgstr "Εφέ κατάδειξης"
+
+#: src/manage-group
+msgid "Hover effect"
+msgstr "Εφέ κατάδειξης"
+
+#: src/manage-group
+msgid "zoom in"
+msgstr "Μεγέθυνση"
+
+#: src/manage-group
+msgid "zoom out"
+msgstr "Σμίκρυνση"
+
+#: src/manage-group
+msgid "Play with Sound"
+msgstr "Αναπαραγωγή με ήχο"
+
+#: src/manage-group
+msgid "Button Shape"
+msgstr "Σχήμα κουμπιού"
+
+#: src/manage-group
+msgid "Slide Direction"
+msgstr "Κατεύθυνση ολίσθησης"
+
+#: src/manage-group
+msgid "Horizontal"
+msgstr "Οριζόντια"
+
+#: src/manage-group
+msgid "Vertical"
+msgstr "Κάθετα"
+
+#: src/manage-group
+msgid "Disable"
+msgstr "Απενεργοποίηση"
+
+#: src/manage-group
+msgid "Enable"
+msgstr "Ενεργοποίηση"
+
+#: src/manage-group
+msgid "Play on Hover"
+msgstr "Αναπαραγωγή κατά την κατάδειξη"
+
+#: src/manage-group
+msgid "Size"
+msgstr "Μέγεθος"
+
+#: src/manage-group
+msgid "Gap"
+msgstr "Κενό"
+
+#: src/manage-group
+msgid "Column Gap"
+msgstr "Κενό στηλών"
+
+#: src/manage-group
+msgid "Inside"
+msgstr "Μέσα"
+
+#: src/manage-group
+msgid "Outside"
+msgstr "Έξω"
+
+#: src/manage-group
+msgid "Attached videos"
+msgstr "Συνημμένα βίντεο"
+
+#: src/manage-group
+msgid "These reels will be shown in this reel widget"
+msgstr "Αυτά τα reels θα εμφανίζονται σε αυτό το widget"
+
+#: src/manage-group
+msgid "Drag to Sort"
+msgstr "Σύρετε για ταξινόμηση"
+
+#: src/manage-group
+msgid "All reels"
+msgstr "Όλα τα reels"
+
+#: src/manage-group
+msgid "Choose reels to attach in this widget"
+msgstr "Επιλέξτε reels για προσθήκη σε αυτό το widget"
+
+#: src/manage-group
+msgid "Search reels..."
+msgstr "Αναζήτηση reels..."
+
+#: src/manage-group
+msgid "No reels are available to add."
+msgstr "Δεν υπάρχουν διαθέσιμα reels για προσθήκη."
+
+#: src/manage-group
+msgid "Click to add this reel"
+msgstr "Κάντε κλικ για προσθήκη αυτού του reel"
+
+#: src/manage-group
+msgid "Reel #%d"
+msgstr "Reel #%d"
+
+#: src/manage-group
+msgid "Edit Story"
+msgstr "Επεξεργασία reel"
+
+#: src/manage-group
+msgid "Remove Story"
+msgstr "Αφαίρεση reel"
+
+#: src/manage-group
+msgid "Close preview"
+msgstr "Κλείσιμο προεπισκόπησης"
+
+#: src/manage-group
+msgid "Disable Preview"
+msgstr "Απενεργοποίηση προεπισκόπησης"
+
+#: src/manage-group
+msgid "No preview available"
+msgstr "Δεν υπάρχει διαθέσιμη προεπισκόπηση"
+
+#: src/manage-group
+msgid "No reels available for preview."
+msgstr "Δεν υπάρχουν διαθέσιμα reels για προεπισκόπηση."
+
+#: src/manage-group
+msgid "No media"
+msgstr "Χωρίς πολυμέσα"
+
+#: src/manage-group
+msgid "Reel preview"
+msgstr "Προεπισκόπηση reel"
+
+#: src/manage-group
+msgid "YouTube preview"
+msgstr "Προεπισκόπηση YouTube"
+
+#: src/manage-group
+msgid "Vimeo preview"
+msgstr "Προεπισκόπηση Vimeo"
+
+#: src/manage-group
+msgid "Invalid YouTube video"
+msgstr "Μη έγκυρο βίντεο YouTube"
+
+#: src/manage-group
+msgid "Invalid Vimeo video"
+msgstr "Μη έγκυρο βίντεο Vimeo"
+
+#: src/manage-group
+msgid "This is simply a"
+msgstr "Αυτό είναι απλώς μια"
+
+#: src/manage-group
+msgid "representation intended to show how the preview will appear to end users."
+msgstr "οπτική αναπαράσταση για το πώς θα εμφανίζεται η προεπισκόπηση στους τελικούς χρήστες."
+
+#: src/manage-group
+msgid "No reels have been added to this widget yet. Select some from the list to get started."
+msgstr "Δεν έχουν προστεθεί ακόμη reels σε αυτό το widget. Επιλέξτε μερικά από τη λίστα για να ξεκινήσετε."
+
+#: src/manage-group
+msgid "Use Global Setting (Default)"
+msgstr "Χρήση γενικής ρύθμισης (Προεπιλογή)"
+
+#: src/manage-group
+msgid "Always Hide Out-of-Stock"
+msgstr "Πάντα απόκρυψη εξαντλημένων"
+
+#: src/manage-group
+msgid "Never Hide Out-of-Stock"
+msgstr "Ποτέ απόκρυψη εξαντλημένων"
+
+#: src/manage-group
+msgid "Storefront: Reels with sold-out items are hidden"
+msgstr "Κατάστημα: Τα reels με εξαντλημένα προϊόντα αποκρύπτονται"
+
+#: src/manage-group
+msgid "Storefront: Sold-out cards are hidden from reels"
+msgstr "Κατάστημα: Οι εξαντλημένες κάρτες αποκρύπτονται από τα reels"
+
+#: src/manage-group
+msgid "Storefront: Cards hidden if any item is sold out"
+msgstr "Κατάστημα: Οι κάρτες αποκρύπτονται εάν κάποιο προϊόν έχει εξαντληθεί"
+
+#: src/manage-group
+msgid "Storefront: Sold-out items show disabled button"
+msgstr "Κατάστημα: Τα εξαντλημένα προϊόντα εμφανίζουν ανενεργό κουμπί"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out cards hidden"
+msgstr "Κατάστημα: Όλα τα reels ορατά, οι εξαντλημένες κάρτες αποκρύπτονται"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, cards hidden if sold out"
+msgstr "Κατάστημα: Όλα τα reels ορατά, οι κάρτες αποκρύπτονται αν εξαντληθούν"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out items show disabled button"
+msgstr "Κατάστημα: Όλα τα reels ορατά, τα εξαντλημένα εμφανίζουν ανενεργό κουμπί"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "(opens in a new tab)"
+msgstr "(ανοίγει σε νέα καρτέλα)"
+
+#: src/pages/Settings.tsx
+msgid "Automatically display linked reels on WooCommerce product pages by default."
+msgstr "Αυτόματη εμφάνιση των συνδεδεμένων reels στις σελίδες προϊόντων WooCommerce από προεπιλογή."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Change store default"
+msgstr "Αλλαγή προεπιλογής καταστήματος"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Choose reels and order"
+msgstr "Επιλογή reels και σειράς"
+
+#: includes/product-reels/product-editor/class-template.php
+msgid "Choose whether and where this product’s reels show on its page, and which ones in what order."
+msgstr "Επιλέξτε αν και πού εμφανίζονται τα reels αυτού του προϊόντος στη σελίδα του, και ποια με ποια σειρά."
+
+#: src/pages/Settings.tsx
+msgid "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults."
+msgstr "Προεπιλεγμένες ρυθμίσεις εμφάνισης για reels που συνδέονται με προϊόντα WooCommerce. Μεμονωμένα προϊόντα μπορούν να παρακάμψουν αυτές τις προεπιλογές."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Display"
+msgstr "Εμφάνιση"
+
+#: includes/product-reels/class-display.php
+msgid "Hide"
+msgstr "Απόκρυψη"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "More display options"
+msgstr "Περισσότερες επιλογές εμφάνισης"
+
+#: src/product-editor/index.tsx
+msgid "Move down"
+msgstr "Μετακίνηση κάτω"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move down: %s"
+msgstr "Μετακίνηση κάτω: %s"
+
+#: src/product-editor/index.tsx
+msgid "Move up"
+msgstr "Μετακίνηση πάνω"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move up: %s"
+msgstr "Μετακίνηση πάνω: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No ReelsWP reels link to this product yet."
+msgstr "Δεν έχουν συνδεθεί ακόμη reels ReelsWP με αυτό το προϊόν."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No media, not shown"
+msgstr "Χωρίς πολυμέσα, δεν εμφανίζεται"
+
+#: includes/product-reels/class-products-list.php
+msgid "Off (store default)"
+msgstr "Ανενεργό (προεπιλογή καταστήματος)"
+
+#: includes/product-reels/class-display.php src/pages/Settings.tsx
+msgid "Playback"
+msgstr "Αναπαραγωγή"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product ID."
+msgstr "ID προϊόντος."
+
+#: src/pages/Settings.tsx
+msgid "Product Page Reels"
+msgstr "Reels στη σελίδα προϊόντος"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product not found."
+msgstr "Το προϊόν δεν βρέθηκε."
+
+#: includes/product-reels/class-renderer.php
+msgid "Reel: %s"
+msgstr "Reel: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Reels"
+msgstr "Reels"
+
+#: includes/product-reels/class-product-metabox.php includes/product-reels/class-products-list.php includes/product-reels/product-editor/class-template.php
+msgid "ReelsWP Reels"
+msgstr "ReelsWP Reels"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "ReelsWP shortcodes and blocks may still show reels depending on placement rules."
+msgstr "Τα shortcodes και τα blocks του ReelsWP μπορεί να εξακολουθούν να εμφανίζουν reels ανάλογα με τους κανόνες τοποθέτησης."
+
+#: src/pages/Settings.tsx
+msgid "Select playback"
+msgstr "Επιλογή αναπαραγωγής"
+
+#: src/pages/Settings.tsx
+msgid "Select position"
+msgstr "Επιλογή θέσης"
+
+#: includes/product-reels/class-display.php
+msgid "Show"
+msgstr "Εμφάνιση"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Show all linked reels"
+msgstr "Εμφάνιση όλων των συνδεδεμένων reels"
+
+#: includes/product-reels/class-display.php
+msgid "Show on this product"
+msgstr "Εμφάνιση σε αυτό το προϊόν"
+
+#: src/pages/Settings.tsx
+msgid "Show reels on product pages"
+msgstr "Εμφάνιση reels στις σελίδες προϊόντων"
+
+#: includes/product-reels/class-display.php
+msgid "Shown"
+msgstr "Εμφανίζεται"
+
+#: includes/product-reels/class-products-list.php
+msgid "Shown (store default off)"
+msgstr "Εμφανίζεται (η προεπιλογή καταστήματος είναι ανενεργή)"
+
+#: includes/product-reels/class-display.php
+msgid "Store default (%s)"
+msgstr "Προεπιλογή καταστήματος (%s)"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Tag this product in a reel"
+msgstr "Επισήμανση αυτού του προϊόντος σε reel"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Tap to play"
+msgstr "Πατήστε για αναπαραγωγή"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the Add to cart button"
+msgstr "Κάτω από το κουμπί Προσθήκη στο καλάθι"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the product images"
+msgstr "Κάτω από τις εικόνες του προϊόντος"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "View on product page"
+msgstr "Προβολή στη σελίδα προϊόντος"
+
+#: includes/product-reels/class-product-meta.php
+msgid "Whether, where, and how ReelsWP reels show on this product page; \"default\" follows ReelsWP > Settings."
+msgstr "Αν, πού και πώς εμφανίζονται τα reels ReelsWP σε αυτή τη σελίδα προϊόντος· το \"default\" ακολουθεί τις Ρυθμίσεις του ReelsWP."
+
+#: includes/product-reels/class-product-meta.php
+msgid "Which ReelsWP reels show on this product page, and their order."
+msgstr "Ποια reels ReelsWP εμφανίζονται σε αυτή τη σελίδα προϊόντος και η σειρά τους."
+
+#: includes/product-reels/class-products-list.php
+msgid "— No change —"
+msgstr "— Καμία αλλαγή —"
+
+#: includes/product-reels/class-products-list.php
+msgid "%d reel"
+msgid_plural "%d reels"
+msgstr[0] "%d reel"
+msgstr[1] "%d reels"
+
+#: src/product-editor/block.json
+msgid "Set whether and where ReelsWP reels show on this product page, and choose and order them."
+msgstr "Επιλέξτε αν και πού εμφανίζονται τα reels ReelsWP σε αυτή τη σελίδα προϊόντος, και επιλέξτε και ταξινομήστε τα."
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce Inactive"
+msgstr "Ανενεργό WC"
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce is not active."
+msgstr "Το WooCommerce δεν είναι ενεργό."
+
+#: src/pages/Settings.tsx
+msgid "Please install and activate WooCommerce to enable product page reels."
+msgstr "Εγκαταστήστε και ενεργοποιήστε το WooCommerce για να ενεργοποιήσετε τα Reels στη σελίδα προϊόντος."

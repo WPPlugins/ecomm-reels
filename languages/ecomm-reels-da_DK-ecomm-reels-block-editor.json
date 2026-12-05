@@ -1,0 +1,21 @@
+{
+  "translation-revision-date": "2026-03-12 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "da_DK",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "Failed to fetch reel groups.": ["Kunne ikke hente reel-grupper."],
+      "Select a Group": ["Vælg en gruppe"],
+      "No matches": ["Ingen resultater"],
+      "No groups found": ["Ingen grupper fundet"],
+      "Reel Group": ["Reel-gruppe"],
+      "The selected reel group will be visible on the live page. Please save and view the page to see the final result.": [
+        "Den valgte reel-gruppe vil være synlig på live-siden. Gem venligst siden, og vis den for at se det endelige resultat."
+      ]
+    }
+  }
+}

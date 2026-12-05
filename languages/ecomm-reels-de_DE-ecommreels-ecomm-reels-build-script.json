@@ -1,0 +1,1090 @@
+{
+  "translation-revision-date": "2026-03-11 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "de_DE",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "%d reels deleted successfully!": [
+        "%d Reels wurden erfolgreich gelöscht!"
+      ],
+      "%d reels failed to delete.": [
+        "%d Reels konnten nicht gelöscht werden."
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "%d Video(s) werden möglicherweise in Safari auf iOS/macOS nicht zuverlässig abgespielt. Empfohlenes Format: MP4 (H.264/AAC)."
+      ],
+      "Action": [
+        "Aktion"
+      ],
+      "Add": [
+        "Hinzufügen"
+      ],
+      "Active": [
+        "Aktiv"
+      ],
+      "Add Custom Link": [
+        "Benutzerdefinierten Link hinzufügen"
+      ],
+      "Custom Videos": [
+        "Benutzerdefinierte Videos"
+      ],
+      "Add Another": [
+        "Weiteres hinzufügen"
+      ],
+      "Add Hosted Videos": [
+        "Gehostete Videos hinzufügen"
+      ],
+      "Add Reel": [
+        "Reel hinzufügen"
+      ],
+      "Add Videos": [
+        "Videos hinzufügen"
+      ],
+      "Add Vimeo Videos": [
+        "Vimeo-Videos hinzufügen"
+      ],
+      "Tag Products": [
+        "Produkte taggen"
+      ],
+      "All Reels": [
+        "Alle Reels"
+      ],
+      "All Widgets": [
+        "Alle Widgets"
+      ],
+      "All reels": [
+        "Alle Reels"
+      ],
+      "Autoplay": [
+        "Automatische Wiedergabe"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "Möchtest du %d Reels wirklich entfernen?"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "Möchtest du dieses Reel wirklich entfernen?"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "Bist du sicher, dass du diese Datei entfernen möchtest?"
+      ],
+      "Attached videos": [
+        "Verknüpfte Videos"
+      ],
+      "A valid url is required!": [
+        "Eine gültige URL ist erforderlich!"
+      ],
+      "Back": [
+        "Zurück"
+      ],
+      "Border Color": [
+        "Rahmenfarbe"
+      ],
+      "Border Radius": [
+        "Eckenabrundung"
+      ],
+      "Border Width": [
+        "Rahmenbreite"
+      ],
+      "Breadcrumb": [
+        "Brotkrumenpfad"
+      ],
+      "Button Text": [
+        "Button-Text"
+      ],
+      "Button text is required!": [
+        "Button-Text ist erforderlich!"
+      ],
+      "Campaign Name": [
+        "Kampagnenname"
+      ],
+      "Campaign name is required!": [
+        "Kampagnenname ist erforderlich!"
+      ],
+      "Choose from Media": [
+        "Aus Medien auswählen"
+      ],
+      "Choose reels to attach in this widget": [
+        "Wähle Reels aus, die diesem Widget hinzugefügt werden sollen"
+      ],
+      "Circle": [
+        "Kreis"
+      ],
+      "Classic": [
+        "Klassisch"
+      ],
+      "Click here to upload videos": [
+        "Hier klicken, um Videos hochzuladen"
+      ],
+      "Click to add this reel": [
+        "Klicken, um dieses Reel hinzuzufügen"
+      ],
+      "Click or Drag and drop files here": [
+        "Klicke hier oder ziehe Dateien per Drag-and-drop hierher"
+      ],
+      "Clear": [
+        "Löschen"
+      ],
+      "Close preview": [
+        "Vorschau schließen"
+      ],
+      "Close dialog": [
+        "Dialog schließen"
+      ],
+      "Close upload source picker": [
+        "Auswahl für Upload-Quelle schließen"
+      ],
+      "Copied!": [
+        "Kopiert!"
+      ],
+      "Copy": [
+        "Kopieren"
+      ],
+      "Create Widget": [
+        "Widget erstellen"
+      ],
+      "Group created successfully!": [
+        "Gruppe erfolgreich erstellt!"
+      ],
+      "Reel deleted successfully!": [
+        "Reel erfolgreich gelöscht!"
+      ],
+      "Invalid product.": [
+        "Ungültiges Produkt."
+      ],
+      "Product added to cart!": [
+        "Produkt wurde zum Warenkorb hinzugefügt!"
+      ],
+      "Failed to add to cart: %s": [
+        "Hinzufügen zum Warenkorb fehlgeschlagen: %s"
+      ],
+      "Failed to add to cart. Please try again.": [
+        "Hinzufügen zum Warenkorb fehlgeschlagen. Bitte versuche es erneut."
+      ],
+      "Changes saved successfully!": [
+        "Änderungen erfolgreich gespeichert!"
+      ],
+      "Group deleted successfully!": [
+        "Gruppe erfolgreich gelöscht!"
+      ],
+      "Failed to delete group.": [
+        "Gruppe konnte nicht gelöscht werden."
+      ],
+      "Story updated successfully!": [
+        "Story erfolgreich aktualisiert!"
+      ],
+      "Story created successfully!": [
+        "Story erfolgreich erstellt!"
+      ],
+      "Please enter valid numbers.": [
+        "Bitte gib gültige Zahlen ein."
+      ],
+      "Settings updated successfully.": [
+        "Einstellungen erfolgreich aktualisiert."
+      ],
+      "useVideoPlayer must be used inside PublicStoryContext": [
+        "useVideoPlayer muss innerhalb von PublicStoryContext verwendet werden"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "Erstelle unendliche, automatisch scrollende Video-Playlists mit der Marquee-Layoutvorlage für endlose Interaktion!"
+      ],
+      "Customization": [
+        "Anpassung"
+      ],
+      "Customize title appearance": [
+        "Titelaussehen anpassen"
+      ],
+      "Customize your widget however you like": [
+        "Passe dein Widget nach Belieben an"
+      ],
+      "custom-class": [
+        "benutzerdefinierte-klasse"
+      ],
+      "Custom class": [
+        "Benutzerdefinierte Klasse"
+      ],
+      "Dashboard": [
+        "Dashboard"
+      ],
+      "Delete Group": [
+        "Gruppe löschen"
+      ],
+      "Delete": [
+        "Löschen"
+      ],
+      "Delete Selected": [
+        "Ausgewählte löschen"
+      ],
+      "Disable Preview": [
+        "Vorschau deaktivieren"
+      ],
+      "Documentation": [
+        "Dokumentation"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "Zeige Reels in einem gestapelten Layout für ein interaktives und shoppbares Videoerlebnis an!"
+      ],
+      "Edit Reel": [
+        "Reel bearbeiten"
+      ],
+      "Edit Story": [
+        "Reel bearbeiten"
+      ],
+      "Enter group title": [
+        "Titel eingeben"
+      ],
+      "Enter reel title": [
+        "Reel-Titel eingeben"
+      ],
+      "e.g Buy Now": [
+        "z. B. Jetzt kaufen"
+      ],
+      "e.g https://example.com": [
+        "z. B. https://example.com"
+      ],
+      "e.g Summer sale": [
+        "z. B. Sommerverkauf"
+      ],
+      "Widget Name": [
+        "Widget-Name"
+      ],
+      "Group": [
+        "Gruppe"
+      ],
+      "Gap": [
+        "Abstand"
+      ],
+      "Hover Effect": [
+        "Hover-Effekt"
+      ],
+      "Horizontal": [
+        "Horizontal"
+      ],
+      "Hosted Videos": [
+        "Gehostete Videos"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "Füge Videos hinzu, die auf externem Speicher oder CDNs gehostet werden, indem du einfach die Video-URL angibst. So wird eine schnelle und flexible Wiedergabe in deinen Reels ermöglicht."
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "Steuere, ob Produktbewertungen sichtbar sind oder nicht, damit du deine Reels sauber halten oder Kundenfeedback hervorheben kannst."
+      ],
+      "Drag to Sort": [
+        "Ziehen zum Sortieren"
+      ],
+      "Enable": [
+        "Aktivieren"
+      ],
+      "Play on Hover": [
+        "Bei Hover abspielen"
+      ],
+      "Inside": [
+        "Innen"
+      ],
+      "Outside": [
+        "Außen"
+      ],
+      "Drop files here...": [
+        "Dateien hier ablegen..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "Aktiviere die automatische Wiedergabe für Videos auf deinen Produkten und Seiten, um sofort die Aufmerksamkeit der Nutzer zu gewinnen!"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "Ordne deine leistungsstärksten Reels ganz einfach neu an, damit deine Inhalte frisch und in der richtigen Reihenfolge bleiben!"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "Blende Aufrufzahlen aus, um Ablenkungen zu vermeiden und ein saubereres, fokussierteres visuelles Erlebnis zu bieten!"
+      ],
+      "Layout": [
+        "Layout"
+      ],
+      "Left": [
+        "Links"
+      ],
+      "Right": [
+        "Rechts"
+      ],
+      "Initial Page Load": [
+        "Beim Laden der Seite"
+      ],
+      "After Some Time": [
+        "Nach Zeitverzögerung"
+      ],
+      "After Scrolling Distance": [
+        "Nach Scroll-Distanz"
+      ],
+      "Manage Widget": [
+        "Widget verwalten"
+      ],
+      "Media library is not available.": [
+        "Die Mediathek ist nicht verfügbar."
+      ],
+      "Modern": [
+        "Modern"
+      ],
+      "Multiple Videos": [
+        "Mehrere Videos"
+      ],
+      "Multiple Links": [
+        "Mehrere Links"
+      ],
+      "No preview available": [
+        "Keine Vorschau verfügbar"
+      ],
+      "No reels are available to add.": [
+        "Keine Reels zum Hinzufügen verfügbar."
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "Diesem Widget wurden noch keine Reels hinzugefügt. Wähle links einige aus, um zu beginnen."
+      ],
+      "No reels available for preview.": [
+        "Keine Reels für die Vorschau verfügbar."
+      ],
+      "No Stats available for this group": [
+        "Für diese Gruppe sind keine Statistiken verfügbar"
+      ],
+      "No": [
+        "Nein"
+      ],
+      "No Video": [
+        "Kein Video"
+      ],
+      "No.": [
+        "Nr."
+      ],
+      "None": [
+        "Keine"
+      ],
+      "Ok": [
+        "OK"
+      ],
+      "Open in new tab": [
+        "In neuem Tab öffnen"
+      ],
+      "Overlay": [
+        "Overlay"
+      ],
+      "Only Title": [
+        "Nur Titel"
+      ],
+      "Play with Sound": [
+        "Mit Ton abspielen"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "In der Vorschau standardmäßig mit Ton abspielen. Besucher können den Ton während des Anschauens jederzeit stummschalten oder wieder aktivieren."
+      ],
+      "Product thumbnail": [
+        "Produkt-Vorschaubild"
+      ],
+      "Product": [
+        "Produkt"
+      ],
+      "Products": [
+        "Produkte"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Preview": [
+        "Vorschau"
+      ],
+      "Preview Reel": [
+        "Reel-Vorschau"
+      ],
+      "Rectangle": [
+        "Rechteck"
+      ],
+      "View Limit": [
+        "Aufrufbeschränkung"
+      ],
+      "Rate Us": [
+        "Bewerte uns"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "View Count Settings": [
+        "Einstellungen für die Anzahl der Aufrufe"
+      ],
+      "Link": [
+        "Link"
+      ],
+      "Links": [
+        "Links"
+      ],
+      "Reel preview": [
+        "Reel-Vorschau"
+      ],
+      "Reel Widgets": [
+        "Reel-Widgets"
+      ],
+      "Remove Reel": [
+        "Reel entfernen"
+      ],
+      "Remove Story": [
+        "Reel entfernen"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "visuelle Darstellung, die zeigt, wie die Vorschau für Endbenutzer aussieht."
+      ],
+      "Save": [
+        "Speichern"
+      ],
+      "Search products...": [
+        "Produkte suchen..."
+      ],
+      "Search reels...": [
+        "Reels suchen..."
+      ],
+      "Search widgets...": [
+        "Widgets suchen..."
+      ],
+      "Size": [
+        "Größe"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "Präsentiere Reels in einer Popup-Ansicht, um Aufmerksamkeit zu gewinnen und überall auf deiner Website ein immersives Videoerlebnis zu bieten!"
+      ],
+      "Shape": [
+        "Form"
+      ],
+      "Play Icon Size": [
+        "Größe des Play-Icons"
+      ],
+      "Position": [
+        "Position"
+      ],
+      "Loop": [
+        "Wiederholen"
+      ],
+      "Title Color": [
+        "Titelfarbe"
+      ],
+      "Font size": [
+        "Schriftgröße"
+      ],
+      "Show Popup": [
+        "Popup anzeigen"
+      ],
+      "Delay (seconds)": [
+        "Verzögerung (Sekunden)"
+      ],
+      "Scroll (%)": [
+        "Scroll (%)"
+      ],
+      "Hover effect": [
+        "Hover-Effekt"
+      ],
+      "Reel #%d": [
+        "Reel #%d"
+      ],
+      "No media": [
+        "Keine Medien"
+      ],
+      "Align Left": [
+        "Linksbündig"
+      ],
+      "Align Center": [
+        "Zentriert"
+      ],
+      "Align Right": [
+        "Rechtsbündig"
+      ],
+      "Hidden": [
+        "Ausgeblendet"
+      ],
+      "Alignment": [
+        "Ausrichtung"
+      ],
+      "Column Gap": [
+        "Spaltenabstand"
+      ],
+      "Vimeo preview": [
+        "Vimeo-Vorschau"
+      ],
+      "Show Add to Cart": [
+        "In den Warenkorb anzeigen"
+      ],
+      "Show Play Button": [
+        "Play-Button anzeigen"
+      ],
+      "Show Ratings": [
+        "Bewertungen anzeigen"
+      ],
+      "Show Views": [
+        "Aufrufe anzeigen"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "Zeige auf deinem markierten Produkt eine gut sichtbare Schaltfläche „Zum Warenkorb hinzufügen“, um schnelle Käufe zu fördern und die Conversion zu steigern."
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "Schalte die Möglichkeit frei, mehrere benutzerdefinierte Links hinzuzufügen und Nutzer nahtlos von den Videos zu deinen Seiten weiterzuleiten!"
+      ],
+      "Select image or video files": [
+        "Bild- oder Videodateien auswählen"
+      ],
+      "Select Products": [
+        "Produkte auswählen"
+      ],
+      "Select video": [
+        "Video auswählen"
+      ],
+      "Select videos": [
+        "Videos auswählen"
+      ],
+      "Select all": [
+        "Alle auswählen"
+      ],
+      "Settings": [
+        "Einstellungen"
+      ],
+      "Short Code": [
+        "Shortcode"
+      ],
+      "Side Panel": [
+        "Seitenleiste"
+      ],
+      "Something went wrong. Please try again later!": [
+        "Etwas ist schiefgelaufen. Bitte versuche es später erneut!"
+      ],
+      "Something went wrong. Try again later!": [
+        "Etwas ist schiefgelaufen. Bitte versuche es später erneut!"
+      ],
+      "Something went wrong. Please try again.": [
+        "Etwas ist schiefgelaufen. Bitte versuche es erneut."
+      ],
+      "Statistics": [
+        "Statistiken"
+      ],
+      "Story Title": [
+        "Story-Titel"
+      ],
+      "Click": [
+        "Klick"
+      ],
+      "Styles": [
+        "Stile"
+      ],
+      "This is simply a": [
+        "Dies ist lediglich eine"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "Schalte Vorschauen aus, um ein saubereres Erscheinungsbild und ein fokussierteres Browsing-Erlebnis zu erhalten!"
+      ],
+      "Template": [
+        "Template"
+      ],
+      "These reels will be shown in this reel widget": [
+        "Diese Reels werden in diesem Widget angezeigt"
+      ],
+      "Thumbnail": [
+        "Vorschaubild"
+      ],
+      "Time Interval (minutes)": [
+        "Zeitintervall (Minuten)"
+      ],
+      "Total View": [
+        "Gesamtaufrufe"
+      ],
+      "Unable to load settings. Please try again.": [
+        "Einstellungen konnten nicht geladen werden. Bitte versuche es erneut."
+      ],
+      "Update Reel": [
+        "Reel aktualisieren"
+      ],
+      "Update Stories": [
+        "Stories aktualisieren"
+      ],
+      "Upload": [
+        "Hochladen"
+      ],
+      "Upload image": [
+        "Bild hochladen"
+      ],
+      "Upload video": [
+        "Video hochladen"
+      ],
+      "Upload another video": [
+        "Weiteres Video hochladen"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "Aus der Mediathek hochladen oder Vimeo-Links einfügen."
+      ],
+      "Upload videos": [
+        "Videos hochladen"
+      ],
+      "Upgrade to Pro": [
+        "Auf Pro upgraden"
+      ],
+      "Url": [
+        "URL"
+      ],
+      "Add to cart": [
+        "In den Warenkorb"
+      ],
+      "Adding...": [
+        "Wird hinzugefügt..."
+      ],
+      "View cart": [
+        "Warenkorb ansehen"
+      ],
+      "Use this file": [
+        "Diese Datei verwenden"
+      ],
+      "Vertical": [
+        "Vertikal"
+      ],
+      "marquee": [
+        "Marquee"
+      ],
+      "carousel": [
+        "Karussell"
+      ],
+      "grid": [
+        "Raster"
+      ],
+      "popup": [
+        "Popup"
+      ],
+      "stacked": [
+        "Gestapelt"
+      ],
+      "zoom in": [
+        "Heranzoomen"
+      ],
+      "zoom out": [
+        "Herauszoomen"
+      ],
+      "Vimeo Videos": [
+        "Vimeo-Videos"
+      ],
+      "Vimeo thumbnail preview": [
+        "Vimeo-Miniaturbild-Vorschau"
+      ],
+      "Vimeo video preview": [
+        "Vimeo-Video-Vorschau"
+      ],
+      "Vimeo video": [
+        "Vimeo-Video"
+      ],
+      "Invalid Vimeo URL": [
+        "Ungültige Vimeo-URL"
+      ],
+      "Invalid Vimeo video": [
+        "Ungültiges Vimeo-Video"
+      ],
+      "Play video": [
+        "Video abspielen"
+      ],
+      "Pause video": [
+        "Video pausieren"
+      ],
+      "No products are available to add.": [
+        "Es sind keine Produkte zum Hinzufügen verfügbar."
+      ],
+      "Product #%d": [
+        "Produkt #%d"
+      ],
+      "No file selected.": [
+        "Keine Datei ausgewählt."
+      ],
+      "Please add valid video URLs.": [
+        "Bitte füge gültige Video-URLs hinzu."
+      ],
+      "Please add valid Vimeo video URLs.": [
+        "Bitte füge gültige Vimeo-Video-URLs hinzu."
+      ],
+      "Custom Video URL": [
+        "Benutzerdefinierte Video-URL"
+      ],
+      "Custom Video URLs": [
+        "Benutzerdefinierte Video-URLs"
+      ],
+      "For smooth playback across all browsers, use MP4 video URLs.": [
+        "Verwende MP4-Video-URLs für eine reibungslose Wiedergabe in allen Browsern."
+      ],
+      "Video URL %d": [
+        "Video-URL %d"
+      ],
+      "https://example.com/my-custom-video-url.mp4": [
+        "https://example.com/my-custom-video-url.mp4"
+      ],
+      "https://vimeo.com/123456789": [
+        "https://vimeo.com/123456789"
+      ],
+      "Remove Hosted URL %d": [
+        "Gehostete URL %d entfernen"
+      ],
+      "Remove Vimeo URL %d": [
+        "Vimeo-URL %d entfernen"
+      ],
+      "Enter a valid video URL.": [
+        "Gib eine gültige Video-URL ein."
+      ],
+      "Enter a valid Vimeo video URL.": [
+        "Gib eine gültige Vimeo-Video-URL ein."
+      ],
+      "Continue": [
+        "Weiter"
+      ],
+      "Add Vimeo video links": [
+        "Vimeo-Videolinks hinzufügen"
+      ],
+      "Yes": [
+        "Ja"
+      ],
+      "You did not create any reel group yet!": [
+        "Du hast noch keine Reel-Gruppe erstellt!"
+      ],
+      "You did not have any reel yet.": [
+        "Du hast noch kein Reel."
+      ],
+      "You did not select any product!": [
+        "Du hast kein Produkt ausgewählt!"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "Du hast ungespeicherte Änderungen. Möchtest du diese Seite verlassen, ohne zu speichern?"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "Biete mit vertikal scrollenden Reels in deinem Widget ein Mobile-First-Erlebnis für bessere Interaktion und unendliches Scrollen!"
+      ],
+      "Slide Direction": [
+        "Slide-Richtung"
+      ],
+      "Appearance": [
+        "Erscheinungsbild"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "Verleihe der Produktkarte deines Reels ein schlankes, modernes Aussehen, das frisch, sauber und visuell ansprechend wirkt."
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "Verleihe der Produktkarte deines Reels ein zeitloses, klassisches Aussehen, das vertraut, einfach und leicht wiederzuerkennen ist."
+      ],
+      "Add YouTube Shorts links": [
+        "YouTube-Shorts-Links hinzufügen"
+      ],
+      "Youtube Shorts URL": [
+        "YouTube-Shorts-URL"
+      ],
+      "Add YouTube Shorts": [
+        "YouTube Shorts hinzufügen"
+      ],
+      "Youtube Shorts": [
+        "YouTube Shorts"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "Integrieren Sie YouTube Shorts ganz einfach, indem Sie die Video-URL angeben. So ist eine nahtlose Wiedergabe in Ihren Reels möglich und die Interaktion mit Kurzvideos steigt."
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "Bist du sicher, dass du dieses Widget löschen möchtest?"
+      ],
+      "View Count Rate Limiting": [
+        "Aufrufbeschränkung"
+      ],
+      "Out-of-Stock Visibility": [
+        "Bestandssichtbarkeit"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "Einstellungen konnten nicht geladen werden. Bitte aktualisiere die Seite und versuche es erneut."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "Verhindere verfälschte Statistiken, indem du begrenzt, wie oft Videoaufrufe pro Benutzer gezählt werden."
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "Maximale Anzahl an Aufrufen, bevor eine Abklingzeit beginnt."
+      ],
+      "views": [
+        "Aufrufe"
+      ],
+      "Time Interval": [
+        "Zeitintervall"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "Wartezeit, bevor ein weiterer Aufruf desselben Benutzers gezählt wird."
+      ],
+      "minutes": [
+        "Minuten"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "Blende Video-Reels automatisch aus, wenn markierte Produkte ausverkauft sind, oder zeige ausverkaufte Artikel mit deaktiviertem Button an, um deinen Shop aktuell zu halten."
+      ],
+      "Duplicate Widget": [
+        "Widget duplizieren"
+      ],
+      "Export Widget": [
+        "Widget exportieren"
+      ],
+      "Import Widget": [
+        "Widget importieren"
+      ],
+      "Delete Widget": [
+        "Widget löschen"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "Möchtest du dieses Widget wirklich löschen?"
+      ],
+      "Are you sure you want to delete this item?": [
+        "Möchtest du dieses Element wirklich löschen?"
+      ],
+      "Widget deleted successfully!": [
+        "Widget erfolgreich gelöscht!"
+      ],
+      "Failed to delete widget.": [
+        "Widget konnte nicht gelöscht werden."
+      ],
+      "Group duplicated successfully!": [
+        "Gruppe erfolgreich dupliziert!"
+      ],
+      "Failed to duplicate group.": [
+        "Gruppe konnte nicht dupliziert werden."
+      ],
+      "Widget exported successfully!": [
+        "Widget erfolgreich exportiert!"
+      ],
+      "Failed to export widget.": [
+        "Widget konnte nicht exportiert werden."
+      ],
+      "Widget imported successfully!": [
+        "Widget erfolgreich importiert!"
+      ],
+      "Failed to import widget.": [
+        "Widget konnte nicht importiert werden."
+      ],
+      "Import Reel Widget": [
+        "Reel-Widget importieren"
+      ],
+      "Choose a JSON file or drag it here": [
+        "JSON-Datei auswählen oder hierher ziehen"
+      ],
+      "Exported from ReelsWP Pro": [
+        "Exportiert aus ReelsWP Pro"
+      ],
+      "Please upload a valid .json file.": [
+        "Bitte lade eine gültige .json-Datei hoch."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "Ungültiges Dateiformat. Dies ist kein gültiger ReelsWP Pro-Export."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "Versionskonflikt: Die Datei wurde aus ReelsWP Pro v%1$s exportiert, diese Website nutzt jedoch v%2$s. Bitte aktualisiere ReelsWP Pro auf beiden Websites."
+      ],
+      "Change File": [
+        "Datei ändern"
+      ],
+      "reel": [
+        "Reel"
+      ],
+      "reels": [
+        "Reels"
+      ],
+      "Ready to import.": [
+        "Bereit zum Import."
+      ],
+      "Update Media Domain": [
+        "Medien-Domain aktualisieren"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "Quelldomain für selbst gehostete Videos und Thumbnails ersetzen"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "Quelldomain (z. B. https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "Zieldomain (z. B. https://newsite.com)"
+      ],
+      "Update All": [
+        "Alle aktualisieren"
+      ],
+      "Updated %d media URL(s).": [
+        "%d Medien-URL(s) aktualisiert."
+      ],
+      "Review Media URLs": [
+        "Medien-URLs überprüfen"
+      ],
+      "Video URL": [
+        "Video-URL"
+      ],
+      "Thumbnail URL": [
+        "Thumbnail-URL"
+      ],
+      "Cancel": [
+        "Abbrechen"
+      ],
+      "Importing...": [
+        "Importieren..."
+      ],
+      "Please enter valid domains.": [
+        "Bitte gib gültige Domains ein."
+      ],
+      "No widget data to import.": [
+        "Keine Widget-Daten zum Importieren vorhanden."
+      ],
+      "Failed to read JSON file.": [
+        "JSON-Datei konnte nicht gelesen werden."
+      ],
+      "Error reading file from disk.": [
+        "Fehler beim Lesen der Datei vom Datenträger."
+      ],
+      "Untitled Reel": [
+        "Unbenanntes Reel"
+      ],
+      "Visual Effects": [
+        "Visuelle Effekte"
+      ],
+      "Advanced Options": [
+        "Erweiterte Optionen"
+      ],
+      "Carousel": [
+        "Karussell"
+      ],
+      "Grid": [
+        "Raster"
+      ],
+      "Marquee": [
+        "Marquee"
+      ],
+      "Stacked": [
+        "Gestapelt"
+      ],
+      "Popup": [
+        "Popup"
+      ],
+      "Enable Dragging": [
+        "Verschieben aktivieren"
+      ],
+      "Infinite Loop": [
+        "Endlosschleife"
+      ],
+      "Interval (sec)": [
+        "Intervall (Sek.)"
+      ],
+      "Grayscale Side Cards": [
+        "Graustufen-Seitenkarten"
+      ],
+      "Reel Title": [
+        "Reel-Titel"
+      ],
+      "Lazy Load Videos": [
+        "Videos verzögert laden (Lazy Load)"
+      ],
+      "Background Color": [
+        "Hintergrundfarbe"
+      ],
+      "Stacked Buttons": [
+        "Tasten für Stapel-Modus"
+      ],
+      "Carousel Buttons": [
+        "Karussell-Buttons"
+      ],
+      "Button Colors": [
+        "Button-Farben"
+      ],
+      "Normal": [
+        "Normal"
+      ],
+      "Hover": [
+        "Hover"
+      ],
+      "Background": [
+        "Hintergrund"
+      ],
+      "Icon Color": [
+        "Icon-Farbe"
+      ],
+      "View Count Colors": [
+        "Farben des Aufrufzählers"
+      ],
+      "Text & Icon Color": [
+        "Text- und Icon-Farbe"
+      ],
+      "Button Shape": [
+        "Button-Form"
+      ],
+      "Disable": [
+        "Deaktivieren"
+      ],
+      "YouTube preview": [
+        "YouTube-Vorschau"
+      ],
+      "Invalid YouTube video": [
+        "Ungültiges YouTube-Video"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "Diesem Widget wurden noch keine Reels hinzugefügt. Wähle einige aus der Liste aus, um zu beginnen."
+      ],
+      "Use Global Setting (Default)": [
+        "Globale Einstellung verwenden (Standard)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "Nicht vorrätige immer ausblenden"
+      ],
+      "Never Hide Out-of-Stock": [
+        "Nicht vorrätige nie ausblenden"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "Shop: Reels mit ausverkauften Artikeln sind ausgeblendet"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "Shop: Ausverkaufte Karten sind in Reels ausgeblendet"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "Shop: Karten ausgeblendet, falls ein Artikel ausverkauft ist"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "Shop: Ausverkaufte Artikel zeigen deaktivierten Button"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "Shop: Alle Reels sichtbar, ausverkaufte Karten ausgeblendet"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "Shop: Alle Reels sichtbar, Karten bei Ausverkauf ausgeblendet"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "Shop: Alle Reels sichtbar, ausverkaufte Artikel zeigen deaktivierten Button"
+      ],
+      "Product Page Reels": [
+        "Produktseiten-Reels"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "Standard-Anzeigeeinstellungen für Reels, die mit WooCommerce-Produkten verknüpft sind. Einzelne Produkte können diese Standardwerte überschreiben."
+      ],
+      "Show reels on product pages": [
+        "Reels auf Produktseiten anzeigen"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "Zeigt verknüpfte Reels standardmäßig automatisch auf WooCommerce-Produktseiten an."
+      ],
+      "Select position": [
+        "Position auswählen"
+      ],
+      "Under the product images": [
+        "Unter den Produktbildern"
+      ],
+      "Under the Add to cart button": [
+        "Unter dem In-den-Warenkorb-Button"
+      ],
+      "Playback": [
+        "Wiedergabe"
+      ],
+      "Select playback": [
+        "Wiedergabe auswählen"
+      ],
+      "Tap to play": [
+        "Zum Abspielen tippen"
+      ],
+      "WooCommerce Inactive": [
+        "WC inaktiv"
+      ],
+      "WooCommerce is not active.": [
+        "WooCommerce ist nicht aktiv."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "Bitte installiere und aktiviere WooCommerce, um Produktseiten-Reels zu aktivieren."
+      ]
+    }
+  }
+}

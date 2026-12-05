@@ -1,0 +1,1090 @@
+{
+  "translation-revision-date": "2026-03-12 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "ru_RU",
+        "plural-forms": "nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;"
+      },
+      "%d reels deleted successfully!": [
+        "%d reels успешно удалено!"
+      ],
+      "%d reels failed to delete.": [
+        "Не удалось удалить %d reels."
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "%d видео может воспроизводиться ненадежно в Safari на iOS/macOS. Рекомендуемый формат: MP4 (H.264/AAC)."
+      ],
+      "Action": [
+        "Действие"
+      ],
+      "Add": [
+        "Добавить"
+      ],
+      "Active": [
+        "Активно"
+      ],
+      "Add Custom Link": [
+        "Добавить пользовательскую ссылку"
+      ],
+      "Custom Videos": [
+        "Пользовательские видео"
+      ],
+      "Add Another": [
+        "Добавить еще"
+      ],
+      "Add Hosted Videos": [
+        "Добавить размещенные видео"
+      ],
+      "Add Reel": [
+        "Добавить reel"
+      ],
+      "Add Videos": [
+        "Добавить видео"
+      ],
+      "Add Vimeo Videos": [
+        "Добавить видео Vimeo"
+      ],
+      "Tag Products": [
+        "Отметить товары"
+      ],
+      "All Reels": [
+        "Все reels"
+      ],
+      "All Widgets": [
+        "Все виджеты"
+      ],
+      "All reels": [
+        "Все рилсы"
+      ],
+      "Autoplay": [
+        "Автовоспроизведение"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "Вы уверены, что хотите удалить %d reels?"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "Вы уверены, что хотите удалить этот reel?"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "Вы уверены, что хотите удалить этот файл?"
+      ],
+      "Attached videos": [
+        "Прикрепленные видео"
+      ],
+      "A valid url is required!": [
+        "Требуется действительный URL!"
+      ],
+      "Back": [
+        "Назад"
+      ],
+      "Border Color": [
+        "Цвет рамки"
+      ],
+      "Border Radius": [
+        "Скругление углов"
+      ],
+      "Border Width": [
+        "Толщина рамки"
+      ],
+      "Breadcrumb": [
+        "Хлебные крошки"
+      ],
+      "Button Text": [
+        "Текст кнопки"
+      ],
+      "Button text is required!": [
+        "Текст кнопки обязателен!"
+      ],
+      "Campaign Name": [
+        "Название кампании"
+      ],
+      "Campaign name is required!": [
+        "Название кампании обязательно!"
+      ],
+      "Choose from Media": [
+        "Выбрать из медиатеки"
+      ],
+      "Choose reels to attach in this widget": [
+        "Выберите рилсы для прикрепления к этому виджету"
+      ],
+      "Circle": [
+        "Круг"
+      ],
+      "Classic": [
+        "Классика"
+      ],
+      "Click here to upload videos": [
+        "Нажмите здесь, чтобы загрузить видео"
+      ],
+      "Click to add this reel": [
+        "Нажмите, чтобы добавить этот рилс"
+      ],
+      "Click or Drag and drop files here": [
+        "Нажмите или перетащите файлы сюда"
+      ],
+      "Clear": [
+        "Очистить"
+      ],
+      "Close preview": [
+        "Закрыть предпросмотр"
+      ],
+      "Close dialog": [
+        "Закрыть диалог"
+      ],
+      "Close upload source picker": [
+        "Закрыть выбор источника загрузки"
+      ],
+      "Copied!": [
+        "Скопировано!"
+      ],
+      "Copy": [
+        "Копировать"
+      ],
+      "Create Widget": [
+        "Создать виджет"
+      ],
+      "Group created successfully!": [
+        "Группа успешно создана!"
+      ],
+      "Reel deleted successfully!": [
+        "Reel успешно удален!"
+      ],
+      "Invalid product.": [
+        "Недопустимый товар."
+      ],
+      "Product added to cart!": [
+        "Товар добавлен в корзину!"
+      ],
+      "Failed to add to cart: %s": [
+        "Не удалось добавить в корзину: %s"
+      ],
+      "Failed to add to cart. Please try again.": [
+        "Не удалось добавить в корзину. Пожалуйста, попробуйте еще раз."
+      ],
+      "Changes saved successfully!": [
+        "Изменения успешно сохранены!"
+      ],
+      "Group deleted successfully!": [
+        "Группа успешно удалена!"
+      ],
+      "Failed to delete group.": [
+        "Не удалось удалить группу."
+      ],
+      "Story updated successfully!": [
+        "Story успешно обновлена!"
+      ],
+      "Story created successfully!": [
+        "Story успешно создана!"
+      ],
+      "Please enter valid numbers.": [
+        "Пожалуйста, введите корректные числа."
+      ],
+      "Settings updated successfully.": [
+        "Настройки успешно обновлены."
+      ],
+      "useVideoPlayer must be used inside PublicStoryContext": [
+        "useVideoPlayer должен использоваться внутри PublicStoryContext"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "Создавайте бесконечные, автоматически прокручивающиеся видеоплейлисты с шаблоном макета Marquee для бесконечного вовлечения!"
+      ],
+      "Customization": [
+        "Настройка"
+      ],
+      "Customize title appearance": [
+        "Настроить вид заголовка"
+      ],
+      "Customize your widget however you like": [
+        "Настройте виджет по своему вкусу"
+      ],
+      "custom-class": [
+        "пользовательский-класс"
+      ],
+      "Custom class": [
+        "Пользовательский класс"
+      ],
+      "Dashboard": [
+        "Панель управления"
+      ],
+      "Delete Group": [
+        "Удалить группу"
+      ],
+      "Delete": [
+        "Удалить"
+      ],
+      "Delete Selected": [
+        "Удалить выбранное"
+      ],
+      "Disable Preview": [
+        "Отключить предпросмотр"
+      ],
+      "Documentation": [
+        "Документация"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "Показывайте reels в многослойном макете для интерактивного и удобного для покупок видеоопыта!"
+      ],
+      "Edit Reel": [
+        "Редактировать reel"
+      ],
+      "Edit Story": [
+        "Редактировать рилс"
+      ],
+      "Enter group title": [
+        "Введите название группы"
+      ],
+      "Enter reel title": [
+        "Введите название reel"
+      ],
+      "e.g Buy Now": [
+        "например, Купить сейчас"
+      ],
+      "e.g https://example.com": [
+        "например, https://example.com"
+      ],
+      "e.g Summer sale": [
+        "например, Летняя распродажа"
+      ],
+      "Widget Name": [
+        "Название виджета"
+      ],
+      "Group": [
+        "Группа"
+      ],
+      "Gap": [
+        "Отступ"
+      ],
+      "Hover Effect": [
+        "Эффект при наведении"
+      ],
+      "Horizontal": [
+        "Горизонтально"
+      ],
+      "Hosted Videos": [
+        "Размещенные видео"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "Добавляйте видео, размещенные на внешнем хранилище или CDN, просто указав URL видео, чтобы обеспечить быстрое и гибкое воспроизведение в ваших reels."
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "Управляйте видимостью рейтингов товаров, чтобы ваши reels выглядели чище или подчеркивали отзывы клиентов."
+      ],
+      "Drag to Sort": [
+        "Перетащите для сортировки"
+      ],
+      "Enable": [
+        "Включить"
+      ],
+      "Play on Hover": [
+        "Воспроизведение при наведении"
+      ],
+      "Inside": [
+        "Внутри"
+      ],
+      "Outside": [
+        "Снаружи"
+      ],
+      "Drop files here...": [
+        "Перетащите файлы сюда..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "Включите автовоспроизведение видео на страницах товаров и других страницах, чтобы мгновенно привлечь внимание пользователей!"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "Легко переставляйте ваши самые эффективные reels, чтобы контент оставался свежим и в правильном порядке!"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "Скройте количество просмотров, чтобы убрать отвлекающие факторы и сделать визуальный опыт чище и сосредоточеннее!"
+      ],
+      "Layout": [
+        "Макет"
+      ],
+      "Left": [
+        "Слева"
+      ],
+      "Right": [
+        "Справа"
+      ],
+      "Initial Page Load": [
+        "При первой загрузке страницы"
+      ],
+      "After Some Time": [
+        "Спустя время"
+      ],
+      "After Scrolling Distance": [
+        "После прокрутки страницы"
+      ],
+      "Manage Widget": [
+        "Управление виджетом"
+      ],
+      "Media library is not available.": [
+        "Медиатека недоступна."
+      ],
+      "Modern": [
+        "Модерн"
+      ],
+      "Multiple Videos": [
+        "Несколько видео"
+      ],
+      "Multiple Links": [
+        "Несколько ссылок"
+      ],
+      "No preview available": [
+        "Предпросмотр недоступен"
+      ],
+      "No reels are available to add.": [
+        "Нет доступных рилсов для добавления."
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "В этот виджет еще не добавлены reels. Выберите несколько из списка слева, чтобы начать."
+      ],
+      "No reels available for preview.": [
+        "Нет рилсов для предпросмотра."
+      ],
+      "No Stats available for this group": [
+        "Для этой группы статистика недоступна"
+      ],
+      "No": [
+        "Нет"
+      ],
+      "No Video": [
+        "Нет видео"
+      ],
+      "No.": [
+        "№"
+      ],
+      "None": [
+        "Нет"
+      ],
+      "Ok": [
+        "ОК"
+      ],
+      "Open in new tab": [
+        "Открыть в новой вкладке"
+      ],
+      "Overlay": [
+        "Оверлей"
+      ],
+      "Only Title": [
+        "Только заголовок"
+      ],
+      "Play with Sound": [
+        "Воспроизводить со звуком"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "По умолчанию воспроизводить со звуком в предпросмотре. Посетители по-прежнему могут в любой момент включить или выключить звук أثناء просмотра."
+      ],
+      "Product thumbnail": [
+        "Миниатюра товара"
+      ],
+      "Product": [
+        "Товар"
+      ],
+      "Products": [
+        "Товары"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Preview": [
+        "Предпросмотр"
+      ],
+      "Preview Reel": [
+        "Предпросмотр reel"
+      ],
+      "Rectangle": [
+        "Прямоугольник"
+      ],
+      "View Limit": [
+        "Лимит просмотров"
+      ],
+      "Rate Us": [
+        "Оцените нас"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "View Count Settings": [
+        "Настройки количества просмотров"
+      ],
+      "Link": [
+        "Ссылка"
+      ],
+      "Links": [
+        "Ссылки"
+      ],
+      "Reel preview": [
+        "Предпросмотр рилса"
+      ],
+      "Reel Widgets": [
+        "Виджеты reel"
+      ],
+      "Remove Reel": [
+        "Удалить reel"
+      ],
+      "Remove Story": [
+        "Удалить рилс"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "отображение того, как предпросмотр будет выглядеть для конечных пользователей."
+      ],
+      "Save": [
+        "Сохранить"
+      ],
+      "Search products...": [
+        "Искать товары..."
+      ],
+      "Search reels...": [
+        "Поиск рилсов..."
+      ],
+      "Search widgets...": [
+        "Искать виджеты..."
+      ],
+      "Size": [
+        "Размер"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "Показывайте reels во всплывающем окне, чтобы привлекать внимание и создавать захватывающий видеоопыт в любой части сайта!"
+      ],
+      "Shape": [
+        "Форма"
+      ],
+      "Play Icon Size": [
+        "Размер иконки воспроизведения"
+      ],
+      "Position": [
+        "Позиция"
+      ],
+      "Loop": [
+        "Зациклить"
+      ],
+      "Title Color": [
+        "Цвет заголовка"
+      ],
+      "Font size": [
+        "Размер шрифта"
+      ],
+      "Show Popup": [
+        "Показывать всплывающее окно"
+      ],
+      "Delay (seconds)": [
+        "Задержка (секунды)"
+      ],
+      "Scroll (%)": [
+        "Прокрутка (%)"
+      ],
+      "Hover effect": [
+        "Эффект при наведении"
+      ],
+      "Reel #%d": [
+        "Рилс #%d"
+      ],
+      "No media": [
+        "Нет медиа"
+      ],
+      "Align Left": [
+        "По левому краю"
+      ],
+      "Align Center": [
+        "По центру"
+      ],
+      "Align Right": [
+        "По правому краю"
+      ],
+      "Hidden": [
+        "Скрыто"
+      ],
+      "Alignment": [
+        "Выравнивание"
+      ],
+      "Column Gap": [
+        "Отступ колонок"
+      ],
+      "Vimeo preview": [
+        "Предпросмотр Vimeo"
+      ],
+      "Show Add to Cart": [
+        "Показывать кнопку в корзину"
+      ],
+      "Show Play Button": [
+        "Показывать кнопку воспроизведения"
+      ],
+      "Show Ratings": [
+        "Показывать рейтинги"
+      ],
+      "Show Views": [
+        "Показывать просмотры"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "Покажите заметную кнопку Добавить в корзину на отмеченном товаре, чтобы стимулировать быстрые покупки и повысить конверсию."
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "Откройте возможность добавлять несколько пользовательских ссылок и плавно перенаправлять пользователей с видео на ваши страницы!"
+      ],
+      "Select image or video files": [
+        "Выберите изображения или видеофайлы"
+      ],
+      "Select Products": [
+        "Выбрать товары"
+      ],
+      "Select video": [
+        "Выбрать видео"
+      ],
+      "Select videos": [
+        "Выбрать видео"
+      ],
+      "Select all": [
+        "Выбрать все"
+      ],
+      "Settings": [
+        "Настройки"
+      ],
+      "Short Code": [
+        "Шорткод"
+      ],
+      "Side Panel": [
+        "Боковая панель"
+      ],
+      "Something went wrong. Please try again later!": [
+        "Что-то пошло не так. Пожалуйста, попробуйте позже!"
+      ],
+      "Something went wrong. Try again later!": [
+        "Что-то пошло не так. Повторите попытку позже!"
+      ],
+      "Something went wrong. Please try again.": [
+        "Что-то пошло не так. Пожалуйста, попробуйте еще раз."
+      ],
+      "Statistics": [
+        "Статистика"
+      ],
+      "Story Title": [
+        "Заголовок story"
+      ],
+      "Click": [
+        "Клик"
+      ],
+      "Styles": [
+        "Стили"
+      ],
+      "This is simply a": [
+        "Это исключительно визуальное"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "Отключите предпросмотры для более чистого внешнего вида и более сосредоточенного просмотра!"
+      ],
+      "Template": [
+        "Шаблон"
+      ],
+      "These reels will be shown in this reel widget": [
+        "Эти рилсы будут отображаться в этом виджете"
+      ],
+      "Thumbnail": [
+        "Миниатюра"
+      ],
+      "Time Interval (minutes)": [
+        "Временной интервал (минуты)"
+      ],
+      "Total View": [
+        "Всего просмотров"
+      ],
+      "Unable to load settings. Please try again.": [
+        "Не удалось загрузить настройки. Пожалуйста, попробуйте еще раз."
+      ],
+      "Update Reel": [
+        "Обновить reel"
+      ],
+      "Update Stories": [
+        "Обновить stories"
+      ],
+      "Upload": [
+        "Загрузить"
+      ],
+      "Upload image": [
+        "Загрузить изображение"
+      ],
+      "Upload video": [
+        "Загрузить видео"
+      ],
+      "Upload another video": [
+        "Загрузить еще одно видео"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "Загрузите из медиатеки или вставьте ссылки Vimeo."
+      ],
+      "Upload videos": [
+        "Загрузить видео"
+      ],
+      "Upgrade to Pro": [
+        "Обновить до Pro"
+      ],
+      "Url": [
+        "URL"
+      ],
+      "Add to cart": [
+        "В корзину"
+      ],
+      "Adding...": [
+        "Добавление..."
+      ],
+      "View cart": [
+        "Просмотр корзины"
+      ],
+      "Use this file": [
+        "Использовать этот файл"
+      ],
+      "Vertical": [
+        "Вертикально"
+      ],
+      "marquee": [
+        "marquee"
+      ],
+      "carousel": [
+        "карусель"
+      ],
+      "grid": [
+        "сетка"
+      ],
+      "popup": [
+        "всплывающее окно"
+      ],
+      "stacked": [
+        "стопкой"
+      ],
+      "zoom in": [
+        "Приближение"
+      ],
+      "zoom out": [
+        "Отдаление"
+      ],
+      "Vimeo Videos": [
+        "Видео Vimeo"
+      ],
+      "Vimeo thumbnail preview": [
+        "Предпросмотр миниатюры Vimeo"
+      ],
+      "Vimeo video preview": [
+        "Предпросмотр видео Vimeo"
+      ],
+      "Vimeo video": [
+        "Видео Vimeo"
+      ],
+      "Invalid Vimeo URL": [
+        "Недопустимый URL Vimeo"
+      ],
+      "Invalid Vimeo video": [
+        "Недействительное видео Vimeo"
+      ],
+      "Play video": [
+        "Воспроизвести видео"
+      ],
+      "Pause video": [
+        "Поставить видео на паузу"
+      ],
+      "No products are available to add.": [
+        "Нет доступных товаров для добавления."
+      ],
+      "Product #%d": [
+        "Товар #%d"
+      ],
+      "No file selected.": [
+        "Файл не выбран."
+      ],
+      "Please add valid video URLs.": [
+        "Добавьте корректные URL видео."
+      ],
+      "Please add valid Vimeo video URLs.": [
+        "Добавьте корректные URL видео Vimeo."
+      ],
+      "Custom Video URL": [
+        "Пользовательский URL видео"
+      ],
+      "Custom Video URLs": [
+        "Пользовательские URL видео"
+      ],
+      "For smooth playback across all browsers, use MP4 video URLs.": [
+        "Для плавного воспроизведения во всех браузерах используйте MP4 URL видео."
+      ],
+      "Video URL %d": [
+        "URL видео %d"
+      ],
+      "https://example.com/my-custom-video-url.mp4": [
+        "https://example.com/my-custom-video-url.mp4"
+      ],
+      "https://vimeo.com/123456789": [
+        "https://vimeo.com/123456789"
+      ],
+      "Remove Hosted URL %d": [
+        "Удалить размещенный URL %d"
+      ],
+      "Remove Vimeo URL %d": [
+        "Удалить URL Vimeo %d"
+      ],
+      "Enter a valid video URL.": [
+        "Введите корректный URL видео."
+      ],
+      "Enter a valid Vimeo video URL.": [
+        "Введите корректный URL видео Vimeo."
+      ],
+      "Continue": [
+        "Продолжить"
+      ],
+      "Add Vimeo video links": [
+        "Добавить ссылки на видео Vimeo"
+      ],
+      "Yes": [
+        "Да"
+      ],
+      "You did not create any reel group yet!": [
+        "Вы еще не создали ни одной reel-группы!"
+      ],
+      "You did not have any reel yet.": [
+        "У вас еще нет ни одного reel."
+      ],
+      "You did not select any product!": [
+        "Вы не выбрали ни одного товара!"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "У вас есть несохраненные изменения. Покинуть страницу без сохранения?"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "Предложите mobile-first опыт с вертикально прокручиваемыми reels в вашем виджете для лучшего вовлечения и бесконечной прокрутки!"
+      ],
+      "Slide Direction": [
+        "Направление слайда"
+      ],
+      "Appearance": [
+        "Оформление"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "Придайте карточке товара в вашем reel элегантный, современный вид, который выглядит свежо, чисто и визуально привлекательно."
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "Придайте карточке товара в вашем reel вневременной, классический вид, который кажется знакомым, простым и легко узнаваемым."
+      ],
+      "Add YouTube Shorts links": [
+        "Добавить ссылки YouTube Shorts"
+      ],
+      "Youtube Shorts URL": [
+        "URL YouTube Shorts"
+      ],
+      "Add YouTube Shorts": [
+        "Добавить YouTube Shorts"
+      ],
+      "Youtube Shorts": [
+        "YouTube Shorts"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "Легко интегрируйте YouTube Shorts, указав URL видео. Это обеспечит плавное воспроизведение в ваших reels и повысит вовлеченность в короткий видеоконтент."
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "Вы уверены, что хотите удалить этот виджет?"
+      ],
+      "View Count Rate Limiting": [
+        "Лимит просмотров"
+      ],
+      "Out-of-Stock Visibility": [
+        "Видимость остатков"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "Не удалось загрузить настройки. Обновите страницу и повторите попытку."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "Предотвращайте накрутку аналитики, ограничивая частоту подсчета просмотров видео одним пользователем."
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "Максимальное количество просмотров до начала периода ожидания."
+      ],
+      "views": [
+        "просмотров"
+      ],
+      "Time Interval": [
+        "Интервал времени"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "Время ожидания перед повторным учетом просмотра от того же пользователя."
+      ],
+      "minutes": [
+        "минут"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "Автоматически скрывайте рилс, когда отмеченные товары распроданы, или показывайте их с неактивной кнопкой для актуальности витрины."
+      ],
+      "Duplicate Widget": [
+        "Дублировать виджет"
+      ],
+      "Export Widget": [
+        "Экспорт виджета"
+      ],
+      "Import Widget": [
+        "Импорт виджета"
+      ],
+      "Delete Widget": [
+        "Удалить виджет"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "Вы уверены, что хотите удалить этот виджет?"
+      ],
+      "Are you sure you want to delete this item?": [
+        "Вы уверены, что хотите удалить этот элемент?"
+      ],
+      "Widget deleted successfully!": [
+        "Виджет успешно удален!"
+      ],
+      "Failed to delete widget.": [
+        "Не удалось удалить виджет."
+      ],
+      "Group duplicated successfully!": [
+        "Группа успешно дублирована!"
+      ],
+      "Failed to duplicate group.": [
+        "Не удалось дублировать группу."
+      ],
+      "Widget exported successfully!": [
+        "Виджет успешно экспортирован!"
+      ],
+      "Failed to export widget.": [
+        "Не удалось экспортировать виджет."
+      ],
+      "Widget imported successfully!": [
+        "Виджет успешно импортирован!"
+      ],
+      "Failed to import widget.": [
+        "Не удалось импортировать виджет."
+      ],
+      "Import Reel Widget": [
+        "Импорт Reel-виджета"
+      ],
+      "Choose a JSON file or drag it here": [
+        "Выберите JSON-файл или перетащите его сюда"
+      ],
+      "Exported from ReelsWP Pro": [
+        "Экспортировано из ReelsWP Pro"
+      ],
+      "Please upload a valid .json file.": [
+        "Пожалуйста, загрузите корректный файл .json."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "Неверный формат. Это некорректный файл экспорта ReelsWP Pro."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "Несовпадение версий: файл экспортирован из ReelsWP Pro v%1$s, а на сайте установлена v%2$s. Обновите ReelsWP Pro на обоих сайтах."
+      ],
+      "Change File": [
+        "Изменить файл"
+      ],
+      "reel": [
+        "рилс"
+      ],
+      "reels": [
+        "рилсов"
+      ],
+      "Ready to import.": [
+        "Готово к импорту."
+      ],
+      "Update Media Domain": [
+        "Обновить домен медиа"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "Заменить исходный домен для локальных видео и миниатюр"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "Исходный домен (напр. https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "Целевой домен (напр. https://newsite.com)"
+      ],
+      "Update All": [
+        "Обновить всё"
+      ],
+      "Updated %d media URL(s).": [
+        "Обновлено %d URL медиафайлов."
+      ],
+      "Review Media URLs": [
+        "Проверить URL медиа"
+      ],
+      "Video URL": [
+        "URL видео"
+      ],
+      "Thumbnail URL": [
+        "URL миниатюры"
+      ],
+      "Cancel": [
+        "Отмена"
+      ],
+      "Importing...": [
+        "Импорт..."
+      ],
+      "Please enter valid domains.": [
+        "Пожалуйста, введите корректные домены."
+      ],
+      "No widget data to import.": [
+        "Нет данных виджета для импорта."
+      ],
+      "Failed to read JSON file.": [
+        "Не удалось прочитать JSON-файл."
+      ],
+      "Error reading file from disk.": [
+        "Ошибка чтения файла с диска."
+      ],
+      "Untitled Reel": [
+        "Рилс без названия"
+      ],
+      "Visual Effects": [
+        "Визуальные эффекты"
+      ],
+      "Advanced Options": [
+        "Расширенные опции"
+      ],
+      "Carousel": [
+        "Карусель"
+      ],
+      "Grid": [
+        "Сетка"
+      ],
+      "Marquee": [
+        "Бегущая строка"
+      ],
+      "Stacked": [
+        "Стопка"
+      ],
+      "Popup": [
+        "Всплывающее окно"
+      ],
+      "Enable Dragging": [
+        "Включить перетаскивание"
+      ],
+      "Infinite Loop": [
+        "Бесконечный цикл"
+      ],
+      "Interval (sec)": [
+        "Интервал (сек)"
+      ],
+      "Grayscale Side Cards": [
+        "Ч/б боковые карточки"
+      ],
+      "Reel Title": [
+        "Название рилса"
+      ],
+      "Lazy Load Videos": [
+        "Ленивая загрузка видео"
+      ],
+      "Background Color": [
+        "Цвет фона"
+      ],
+      "Stacked Buttons": [
+        "Кнопки стопки"
+      ],
+      "Carousel Buttons": [
+        "Кнопки карусели"
+      ],
+      "Button Colors": [
+        "Цвета кнопок"
+      ],
+      "Normal": [
+        "Обычный"
+      ],
+      "Hover": [
+        "При наведении"
+      ],
+      "Background": [
+        "Фон"
+      ],
+      "Icon Color": [
+        "Цвет иконки"
+      ],
+      "View Count Colors": [
+        "Цвета счётчика просмотров"
+      ],
+      "Text & Icon Color": [
+        "Цвет текста и иконки"
+      ],
+      "Button Shape": [
+        "Форма кнопки"
+      ],
+      "Disable": [
+        "Отключить"
+      ],
+      "YouTube preview": [
+        "Предпросмотр YouTube"
+      ],
+      "Invalid YouTube video": [
+        "Недействительное видео YouTube"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "В этот виджет пока не добавлены рилсы. Выберите нужные из списка, чтобы начать."
+      ],
+      "Use Global Setting (Default)": [
+        "Глобальная настройка (по умолчанию)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "Всегда скрывать при отсутствии на складе"
+      ],
+      "Never Hide Out-of-Stock": [
+        "Никогда не скрывать при отсутствии на складе"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "Витрина: рилсы с распроданными товарами скрыты"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "Витрина: распроданные карточки скрыты из рилсов"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "Витрина: карточки скрыты, если хотя бы один товар распродан"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "Витрина: распроданные товары показывают отключенную кнопку"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "Витрина: все рилсы видны, распроданные карточки скрыты"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "Витрина: все рилсы видны, карточки скрыты при распродаже"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "Витрина: все рилсы видны, распроданные товары показывают отключенную кнопку"
+      ],
+      "Product Page Reels": [
+        "Рилсы на странице товара"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "Настройки отображения по умолчанию для рилсов, связанных с товарами WooCommerce. Отдельные товары могут переопределять эти значения."
+      ],
+      "Show reels on product pages": [
+        "Показывать рилсы на страницах товаров"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "Автоматически показывать связанные рилсы на страницах товаров WooCommerce по умолчанию."
+      ],
+      "Select position": [
+        "Выбрать позицию"
+      ],
+      "Under the product images": [
+        "Под изображениями товара"
+      ],
+      "Under the Add to cart button": [
+        "Под кнопкой «Добавить в корзину»"
+      ],
+      "Playback": [
+        "Воспроизведение"
+      ],
+      "Select playback": [
+        "Выбрать воспроизведение"
+      ],
+      "Tap to play": [
+        "Нажмите для воспроизведения"
+      ],
+      "WooCommerce Inactive": [
+        "WC неактивен"
+      ],
+      "WooCommerce is not active.": [
+        "WooCommerce не активен."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "Установите и активируйте WooCommerce для включения рилсов на странице товара."
+      ]
+    }
+  }
+}

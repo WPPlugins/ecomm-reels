@@ -65,6 +65,7 @@ class WP_Reels_DB
         wp_media_id BIGINT UNSIGNED NULL,
         url TEXT NOT NULL,
         mime_type VARCHAR(100) NOT NULL,
+        source VARCHAR(100) NULL,
         created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
         updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
         UNIQUE KEY uq_file_uuid (file_uuid),
@@ -87,38 +88,22 @@ class WP_Reels_DB
         PRIMARY KEY (id)
     ) $charset;";
 
-        // Plugin settings
-        $sql_settings = "CREATE TABLE {$p}reels_settings (
-        id BIGINT UNSIGNED AUTO_INCREMENT,
-        rate_limit INT UNSIGNED NULL,
-        time_limit INT UNSIGNED NULL,
-        created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
-        updated_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
-        PRIMARY KEY (id)
-    ) $charset;";
-
         // Run all table creations
         dbDelta($sql_groups);
         dbDelta($sql_stories);
         dbDelta($sql_groups_stories);
         dbDelta($sql_files);
         dbDelta($sql_button_stats);
-        dbDelta($sql_settings);
     }
 
     public static function insert_default_settings()
     {
-        global $wpdb;
-        $p = $wpdb->prefix;
-
-        // Only insert if no row exists
-        $exists = $wpdb->get_var("SELECT COUNT(*) FROM {$p}reels_settings");
-        if (!$exists) {
-            $wpdb->insert("{$p}reels_settings", [
-                'rate_limit' => 2,
-                'time_limit' => 1,
-            ], ['%d', '%d']);
+        // Initialize default settings in wp_options if not present
+        if (class_exists('\ReelsWP\domain\repositories\SettingsRepo')) {
+            add_option(
+                \ReelsWP\domain\repositories\SettingsRepo::OPTION_KEY,
+                \ReelsWP\domain\repositories\SettingsRepo::get_defaults()
+            );
         }
     }
 }
-

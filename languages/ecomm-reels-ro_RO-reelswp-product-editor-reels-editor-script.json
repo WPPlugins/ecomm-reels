@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-04-15 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "ro_RO",
+        "plural-forms": "nplurals=3; plural=(n==1 ? 0 : ((n%100 > 19 || (n%100 == 0 && n != 0)) ? 2 : 1));"
+      },
+      "Change store default": [
+        "Schimbă valoarea implicită a magazinului"
+      ],
+      "Choose reels and order": [
+        "Alege reels-urile și ordinea"
+      ],
+      "Display": [
+        "Afișare"
+      ],
+      "More display options": [
+        "Mai multe opțiuni de afișare"
+      ],
+      "Move down": [
+        "Mută în jos"
+      ],
+      "Move up": [
+        "Mută în sus"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "Niciun reel ReelsWP nu este încă asociat cu acest produs."
+      ],
+      "No media, not shown": [
+        "Fără conținut media, nu se afișează"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "Shortcode-urile și blocurile ReelsWP pot afișa în continuare reels în funcție de regulile de plasare."
+      ],
+      "Show all linked reels": [
+        "Afișează toate reels-urile asociate"
+      ],
+      "Tag this product in a reel": [
+        "Etichetează acest produs într-un reel"
+      ]
+    }
+  }
+}

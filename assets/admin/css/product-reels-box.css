@@ -1,0 +1,140 @@
+.reelswp-prb__group {
+	margin: 0 0 12px;
+	padding: 0;
+	border: 0;
+}
+
+.reelswp-prb__legend {
+	margin: 0 0 6px;
+	padding: 0;
+	font-weight: 600;
+}
+
+.reelswp-prb__field {
+	margin: 0 0 8px;
+}
+
+.reelswp-prb__field label {
+	display: block;
+	margin: 0 0 4px;
+}
+
+.reelswp-prb__field select {
+	width: 100%;
+	max-width: 100%;
+}
+
+.reelswp-prb__more {
+	margin: 0 0 8px;
+}
+
+.reelswp-prb__more summary {
+	margin: 0 0 8px;
+	color: #2271b1;
+	cursor: pointer;
+}
+
+.reelswp-prb__more summary:hover {
+	color: #135e96;
+}
+
+.reelswp-prb__more summary:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 1px;
+	border-radius: 2px;
+}
+
+.reelswp-prb__note {
+	margin: 0 0 6px;
+	color: #646970;
+	font-size: 12px;
+}
+
+.reelswp-prb__links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 16px;
+	margin: 0;
+}
+
+.reelswp-prb__group + .reelswp-prb__group {
+	padding-top: 12px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.reelswp-prb__modes {
+	display: grid;
+	gap: 6px;
+	margin: 0 0 10px;
+}
+
+.reelswp-prb__mode {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.reelswp-prb__list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border-top: 1px solid #f0f0f1;
+}
+
+.reelswp-prb__list[hidden] {
+	display: none;
+}
+
+.reelswp-prb__item {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin: 0;
+	padding: 6px 0;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.reelswp-prb__pick {
+	display: flex;
+	flex: 1;
+	align-items: center;
+	gap: 8px;
+	min-width: 0;
+}
+
+.reelswp-prb__pick img {
+	flex-shrink: 0;
+	width: 28px;
+	height: 40px;
+	border-radius: 4px;
+	object-fit: cover;
+}
+
+.reelswp-prb__title {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	min-width: 0;
+}
+
+.reelswp-prb__status {
+	display: block;
+	color: #787c82;
+	font-size: 12px;
+}
+
+.reelswp-prb__move {
+	display: flex;
+	flex-shrink: 0;
+}
+
+.reelswp-prb__move .button-link {
+	min-width: 32px;
+	min-height: 32px;
+	color: #50575e;
+	font-size: 16px;
+	text-decoration: none;
+}
+
+.reelswp-prb__move .button-link:hover {
+	color: #2271b1;
+}

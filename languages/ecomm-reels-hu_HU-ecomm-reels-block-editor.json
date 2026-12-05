@@ -1,0 +1,19 @@
+{
+  "translation-revision-date": "2026-04-29 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "hu_HU",
+        "plural-forms": "nplurals=2; plural=(n != 1);"
+      },
+      "Failed to fetch reel groups.": ["Nem sikerült lekérni a reel csoportokat."],
+      "Select a Group": ["Válasszon csoportot"],
+      "No matches": ["Nincs találat"],
+      "No groups found": ["Nem található csoport"],
+      "Reel Group": ["Reel csoport"],
+      "The selected reel group will be visible on the live page. Please save and view the page to see the final result.": ["A kiválasztott reel csoport látható lesz az élő oldalon. Kérjük, mentse el és tekintse meg az oldalt a végeredmény megtekintéséhez."]
+    }
+  }
+}

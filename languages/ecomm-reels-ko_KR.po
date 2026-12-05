@@ -1,0 +1,1018 @@
+msgid ""
+msgstr "Project-Id-Version: ecomm-reels\n"
+"POT-Creation-Date: 2026-03-18 00:00+0000\n"
+"PO-Revision-Date: 2026-05-03 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Codex\n"
+""
+
+#: admin/class-reel-admin.php:31 admin/class-reel-admin.php:32
+msgid "ReelsWP"
+msgstr "ReelsWP"
+
+#: admin/class-reel-admin.php:41
+msgid "ReelsWP - All Widgets"
+msgstr "ReelsWP - 모든 위젯"
+
+#: admin/class-reel-admin.php:42
+msgid "All Widgets"
+msgstr "모든 위젯"
+
+#: admin/class-reel-admin.php:50
+msgid "ReelsWP - Create Reels"
+msgstr "ReelsWP - 릴 제작"
+
+#: admin/class-reel-admin.php:51
+msgid "Create Widget"
+msgstr "위젯 제작"
+
+#: admin/class-reel-admin.php:58
+msgid "ReelsWP - All Reels"
+msgstr "ReelsWP - 모든 릴"
+
+#: admin/class-reel-admin.php:59
+msgid "All Reels"
+msgstr "모든 릴"
+
+#: admin/class-reel-admin.php:67 admin/class-reel-admin.php:68
+msgid "Settings"
+msgstr "설정"
+
+#: includes/class-feedback.php:46
+msgid "Goodbyes are always hard"
+msgstr "이별은 언제나 어렵습니다"
+
+#: includes/class-feedback.php:49
+msgid "Would you quickly give us your reason for doing so?"
+msgstr "그 이유를 간단히 말씀해 주시겠습니까?"
+
+#: includes/class-feedback.php:54
+msgid "Temporary deactivation"
+msgstr "임시 비활성화"
+
+#: includes/class-feedback.php:58
+msgid "Set up is too difficult"
+msgstr "설정이 너무 어렵습니다"
+
+#: includes/class-feedback.php:62
+msgid "Causes issues with Elementor"
+msgstr "Elementor와의 문제 발생"
+
+#: includes/class-feedback.php:66
+msgid "Lack of documentation"
+msgstr "문서 부족"
+
+#: includes/class-feedback.php:70
+msgid "Not the features I wanted"
+msgstr "원하는 기능이 아님"
+
+#: includes/class-feedback.php:74
+msgid "Found a better plugin"
+msgstr "더 나은 플러그인을 찾음"
+
+#: includes/class-feedback.php:78
+msgid "Incompatible with theme or plugin"
+msgstr "테마 또는 플러그인과 호환되지 않음"
+
+#: includes/class-feedback.php:82
+msgid "Other"
+msgstr "기타"
+
+#: includes/class-feedback.php:86
+msgid "What was the difficult part?"
+msgstr "어떤 부분이 어려웠나요?"
+
+#: includes/class-feedback.php:87
+msgid "What was the issue?"
+msgstr "어떤 문제가 있었나요?"
+
+#: includes/class-feedback.php:88
+msgid "What can we describe more?"
+msgstr "어떤 점을 더 자세히 설명할까요?"
+
+#: includes/class-feedback.php:89
+msgid "How could we improve?"
+msgstr "어떻게 개선하면 좋을까요?"
+
+#: src/pages/Settings.tsx
+msgid "View Count Rate Limiting"
+msgstr "조회수 제한"
+
+#: src/pages/Settings.tsx
+msgid "Out-of-Stock Visibility"
+msgstr "재고 표시"
+
+#: src/pages/Settings.tsx
+msgid "Dashboard"
+msgstr "대시보드"
+
+#: src/pages/Settings.tsx
+msgid "Unable to load settings. Please refresh the page and try again."
+msgstr "설정을 불러올 수 없습니다. 페이지를 새로고침한 후 다시 시도해 주세요."
+
+#: src/pages/Settings.tsx
+msgid "Prevent analytics inflation by limiting how frequently video views are counted per user."
+msgstr "사용자당 동영상 조회수가 집계되는 빈도를 제한하여 통계 부풀리기를 방지합니다."
+
+#: src/pages/Settings.tsx
+msgid "View Limit"
+msgstr "조회수 제한"
+
+#: src/pages/Settings.tsx
+msgid "Maximum number of views allowed before cooling off."
+msgstr "쿨다운 전까지 허용되는 최대 조회수입니다."
+
+#: src/pages/Settings.tsx
+msgid "views"
+msgstr "회"
+
+#: src/pages/Settings.tsx
+msgid "Time Interval"
+msgstr "시간 간격"
+
+#: src/pages/Settings.tsx
+msgid "Duration to wait before another view from the same user is counted."
+msgstr "동일한 사용자의 다음 조회가 인정될 때까지 대기하는 시간입니다."
+
+#: src/pages/Settings.tsx
+msgid "minutes"
+msgstr "분"
+
+#: src/pages/Settings.tsx
+msgid "You have unsaved changes. Leave this page without saving?"
+msgstr "저장되지 않은 변경 사항이 있습니다. 저장하지 않고 나가시겠습니까?"
+
+#: src/pages/Settings.tsx
+msgid "Please enter valid numbers."
+msgstr "올바른 숫자를 입력하세요."
+
+#: src/pages/Settings.tsx
+msgid "Settings updated successfully."
+msgstr "설정이 성공적으로 업데이트되었습니다."
+
+#: src/pages/Settings.tsx
+msgid "Something went wrong. Try again later!"
+msgstr "문제가 발생했습니다. 나중에 다시 시도해 주세요!"
+
+#: src/pages/Settings.tsx
+msgid "PRO"
+msgstr "PRO"
+
+#: src/pages/Settings.tsx
+msgid "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate."
+msgstr "태그된 상품이 품절되면 비디오 릴스를 자동으로 숨기거나, 비활성화된 버튼과 함께 품절 상품을 표시하여 스토어의 정확성을 유지합니다."
+
+#: src/all-groups
+msgid "Widget Name"
+msgstr "위젯 이름"
+
+#: src/all-groups
+msgid "Duplicate Widget"
+msgstr "위젯 복제"
+
+#: src/all-groups
+msgid "Export Widget"
+msgstr "위젯 내보내기"
+
+#: src/all-groups
+msgid "Import Widget"
+msgstr "위젯 가져오기"
+
+#: src/all-groups
+msgid "Delete Widget"
+msgstr "위젯 삭제"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this widget?"
+msgstr "이 위젯을 삭제하시겠습니까?"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this item?"
+msgstr "이 항목을 삭제하시겠습니까?"
+
+#: src/all-groups
+msgid "Widget deleted successfully!"
+msgstr "위젯이 성공적으로 삭제되었습니다!"
+
+#: src/all-groups
+msgid "Failed to delete widget."
+msgstr "위젯을 삭제하지 못했습니다."
+
+#: src/all-groups
+msgid "Group duplicated successfully!"
+msgstr "그룹이 성공적으로 복제되었습니다!"
+
+#: src/all-groups
+msgid "Failed to duplicate group."
+msgstr "그룹을 복제하지 못했습니다."
+
+#: src/all-groups
+msgid "Widget exported successfully!"
+msgstr "위젯이 성공적으로 내보내졌습니다!"
+
+#: src/all-groups
+msgid "Failed to export widget."
+msgstr "위젯을 내보내지 못했습니다."
+
+#: src/all-groups
+msgid "Widget imported successfully!"
+msgstr "위젯이 성공적으로 가져와졌습니다!"
+
+#: src/all-groups
+msgid "Failed to import widget."
+msgstr "위젯을 가져오지 못했습니다."
+
+#: src/all-groups
+msgid "Import Reel Widget"
+msgstr "릴스 위젯 가져오기"
+
+#: src/all-groups
+msgid "Choose a JSON file or drag it here"
+msgstr "JSON 파일을 선택하거나 여기로 드래그하세요"
+
+#: src/all-groups
+msgid "Exported from ReelsWP Pro"
+msgstr "ReelsWP Pro에서 내보냄"
+
+#: src/all-groups
+msgid "Please upload a valid .json file."
+msgstr "유효한 .json 파일을 업로드하세요."
+
+#: src/all-groups
+msgid "Invalid file format. This is not a valid ReelsWP Pro widget export."
+msgstr "잘못된 파일 형식입니다. 유효한 ReelsWP Pro 위젯 내보내기 파일이 아닙니다."
+
+#: src/all-groups
+msgid "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites."
+msgstr "버전 불일치: 파일은 ReelsWP Pro v%1$s에서 내보내졌지만, 이 사이트는 v%2$s를 실행 중입니다. 두 웹사이트 모두 최신 버전으로 업데이트하세요."
+
+#: src/all-groups
+msgid "Change File"
+msgstr "파일 변경"
+
+#: src/all-groups
+msgid "reel"
+msgstr "릴스"
+
+#: src/all-groups
+msgid "reels"
+msgstr "릴스"
+
+#: src/all-groups
+msgid "Ready to import."
+msgstr "가져올 준비가 완료되었습니다."
+
+#: src/all-groups
+msgid "Update Media Domain"
+msgstr "미디어 도메인 업데이트"
+
+#: src/all-groups
+msgid "Replace source domain for self-hosted videos and thumbnails"
+msgstr "자체 호스팅된 비디오 및 섬네일의 원본 도메인 교체"
+
+#: src/all-groups
+msgid "Source domain (e.g. https://oldsite.com)"
+msgstr "원본 도메인 (예: https://oldsite.com)"
+
+#: src/all-groups
+msgid "Destination domain (e.g. https://newsite.com)"
+msgstr "대상 도메인 (예: https://newsite.com)"
+
+#: src/all-groups
+msgid "Update All"
+msgstr "모두 업데이트"
+
+#: src/all-groups
+msgid "Updated %d media URL(s)."
+msgstr "%d개의 미디어 URL이 업데이트되었습니다."
+
+#: src/all-groups
+msgid "Review Media URLs"
+msgstr "미디어 URL 검토"
+
+#: src/all-groups
+msgid "Video URL"
+msgstr "비디오 URL"
+
+#: src/all-groups
+msgid "Thumbnail URL"
+msgstr "섬네일 URL"
+
+#: src/all-groups
+msgid "Cancel"
+msgstr "취소"
+
+#: src/all-groups
+msgid "Importing..."
+msgstr "가져오는 중..."
+
+#: src/all-groups
+msgid "Please enter valid domains."
+msgstr "유효한 도메인을 입력하세요."
+
+#: src/all-groups
+msgid "No widget data to import."
+msgstr "가져올 위젯 데이터가 없습니다."
+
+#: src/all-groups
+msgid "Failed to read JSON file."
+msgstr "JSON 파일을 읽지 못했습니다."
+
+#: src/all-groups
+msgid "Error reading file from disk."
+msgstr "디스크에서 파일을 읽는 중 오류가 발생했습니다."
+
+#: src/all-groups
+msgid "Untitled Reel"
+msgstr "제목 없는 릴스"
+
+#: src/manage-group
+msgid "Manage Widget"
+msgstr "위젯 관리"
+
+#: src/manage-group
+msgid "Enter group title"
+msgstr "그룹 제목 입력"
+
+#: src/manage-group
+msgid "Customization"
+msgstr "사용자 지정"
+
+#: src/manage-group
+msgid "Customize your widget however you like"
+msgstr "원하는 대로 위젯을 맞춤 설정하세요"
+
+#: src/manage-group
+msgid "Customize title appearance"
+msgstr "제목 모양 맞춤 설정"
+
+#: src/manage-group
+msgid "Title Color"
+msgstr "제목 색상"
+
+#: src/manage-group
+msgid "Font size"
+msgstr "글꼴 크기"
+
+#: src/manage-group
+msgid "Alignment"
+msgstr "정렬"
+
+#: src/manage-group
+msgid "Align Left"
+msgstr "왼쪽 정렬"
+
+#: src/manage-group
+msgid "Align Center"
+msgstr "가운데 정렬"
+
+#: src/manage-group
+msgid "Align Right"
+msgstr "오른쪽 정렬"
+
+#: src/manage-group
+msgid "Hidden"
+msgstr "숨김"
+
+#: src/manage-group
+msgid "Ok"
+msgstr "확인"
+
+#: src/manage-group
+msgid "Thumbnail"
+msgstr "섬네일"
+
+#: src/manage-group
+msgid "Preview"
+msgstr "미리보기"
+
+#: src/manage-group
+msgid "Layout"
+msgstr "레이아웃"
+
+#: src/manage-group
+msgid "Styles"
+msgstr "스타일"
+
+#: src/manage-group
+msgid "Visual Effects"
+msgstr "시각 효과"
+
+#: src/manage-group
+msgid "Advanced Options"
+msgstr "고급 옵션"
+
+#: src/manage-group
+msgid "Shape"
+msgstr "모양"
+
+#: src/manage-group
+msgid "Rectangle"
+msgstr "직사각형"
+
+#: src/manage-group
+msgid "Circle"
+msgstr "원형"
+
+#: src/manage-group
+msgid "Template"
+msgstr "템플릿"
+
+#: src/manage-group
+msgid "Carousel"
+msgstr "캐러셀"
+
+#: src/manage-group
+msgid "Grid"
+msgstr "그리드"
+
+#: src/manage-group
+msgid "Marquee"
+msgstr "마키"
+
+#: src/manage-group
+msgid "Stacked"
+msgstr "누적형"
+
+#: src/manage-group
+msgid "Popup"
+msgstr "팝업"
+
+#: src/manage-group
+msgid "Position"
+msgstr "위치"
+
+#: src/manage-group
+msgid "Left"
+msgstr "왼쪽"
+
+#: src/manage-group
+msgid "Right"
+msgstr "오른쪽"
+
+#: src/manage-group
+msgid "Enable Dragging"
+msgstr "드래그 활성화"
+
+#: src/manage-group
+msgid "Show Popup"
+msgstr "팝업 표시"
+
+#: src/manage-group
+msgid "Initial Page Load"
+msgstr "초기 페이지 로드 시"
+
+#: src/manage-group
+msgid "After Some Time"
+msgstr "일정 시간 후"
+
+#: src/manage-group
+msgid "After Scrolling Distance"
+msgstr "스크롤 후"
+
+#: src/manage-group
+msgid "Delay (seconds)"
+msgstr "지연 (초)"
+
+#: src/manage-group
+msgid "Scroll (%)"
+msgstr "스크롤 (%)"
+
+#: src/manage-group
+msgid "Infinite Loop"
+msgstr "무한 반복"
+
+#: src/manage-group
+msgid "Autoplay"
+msgstr "자동 재생"
+
+#: src/manage-group
+msgid "Interval (sec)"
+msgstr "간격 (초)"
+
+#: src/manage-group
+msgid "Grayscale Side Cards"
+msgstr "사이드 카드 흑백 처리"
+
+#: src/manage-group
+msgid "Appearance"
+msgstr "모양"
+
+#: src/manage-group
+msgid "Overlay"
+msgstr "오버레이"
+
+#: src/manage-group
+msgid "Modern"
+msgstr "모던"
+
+#: src/manage-group
+msgid "Classic"
+msgstr "클래식"
+
+#: src/manage-group
+msgid "Only Title"
+msgstr "제목만"
+
+#: src/manage-group
+msgid "None"
+msgstr "없음"
+
+#: src/manage-group
+msgid "Reel Title"
+msgstr "릴스 제목"
+
+#: src/manage-group
+msgid "Lazy Load Videos"
+msgstr "비디오 지연 로드"
+
+#: src/manage-group
+msgid "Show Ratings"
+msgstr "평점 표시"
+
+#: src/manage-group
+msgid "Show Views"
+msgstr "조회수 표시"
+
+#: src/manage-group
+msgid "Loop"
+msgstr "반복"
+
+#: src/manage-group
+msgid "Show Play Button"
+msgstr "재생 버튼 표시"
+
+#: src/manage-group
+msgid "Play Icon Size"
+msgstr "재생 아이콘 크기"
+
+#: src/manage-group
+msgid "Show Add to Cart"
+msgstr "장바구니 담기 표시"
+
+#: src/manage-group
+msgid "Button Text"
+msgstr "버튼 텍스트"
+
+#: src/manage-group
+msgid "Add to cart"
+msgstr "장바구니에 담기"
+
+#: src/manage-group
+msgid "View cart"
+msgstr "장바구니 보기"
+
+#: src/manage-group
+msgid "Adding..."
+msgstr "추가 중..."
+
+#: src/manage-group
+msgid "Product thumbnail"
+msgstr "제품 섬네일"
+
+#: src/manage-group
+msgid "Border Width"
+msgstr "테두리 두께"
+
+#: src/manage-group
+msgid "Border Color"
+msgstr "테두리 색상"
+
+#: src/manage-group
+msgid "Background Color"
+msgstr "배경색"
+
+#: src/manage-group
+msgid "Border Radius"
+msgstr "모서리 둥글기"
+
+#: src/manage-group
+msgid "Stacked Buttons"
+msgstr "스택 버튼"
+
+#: src/manage-group
+msgid "Carousel Buttons"
+msgstr "캐러셀 버튼"
+
+#: src/manage-group
+msgid "Button Colors"
+msgstr "버튼 색상"
+
+#: src/manage-group
+msgid "Normal"
+msgstr "기본"
+
+#: src/manage-group
+msgid "Hover"
+msgstr "호버"
+
+#: src/manage-group
+msgid "Background"
+msgstr "배경"
+
+#: src/manage-group
+msgid "Icon Color"
+msgstr "아이콘 색상"
+
+#: src/manage-group
+msgid "View Count Colors"
+msgstr "조회수 색상"
+
+#: src/manage-group
+msgid "Text & Icon Color"
+msgstr "텍스트 및 아이콘 색상"
+
+#: src/manage-group
+msgid "Hover Effect"
+msgstr "호버 효과"
+
+#: src/manage-group
+msgid "Hover effect"
+msgstr "호버 효과"
+
+#: src/manage-group
+msgid "zoom in"
+msgstr "확대"
+
+#: src/manage-group
+msgid "zoom out"
+msgstr "축소"
+
+#: src/manage-group
+msgid "Play with Sound"
+msgstr "소리와 함께 재생"
+
+#: src/manage-group
+msgid "Button Shape"
+msgstr "버튼 모양"
+
+#: src/manage-group
+msgid "Slide Direction"
+msgstr "슬라이드 방향"
+
+#: src/manage-group
+msgid "Horizontal"
+msgstr "가로"
+
+#: src/manage-group
+msgid "Vertical"
+msgstr "세로"
+
+#: src/manage-group
+msgid "Disable"
+msgstr "비활성화"
+
+#: src/manage-group
+msgid "Enable"
+msgstr "활성화"
+
+#: src/manage-group
+msgid "Play on Hover"
+msgstr "호버 시 재생"
+
+#: src/manage-group
+msgid "Size"
+msgstr "크기"
+
+#: src/manage-group
+msgid "Gap"
+msgstr "간격"
+
+#: src/manage-group
+msgid "Column Gap"
+msgstr "열 간격"
+
+#: src/manage-group
+msgid "Inside"
+msgstr "내부"
+
+#: src/manage-group
+msgid "Outside"
+msgstr "외부"
+
+#: src/manage-group
+msgid "Attached videos"
+msgstr "첨부된 비디오"
+
+#: src/manage-group
+msgid "These reels will be shown in this reel widget"
+msgstr "이 릴스가 이 위젯에 표시됩니다"
+
+#: src/manage-group
+msgid "Drag to Sort"
+msgstr "드래그하여 정렬"
+
+#: src/manage-group
+msgid "All reels"
+msgstr "모든 릴스"
+
+#: src/manage-group
+msgid "Choose reels to attach in this widget"
+msgstr "이 위젯에 첨부할 릴스를 선택하세요"
+
+#: src/manage-group
+msgid "Search reels..."
+msgstr "릴스 검색..."
+
+#: src/manage-group
+msgid "No reels are available to add."
+msgstr "추가할 수 있는 릴스가 없습니다."
+
+#: src/manage-group
+msgid "Click to add this reel"
+msgstr "이 릴스를 추가하려면 클릭하세요"
+
+#: src/manage-group
+msgid "Reel #%d"
+msgstr "릴스 #%d"
+
+#: src/manage-group
+msgid "Edit Story"
+msgstr "릴스 편집"
+
+#: src/manage-group
+msgid "Remove Story"
+msgstr "릴스 제거"
+
+#: src/manage-group
+msgid "Close preview"
+msgstr "미리보기 닫기"
+
+#: src/manage-group
+msgid "Disable Preview"
+msgstr "미리보기 비활성화"
+
+#: src/manage-group
+msgid "No preview available"
+msgstr "미리보기를 사용할 수 없습니다"
+
+#: src/manage-group
+msgid "No reels available for preview."
+msgstr "미리 볼 수 있는 릴스가 없습니다."
+
+#: src/manage-group
+msgid "No media"
+msgstr "미디어 없음"
+
+#: src/manage-group
+msgid "Reel preview"
+msgstr "릴스 미리보기"
+
+#: src/manage-group
+msgid "YouTube preview"
+msgstr "YouTube 미리보기"
+
+#: src/manage-group
+msgid "Vimeo preview"
+msgstr "Vimeo 미리보기"
+
+#: src/manage-group
+msgid "Invalid YouTube video"
+msgstr "유효하지 않은 YouTube 동영상"
+
+#: src/manage-group
+msgid "Invalid Vimeo video"
+msgstr "유효하지 않은 Vimeo 동영상"
+
+#: src/manage-group
+msgid "This is simply a"
+msgstr "이것은 최종 사용자에게 표시될"
+
+#: src/manage-group
+msgid "representation intended to show how the preview will appear to end users."
+msgstr "미리보기가 어떻게 나타나는지 보여주기 위한 시각적 표현입니다."
+
+#: src/manage-group
+msgid "No reels have been added to this widget yet. Select some from the list to get started."
+msgstr "이 위젯에 추가된 릴스가 아직 없습니다. 목록에서 선택하여 시작하세요."
+
+#: src/manage-group
+msgid "Use Global Setting (Default)"
+msgstr "전역 설정 사용 (기본값)"
+
+#: src/manage-group
+msgid "Always Hide Out-of-Stock"
+msgstr "품절 시 항상 숨김"
+
+#: src/manage-group
+msgid "Never Hide Out-of-Stock"
+msgstr "품절 시 숨기지 않음"
+
+#: src/manage-group
+msgid "Storefront: Reels with sold-out items are hidden"
+msgstr "스토어프론트: 품절된 항목이 있는 릴스는 숨겨집니다"
+
+#: src/manage-group
+msgid "Storefront: Sold-out cards are hidden from reels"
+msgstr "스토어프론트: 품절된 카드는 릴스에서 숨겨집니다"
+
+#: src/manage-group
+msgid "Storefront: Cards hidden if any item is sold out"
+msgstr "스토어프론트: 상품이 하나라도 품절되면 카드가 숨겨집니다"
+
+#: src/manage-group
+msgid "Storefront: Sold-out items show disabled button"
+msgstr "스토어프론트: 품절된 항목은 비활성화된 버튼을 표시합니다"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out cards hidden"
+msgstr "스토어프론트: 모든 릴스 표시, 품절 카드는 숨김"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, cards hidden if sold out"
+msgstr "스토어프론트: 모든 릴스 표시, 품절 시 카드 숨김"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out items show disabled button"
+msgstr "스토어프론트: 모든 릴스 표시, 품절 상품은 비활성 버튼 표시"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "(opens in a new tab)"
+msgstr "(새 탭에서 열림)"
+
+#: src/pages/Settings.tsx
+msgid "Automatically display linked reels on WooCommerce product pages by default."
+msgstr "기본적으로 WooCommerce 상품 페이지에 연결된 릴스를 자동으로 표시합니다."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Change store default"
+msgstr "스토어 기본값 변경"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Choose reels and order"
+msgstr "릴스 및 순서 선택"
+
+#: includes/product-reels/product-editor/class-template.php
+msgid "Choose whether and where this product’s reels show on its page, and which ones in what order."
+msgstr "이 상품의 릴스를 상품 페이지에 표시할지 여부와 위치, 표시할 릴스 및 순서를 선택합니다."
+
+#: src/pages/Settings.tsx
+msgid "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults."
+msgstr "WooCommerce 상품에 연결된 릴스의 기본 표시 설정입니다. 개별 상품에서 이 기본값을 재정의할 수 있습니다."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Display"
+msgstr "표시"
+
+#: includes/product-reels/class-display.php
+msgid "Hide"
+msgstr "숨기기"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "More display options"
+msgstr "추가 표시 옵션"
+
+#: src/product-editor/index.tsx
+msgid "Move down"
+msgstr "아래로 이동"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move down: %s"
+msgstr "아래로 이동: %s"
+
+#: src/product-editor/index.tsx
+msgid "Move up"
+msgstr "위로 이동"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move up: %s"
+msgstr "위로 이동: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No ReelsWP reels link to this product yet."
+msgstr "이 상품에 아직 연결된 ReelsWP 릴스가 없습니다."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No media, not shown"
+msgstr "미디어 없음, 표시되지 않음"
+
+#: includes/product-reels/class-products-list.php
+msgid "Off (store default)"
+msgstr "꺼짐 (스토어 기본값)"
+
+#: includes/product-reels/class-display.php src/pages/Settings.tsx
+msgid "Playback"
+msgstr "재생"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product ID."
+msgstr "상품 ID."
+
+#: src/pages/Settings.tsx
+msgid "Product Page Reels"
+msgstr "상품 페이지 릴스"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product not found."
+msgstr "상품을 찾을 수 없습니다."
+
+#: includes/product-reels/class-renderer.php
+msgid "Reel: %s"
+msgstr "릴스: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Reels"
+msgstr "릴스"
+
+#: includes/product-reels/class-product-metabox.php includes/product-reels/class-products-list.php includes/product-reels/product-editor/class-template.php
+msgid "ReelsWP Reels"
+msgstr "ReelsWP 릴스"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "ReelsWP shortcodes and blocks may still show reels depending on placement rules."
+msgstr "ReelsWP 숏코드 및 블록은 배치 규칙에 따라 릴스를 계속 표시할 수 있습니다."
+
+#: src/pages/Settings.tsx
+msgid "Select playback"
+msgstr "재생 방식 선택"
+
+#: src/pages/Settings.tsx
+msgid "Select position"
+msgstr "위치 선택"
+
+#: includes/product-reels/class-display.php
+msgid "Show"
+msgstr "표시"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Show all linked reels"
+msgstr "연결된 모든 릴스 표시"
+
+#: includes/product-reels/class-display.php
+msgid "Show on this product"
+msgstr "이 상품에 표시"
+
+#: src/pages/Settings.tsx
+msgid "Show reels on product pages"
+msgstr "상품 페이지에 릴스 표시"
+
+#: includes/product-reels/class-display.php
+msgid "Shown"
+msgstr "표시됨"
+
+#: includes/product-reels/class-products-list.php
+msgid "Shown (store default off)"
+msgstr "표시됨 (스토어 기본값 꺼짐)"
+
+#: includes/product-reels/class-display.php
+msgid "Store default (%s)"
+msgstr "스토어 기본값 (%s)"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Tag this product in a reel"
+msgstr "릴스에서 이 상품 태그하기"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Tap to play"
+msgstr "탭하여 재생"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the Add to cart button"
+msgstr "장바구니에 추가 버튼 아래"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the product images"
+msgstr "상품 이미지 아래"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "View on product page"
+msgstr "상품 페이지에서 보기"
+
+#: includes/product-reels/class-product-meta.php
+msgid "Whether, where, and how ReelsWP reels show on this product page; \"default\" follows ReelsWP > Settings."
+msgstr "이 상품 페이지에서 ReelsWP 릴스를 표시할지, 어디에, 어떻게 표시할지; \"default\"는 ReelsWP > 설정을 따릅니다."
+
+#: includes/product-reels/class-product-meta.php
+msgid "Which ReelsWP reels show on this product page, and their order."
+msgstr "이 상품 페이지에 표시할 ReelsWP 릴스와 순서입니다."
+
+#: includes/product-reels/class-products-list.php
+msgid "— No change —"
+msgstr "— 변경 없음 —"
+
+#: includes/product-reels/class-products-list.php
+msgid "%d reel"
+msgid_plural "%d reels"
+msgstr[0] "%d개의 릴스"
+
+#: src/product-editor/block.json
+msgid "Set whether and where ReelsWP reels show on this product page, and choose and order them."
+msgstr "이 상품 페이지에서 ReelsWP 릴스를 표시할지 여부와 위치를 선택하고, 릴스를 선택해 순서를 정하세요."
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce Inactive"
+msgstr "WC 비활성"
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce is not active."
+msgstr "WooCommerce가 활성화되어 있지 않습니다."
+
+#: src/pages/Settings.tsx
+msgid "Please install and activate WooCommerce to enable product page reels."
+msgstr "상품 페이지 릴스를 활성화하려면 WooCommerce를 설치하고 활성화하세요."

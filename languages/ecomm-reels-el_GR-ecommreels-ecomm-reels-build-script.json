@@ -1,0 +1,778 @@
+{
+  "translation-revision-date": "2026-04-27 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "el_GR",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "%d reels deleted successfully!": [
+        "%d reels διαγράφηκαν με επιτυχία!"
+      ],
+      "%d reels failed to delete.": [
+        "Η διαγραφή %d reels απέτυχε."
+      ],
+      "Action": [
+        "Ενέργεια"
+      ],
+      "Add": [
+        "Προσθήκη"
+      ],
+      "Active": [
+        "Ενεργό"
+      ],
+      "Add Custom Link": [
+        "Προσθήκη προσαρμοσμένου συνδέσμου"
+      ],
+      "Custom Videos": [
+        "Προσαρμοσμένα βίντεο"
+      ],
+      "Add Another": [
+        "Προσθήκη άλλου"
+      ],
+      "Add Hosted Videos": [
+        "Προσθήκη φιλοξενούμενων βίντεο"
+      ],
+      "Add Reel": [
+        "Προσθήκη Reel"
+      ],
+      "Add Videos": [
+        "Προσθήκη βίντεο"
+      ],
+      "Add Vimeo Videos": [
+        "Προσθήκη βίντεο Vimeo"
+      ],
+      "Tag Products": [
+        "Ετικέτα προϊόντων"
+      ],
+      "All Reels": [
+        "Όλα τα Reels"
+      ],
+      "All Widgets": [
+        "Όλα τα Widgets"
+      ],
+      "All reels": [
+        "Όλα τα reels"
+      ],
+      "Autoplay": [
+        "Αυτόματη αναπαραγωγή"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "Είστε σίγουροι ότι θέλετε να αφαιρέσετε %d reels;"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "Είστε σίγουροι ότι θέλετε να αφαιρέσετε αυτό το reel;"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "Είστε σίγουροι ότι θέλετε να αφαιρέσετε αυτό το αρχείο;"
+      ],
+      "Attached videos": [
+        "Συνημμένα βίντεο"
+      ],
+      "A valid url is required!": [
+        "Απαιτείται έγκυρη διεύθυνση URL!"
+      ],
+      "Back": [
+        "Πίσω"
+      ],
+      "Border Color": [
+        "Χρώμα περιγράμματος"
+      ],
+      "Border Radius": [
+        "Ακτίνα καμπυλότητας"
+      ],
+      "Border Width": [
+        "Πλάτος περιγράμματος"
+      ],
+      "Breadcrumb": [
+        "Breadcrumb"
+      ],
+      "Button Text": [
+        "Κείμενο κουμπιού"
+      ],
+      "Button text is required!": [
+        "Το κείμενο του κουμπιού είναι υποχρεωτικό!"
+      ],
+      "Campaign Name": [
+        "Όνομα καμπάνιας"
+      ],
+      "Choose from Media": [
+        "Επιλογή από πολυμέσα"
+      ],
+      "Choose reels to attach in this widget": [
+        "Επιλέξτε reels για προσθήκη σε αυτό το widget"
+      ],
+      "Circle": [
+        "Κύκλος"
+      ],
+      "Classic": [
+        "Κλασικό"
+      ],
+      "Click here to upload videos": [
+        "Κάντε κλικ εδώ για να ανεβάσετε βίντεο"
+      ],
+      "Click to add this reel": [
+        "Κάντε κλικ για προσθήκη αυτού του reel"
+      ],
+      "Click or Drag and drop files here": [
+        "Κάντε κλικ ή σύρετε και αποθέστε αρχεία εδώ"
+      ],
+      "Clear": [
+        "Εκκαθάριση"
+      ],
+      "Close preview": [
+        "Κλείσιμο προεπισκόπησης"
+      ],
+      "Close dialog": [
+        "Κλείσιμο διαλόγου"
+      ],
+      "Copied!": [
+        "Αντιγράφηκε!"
+      ],
+      "Copy": [
+        "Αντιγραφή"
+      ],
+      "Create Widget": [
+        "Δημιουργία Widget"
+      ],
+      "Group created successfully!": [
+        "Η ομάδα δημιουργήθηκε με επιτυχία!"
+      ],
+      "Reel deleted successfully!": [
+        "Το Reel διαγράφηκε με επιτυχία!"
+      ],
+      "Product added to cart!": [
+        "Το προϊόν προστέθηκε στο καλάθι!"
+      ],
+      "Changes saved successfully!": [
+        "Οι αλλαγές αποθηκεύτηκαν με επιτυχία!"
+      ],
+      "Group deleted successfully!": [
+        "Η ομάδα διαγράφηκε με επιτυχία!"
+      ],
+      "Story updated successfully!": [
+        "Η ιστορία ενημερώθηκε με επιτυχία!"
+      ],
+      "Story created successfully!": [
+        "Η ιστορία δημιουργήθηκε με επιτυχία!"
+      ],
+      "Settings updated successfully.": [
+        "Οι ρυθμίσεις ενημερώθηκαν με επιτυχία."
+      ],
+      "Customization": [
+        "Προσαρμογή"
+      ],
+      "Dashboard": [
+        "Πίνακας Ελέγχου"
+      ],
+      "Delete": [
+        "Διαγραφή"
+      ],
+      "Delete Selected": [
+        "Διαγραφή επιλεγμένων"
+      ],
+      "Documentation": [
+        "Τεκμηρίωση"
+      ],
+      "Edit Reel": [
+        "Επεξεργασία Reel"
+      ],
+      "Edit Story": [
+        "Επεξεργασία reel"
+      ],
+      "Widget Name": [
+        "Όνομα widget"
+      ],
+      "Group": [
+        "Ομάδα"
+      ],
+      "Gap": [
+        "Κενό"
+      ],
+      "Horizontal": [
+        "Οριζόντια"
+      ],
+      "Enable": [
+        "Ενεργοποίηση"
+      ],
+      "Layout": [
+        "Διάταξη"
+      ],
+      "Left": [
+        "Αριστερά"
+      ],
+      "Right": [
+        "Δεξιά"
+      ],
+      "Manage Widget": [
+        "Διαχείριση widget"
+      ],
+      "Modern": [
+        "Μοντέρνο"
+      ],
+      "No": [
+        "Όχι"
+      ],
+      "None": [
+        "Κανένα"
+      ],
+      "Ok": [
+        "OK"
+      ],
+      "Open in new tab": [
+        "Άνοιγμα σε νέα καρτέλα"
+      ],
+      "Preview": [
+        "Προεπισκόπηση"
+      ],
+      "Products": [
+        "Προϊόντα"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Rate Us": [
+        "Βαθμολογήστε μας"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "Save": [
+        "Αποθήκευση"
+      ],
+      "Search products...": [
+        "Αναζήτηση προϊόντων..."
+      ],
+      "Search reels...": [
+        "Αναζήτηση reels..."
+      ],
+      "Size": [
+        "Μέγεθος"
+      ],
+      "Position": [
+        "Θέση"
+      ],
+      "Loop": [
+        "Επανάληψη"
+      ],
+      "Settings": [
+        "Ρυθμίσεις"
+      ],
+      "Short Code": [
+        "Shortcode"
+      ],
+      "Statistics": [
+        "Στατιστικά"
+      ],
+      "Styles": [
+        "Στυλ"
+      ],
+      "Template": [
+        "Πρότυπο"
+      ],
+      "Thumbnail": [
+        "Μικρογραφία"
+      ],
+      "Upload": [
+        "Μεταφόρτωση"
+      ],
+      "Upload video": [
+        "Μεταφόρτωση βίντεο"
+      ],
+      "Upgrade to Pro": [
+        "Αναβάθμιση σε Pro"
+      ],
+      "Url": [
+        "Url"
+      ],
+      "Add to cart": [
+        "Προσθήκη στο καλάθι"
+      ],
+      "Adding...": [
+        "Προσθήκη..."
+      ],
+      "View cart": [
+        "Προβολή καλαθιού"
+      ],
+      "Vertical": [
+        "Κάθετα"
+      ],
+      "Yes": [
+        "Ναι"
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "Είστε σίγουροι ότι θέλετε να διαγράψετε αυτό το widget;"
+      ],
+      "View Count Rate Limiting": [
+        "Όριο προβολών"
+      ],
+      "Out-of-Stock Visibility": [
+        "Ορατότητα αποθέματος"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "Δεν ήταν δυνατή η φόρτωση των ρυθμίσεων. Παρακαλούμε ανανεώστε τη σελίδα και δοκιμάστε ξανά."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "Αποτρέψτε την τεχνητή διόγκωση των στατιστικών περιορίζοντας τη συχνότητα καταμέτρησης προβολών ανά χρήστη."
+      ],
+      "View Limit": [
+        "Όριο προβολών"
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "Μέγιστος επιτρεπόμενος αριθμός προβολών πριν από την περίοδο αναμονής."
+      ],
+      "views": [
+        "προβολές"
+      ],
+      "Time Interval": [
+        "Χρονικό διάστημα"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "Χρόνος αναμονής πριν υπολογιστεί άλλη μία προβολή από τον ίδιο χρήστη."
+      ],
+      "minutes": [
+        "λεπτά"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "Έχετε μη αποθηκευμένες αλλαγές. Θέλετε να αποχωρήσετε χωρίς αποθήκευση;"
+      ],
+      "Please enter valid numbers.": [
+        "Παρακαλούμε εισάγετε έγκυρους αριθμούς."
+      ],
+      "Something went wrong. Try again later!": [
+        "Κάτι πήγε στραβά. Παρακαλούμε δοκιμάστε ξανά αργότερα!"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "Αποκρύψτε αυτόματα τα video reels όταν εξαντληθούν τα συνδεδεμένα προϊόντα ή εμφανίστε τα με απενεργοποιημένο κουμπί."
+      ],
+      "Duplicate Widget": [
+        "Αντιγραφή widget"
+      ],
+      "Export Widget": [
+        "Εξαγωγή widget"
+      ],
+      "Import Widget": [
+        "Εισαγωγή widget"
+      ],
+      "Delete Widget": [
+        "Διαγραφή widget"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "Είστε σίγουροι ότι θέλετε να διαγράψετε αυτό το widget;"
+      ],
+      "Are you sure you want to delete this item?": [
+        "Είστε σίγουροι ότι θέλετε να διαγράψετε αυτό το στοιχείο;"
+      ],
+      "Widget deleted successfully!": [
+        "Το widget διαγράφηκε με επιτυχία!"
+      ],
+      "Failed to delete widget.": [
+        "Αποτυχία διαγραφής του widget."
+      ],
+      "Group duplicated successfully!": [
+        "Η ομάδα αντιγράφηκε με επιτυχία!"
+      ],
+      "Failed to duplicate group.": [
+        "Αποτυχία αντιγραφής της ομάδας."
+      ],
+      "Widget exported successfully!": [
+        "Το widget εξήχθη με επιτυχία!"
+      ],
+      "Failed to export widget.": [
+        "Αποτυχία εξαγωγής του widget."
+      ],
+      "Widget imported successfully!": [
+        "Το widget εισήχθη με επιτυχία!"
+      ],
+      "Failed to import widget.": [
+        "Αποτυχία εισαγωγής του widget."
+      ],
+      "Import Reel Widget": [
+        "Εισαγωγή Reel Widget"
+      ],
+      "Choose a JSON file or drag it here": [
+        "Επιλέξτε ένα αρχείο JSON ή σύρετέ το εδώ"
+      ],
+      "Exported from ReelsWP Pro": [
+        "Εξήχθη από το ReelsWP Pro"
+      ],
+      "Please upload a valid .json file.": [
+        "Παρακαλούμε ανεβάστε ένα έγκυρο αρχείο .json."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "Μη έγκυρη μορφή αρχείου. Δεν είναι έγκυρη εξαγωγή widget ReelsWP Pro."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "Αναντιστοιχία εκδόσεων: Το αρχείο εξήχθη από ReelsWP Pro v%1$s, αλλά αυτός ο ιστότοπος εκτελεί v%2$s. Ενημερώστε το ReelsWP Pro και στους δύο ιστότοπους."
+      ],
+      "Change File": [
+        "Αλλαγή αρχείου"
+      ],
+      "reel": [
+        "reel"
+      ],
+      "reels": [
+        "reels"
+      ],
+      "Ready to import.": [
+        "Έτοιμο για εισαγωγή."
+      ],
+      "Update Media Domain": [
+        "Ενημέρωση τομέα πολυμέσων"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "Αντικαταστήστε τον τομέα προέλευσης για αυτοφιλοξενούμενα βίντεο και μικρογραφίες"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "Τομέας προέλευσης (π.χ. https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "Τομέας προορισμού (π.χ. https://newsite.com)"
+      ],
+      "Update All": [
+        "Ενημέρωση όλων"
+      ],
+      "Updated %d media URL(s).": [
+        "Ενημερώθηκαν %d διευθύνσεις URL πολυμέσων."
+      ],
+      "Review Media URLs": [
+        "Έλεγχος διευθύνσεων URL πολυμέσων"
+      ],
+      "Video URL": [
+        "URL βίντεο"
+      ],
+      "Thumbnail URL": [
+        "URL μικρογραφίας"
+      ],
+      "Cancel": [
+        "Ακύρωση"
+      ],
+      "Importing...": [
+        "Εισαγωγή..."
+      ],
+      "Please enter valid domains.": [
+        "Παρακαλούμε εισάγετε έγκυρους τομείς."
+      ],
+      "No widget data to import.": [
+        "Δεν υπάρχουν δεδομένα widget προς εισαγωγή."
+      ],
+      "Failed to read JSON file.": [
+        "Αποτυχία ανάγνωσης του αρχείου JSON."
+      ],
+      "Error reading file from disk.": [
+        "Σφάλμα ανάγνωσης αρχείου από το δίσκο."
+      ],
+      "Untitled Reel": [
+        "Reel χωρίς τίτλο"
+      ],
+      "Enter group title": [
+        "Εισαγάγετε τίτλο ομάδας"
+      ],
+      "Customize your widget however you like": [
+        "Προσαρμόστε το widget όπως θέλετε"
+      ],
+      "Customize title appearance": [
+        "Προσαρμογή εμφάνισης τίτλου"
+      ],
+      "Title Color": [
+        "Χρώμα τίτλου"
+      ],
+      "Font size": [
+        "Μέγεθος γραμματοσειράς"
+      ],
+      "Alignment": [
+        "Στοίχιση"
+      ],
+      "Align Left": [
+        "Στοίχιση αριστερά"
+      ],
+      "Align Center": [
+        "Στοίχιση στο κέντρο"
+      ],
+      "Align Right": [
+        "Στοίχιση δεξιά"
+      ],
+      "Hidden": [
+        "Κρυφό"
+      ],
+      "Visual Effects": [
+        "Οπτικά εφέ"
+      ],
+      "Advanced Options": [
+        "Σύνθετες επιλογές"
+      ],
+      "Shape": [
+        "Σχήμα"
+      ],
+      "Rectangle": [
+        "Ορθογώνιο"
+      ],
+      "Carousel": [
+        "Καρουσέλ"
+      ],
+      "Grid": [
+        "Πλέγμα"
+      ],
+      "Marquee": [
+        "Marquee"
+      ],
+      "Stacked": [
+        "Στοίβα"
+      ],
+      "Popup": [
+        "Αναδυόμενο"
+      ],
+      "Enable Dragging": [
+        "Ενεργοποίηση μεταφοράς"
+      ],
+      "Show Popup": [
+        "Εμφάνιση αναδυόμενου"
+      ],
+      "Initial Page Load": [
+        "Αρχική φόρτωση σελίδας"
+      ],
+      "After Some Time": [
+        "Μετά από λίγο χρόνο"
+      ],
+      "After Scrolling Distance": [
+        "Μετά από κύλιση"
+      ],
+      "Delay (seconds)": [
+        "Καθυστέρηση (δευτερόλεπτα)"
+      ],
+      "Scroll (%)": [
+        "Κύλιση (%)"
+      ],
+      "Infinite Loop": [
+        "Άπειρος βρόχος"
+      ],
+      "Interval (sec)": [
+        "Διάστημα (δευτ)"
+      ],
+      "Grayscale Side Cards": [
+        "Πλευρικές κάρτες σε κλίμακα του γκρι"
+      ],
+      "Appearance": [
+        "Εμφάνιση"
+      ],
+      "Overlay": [
+        "Επικάλυψη"
+      ],
+      "Only Title": [
+        "Μόνο τίτλος"
+      ],
+      "Reel Title": [
+        "Τίτλος reel"
+      ],
+      "Lazy Load Videos": [
+        "Lazy load βίντεο"
+      ],
+      "Show Ratings": [
+        "Εμφάνιση αξιολογήσεων"
+      ],
+      "Show Views": [
+        "Εμφάνιση προβολών"
+      ],
+      "Show Play Button": [
+        "Εμφάνιση κουμπιού αναπαραγωγής"
+      ],
+      "Play Icon Size": [
+        "Μέγεθος εικονιδίου αναπαραγωγής"
+      ],
+      "Show Add to Cart": [
+        "Εμφάνιση Προσθήκη στο καλάθι"
+      ],
+      "Product thumbnail": [
+        "Μικρογραφία προϊόντος"
+      ],
+      "Background Color": [
+        "Χρώμα φόντου"
+      ],
+      "Stacked Buttons": [
+        "Κουμπιά στοίβας"
+      ],
+      "Carousel Buttons": [
+        "Κουμπιά καρουσέλ"
+      ],
+      "Button Colors": [
+        "Χρώματα κουμπιών"
+      ],
+      "Normal": [
+        "Κανονικό"
+      ],
+      "Hover": [
+        "Κατά την κατάδειξη"
+      ],
+      "Background": [
+        "Φόντο"
+      ],
+      "Icon Color": [
+        "Χρώμα εικονιδίου"
+      ],
+      "View Count Colors": [
+        "Χρώματα μετρητή προβολών"
+      ],
+      "Text & Icon Color": [
+        "Χρώμα κειμένου και εικονιδίου"
+      ],
+      "Hover Effect": [
+        "Εφέ κατάδειξης"
+      ],
+      "Hover effect": [
+        "Εφέ κατάδειξης"
+      ],
+      "zoom in": [
+        "Μεγέθυνση"
+      ],
+      "zoom out": [
+        "Σμίκρυνση"
+      ],
+      "Play with Sound": [
+        "Αναπαραγωγή με ήχο"
+      ],
+      "Button Shape": [
+        "Σχήμα κουμπιού"
+      ],
+      "Slide Direction": [
+        "Κατεύθυνση ολίσθησης"
+      ],
+      "Disable": [
+        "Απενεργοποίηση"
+      ],
+      "Play on Hover": [
+        "Αναπαραγωγή κατά την κατάδειξη"
+      ],
+      "Column Gap": [
+        "Κενό στηλών"
+      ],
+      "Inside": [
+        "Μέσα"
+      ],
+      "Outside": [
+        "Έξω"
+      ],
+      "These reels will be shown in this reel widget": [
+        "Αυτά τα reels θα εμφανίζονται σε αυτό το widget"
+      ],
+      "Drag to Sort": [
+        "Σύρετε για ταξινόμηση"
+      ],
+      "No reels are available to add.": [
+        "Δεν υπάρχουν διαθέσιμα reels για προσθήκη."
+      ],
+      "Reel #%d": [
+        "Reel #%d"
+      ],
+      "Remove Story": [
+        "Αφαίρεση reel"
+      ],
+      "Disable Preview": [
+        "Απενεργοποίηση προεπισκόπησης"
+      ],
+      "No preview available": [
+        "Δεν υπάρχει διαθέσιμη προεπισκόπηση"
+      ],
+      "No reels available for preview.": [
+        "Δεν υπάρχουν διαθέσιμα reels για προεπισκόπηση."
+      ],
+      "No media": [
+        "Χωρίς πολυμέσα"
+      ],
+      "Reel preview": [
+        "Προεπισκόπηση reel"
+      ],
+      "YouTube preview": [
+        "Προεπισκόπηση YouTube"
+      ],
+      "Vimeo preview": [
+        "Προεπισκόπηση Vimeo"
+      ],
+      "Invalid YouTube video": [
+        "Μη έγκυρο βίντεο YouTube"
+      ],
+      "Invalid Vimeo video": [
+        "Μη έγκυρο βίντεο Vimeo"
+      ],
+      "This is simply a": [
+        "Αυτό είναι απλώς μια"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "οπτική αναπαράσταση για το πώς θα εμφανίζεται η προεπισκόπηση στους τελικούς χρήστες."
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "Δεν έχουν προστεθεί ακόμη reels σε αυτό το widget. Επιλέξτε μερικά από τη λίστα για να ξεκινήσετε."
+      ],
+      "Use Global Setting (Default)": [
+        "Χρήση γενικής ρύθμισης (Προεπιλογή)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "Πάντα απόκρυψη εξαντλημένων"
+      ],
+      "Never Hide Out-of-Stock": [
+        "Ποτέ απόκρυψη εξαντλημένων"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "Κατάστημα: Τα reels με εξαντλημένα προϊόντα αποκρύπτονται"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "Κατάστημα: Οι εξαντλημένες κάρτες αποκρύπτονται από τα reels"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "Κατάστημα: Οι κάρτες αποκρύπτονται εάν κάποιο προϊόν έχει εξαντληθεί"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "Κατάστημα: Τα εξαντλημένα προϊόντα εμφανίζουν ανενεργό κουμπί"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "Κατάστημα: Όλα τα reels ορατά, οι εξαντλημένες κάρτες αποκρύπτονται"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "Κατάστημα: Όλα τα reels ορατά, οι κάρτες αποκρύπτονται αν εξαντληθούν"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "Κατάστημα: Όλα τα reels ορατά, τα εξαντλημένα εμφανίζουν ανενεργό κουμπί"
+      ],
+      "Product Page Reels": [
+        "Reels στη σελίδα προϊόντος"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "Προεπιλεγμένες ρυθμίσεις εμφάνισης για reels που συνδέονται με προϊόντα WooCommerce. Μεμονωμένα προϊόντα μπορούν να παρακάμψουν αυτές τις προεπιλογές."
+      ],
+      "Show reels on product pages": [
+        "Εμφάνιση reels στις σελίδες προϊόντων"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "Αυτόματη εμφάνιση των συνδεδεμένων reels στις σελίδες προϊόντων WooCommerce από προεπιλογή."
+      ],
+      "Select position": [
+        "Επιλογή θέσης"
+      ],
+      "Under the product images": [
+        "Κάτω από τις εικόνες του προϊόντος"
+      ],
+      "Under the Add to cart button": [
+        "Κάτω από το κουμπί Προσθήκη στο καλάθι"
+      ],
+      "Playback": [
+        "Αναπαραγωγή"
+      ],
+      "Select playback": [
+        "Επιλογή αναπαραγωγής"
+      ],
+      "Tap to play": [
+        "Πατήστε για αναπαραγωγή"
+      ],
+      "WooCommerce Inactive": [
+        "Ανενεργό WC"
+      ],
+      "WooCommerce is not active.": [
+        "Το WooCommerce δεν είναι ενεργό."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "Εγκαταστήστε και ενεργοποιήστε το WooCommerce για να ενεργοποιήσετε τα Reels στη σελίδα προϊόντος."
+      ]
+    }
+  }
+}

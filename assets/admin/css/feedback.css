@@ -204,3 +204,25 @@
 .reelswp-hidden {
     display: none !important;
 }
+
+/* RTL Support */
+body.rtl .reelswp-deactivation-popup .reelswp-close {
+  right: auto;
+  left: 6px;
+}
+
+body.rtl .reelswp-deactivation-popup .reelswp-img-wrap {
+  margin-right: 0;
+  margin-left: 10px;
+}
+
+body.rtl .reelswp-deactivation-popup .reelswp-radio,
+body.rtl .reelswp-deactivation-popup .reelswp-checkbox {
+  margin-right: 0;
+  margin-left: 8px;
+}
+
+body.rtl .reelswp-deactivation-popup .reelswp-buttons-wrap {
+  text-align: left;
+  justify-content: flex-start;
+}

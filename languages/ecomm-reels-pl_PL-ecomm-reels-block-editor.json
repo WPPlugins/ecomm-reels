@@ -1,0 +1,31 @@
+{
+  "translation-revision-date": "2026-04-22 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "pl_PL",
+        "plural-forms": "nplurals=3; plural=(n == 1 ? 0 : (n%10 >= 2 && n%10 <= 4 && (n%100 < 12 || n%100 > 14)) ? 1 : 2);"
+      },
+      "Failed to fetch reel groups.": [
+        "Nie udało się pobrać grup reels."
+      ],
+      "Select a Group": [
+        "Wybierz grupę"
+      ],
+      "No matches": [
+        "Brak wyników"
+      ],
+      "No groups found": [
+        "Nie znaleziono grup"
+      ],
+      "Reel Group": [
+        "Grupa reels"
+      ],
+      "The selected reel group will be visible on the live page. Please save and view the page to see the final result.": [
+        "Wybrana grupa reels będzie widoczna na opublikowanej stronie. Zapisz zmiany i wyświetl stronę, aby zobaczyć końcowy efekt."
+      ]
+    }
+  }
+}

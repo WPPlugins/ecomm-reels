@@ -1,0 +1,1051 @@
+msgid ""
+msgstr "Project-Id-Version: ecomm-reels\n"
+"POT-Creation-Date: 2026-03-18 00:00+0000\n"
+"PO-Revision-Date: 2026-03-12 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Codex\n"
+""
+
+#: admin/class-reel-admin.php:31 admin/class-reel-admin.php:32
+msgid "ReelsWP"
+msgstr "ReelsWP"
+
+#: admin/class-reel-admin.php:41
+msgid "ReelsWP - All Widgets"
+msgstr "ReelsWP - Tüm Bileşenler"
+
+#: admin/class-reel-admin.php:42
+msgid "All Widgets"
+msgstr "Tüm Bileşenler"
+
+#: admin/class-reel-admin.php:50
+msgid "ReelsWP - Create Reels"
+msgstr "ReelsWP - Reels Oluştur"
+
+#: admin/class-reel-admin.php:51
+msgid "Create Widget"
+msgstr "Bileşen Oluştur"
+
+#: admin/class-reel-admin.php:58
+msgid "ReelsWP - All Reels"
+msgstr "ReelsWP - Tüm Reels"
+
+#: admin/class-reel-admin.php:59
+msgid "All Reels"
+msgstr "Tüm Reels"
+
+#: admin/class-reel-admin.php:67 admin/class-reel-admin.php:68
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: includes/class-feedback.php:46
+msgid "Goodbyes are always hard"
+msgstr "Veda etmek her zaman zordur"
+
+#: includes/class-feedback.php:49
+msgid "Would you quickly give us your reason for doing so?"
+msgstr "Bunu neden yaptığınızı kısaca bizimle paylaşır mısınız?"
+
+#: includes/class-feedback.php:54
+msgid "Temporary deactivation"
+msgstr "Geçici olarak devre dışı bırakma"
+
+#: includes/class-feedback.php:58
+msgid "Set up is too difficult"
+msgstr "Kurulum çok zor"
+
+#: includes/class-feedback.php:62
+msgid "Causes issues with Elementor"
+msgstr "Elementor ile sorunlara neden oluyor"
+
+#: includes/class-feedback.php:66
+msgid "Lack of documentation"
+msgstr "Yetersiz dokümantasyon"
+
+#: includes/class-feedback.php:70
+msgid "Not the features I wanted"
+msgstr "İstediğim özellikler yok"
+
+#: includes/class-feedback.php:74
+msgid "Found a better plugin"
+msgstr "Daha iyi bir eklenti buldum"
+
+#: includes/class-feedback.php:78
+msgid "Incompatible with theme or plugin"
+msgstr "Tema veya eklentiyle uyumsuz"
+
+#: includes/class-feedback.php:82
+msgid "Other"
+msgstr "Diğer"
+
+#: includes/class-feedback.php:86
+msgid "What was the difficult part?"
+msgstr "Zor olan kısım neydi?"
+
+#: includes/class-feedback.php:87
+msgid "What was the issue?"
+msgstr "Sorun neydi?"
+
+#: includes/class-feedback.php:88
+msgid "What can we describe more?"
+msgstr "Neyi daha ayrıntılı açıklayabiliriz?"
+
+#: includes/class-feedback.php:89
+msgid "How could we improve?"
+msgstr "Nasıl geliştirebiliriz?"
+
+#: includes/class-feedback.php:90
+msgid "Can you mention it?"
+msgstr "Belirtebilir misiniz?"
+
+#: includes/class-feedback.php:91
+msgid "With what plugin or theme is incompatible?"
+msgstr "Hangi eklenti veya tema ile uyumsuz?"
+
+#: includes/class-feedback.php:92
+msgid "Please specify:"
+msgstr "Lütfen belirtin:"
+
+#: includes/class-feedback.php:96
+msgid "Tell us more about your reason..."
+msgstr "Sebebinizi biraz daha anlatın..."
+
+#: includes/class-feedback.php:100
+msgid "Would you like to share your e-mail and elements usage with us so that we can write you back?"
+msgstr "Size geri dönüş yapabilmemiz için e-posta adresinizi ve Elementor kullanım bilgilerinizi bizimle paylaşmak ister misiniz?"
+
+#: includes/class-feedback.php:105
+msgid "No, I'd like to stay anonymous"
+msgstr "Hayır, anonim kalmak istiyorum"
+
+#: includes/class-feedback.php:110
+msgid "Skip & Deactivate"
+msgstr "Atla ve Devre Dışı Bırak"
+
+#: includes/class-feedback.php:111
+msgid "Submit & Deactivate"
+msgstr "Gönder ve Devre Dışı Bırak"
+
+#: src/pages/Settings.tsx
+msgid "View Count Rate Limiting"
+msgstr "Görüntüleme Sınırı"
+
+#: src/pages/Settings.tsx
+msgid "Out-of-Stock Visibility"
+msgstr "Stok Görünürlüğü"
+
+#: src/pages/Settings.tsx
+msgid "Dashboard"
+msgstr "Kontrol Paneli"
+
+#: src/pages/Settings.tsx
+msgid "Unable to load settings. Please refresh the page and try again."
+msgstr "Ayarlar yüklenemedi. Lütfen sayfayı yenileyip tekrar deneyin."
+
+#: src/pages/Settings.tsx
+msgid "Prevent analytics inflation by limiting how frequently video views are counted per user."
+msgstr "Kullanıcı başına video görüntülemelerinin ne sıklıkla sayılacağını sınırlandırarak istatistiklerin şişirilmesini önleyin."
+
+#: src/pages/Settings.tsx
+msgid "View Limit"
+msgstr "Görüntüleme Sınırı"
+
+#: src/pages/Settings.tsx
+msgid "Maximum number of views allowed before cooling off."
+msgstr "Bekleme süresinden önce izin verilen maksimum görüntüleme sayısı."
+
+#: src/pages/Settings.tsx
+msgid "views"
+msgstr "görüntü"
+
+#: src/pages/Settings.tsx
+msgid "Time Interval"
+msgstr "Zaman Aralığı"
+
+#: src/pages/Settings.tsx
+msgid "Duration to wait before another view from the same user is counted."
+msgstr "Aynı kullanıcıdan başka bir görüntülemenin sayılması için beklenecek süre."
+
+#: src/pages/Settings.tsx
+msgid "minutes"
+msgstr "dakika"
+
+#: src/pages/Settings.tsx
+msgid "You have unsaved changes. Leave this page without saving?"
+msgstr "Kaydedilmemiş değişiklikleriniz var. Sayfayı kaydetmeden terk etmek istiyor musunuz?"
+
+#: src/pages/Settings.tsx
+msgid "Please enter valid numbers."
+msgstr "Lütfen geçerli sayılar girin."
+
+#: src/pages/Settings.tsx
+msgid "Settings updated successfully."
+msgstr "Ayarlar başarıyla güncellendi."
+
+#: src/pages/Settings.tsx
+msgid "Something went wrong. Try again later!"
+msgstr "Bir sorun oluştu. Lütfen daha sonra tekrar deneyin!"
+
+#: src/pages/Settings.tsx
+msgid "PRO"
+msgstr "PRO"
+
+#: src/pages/Settings.tsx
+msgid "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate."
+msgstr "Etiketlenen ürünler tükendiğinde video reel'lerini otomatik olarak gizleyin veya vitrininizi güncel tutmak için devre dışı bir butonla gösterin."
+
+#: src/all-groups
+msgid "Widget Name"
+msgstr "Bileşen Adı"
+
+#: src/all-groups
+msgid "Duplicate Widget"
+msgstr "Bileşeni Çoğalt"
+
+#: src/all-groups
+msgid "Export Widget"
+msgstr "Bileşeni Dışa Aktar"
+
+#: src/all-groups
+msgid "Import Widget"
+msgstr "Bileşeni İçe Aktar"
+
+#: src/all-groups
+msgid "Delete Widget"
+msgstr "Bileşeni Sil"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this widget?"
+msgstr "Bu bileşeni silmek istediğinizden emin misiniz?"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this item?"
+msgstr "Bu öğeyi silmek istediğinizden emin misiniz?"
+
+#: src/all-groups
+msgid "Widget deleted successfully!"
+msgstr "Bileşen başarıyla silindi!"
+
+#: src/all-groups
+msgid "Failed to delete widget."
+msgstr "Bileşen silinemedi."
+
+#: src/all-groups
+msgid "Group duplicated successfully!"
+msgstr "Grup başarıyla çoğaltıldı!"
+
+#: src/all-groups
+msgid "Failed to duplicate group."
+msgstr "Grup çoğaltılamadı."
+
+#: src/all-groups
+msgid "Widget exported successfully!"
+msgstr "Bileşen başarıyla dışa aktarıldı!"
+
+#: src/all-groups
+msgid "Failed to export widget."
+msgstr "Bileşen dışa aktarılamadı."
+
+#: src/all-groups
+msgid "Widget imported successfully!"
+msgstr "Bileşen başarıyla içe aktarıldı!"
+
+#: src/all-groups
+msgid "Failed to import widget."
+msgstr "Bileşen içe aktarılamadı."
+
+#: src/all-groups
+msgid "Import Reel Widget"
+msgstr "Reel Bileşenini İçe Aktar"
+
+#: src/all-groups
+msgid "Choose a JSON file or drag it here"
+msgstr "Bir JSON dosyası seçin veya buraya sürükleyin"
+
+#: src/all-groups
+msgid "Exported from ReelsWP Pro"
+msgstr "ReelsWP Pro'dan dışa aktarıldı"
+
+#: src/all-groups
+msgid "Please upload a valid .json file."
+msgstr "Lütfen geçerli bir .json dosyası yükleyin."
+
+#: src/all-groups
+msgid "Invalid file format. This is not a valid ReelsWP Pro widget export."
+msgstr "Geçersiz dosya biçimi. Bu geçerli bir ReelsWP Pro dışa aktarımı değil."
+
+#: src/all-groups
+msgid "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites."
+msgstr "Sürüm uyuşmazlığı: Dosya ReelsWP Pro v%1$s sürümünden aktarıldı, ancak bu sitede v%2$s çalışıyor. Lütfen her iki sitede de güncelleyin."
+
+#: src/all-groups
+msgid "Change File"
+msgstr "Dosyayı Değiştir"
+
+#: src/all-groups
+msgid "reel"
+msgstr "reel"
+
+#: src/all-groups
+msgid "reels"
+msgstr "reels"
+
+#: src/all-groups
+msgid "Ready to import."
+msgstr "İçe aktarılmaya hazır."
+
+#: src/all-groups
+msgid "Update Media Domain"
+msgstr "Medya Alan Adını Güncelle"
+
+#: src/all-groups
+msgid "Replace source domain for self-hosted videos and thumbnails"
+msgstr "Kendi barındırılan videolar ve küçük resimler için kaynak alan adını değiştirin"
+
+#: src/all-groups
+msgid "Source domain (e.g. https://oldsite.com)"
+msgstr "Kaynak alan adı (örn. https://oldsite.com)"
+
+#: src/all-groups
+msgid "Destination domain (e.g. https://newsite.com)"
+msgstr "Hedef alan adı (örn. https://newsite.com)"
+
+#: src/all-groups
+msgid "Update All"
+msgstr "Tümünü Güncelle"
+
+#: src/all-groups
+msgid "Updated %d media URL(s)."
+msgstr "%d medya URL'si güncellendi."
+
+#: src/all-groups
+msgid "Review Media URLs"
+msgstr "Medya URL'lerini İncele"
+
+#: src/all-groups
+msgid "Video URL"
+msgstr "Video URL'si"
+
+#: src/all-groups
+msgid "Thumbnail URL"
+msgstr "Küçük Resim URL'si"
+
+#: src/all-groups
+msgid "Cancel"
+msgstr "İptal"
+
+#: src/all-groups
+msgid "Importing..."
+msgstr "İçe aktarılıyor..."
+
+#: src/all-groups
+msgid "Please enter valid domains."
+msgstr "Lütfen geçerli alan adları girin."
+
+#: src/all-groups
+msgid "No widget data to import."
+msgstr "İçe aktarılacak bileşen verisi yok."
+
+#: src/all-groups
+msgid "Failed to read JSON file."
+msgstr "JSON dosyası okunamadı."
+
+#: src/all-groups
+msgid "Error reading file from disk."
+msgstr "Dosya diskten okunurken hata oluştu."
+
+#: src/all-groups
+msgid "Untitled Reel"
+msgstr "Başlıksız Reel"
+
+#: src/manage-group
+msgid "Manage Widget"
+msgstr "Bileşeni Yönet"
+
+#: src/manage-group
+msgid "Enter group title"
+msgstr "Grup başlığını girin"
+
+#: src/manage-group
+msgid "Customization"
+msgstr "Özelleştirme"
+
+#: src/manage-group
+msgid "Customize your widget however you like"
+msgstr "Bileşeninizi dilediğiniz gibi özelleştirin"
+
+#: src/manage-group
+msgid "Customize title appearance"
+msgstr "Başlık görünümünü özelleştirin"
+
+#: src/manage-group
+msgid "Title Color"
+msgstr "Başlık Rengi"
+
+#: src/manage-group
+msgid "Font size"
+msgstr "Yazı Tipi Boyutu"
+
+#: src/manage-group
+msgid "Alignment"
+msgstr "Hizalama"
+
+#: src/manage-group
+msgid "Align Left"
+msgstr "Sola Hizala"
+
+#: src/manage-group
+msgid "Align Center"
+msgstr "Ortala"
+
+#: src/manage-group
+msgid "Align Right"
+msgstr "Sağa Hizala"
+
+#: src/manage-group
+msgid "Hidden"
+msgstr "Gizli"
+
+#: src/manage-group
+msgid "Ok"
+msgstr "Tamam"
+
+#: src/manage-group
+msgid "Thumbnail"
+msgstr "Küçük Resim"
+
+#: src/manage-group
+msgid "Preview"
+msgstr "Önizleme"
+
+#: src/manage-group
+msgid "Layout"
+msgstr "Düzen"
+
+#: src/manage-group
+msgid "Styles"
+msgstr "Stiller"
+
+#: src/manage-group
+msgid "Visual Effects"
+msgstr "Görsel Efektler"
+
+#: src/manage-group
+msgid "Advanced Options"
+msgstr "Gelişmiş Seçenekler"
+
+#: src/manage-group
+msgid "Shape"
+msgstr "Şekil"
+
+#: src/manage-group
+msgid "Rectangle"
+msgstr "Dikdörtgen"
+
+#: src/manage-group
+msgid "Circle"
+msgstr "Daire"
+
+#: src/manage-group
+msgid "Template"
+msgstr "Şablon"
+
+#: src/manage-group
+msgid "Carousel"
+msgstr "Atlıkarınca"
+
+#: src/manage-group
+msgid "Grid"
+msgstr "Izgara"
+
+#: src/manage-group
+msgid "Marquee"
+msgstr "Kayan Yazı"
+
+#: src/manage-group
+msgid "Stacked"
+msgstr "Yığılmış"
+
+#: src/manage-group
+msgid "Popup"
+msgstr "Açılır Pencere"
+
+#: src/manage-group
+msgid "Position"
+msgstr "Konum"
+
+#: src/manage-group
+msgid "Left"
+msgstr "Sol"
+
+#: src/manage-group
+msgid "Right"
+msgstr "Sağ"
+
+#: src/manage-group
+msgid "Enable Dragging"
+msgstr "Sürüklemeyi Etkinleştir"
+
+#: src/manage-group
+msgid "Show Popup"
+msgstr "Açılır Pencereyi Göster"
+
+#: src/manage-group
+msgid "Initial Page Load"
+msgstr "İlk Sayfa Yüklemesinde"
+
+#: src/manage-group
+msgid "After Some Time"
+msgstr "Belirli Bir Süre Sonra"
+
+#: src/manage-group
+msgid "After Scrolling Distance"
+msgstr "Kaydırma Mesafesinden Sonra"
+
+#: src/manage-group
+msgid "Delay (seconds)"
+msgstr "Gecikme (saniye)"
+
+#: src/manage-group
+msgid "Scroll (%)"
+msgstr "Kaydırma (%)"
+
+#: src/manage-group
+msgid "Infinite Loop"
+msgstr "Sonsuz Döngü"
+
+#: src/manage-group
+msgid "Autoplay"
+msgstr "Otomatik Oynatma"
+
+#: src/manage-group
+msgid "Interval (sec)"
+msgstr "Aralık (sn)"
+
+#: src/manage-group
+msgid "Grayscale Side Cards"
+msgstr "Gri Tonlamalı Yan Kartlar"
+
+#: src/manage-group
+msgid "Appearance"
+msgstr "Görünüm"
+
+#: src/manage-group
+msgid "Overlay"
+msgstr "Kaplama"
+
+#: src/manage-group
+msgid "Modern"
+msgstr "Modern"
+
+#: src/manage-group
+msgid "Classic"
+msgstr "Klasik"
+
+#: src/manage-group
+msgid "Only Title"
+msgstr "Yalnızca Başlık"
+
+#: src/manage-group
+msgid "None"
+msgstr "Yok"
+
+#: src/manage-group
+msgid "Reel Title"
+msgstr "Reel Başlığı"
+
+#: src/manage-group
+msgid "Lazy Load Videos"
+msgstr "Videoları Geç Yükle (Lazy Load)"
+
+#: src/manage-group
+msgid "Show Ratings"
+msgstr "Puanları Göster"
+
+#: src/manage-group
+msgid "Show Views"
+msgstr "Görüntülemeleri Göster"
+
+#: src/manage-group
+msgid "Loop"
+msgstr "Döngü"
+
+#: src/manage-group
+msgid "Show Play Button"
+msgstr "Oynat Düğmesini Göster"
+
+#: src/manage-group
+msgid "Play Icon Size"
+msgstr "Oynat Simgesi Boyutu"
+
+#: src/manage-group
+msgid "Show Add to Cart"
+msgstr "Sepete Ekle'yi Göster"
+
+#: src/manage-group
+msgid "Button Text"
+msgstr "Düğme Metni"
+
+#: src/manage-group
+msgid "Add to cart"
+msgstr "Sepete ekle"
+
+#: src/manage-group
+msgid "View cart"
+msgstr "Sepeti görüntüle"
+
+#: src/manage-group
+msgid "Adding..."
+msgstr "Ekleniyor..."
+
+#: src/manage-group
+msgid "Product thumbnail"
+msgstr "Ürün küçük resmi"
+
+#: src/manage-group
+msgid "Border Width"
+msgstr "Kenarlık Genişliği"
+
+#: src/manage-group
+msgid "Border Color"
+msgstr "Kenarlık Rengi"
+
+#: src/manage-group
+msgid "Background Color"
+msgstr "Arka Plan Rengi"
+
+#: src/manage-group
+msgid "Border Radius"
+msgstr "Köşe Yuvarlama"
+
+#: src/manage-group
+msgid "Stacked Buttons"
+msgstr "Yığılmış Düğmeler"
+
+#: src/manage-group
+msgid "Carousel Buttons"
+msgstr "Atlıkarınca Düğmeleri"
+
+#: src/manage-group
+msgid "Button Colors"
+msgstr "Düğme Renkleri"
+
+#: src/manage-group
+msgid "Normal"
+msgstr "Normal"
+
+#: src/manage-group
+msgid "Hover"
+msgstr "Üzerine Gelindiğinde"
+
+#: src/manage-group
+msgid "Background"
+msgstr "Arka Plan"
+
+#: src/manage-group
+msgid "Icon Color"
+msgstr "Simge Rengi"
+
+#: src/manage-group
+msgid "View Count Colors"
+msgstr "Görüntüleme Sayacı Renkleri"
+
+#: src/manage-group
+msgid "Text & Icon Color"
+msgstr "Metin ve Simge Rengi"
+
+#: src/manage-group
+msgid "Hover Effect"
+msgstr "Hover Efekti"
+
+#: src/manage-group
+msgid "Hover effect"
+msgstr "Hover efekti"
+
+#: src/manage-group
+msgid "zoom in"
+msgstr "Yakınlaştır"
+
+#: src/manage-group
+msgid "zoom out"
+msgstr "Uzaklaştır"
+
+#: src/manage-group
+msgid "Play with Sound"
+msgstr "Sesli Oynat"
+
+#: src/manage-group
+msgid "Button Shape"
+msgstr "Düğme Şekli"
+
+#: src/manage-group
+msgid "Slide Direction"
+msgstr "Kaydırma Yönü"
+
+#: src/manage-group
+msgid "Horizontal"
+msgstr "Yatay"
+
+#: src/manage-group
+msgid "Vertical"
+msgstr "Dikey"
+
+#: src/manage-group
+msgid "Disable"
+msgstr "Devre Dışı"
+
+#: src/manage-group
+msgid "Enable"
+msgstr "Etkin"
+
+#: src/manage-group
+msgid "Play on Hover"
+msgstr "Üzerine Gelindiğinde Oynat"
+
+#: src/manage-group
+msgid "Size"
+msgstr "Boyut"
+
+#: src/manage-group
+msgid "Gap"
+msgstr "Boşluk"
+
+#: src/manage-group
+msgid "Column Gap"
+msgstr "Sütun Boşluğu"
+
+#: src/manage-group
+msgid "Inside"
+msgstr "İçinde"
+
+#: src/manage-group
+msgid "Outside"
+msgstr "Dışında"
+
+#: src/manage-group
+msgid "Attached videos"
+msgstr "Ekli videolar"
+
+#: src/manage-group
+msgid "These reels will be shown in this reel widget"
+msgstr "Bu reels bu bileşende gösterilecek"
+
+#: src/manage-group
+msgid "Drag to Sort"
+msgstr "Sıralamak İçin Sürükleyin"
+
+#: src/manage-group
+msgid "All reels"
+msgstr "Tüm reels"
+
+#: src/manage-group
+msgid "Choose reels to attach in this widget"
+msgstr "Bu bileşene eklenecek reels seçin"
+
+#: src/manage-group
+msgid "Search reels..."
+msgstr "Reels ara..."
+
+#: src/manage-group
+msgid "No reels are available to add."
+msgstr "Eklenecek reels yok."
+
+#: src/manage-group
+msgid "Click to add this reel"
+msgstr "Bu reeli eklemek için tıklayın"
+
+#: src/manage-group
+msgid "Reel #%d"
+msgstr "Reel #%d"
+
+#: src/manage-group
+msgid "Edit Story"
+msgstr "Reeli Düzenle"
+
+#: src/manage-group
+msgid "Remove Story"
+msgstr "Reeli Kaldır"
+
+#: src/manage-group
+msgid "Close preview"
+msgstr "Önizlemeyi kapat"
+
+#: src/manage-group
+msgid "Disable Preview"
+msgstr "Önizlemeyi Devre Dışı Bırak"
+
+#: src/manage-group
+msgid "No preview available"
+msgstr "Önizleme yok"
+
+#: src/manage-group
+msgid "No reels available for preview."
+msgstr "Önizleme için reel yok."
+
+#: src/manage-group
+msgid "No media"
+msgstr "Medya yok"
+
+#: src/manage-group
+msgid "Reel preview"
+msgstr "Reel önizlemesi"
+
+#: src/manage-group
+msgid "YouTube preview"
+msgstr "YouTube önizlemesi"
+
+#: src/manage-group
+msgid "Vimeo preview"
+msgstr "Vimeo önizlemesi"
+
+#: src/manage-group
+msgid "Invalid YouTube video"
+msgstr "Geçersiz YouTube videosu"
+
+#: src/manage-group
+msgid "Invalid Vimeo video"
+msgstr "Geçersiz Vimeo videosu"
+
+#: src/manage-group
+msgid "This is simply a"
+msgstr "Bu yalnızca son kullanıcılara yönelik"
+
+#: src/manage-group
+msgid "representation intended to show how the preview will appear to end users."
+msgstr "görsel bir önizleme temsilidir."
+
+#: src/manage-group
+msgid "No reels have been added to this widget yet. Select some from the list to get started."
+msgstr "Bu bileşene henüz reel eklenmedi. Başlamak için listeden birkaç tane seçin."
+
+#: src/manage-group
+msgid "Use Global Setting (Default)"
+msgstr "Genel Ayarı Kullan (Varsayılan)"
+
+#: src/manage-group
+msgid "Always Hide Out-of-Stock"
+msgstr "Tükenenleri Her Zaman Gizle"
+
+#: src/manage-group
+msgid "Never Hide Out-of-Stock"
+msgstr "Tükenenleri Asla Gizleme"
+
+#: src/manage-group
+msgid "Storefront: Reels with sold-out items are hidden"
+msgstr "Mağaza: Tükenen ürünleri içeren reels gizlenir"
+
+#: src/manage-group
+msgid "Storefront: Sold-out cards are hidden from reels"
+msgstr "Mağaza: Tükenen kartlar reels içinden gizlenir"
+
+#: src/manage-group
+msgid "Storefront: Cards hidden if any item is sold out"
+msgstr "Mağaza: Herhangi bir ürün tükenirse kartlar gizlenir"
+
+#: src/manage-group
+msgid "Storefront: Sold-out items show disabled button"
+msgstr "Mağaza: Tükenen ürünler devre dışı düğme gösterir"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out cards hidden"
+msgstr "Mağaza: Tüm reels görünür, tükenen kartlar gizli"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, cards hidden if sold out"
+msgstr "Mağaza: Tüm reels görünür, tükenirse kartlar gizlenir"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out items show disabled button"
+msgstr "Mağaza: Tüm reels görünür, tükenen ürünler devre dışı düğme gösterir"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "(opens in a new tab)"
+msgstr "(yeni sekmede açılır)"
+
+#: src/pages/Settings.tsx
+msgid "Automatically display linked reels on WooCommerce product pages by default."
+msgstr "Bağlantılı reels videolarını varsayılan olarak WooCommerce ürün sayfalarında otomatik göster."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Change store default"
+msgstr "Mağaza varsayılanını değiştir"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Choose reels and order"
+msgstr "Reels ve sıralamayı seç"
+
+#: includes/product-reels/product-editor/class-template.php
+msgid "Choose whether and where this product’s reels show on its page, and which ones in what order."
+msgstr "Bu ürünün reels videolarının sayfasında gösterilip gösterilmeyeceğini, nerede gösterileceğini ve hangilerinin hangi sırada olacağını seçin."
+
+#: src/pages/Settings.tsx
+msgid "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults."
+msgstr "WooCommerce ürünleriyle bağlantılı reels videoları için varsayılan görüntüleme ayarları. Her ürün bu varsayılanları geçersiz kılabilir."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Display"
+msgstr "Görünüm"
+
+#: includes/product-reels/class-display.php
+msgid "Hide"
+msgstr "Gizle"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "More display options"
+msgstr "Diğer görüntüleme seçenekleri"
+
+#: src/product-editor/index.tsx
+msgid "Move down"
+msgstr "Aşağı taşı"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move down: %s"
+msgstr "Aşağı taşı: %s"
+
+#: src/product-editor/index.tsx
+msgid "Move up"
+msgstr "Yukarı taşı"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move up: %s"
+msgstr "Yukarı taşı: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No ReelsWP reels link to this product yet."
+msgstr "Bu ürüne henüz bağlı ReelsWP reels videosu yok."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No media, not shown"
+msgstr "Medya yok, gösterilmiyor"
+
+#: includes/product-reels/class-products-list.php
+msgid "Off (store default)"
+msgstr "Kapalı (mağaza varsayılanı)"
+
+#: includes/product-reels/class-display.php src/pages/Settings.tsx
+msgid "Playback"
+msgstr "Oynatma"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product ID."
+msgstr "Ürün kimliği."
+
+#: src/pages/Settings.tsx
+msgid "Product Page Reels"
+msgstr "Ürün Sayfası Reels"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product not found."
+msgstr "Ürün bulunamadı."
+
+#: includes/product-reels/class-renderer.php
+msgid "Reel: %s"
+msgstr "Reel: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Reels"
+msgstr "Reels"
+
+#: includes/product-reels/class-product-metabox.php includes/product-reels/class-products-list.php includes/product-reels/product-editor/class-template.php
+msgid "ReelsWP Reels"
+msgstr "ReelsWP Reels"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "ReelsWP shortcodes and blocks may still show reels depending on placement rules."
+msgstr "ReelsWP kısa kodları ve blokları, yerleştirme kurallarına bağlı olarak reels videolarını göstermeye devam edebilir."
+
+#: src/pages/Settings.tsx
+msgid "Select playback"
+msgstr "Oynatmayı seç"
+
+#: src/pages/Settings.tsx
+msgid "Select position"
+msgstr "Konumu seç"
+
+#: includes/product-reels/class-display.php
+msgid "Show"
+msgstr "Göster"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Show all linked reels"
+msgstr "Tüm bağlantılı reels videolarını göster"
+
+#: includes/product-reels/class-display.php
+msgid "Show on this product"
+msgstr "Bu üründe göster"
+
+#: src/pages/Settings.tsx
+msgid "Show reels on product pages"
+msgstr "Reels videolarını ürün sayfalarında göster"
+
+#: includes/product-reels/class-display.php
+msgid "Shown"
+msgstr "Gösteriliyor"
+
+#: includes/product-reels/class-products-list.php
+msgid "Shown (store default off)"
+msgstr "Gösteriliyor (mağaza varsayılanı kapalı)"
+
+#: includes/product-reels/class-display.php
+msgid "Store default (%s)"
+msgstr "Mağaza varsayılanı (%s)"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Tag this product in a reel"
+msgstr "Bu ürünü bir reel videosunda etiketle"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Tap to play"
+msgstr "Oynatmak için dokunun"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the Add to cart button"
+msgstr "Sepete ekle düğmesinin altında"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the product images"
+msgstr "Ürün görsellerinin altında"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "View on product page"
+msgstr "Ürün sayfasında görüntüle"
+
+#: includes/product-reels/class-product-meta.php
+msgid "Whether, where, and how ReelsWP reels show on this product page; \"default\" follows ReelsWP > Settings."
+msgstr "ReelsWP reels videolarının bu ürün sayfasında gösterilip gösterilmeyeceği, nerede ve nasıl gösterileceği; \"default\" ReelsWP > Ayarlar seçeneğini izler."
+
+#: includes/product-reels/class-product-meta.php
+msgid "Which ReelsWP reels show on this product page, and their order."
+msgstr "Bu ürün sayfasında hangi ReelsWP reels videolarının gösterileceği ve sıralaması."
+
+#: includes/product-reels/class-products-list.php
+msgid "— No change —"
+msgstr "— Değişiklik yok —"
+
+#: includes/product-reels/class-products-list.php
+msgid "%d reel"
+msgid_plural "%d reels"
+msgstr[0] "%d reel"
+msgstr[1] "%d reels"
+
+#: src/product-editor/block.json
+msgid "Set whether and where ReelsWP reels show on this product page, and choose and order them."
+msgstr "ReelsWP reels videolarının bu ürün sayfasında gösterilip gösterilmeyeceğini ve nerede gösterileceğini seçin, ardından bunları seçip sıralayın."
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce Inactive"
+msgstr "WC Etkin Değil"
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce is not active."
+msgstr "WooCommerce etkin değil."
+
+#: src/pages/Settings.tsx
+msgid "Please install and activate WooCommerce to enable product page reels."
+msgstr "Ürün Sayfası Reels özelliğini etkinleştirmek için lütfen WooCommerce'i kurun ve etkinleştirin."

@@ -1,0 +1,1090 @@
+{
+  "translation-revision-date": "2026-05-03 12:00+0900",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "ko_KR",
+        "plural-forms": "nplurals=1; plural=0;"
+      },
+      "%d reels deleted successfully!": [
+        "%d개의 릴스가 성공적으로 삭제되었습니다!"
+      ],
+      "%d reels failed to delete.": [
+        "%d개의 릴스 삭제에 실패했습니다."
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "%d개의 비디오가 iOS/macOS Safari에서 안정적으로 재생되지 않을 수 있습니다. 권장 형식: MP4 (H.264/AAC)."
+      ],
+      "Action": [
+        "작업"
+      ],
+      "Add": [
+        "추가"
+      ],
+      "Active": [
+        "활성"
+      ],
+      "Add Custom Link": [
+        "사용자 정의 링크 추가"
+      ],
+      "Custom Videos": [
+        "사용자 정의 비디오"
+      ],
+      "Add Another": [
+        "다른 항목 추가"
+      ],
+      "Add Hosted Videos": [
+        "호스팅된 비디오 추가"
+      ],
+      "Add Reel": [
+        "릴스 추가"
+      ],
+      "Add Videos": [
+        "비디오 추가"
+      ],
+      "Add Vimeo Videos": [
+        "Vimeo 비디오 추가"
+      ],
+      "Tag Products": [
+        "제품 태그"
+      ],
+      "All Reels": [
+        "모든 릴스"
+      ],
+      "All Widgets": [
+        "모든 위젯"
+      ],
+      "All reels": [
+        "모든 릴스"
+      ],
+      "Autoplay": [
+        "자동 재생"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "정말로 %d개의 릴스를 제거하시겠습니까?"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "정말로 이 릴스를 제거하시겠습니까?"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "정말로 이 파일을 제거하시겠습니까?"
+      ],
+      "Attached videos": [
+        "첨부된 비디오"
+      ],
+      "A valid url is required!": [
+        "유효한 URL이 필요합니다!"
+      ],
+      "Back": [
+        "뒤로"
+      ],
+      "Border Color": [
+        "테두리 색상"
+      ],
+      "Border Radius": [
+        "모서리 둥글기"
+      ],
+      "Border Width": [
+        "테두리 두께"
+      ],
+      "Breadcrumb": [
+        "브레드크럼"
+      ],
+      "Button Text": [
+        "버튼 텍스트"
+      ],
+      "Button text is required!": [
+        "버튼 텍스트가 필요합니다!"
+      ],
+      "Campaign Name": [
+        "캠페인 이름"
+      ],
+      "Campaign name is required!": [
+        "캠페인 이름이 필요합니다!"
+      ],
+      "Choose from Media": [
+        "미디어에서 선택"
+      ],
+      "Choose reels to attach in this widget": [
+        "이 위젯에 첨부할 릴스를 선택하세요"
+      ],
+      "Circle": [
+        "원형"
+      ],
+      "Classic": [
+        "클래식"
+      ],
+      "Click here to upload videos": [
+        "비디오를 업로드하려면 여기를 클릭하세요"
+      ],
+      "Click to add this reel": [
+        "이 릴스를 추가하려면 클릭하세요"
+      ],
+      "Click or Drag and drop files here": [
+        "클릭하거나 파일을 여기로 드래그 앤 드롭하세요"
+      ],
+      "Clear": [
+        "지우기"
+      ],
+      "Close preview": [
+        "미리보기 닫기"
+      ],
+      "Close dialog": [
+        "대화 상자 닫기"
+      ],
+      "Close upload source picker": [
+        "업로드 소스 선택기 닫기"
+      ],
+      "Copied!": [
+        "복사되었습니다!"
+      ],
+      "Copy": [
+        "복사"
+      ],
+      "Create Widget": [
+        "위젯 생성"
+      ],
+      "Group created successfully!": [
+        "그룹이 성공적으로 생성되었습니다!"
+      ],
+      "Reel deleted successfully!": [
+        "릴스가 성공적으로 삭제되었습니다!"
+      ],
+      "Invalid product.": [
+        "유효하지 않은 제품입니다."
+      ],
+      "Product added to cart!": [
+        "제품이 장바구니에 추가되었습니다!"
+      ],
+      "Failed to add to cart: %s": [
+        "장바구니 추가 실패: %s"
+      ],
+      "Failed to add to cart. Please try again.": [
+        "장바구니 추가에 실패했습니다. 다시 시도해 주세요."
+      ],
+      "Changes saved successfully!": [
+        "변경 사항이 성공적으로 저장되었습니다!"
+      ],
+      "Group deleted successfully!": [
+        "그룹이 성공적으로 삭제되었습니다!"
+      ],
+      "Failed to delete group.": [
+        "그룹 삭제에 실패했습니다."
+      ],
+      "Story updated successfully!": [
+        "스토리가 성공적으로 업데이트되었습니다!"
+      ],
+      "Story created successfully!": [
+        "스토리가 성공적으로 생성되었습니다!"
+      ],
+      "Please enter valid numbers.": [
+        "올바른 숫자를 입력하세요."
+      ],
+      "Settings updated successfully.": [
+        "설정이 성공적으로 업데이트되었습니다."
+      ],
+      "useVideoPlayer must be used inside PublicStoryContext": [
+        "useVideoPlayer는 PublicStoryContext 내부에서 사용되어야 합니다"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "Marquee 레이아웃 템플릿으로 무한 자동 스크롤 비디오 재생 목록을 만들어 끊임없는 참여를 유도하세요!"
+      ],
+      "Customization": [
+        "사용자 지정"
+      ],
+      "Customize title appearance": [
+        "제목 모양 맞춤 설정"
+      ],
+      "Customize your widget however you like": [
+        "원하는 대로 위젯을 맞춤 설정하세요"
+      ],
+      "custom-class": [
+        "사용자-정의-클래스"
+      ],
+      "Custom class": [
+        "사용자 정의 클래스"
+      ],
+      "Dashboard": [
+        "대시보드"
+      ],
+      "Delete Group": [
+        "그룹 삭제"
+      ],
+      "Delete": [
+        "삭제"
+      ],
+      "Delete Selected": [
+        "선택된 항목 삭제"
+      ],
+      "Disable Preview": [
+        "미리보기 비활성화"
+      ],
+      "Documentation": [
+        "문서"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "인터랙티브하고 쇼핑 가능한 비디오 경험을 위해 스택 레이아웃으로 릴스를 표시하세요!"
+      ],
+      "Edit Reel": [
+        "릴스 편집"
+      ],
+      "Edit Story": [
+        "릴스 편집"
+      ],
+      "Enter group title": [
+        "그룹 제목 입력"
+      ],
+      "Enter reel title": [
+        "릴스 제목 입력"
+      ],
+      "e.g Buy Now": [
+        "예: 지금 구매"
+      ],
+      "e.g https://example.com": [
+        "예: https://example.com"
+      ],
+      "e.g Summer sale": [
+        "예: 여름 세일"
+      ],
+      "Widget Name": [
+        "위젯 이름"
+      ],
+      "Group": [
+        "그룹"
+      ],
+      "Gap": [
+        "간격"
+      ],
+      "Hover Effect": [
+        "호버 효과"
+      ],
+      "Horizontal": [
+        "가로"
+      ],
+      "Hosted Videos": [
+        "호스팅된 비디오"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "비디오 URL을 제공하기만 하면 외부 저장소나 CDN에 호스팅된 비디오를 추가하여 릴스에서 빠르고 유연한 재생이 가능합니다."
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "제품 평점 표시 여부를 제어하여 릴스를 깔끔하게 유지하거나 고객 피드백을 강조할 수 있는 유연성을 제공합니다."
+      ],
+      "Drag to Sort": [
+        "드래그하여 정렬"
+      ],
+      "Enable": [
+        "활성화"
+      ],
+      "Play on Hover": [
+        "호버 시 재생"
+      ],
+      "Inside": [
+        "내부"
+      ],
+      "Outside": [
+        "외부"
+      ],
+      "Drop files here...": [
+        "파일을 여기로 드롭하세요..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "제품 및 페이지의 비디오에 자동 재생을 활성화하여 사용자의 주의를 즉시 사로잡으세요!"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "가장 성과가 좋은 릴스를 쉽게 재배치하여 콘텐츠를 신선하게 유지하고 올바른 순서로 정렬하세요!"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "조회수를 숨겨 주의 산만함을 없애고 더 깔끔하고 집중된 시각적 경험을 제공하세요!"
+      ],
+      "Layout": [
+        "레이아웃"
+      ],
+      "Left": [
+        "왼쪽"
+      ],
+      "Right": [
+        "오른쪽"
+      ],
+      "Initial Page Load": [
+        "초기 페이지 로드 시"
+      ],
+      "After Some Time": [
+        "일정 시간 후"
+      ],
+      "After Scrolling Distance": [
+        "스크롤 후"
+      ],
+      "Manage Widget": [
+        "위젯 관리"
+      ],
+      "Media library is not available.": [
+        "미디어 라이브러리를 사용할 수 없습니다."
+      ],
+      "Modern": [
+        "모던"
+      ],
+      "Multiple Videos": [
+        "여러 비디오"
+      ],
+      "Multiple Links": [
+        "여러 링크"
+      ],
+      "No preview available": [
+        "미리보기를 사용할 수 없습니다"
+      ],
+      "No reels are available to add.": [
+        "추가할 수 있는 릴스가 없습니다."
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "이 위젯에 아직 릴스가 추가되지 않았습니다. 시작하려면 왼쪽 목록에서 선택하세요."
+      ],
+      "No reels available for preview.": [
+        "미리 볼 수 있는 릴스가 없습니다."
+      ],
+      "No Stats available for this group": [
+        "이 그룹에 대한 통계가 없습니다"
+      ],
+      "No": [
+        "아니요"
+      ],
+      "No Video": [
+        "비디오 없음"
+      ],
+      "No.": [
+        "번호"
+      ],
+      "None": [
+        "없음"
+      ],
+      "Ok": [
+        "확인"
+      ],
+      "Open in new tab": [
+        "새 탭에서 열기"
+      ],
+      "Overlay": [
+        "오버레이"
+      ],
+      "Only Title": [
+        "제목만"
+      ],
+      "Play with Sound": [
+        "소리와 함께 재생"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "기본적으로 미리보기에서 소리와 함께 재생합니다. 방문자는 시청하는 동안 언제든지 음소거 또는 음소거 해제를 할 수 있습니다."
+      ],
+      "Product thumbnail": [
+        "제품 섬네일"
+      ],
+      "Product": [
+        "제품"
+      ],
+      "Products": [
+        "제품"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Preview": [
+        "미리보기"
+      ],
+      "Preview Reel": [
+        "릴스 미리보기"
+      ],
+      "Rectangle": [
+        "직사각형"
+      ],
+      "View Limit": [
+        "조회수 제한"
+      ],
+      "Rate Us": [
+        "평가하기"
+      ],
+      "Reels": [
+        "릴스"
+      ],
+      "View Count Settings": [
+        "조회수 설정"
+      ],
+      "Link": [
+        "링크"
+      ],
+      "Links": [
+        "링크"
+      ],
+      "Reel preview": [
+        "릴스 미리보기"
+      ],
+      "Reel Widgets": [
+        "릴스 위젯"
+      ],
+      "Remove Reel": [
+        "릴스 제거"
+      ],
+      "Remove Story": [
+        "릴스 제거"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "미리보기가 어떻게 나타나는지 보여주기 위한 시각적 표현입니다."
+      ],
+      "Save": [
+        "저장"
+      ],
+      "Search products...": [
+        "제품 검색..."
+      ],
+      "Search reels...": [
+        "릴스 검색..."
+      ],
+      "Search widgets...": [
+        "위젯 검색..."
+      ],
+      "Size": [
+        "크기"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "팝업 보기로 릴스를 선보여 시선을 사로잡고 사이트 어디에서나 몰입감 있는 비디오 경험을 제공하세요!"
+      ],
+      "Shape": [
+        "모양"
+      ],
+      "Play Icon Size": [
+        "재생 아이콘 크기"
+      ],
+      "Position": [
+        "위치"
+      ],
+      "Loop": [
+        "반복"
+      ],
+      "Title Color": [
+        "제목 색상"
+      ],
+      "Font size": [
+        "글꼴 크기"
+      ],
+      "Show Popup": [
+        "팝업 표시"
+      ],
+      "Delay (seconds)": [
+        "지연 (초)"
+      ],
+      "Scroll (%)": [
+        "스크롤 (%)"
+      ],
+      "Hover effect": [
+        "호버 효과"
+      ],
+      "Reel #%d": [
+        "릴스 #%d"
+      ],
+      "No media": [
+        "미디어 없음"
+      ],
+      "Align Left": [
+        "왼쪽 정렬"
+      ],
+      "Align Center": [
+        "가운데 정렬"
+      ],
+      "Align Right": [
+        "오른쪽 정렬"
+      ],
+      "Hidden": [
+        "숨김"
+      ],
+      "Alignment": [
+        "정렬"
+      ],
+      "Column Gap": [
+        "열 간격"
+      ],
+      "Vimeo preview": [
+        "Vimeo 미리보기"
+      ],
+      "Show Add to Cart": [
+        "장바구니 담기 표시"
+      ],
+      "Show Play Button": [
+        "재생 버튼 표시"
+      ],
+      "Show Ratings": [
+        "평점 표시"
+      ],
+      "Show Views": [
+        "조회수 표시"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "태그된 제품에 명확한 장바구니 추가 버튼을 표시하여 빠른 구매를 유도하고 전환율을 높이세요."
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "여러 사용자 정의 링크를 추가하는 기능을 잠금 해제하여 비디오에서 페이지로 사용자를 원활하게 리디렉션하세요!"
+      ],
+      "Select image or video files": [
+        "이미지 또는 비디오 파일 선택"
+      ],
+      "Select Products": [
+        "제품 선택"
+      ],
+      "Select video": [
+        "비디오 선택"
+      ],
+      "Select videos": [
+        "비디오 선택"
+      ],
+      "Select all": [
+        "모두 선택"
+      ],
+      "Settings": [
+        "설정"
+      ],
+      "Short Code": [
+        "숏코드"
+      ],
+      "Side Panel": [
+        "사이드 패널"
+      ],
+      "Something went wrong. Please try again later!": [
+        "문제가 발생했습니다. 나중에 다시 시도해 주세요!"
+      ],
+      "Something went wrong. Try again later!": [
+        "문제가 발생했습니다. 나중에 다시 시도해 주세요!"
+      ],
+      "Something went wrong. Please try again.": [
+        "문제가 발생했습니다. 다시 시도해 주세요."
+      ],
+      "Statistics": [
+        "통계"
+      ],
+      "Story Title": [
+        "스토리 제목"
+      ],
+      "Click": [
+        "클릭"
+      ],
+      "Styles": [
+        "스타일"
+      ],
+      "This is simply a": [
+        "이것은 최종 사용자에게 표시될"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "더 깔끔한 외관과 더 집중된 브라우징 경험을 위해 미리보기를 끄세요!"
+      ],
+      "Template": [
+        "템플릿"
+      ],
+      "These reels will be shown in this reel widget": [
+        "이 릴스가 이 위젯에 표시됩니다"
+      ],
+      "Thumbnail": [
+        "섬네일"
+      ],
+      "Time Interval (minutes)": [
+        "시간 간격 (분)"
+      ],
+      "Total View": [
+        "총 조회수"
+      ],
+      "Unable to load settings. Please try again.": [
+        "설정을 로드할 수 없습니다. 다시 시도해 주세요."
+      ],
+      "Update Reel": [
+        "릴스 업데이트"
+      ],
+      "Update Stories": [
+        "스토리 업데이트"
+      ],
+      "Upload": [
+        "업로드"
+      ],
+      "Upload image": [
+        "이미지 업로드"
+      ],
+      "Upload video": [
+        "비디오 업로드"
+      ],
+      "Upload another video": [
+        "다른 비디오 업로드"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "미디어 라이브러리에서 업로드하거나 Vimeo 링크를 붙여넣으세요."
+      ],
+      "Upload videos": [
+        "비디오 업로드"
+      ],
+      "Upgrade to Pro": [
+        "프로로 업그레이드"
+      ],
+      "Url": [
+        "URL"
+      ],
+      "Add to cart": [
+        "장바구니에 담기"
+      ],
+      "Adding...": [
+        "추가 중..."
+      ],
+      "View cart": [
+        "장바구니 보기"
+      ],
+      "Use this file": [
+        "이 파일 사용"
+      ],
+      "Vertical": [
+        "세로"
+      ],
+      "marquee": [
+        "마키"
+      ],
+      "carousel": [
+        "캐러셀"
+      ],
+      "grid": [
+        "그리드"
+      ],
+      "popup": [
+        "팝업"
+      ],
+      "stacked": [
+        "스택"
+      ],
+      "zoom in": [
+        "확대"
+      ],
+      "zoom out": [
+        "축소"
+      ],
+      "Vimeo Videos": [
+        "Vimeo 비디오"
+      ],
+      "Vimeo thumbnail preview": [
+        "Vimeo 썸네일 미리보기"
+      ],
+      "Vimeo video preview": [
+        "Vimeo 비디오 미리보기"
+      ],
+      "Vimeo video": [
+        "Vimeo 비디오"
+      ],
+      "Invalid Vimeo URL": [
+        "유효하지 않은 Vimeo URL"
+      ],
+      "Invalid Vimeo video": [
+        "유효하지 않은 Vimeo 동영상"
+      ],
+      "Play video": [
+        "비디오 재생"
+      ],
+      "Pause video": [
+        "비디오 일시정지"
+      ],
+      "No products are available to add.": [
+        "추가할 수 있는 제품이 없습니다."
+      ],
+      "Product #%d": [
+        "제품 #%d"
+      ],
+      "No file selected.": [
+        "파일이 선택되지 않았습니다."
+      ],
+      "Please add valid video URLs.": [
+        "유효한 비디오 URL을 추가해 주세요."
+      ],
+      "Please add valid Vimeo video URLs.": [
+        "유효한 Vimeo 비디오 URL을 추가해 주세요."
+      ],
+      "Custom Video URL": [
+        "사용자 정의 비디오 URL"
+      ],
+      "Custom Video URLs": [
+        "사용자 정의 비디오 URL"
+      ],
+      "For smooth playback across all browsers, use MP4 video URLs.": [
+        "모든 브라우저에서 원활한 재생을 위해 MP4 비디오 URL을 사용하세요."
+      ],
+      "Video URL %d": [
+        "비디오 URL %d"
+      ],
+      "https://example.com/my-custom-video-url.mp4": [
+        "https://example.com/my-custom-video-url.mp4"
+      ],
+      "https://vimeo.com/123456789": [
+        "https://vimeo.com/123456789"
+      ],
+      "Remove Hosted URL %d": [
+        "호스팅된 URL %d 제거"
+      ],
+      "Remove Vimeo URL %d": [
+        "Vimeo URL %d 제거"
+      ],
+      "Enter a valid video URL.": [
+        "유효한 비디오 URL을 입력하세요."
+      ],
+      "Enter a valid Vimeo video URL.": [
+        "유효한 Vimeo 비디오 URL을 입력하세요."
+      ],
+      "Continue": [
+        "계속"
+      ],
+      "Add Vimeo video links": [
+        "Vimeo 비디오 링크 추가"
+      ],
+      "Yes": [
+        "예"
+      ],
+      "You did not create any reel group yet!": [
+        "아직 릴스 그룹을 생성하지 않았습니다!"
+      ],
+      "You did not have any reel yet.": [
+        "아직 릴스가 없습니다."
+      ],
+      "You did not select any product!": [
+        "제품을 선택하지 않았습니다!"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "저장되지 않은 변경 사항이 있습니다. 저장하지 않고 나가시겠습니까?"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "위젯에서 세로 스크롤 릴스로 모바일 우선 환경을 제공하여 더 나은 참여와 무한 스크롤을 유도하세요!"
+      ],
+      "Slide Direction": [
+        "슬라이드 방향"
+      ],
+      "Appearance": [
+        "모양"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "릴스의 제품 카드에 신선하고 깔끔하며 시각적으로 매력적인 세련되고 현대적인 모양을 부여하세요."
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "릴스의 제품 카드에 친숙하고 단순하며 인식하기 쉬운 시대를 초월한 클래식한 모양을 부여하세요."
+      ],
+      "Add YouTube Shorts links": [
+        "YouTube Shorts 링크 추가"
+      ],
+      "Youtube Shorts URL": [
+        "Youtube Shorts URL"
+      ],
+      "Add YouTube Shorts": [
+        "YouTube Shorts 추가"
+      ],
+      "Youtube Shorts": [
+        "YouTube Shorts"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "비디오 URL을 제공하여 YouTube Shorts를 쉽게 통합하여 릴스 내에서 원활한 재생을 가능하게 하고 숏폼 비디오 콘텐츠에 대한 참여를 높이세요."
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "정말로 이 위젯을 삭제하시겠습니까?"
+      ],
+      "View Count Rate Limiting": [
+        "조회수 제한"
+      ],
+      "Out-of-Stock Visibility": [
+        "재고 표시"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "설정을 불러올 수 없습니다. 페이지를 새로고침한 후 다시 시도해 주세요."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "사용자당 동영상 조회수가 집계되는 빈도를 제한하여 통계 부풀리기를 방지합니다."
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "쿨다운 전까지 허용되는 최대 조회수입니다."
+      ],
+      "views": [
+        "회"
+      ],
+      "Time Interval": [
+        "시간 간격"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "동일한 사용자의 다음 조회가 인정될 때까지 대기하는 시간입니다."
+      ],
+      "minutes": [
+        "분"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "태그된 상품이 품절되면 비디오 릴스를 자동으로 숨기거나, 비활성화된 버튼과 함께 품절 상품을 표시하여 스토어의 정확성을 유지합니다."
+      ],
+      "Duplicate Widget": [
+        "위젯 복제"
+      ],
+      "Export Widget": [
+        "위젯 내보내기"
+      ],
+      "Import Widget": [
+        "위젯 가져오기"
+      ],
+      "Delete Widget": [
+        "위젯 삭제"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "이 위젯을 삭제하시겠습니까?"
+      ],
+      "Are you sure you want to delete this item?": [
+        "이 항목을 삭제하시겠습니까?"
+      ],
+      "Widget deleted successfully!": [
+        "위젯이 성공적으로 삭제되었습니다!"
+      ],
+      "Failed to delete widget.": [
+        "위젯을 삭제하지 못했습니다."
+      ],
+      "Group duplicated successfully!": [
+        "그룹이 성공적으로 복제되었습니다!"
+      ],
+      "Failed to duplicate group.": [
+        "그룹을 복제하지 못했습니다."
+      ],
+      "Widget exported successfully!": [
+        "위젯이 성공적으로 내보내졌습니다!"
+      ],
+      "Failed to export widget.": [
+        "위젯을 내보내지 못했습니다."
+      ],
+      "Widget imported successfully!": [
+        "위젯이 성공적으로 가져와졌습니다!"
+      ],
+      "Failed to import widget.": [
+        "위젯을 가져오지 못했습니다."
+      ],
+      "Import Reel Widget": [
+        "릴스 위젯 가져오기"
+      ],
+      "Choose a JSON file or drag it here": [
+        "JSON 파일을 선택하거나 여기로 드래그하세요"
+      ],
+      "Exported from ReelsWP Pro": [
+        "ReelsWP Pro에서 내보냄"
+      ],
+      "Please upload a valid .json file.": [
+        "유효한 .json 파일을 업로드하세요."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "잘못된 파일 형식입니다. 유효한 ReelsWP Pro 위젯 내보내기 파일이 아닙니다."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "버전 불일치: 파일은 ReelsWP Pro v%1$s에서 내보내졌지만, 이 사이트는 v%2$s를 실행 중입니다. 두 웹사이트 모두 최신 버전으로 업데이트하세요."
+      ],
+      "Change File": [
+        "파일 변경"
+      ],
+      "reel": [
+        "릴스"
+      ],
+      "reels": [
+        "릴스"
+      ],
+      "Ready to import.": [
+        "가져올 준비가 완료되었습니다."
+      ],
+      "Update Media Domain": [
+        "미디어 도메인 업데이트"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "자체 호스팅된 비디오 및 섬네일의 원본 도메인 교체"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "원본 도메인 (예: https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "대상 도메인 (예: https://newsite.com)"
+      ],
+      "Update All": [
+        "모두 업데이트"
+      ],
+      "Updated %d media URL(s).": [
+        "%d개의 미디어 URL이 업데이트되었습니다."
+      ],
+      "Review Media URLs": [
+        "미디어 URL 검토"
+      ],
+      "Video URL": [
+        "비디오 URL"
+      ],
+      "Thumbnail URL": [
+        "섬네일 URL"
+      ],
+      "Cancel": [
+        "취소"
+      ],
+      "Importing...": [
+        "가져오는 중..."
+      ],
+      "Please enter valid domains.": [
+        "유효한 도메인을 입력하세요."
+      ],
+      "No widget data to import.": [
+        "가져올 위젯 데이터가 없습니다."
+      ],
+      "Failed to read JSON file.": [
+        "JSON 파일을 읽지 못했습니다."
+      ],
+      "Error reading file from disk.": [
+        "디스크에서 파일을 읽는 중 오류가 발생했습니다."
+      ],
+      "Untitled Reel": [
+        "제목 없는 릴스"
+      ],
+      "Visual Effects": [
+        "시각 효과"
+      ],
+      "Advanced Options": [
+        "고급 옵션"
+      ],
+      "Carousel": [
+        "캐러셀"
+      ],
+      "Grid": [
+        "그리드"
+      ],
+      "Marquee": [
+        "마키"
+      ],
+      "Stacked": [
+        "누적형"
+      ],
+      "Popup": [
+        "팝업"
+      ],
+      "Enable Dragging": [
+        "드래그 활성화"
+      ],
+      "Infinite Loop": [
+        "무한 반복"
+      ],
+      "Interval (sec)": [
+        "간격 (초)"
+      ],
+      "Grayscale Side Cards": [
+        "사이드 카드 흑백 처리"
+      ],
+      "Reel Title": [
+        "릴스 제목"
+      ],
+      "Lazy Load Videos": [
+        "비디오 지연 로드"
+      ],
+      "Background Color": [
+        "배경색"
+      ],
+      "Stacked Buttons": [
+        "스택 버튼"
+      ],
+      "Carousel Buttons": [
+        "캐러셀 버튼"
+      ],
+      "Button Colors": [
+        "버튼 색상"
+      ],
+      "Normal": [
+        "기본"
+      ],
+      "Hover": [
+        "호버"
+      ],
+      "Background": [
+        "배경"
+      ],
+      "Icon Color": [
+        "아이콘 색상"
+      ],
+      "View Count Colors": [
+        "조회수 색상"
+      ],
+      "Text & Icon Color": [
+        "텍스트 및 아이콘 색상"
+      ],
+      "Button Shape": [
+        "버튼 모양"
+      ],
+      "Disable": [
+        "비활성화"
+      ],
+      "YouTube preview": [
+        "YouTube 미리보기"
+      ],
+      "Invalid YouTube video": [
+        "유효하지 않은 YouTube 동영상"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "이 위젯에 추가된 릴스가 아직 없습니다. 목록에서 선택하여 시작하세요."
+      ],
+      "Use Global Setting (Default)": [
+        "전역 설정 사용 (기본값)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "품절 시 항상 숨김"
+      ],
+      "Never Hide Out-of-Stock": [
+        "품절 시 숨기지 않음"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "스토어프론트: 품절된 항목이 있는 릴스는 숨겨집니다"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "스토어프론트: 품절된 카드는 릴스에서 숨겨집니다"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "스토어프론트: 상품이 하나라도 품절되면 카드가 숨겨집니다"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "스토어프론트: 품절된 항목은 비활성화된 버튼을 표시합니다"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "스토어프론트: 모든 릴스 표시, 품절 카드는 숨김"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "스토어프론트: 모든 릴스 표시, 품절 시 카드 숨김"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "스토어프론트: 모든 릴스 표시, 품절 상품은 비활성 버튼 표시"
+      ],
+      "Product Page Reels": [
+        "상품 페이지 릴스"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "WooCommerce 상품에 연결된 릴스의 기본 표시 설정입니다. 개별 상품에서 이 기본값을 재정의할 수 있습니다."
+      ],
+      "Show reels on product pages": [
+        "상품 페이지에 릴스 표시"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "기본적으로 WooCommerce 상품 페이지에 연결된 릴스를 자동으로 표시합니다."
+      ],
+      "Select position": [
+        "위치 선택"
+      ],
+      "Under the product images": [
+        "상품 이미지 아래"
+      ],
+      "Under the Add to cart button": [
+        "장바구니에 추가 버튼 아래"
+      ],
+      "Playback": [
+        "재생"
+      ],
+      "Select playback": [
+        "재생 방식 선택"
+      ],
+      "Tap to play": [
+        "탭하여 재생"
+      ],
+      "WooCommerce Inactive": [
+        "WC 비활성"
+      ],
+      "WooCommerce is not active.": [
+        "WooCommerce가 활성화되어 있지 않습니다."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "상품 페이지 릴스를 활성화하려면 WooCommerce를 설치하고 활성화하세요."
+      ]
+    }
+  }
+}

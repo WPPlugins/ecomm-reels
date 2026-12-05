@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-03-30 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "it_IT",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "Change store default": [
+        "Cambia impostazione predefinita del negozio"
+      ],
+      "Choose reels and order": [
+        "Scegli reel e ordine"
+      ],
+      "Display": [
+        "Visualizzazione"
+      ],
+      "More display options": [
+        "Altre opzioni di visualizzazione"
+      ],
+      "Move down": [
+        "Sposta giù"
+      ],
+      "Move up": [
+        "Sposta su"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "Nessun reel ReelsWP è ancora collegato a questo prodotto."
+      ],
+      "No media, not shown": [
+        "Nessun contenuto, non mostrato"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "Gli shortcode e i blocchi ReelsWP possono comunque mostrare reel a seconda delle regole di posizionamento."
+      ],
+      "Show all linked reels": [
+        "Mostra tutti i reel collegati"
+      ],
+      "Tag this product in a reel": [
+        "Contrassegna questo prodotto in un reel"
+      ]
+    }
+  }
+}

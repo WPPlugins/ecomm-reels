@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-03-12 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "tr_TR",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "Change store default": [
+        "Mağaza varsayılanını değiştir"
+      ],
+      "Choose reels and order": [
+        "Reels ve sıralamayı seç"
+      ],
+      "Display": [
+        "Görünüm"
+      ],
+      "More display options": [
+        "Diğer görüntüleme seçenekleri"
+      ],
+      "Move down": [
+        "Aşağı taşı"
+      ],
+      "Move up": [
+        "Yukarı taşı"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "Bu ürüne henüz bağlı ReelsWP reels videosu yok."
+      ],
+      "No media, not shown": [
+        "Medya yok, gösterilmiyor"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "ReelsWP kısa kodları ve blokları, yerleştirme kurallarına bağlı olarak reels videolarını göstermeye devam edebilir."
+      ],
+      "Show all linked reels": [
+        "Tüm bağlantılı reels videolarını göster"
+      ],
+      "Tag this product in a reel": [
+        "Bu ürünü bir reel videosunda etiketle"
+      ]
+    }
+  }
+}

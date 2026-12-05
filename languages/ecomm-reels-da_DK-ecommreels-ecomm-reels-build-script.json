@@ -1,0 +1,1090 @@
+{
+  "translation-revision-date": "2026-03-12 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "da_DK",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "%d reels deleted successfully!": [
+        "%d reels blev slettet!"
+      ],
+      "%d reels failed to delete.": [
+        "%d reels kunne ikke slettes."
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "%d video(er) afspilles muligvis ikke pålideligt i Safari på iOS/macOS. Anbefalet format: MP4 (H.264/AAC)."
+      ],
+      "Action": [
+        "Handling"
+      ],
+      "Add": [
+        "Tilføj"
+      ],
+      "Active": [
+        "Aktiv"
+      ],
+      "Add Custom Link": [
+        "Tilføj brugerdefineret link"
+      ],
+      "Custom Videos": [
+        "Brugerdefinerede videoer"
+      ],
+      "Add Another": [
+        "Tilføj endnu en"
+      ],
+      "Add Hosted Videos": [
+        "Tilføj hostede videoer"
+      ],
+      "Add Reel": [
+        "Tilføj reel"
+      ],
+      "Add Videos": [
+        "Tilføj videoer"
+      ],
+      "Add Vimeo Videos": [
+        "Tilføj Vimeo-videoer"
+      ],
+      "Tag Products": [
+        "Tag produkter"
+      ],
+      "All Reels": [
+        "Alle reels"
+      ],
+      "All Widgets": [
+        "Alle widgets"
+      ],
+      "All reels": [
+        "Alle reels"
+      ],
+      "Autoplay": [
+        "Automatisk afspilning"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "Er du sikker på, at du vil fjerne %d reels?"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "Er du sikker på, at du vil fjerne denne reel?"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "Er du sikker på, at du vil fjerne denne fil?"
+      ],
+      "Attached videos": [
+        "Vedhæftede videoer"
+      ],
+      "A valid url is required!": [
+        "En gyldig URL er påkrævet!"
+      ],
+      "Back": [
+        "Tilbage"
+      ],
+      "Border Color": [
+        "Rammefarve"
+      ],
+      "Border Radius": [
+        "Hjørneradius"
+      ],
+      "Border Width": [
+        "Rammetykkelse"
+      ],
+      "Breadcrumb": [
+        "Brødkrumme"
+      ],
+      "Button Text": [
+        "Knaptekst"
+      ],
+      "Button text is required!": [
+        "Knaptekst er påkrævet!"
+      ],
+      "Campaign Name": [
+        "Kampagnenavn"
+      ],
+      "Campaign name is required!": [
+        "Kampagnenavn er påkrævet!"
+      ],
+      "Choose from Media": [
+        "Vælg fra medier"
+      ],
+      "Choose reels to attach in this widget": [
+        "Vælg reels, der skal vedhæftes i denne widget"
+      ],
+      "Circle": [
+        "Cirkel"
+      ],
+      "Classic": [
+        "Klassisk"
+      ],
+      "Click here to upload videos": [
+        "Klik her for at uploade videoer"
+      ],
+      "Click to add this reel": [
+        "Klik for at tilføje denne reel"
+      ],
+      "Click or Drag and drop files here": [
+        "Klik eller træk og slip filer her"
+      ],
+      "Clear": [
+        "Ryd"
+      ],
+      "Close preview": [
+        "Luk forhåndsvisning"
+      ],
+      "Close dialog": [
+        "Luk dialog"
+      ],
+      "Close upload source picker": [
+        "Luk valg af uploadkilde"
+      ],
+      "Copied!": [
+        "Kopieret!"
+      ],
+      "Copy": [
+        "Kopiér"
+      ],
+      "Create Widget": [
+        "Opret widget"
+      ],
+      "Group created successfully!": [
+        "Gruppen blev oprettet!"
+      ],
+      "Reel deleted successfully!": [
+        "Reel blev slettet!"
+      ],
+      "Invalid product.": [
+        "Ugyldigt produkt."
+      ],
+      "Product added to cart!": [
+        "Produktet blev tilføjet til kurven!"
+      ],
+      "Failed to add to cart: %s": [
+        "Kunne ikke tilføje til kurven: %s"
+      ],
+      "Failed to add to cart. Please try again.": [
+        "Kunne ikke tilføje til kurven. Prøv igen."
+      ],
+      "Changes saved successfully!": [
+        "Ændringerne blev gemt!"
+      ],
+      "Group deleted successfully!": [
+        "Gruppen blev slettet!"
+      ],
+      "Failed to delete group.": [
+        "Kunne ikke slette gruppen."
+      ],
+      "Story updated successfully!": [
+        "Story blev opdateret!"
+      ],
+      "Story created successfully!": [
+        "Story blev oprettet!"
+      ],
+      "Please enter valid numbers.": [
+        "Indtast venligst gyldige tal."
+      ],
+      "Settings updated successfully.": [
+        "Indstillingerne blev opdateret."
+      ],
+      "useVideoPlayer must be used inside PublicStoryContext": [
+        "useVideoPlayer skal bruges inde i PublicStoryContext"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "Opret uendelige, automatisk scrollende videoafspilningslister med Marquee-layoutskabelonen for uendeligt engagement!"
+      ],
+      "Customization": [
+        "Tilpasning"
+      ],
+      "Customize title appearance": [
+        "Tilpas titlens udseende"
+      ],
+      "Customize your widget however you like": [
+        "Tilpas din widget, som du vil"
+      ],
+      "custom-class": [
+        "brugerdefineret-klasse"
+      ],
+      "Custom class": [
+        "Brugerdefineret klasse"
+      ],
+      "Dashboard": [
+        "Kontrolpanel"
+      ],
+      "Delete Group": [
+        "Slet gruppe"
+      ],
+      "Delete": [
+        "Slet"
+      ],
+      "Delete Selected": [
+        "Slet valgte"
+      ],
+      "Disable Preview": [
+        "Deaktiver forhåndsvisning"
+      ],
+      "Documentation": [
+        "Dokumentation"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "Vis reels i et stablet layout for en interaktiv og købbar videooplevelse!"
+      ],
+      "Edit Reel": [
+        "Redigér reel"
+      ],
+      "Edit Story": [
+        "Rediger reel"
+      ],
+      "Enter group title": [
+        "Indtast gruppetitel"
+      ],
+      "Enter reel title": [
+        "Indtast reel-titel"
+      ],
+      "e.g Buy Now": [
+        "f.eks. Køb nu"
+      ],
+      "e.g https://example.com": [
+        "f.eks. https://example.com"
+      ],
+      "e.g Summer sale": [
+        "f.eks. Sommertilbud"
+      ],
+      "Widget Name": [
+        "Widget-navn"
+      ],
+      "Group": [
+        "Gruppe"
+      ],
+      "Gap": [
+        "Mellemrum"
+      ],
+      "Hover Effect": [
+        "Hover-effekt"
+      ],
+      "Horizontal": [
+        "Vandret"
+      ],
+      "Hosted Videos": [
+        "Hostede videoer"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "Tilføj videoer, der hostes på ekstern lagring eller CDNs, blot ved at angive video-URL'en, så du får hurtig og fleksibel afspilning i dine reels."
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "Styr, om produktbedømmelser skal være synlige eller ej, så du kan holde reels rene eller fremhæve kundefeedback."
+      ],
+      "Drag to Sort": [
+        "Træk for at sortere"
+      ],
+      "Enable": [
+        "Aktiver"
+      ],
+      "Play on Hover": [
+        "Afspil ved hold over"
+      ],
+      "Inside": [
+        "Indeni"
+      ],
+      "Outside": [
+        "Udenfor"
+      ],
+      "Drop files here...": [
+        "Slip filer her..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "Aktivér automatisk afspilning for videoer på dine produkter og sider, så du straks fanger brugernes opmærksomhed!"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "Omarrangér nemt dine bedst performende reels, så dit indhold forbliver friskt og i den rigtige rækkefølge!"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "Skjul visningstal for at fjerne forstyrrelser og give en renere, mere fokuseret visuel oplevelse!"
+      ],
+      "Layout": [
+        "Layout"
+      ],
+      "Left": [
+        "Venstre"
+      ],
+      "Right": [
+        "Højre"
+      ],
+      "Initial Page Load": [
+        "Første sideindlæsning"
+      ],
+      "After Some Time": [
+        "Efter et stykke tid"
+      ],
+      "After Scrolling Distance": [
+        "Efter rulleafstand"
+      ],
+      "Manage Widget": [
+        "Administrer widget"
+      ],
+      "Media library is not available.": [
+        "Mediebiblioteket er ikke tilgængeligt."
+      ],
+      "Modern": [
+        "Moderne"
+      ],
+      "Multiple Videos": [
+        "Flere videoer"
+      ],
+      "Multiple Links": [
+        "Flere links"
+      ],
+      "No preview available": [
+        "Ingen forhåndsvisning tilgængelig"
+      ],
+      "No reels are available to add.": [
+        "Ingen reels er tilgængelige at tilføje."
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "Der er endnu ikke tilføjet nogen reels til denne widget. Vælg nogle fra listen til venstre for at komme i gang."
+      ],
+      "No reels available for preview.": [
+        "Ingen reels tilgængelige for forhåndsvisning."
+      ],
+      "No Stats available for this group": [
+        "Ingen statistikker tilgængelige for denne gruppe"
+      ],
+      "No": [
+        "Nej"
+      ],
+      "No Video": [
+        "Ingen video"
+      ],
+      "No.": [
+        "Nr."
+      ],
+      "None": [
+        "Ingen"
+      ],
+      "Ok": [
+        "OK"
+      ],
+      "Open in new tab": [
+        "Åbn i ny fane"
+      ],
+      "Overlay": [
+        "Overlejring"
+      ],
+      "Only Title": [
+        "Kun titel"
+      ],
+      "Play with Sound": [
+        "Afspil med lyd"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "Afspil med lyd som standard i forhåndsvisningen. Besøgende kan stadig slå lyden fra eller til når som helst under afspilning."
+      ],
+      "Product thumbnail": [
+        "Produktminiature"
+      ],
+      "Product": [
+        "Produkt"
+      ],
+      "Products": [
+        "Produkter"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Preview": [
+        "Forhåndsvisning"
+      ],
+      "Preview Reel": [
+        "Forhåndsvis reel"
+      ],
+      "Rectangle": [
+        "Rektangel"
+      ],
+      "View Limit": [
+        "Visningsgrænse"
+      ],
+      "Rate Us": [
+        "Bedøm os"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "View Count Settings": [
+        "Indstillinger for visningsantal"
+      ],
+      "Link": [
+        "Link"
+      ],
+      "Links": [
+        "Links"
+      ],
+      "Reel preview": [
+        "Reel-forhåndsvisning"
+      ],
+      "Reel Widgets": [
+        "Reel-widgets"
+      ],
+      "Remove Reel": [
+        "Fjern reel"
+      ],
+      "Remove Story": [
+        "Fjern reel"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "visuel repræsentation af, hvordan forhåndsvisningen ser ud for slutbrugeren."
+      ],
+      "Save": [
+        "Gem"
+      ],
+      "Search products...": [
+        "Søg produkter..."
+      ],
+      "Search reels...": [
+        "Søg i reels..."
+      ],
+      "Search widgets...": [
+        "Søg widgets..."
+      ],
+      "Size": [
+        "Størrelse"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "Vis reels i en popup-visning for at fange opmærksomhed og levere en opslugende videooplevelse hvor som helst på dit website!"
+      ],
+      "Shape": [
+        "Form"
+      ],
+      "Play Icon Size": [
+        "Afspilningsikonstørrelse"
+      ],
+      "Position": [
+        "Position"
+      ],
+      "Loop": [
+        "Gentag"
+      ],
+      "Title Color": [
+        "Titelfarve"
+      ],
+      "Font size": [
+        "Skriftstørrelse"
+      ],
+      "Show Popup": [
+        "Vis pop op"
+      ],
+      "Delay (seconds)": [
+        "Forsinkelse (sekunder)"
+      ],
+      "Scroll (%)": [
+        "Rul (%)"
+      ],
+      "Hover effect": [
+        "Hover-effekt"
+      ],
+      "Reel #%d": [
+        "Reel #%d"
+      ],
+      "No media": [
+        "Ingen medier"
+      ],
+      "Align Left": [
+        "Juster til venstre"
+      ],
+      "Align Center": [
+        "Centrer"
+      ],
+      "Align Right": [
+        "Juster til højre"
+      ],
+      "Hidden": [
+        "Skjult"
+      ],
+      "Alignment": [
+        "Justering"
+      ],
+      "Column Gap": [
+        "Kolonneafstand"
+      ],
+      "Vimeo preview": [
+        "Vimeo-forhåndsvisning"
+      ],
+      "Show Add to Cart": [
+        "Vis Læg i kurv"
+      ],
+      "Show Play Button": [
+        "Vis afspilningsknap"
+      ],
+      "Show Ratings": [
+        "Vis vurderinger"
+      ],
+      "Show Views": [
+        "Vis visninger"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "Vis en tydelig Tilføj til kurv-knap på dit taggede produkt for at fremme hurtige køb og øge konverteringer."
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "Lås op for muligheden for at tilføje flere brugerdefinerede links og sende brugere problemfrit videre til dine sider fra videoerne!"
+      ],
+      "Select image or video files": [
+        "Vælg billed- eller videofiler"
+      ],
+      "Select Products": [
+        "Vælg produkter"
+      ],
+      "Select video": [
+        "Vælg video"
+      ],
+      "Select videos": [
+        "Vælg videoer"
+      ],
+      "Select all": [
+        "Vælg alle"
+      ],
+      "Settings": [
+        "Indstillinger"
+      ],
+      "Short Code": [
+        "Shortcode"
+      ],
+      "Side Panel": [
+        "Sidepanel"
+      ],
+      "Something went wrong. Please try again later!": [
+        "Noget gik galt. Prøv igen senere!"
+      ],
+      "Something went wrong. Try again later!": [
+        "Noget gik galt. Prøv igen senere!"
+      ],
+      "Something went wrong. Please try again.": [
+        "Noget gik galt. Prøv igen."
+      ],
+      "Statistics": [
+        "Statistik"
+      ],
+      "Story Title": [
+        "Story-titel"
+      ],
+      "Click": [
+        "Klik"
+      ],
+      "Styles": [
+        "Stilarter"
+      ],
+      "This is simply a": [
+        "Dette er blot en"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "Slå forhåndsvisninger fra for et renere udseende og en mere fokuseret browsingoplevelse!"
+      ],
+      "Template": [
+        "Skabelon"
+      ],
+      "These reels will be shown in this reel widget": [
+        "Disse reels vil blive vist i denne widget"
+      ],
+      "Thumbnail": [
+        "Miniature"
+      ],
+      "Time Interval (minutes)": [
+        "Tidsinterval (minutter)"
+      ],
+      "Total View": [
+        "Samlede visninger"
+      ],
+      "Unable to load settings. Please try again.": [
+        "Kunne ikke indlæse indstillingerne. Prøv igen."
+      ],
+      "Update Reel": [
+        "Opdater reel"
+      ],
+      "Update Stories": [
+        "Opdater stories"
+      ],
+      "Upload": [
+        "Upload"
+      ],
+      "Upload image": [
+        "Upload billede"
+      ],
+      "Upload video": [
+        "Upload video"
+      ],
+      "Upload another video": [
+        "Upload endnu en video"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "Upload fra mediebiblioteket eller indsæt Vimeo-links."
+      ],
+      "Upload videos": [
+        "Upload videoer"
+      ],
+      "Upgrade to Pro": [
+        "Opgradér til Pro"
+      ],
+      "Url": [
+        "URL"
+      ],
+      "Add to cart": [
+        "Læg i kurv"
+      ],
+      "Adding...": [
+        "Tilføjer..."
+      ],
+      "View cart": [
+        "Se kurv"
+      ],
+      "Use this file": [
+        "Brug denne fil"
+      ],
+      "Vertical": [
+        "Lodret"
+      ],
+      "marquee": [
+        "marquee"
+      ],
+      "carousel": [
+        "karusel"
+      ],
+      "grid": [
+        "gitter"
+      ],
+      "popup": [
+        "popup"
+      ],
+      "stacked": [
+        "stablet"
+      ],
+      "zoom in": [
+        "Zoom ind"
+      ],
+      "zoom out": [
+        "Zoom ud"
+      ],
+      "Vimeo Videos": [
+        "Vimeo-videoer"
+      ],
+      "Vimeo thumbnail preview": [
+        "Vimeo-miniatureforhåndsvisning"
+      ],
+      "Vimeo video preview": [
+        "Vimeo-videoforhåndsvisning"
+      ],
+      "Vimeo video": [
+        "Vimeo-video"
+      ],
+      "Invalid Vimeo URL": [
+        "Ugyldig Vimeo-URL"
+      ],
+      "Invalid Vimeo video": [
+        "Ugyldig Vimeo-video"
+      ],
+      "Play video": [
+        "Afspil video"
+      ],
+      "Pause video": [
+        "Sæt video på pause"
+      ],
+      "No products are available to add.": [
+        "Der er ingen produkter tilgængelige at tilføje."
+      ],
+      "Product #%d": [
+        "Produkt #%d"
+      ],
+      "No file selected.": [
+        "Ingen fil valgt."
+      ],
+      "Please add valid video URLs.": [
+        "Tilføj gyldige video-URL'er."
+      ],
+      "Please add valid Vimeo video URLs.": [
+        "Tilføj gyldige Vimeo-video-URL'er."
+      ],
+      "Custom Video URL": [
+        "Brugerdefineret video-URL"
+      ],
+      "Custom Video URLs": [
+        "Brugerdefinerede video-URL'er"
+      ],
+      "For smooth playback across all browsers, use MP4 video URLs.": [
+        "Brug MP4-video-URL'er for problemfri afspilning i alle browsere."
+      ],
+      "Video URL %d": [
+        "Video-URL %d"
+      ],
+      "https://example.com/my-custom-video-url.mp4": [
+        "https://example.com/my-custom-video-url.mp4"
+      ],
+      "https://vimeo.com/123456789": [
+        "https://vimeo.com/123456789"
+      ],
+      "Remove Hosted URL %d": [
+        "Fjern hostet URL %d"
+      ],
+      "Remove Vimeo URL %d": [
+        "Fjern Vimeo-URL %d"
+      ],
+      "Enter a valid video URL.": [
+        "Indtast en gyldig video-URL."
+      ],
+      "Enter a valid Vimeo video URL.": [
+        "Indtast en gyldig Vimeo-video-URL."
+      ],
+      "Continue": [
+        "Fortsæt"
+      ],
+      "Add Vimeo video links": [
+        "Tilføj Vimeo-videolinks"
+      ],
+      "Yes": [
+        "Ja"
+      ],
+      "You did not create any reel group yet!": [
+        "Du har endnu ikke oprettet nogen reel-gruppe!"
+      ],
+      "You did not have any reel yet.": [
+        "Du har endnu ikke nogen reel."
+      ],
+      "You did not select any product!": [
+        "Du valgte ikke noget produkt!"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "Du har ugemte ændringer. Vil du forlade denne side uden at gemme?"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "Tilbyd en mobile-first oplevelse med lodret scrollende reels i din widget for bedre engagement og uendelig scrolling!"
+      ],
+      "Slide Direction": [
+        "Skifteretning"
+      ],
+      "Appearance": [
+        "Udseende"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "Giv dit reels produktkort et elegant, moderne udseende, der føles friskt, rent og visuelt engagerende."
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "Giv dit reels produktkort et tidløst, klassisk udseende, der føles velkendt, enkelt og let at genkende."
+      ],
+      "Add YouTube Shorts links": [
+        "Tilføj YouTube Shorts-links"
+      ],
+      "Youtube Shorts URL": [
+        "YouTube Shorts-URL"
+      ],
+      "Add YouTube Shorts": [
+        "Tilføj YouTube Shorts"
+      ],
+      "Youtube Shorts": [
+        "YouTube Shorts"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "Integrer nemt YouTube Shorts ved at angive videoens URL, så den kan afspilles problemfrit i dine reels og øge engagementet med kort videoindhold."
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "Er du sikker på, at du vil slette denne widget?"
+      ],
+      "View Count Rate Limiting": [
+        "Visningsgrænse"
+      ],
+      "Out-of-Stock Visibility": [
+        "Lagersynlighed"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "Kunne ikke indlæse indstillinger. Opdater siden og prøv igen."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "Forhindr oppustede statistikker ved at begrænse, hvor ofte videovisninger tælles pr. bruger."
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "Maksimalt antal tilladte visninger før afkølingsperiode."
+      ],
+      "views": [
+        "visninger"
+      ],
+      "Time Interval": [
+        "Tidsinterval"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "Varighed, der skal ventes, før en ny visning fra samme bruger tælles med."
+      ],
+      "minutes": [
+        "minutter"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "Skjul automatisk video-reels, når taggede produkter bliver udsolgt, eller vis udsolgte varer med en deaktiveret knap."
+      ],
+      "Duplicate Widget": [
+        "Dupliker widget"
+      ],
+      "Export Widget": [
+        "Eksporter widget"
+      ],
+      "Import Widget": [
+        "Importer widget"
+      ],
+      "Delete Widget": [
+        "Slet widget"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "Er du sikker på, at du vil slette denne widget?"
+      ],
+      "Are you sure you want to delete this item?": [
+        "Er du sikker på, at du vil slette dette element?"
+      ],
+      "Widget deleted successfully!": [
+        "Widget blev slettet!"
+      ],
+      "Failed to delete widget.": [
+        "Kunne ikke slette widget."
+      ],
+      "Group duplicated successfully!": [
+        "Gruppen blev duplikeret!"
+      ],
+      "Failed to duplicate group.": [
+        "Kunne ikke duplikere gruppen."
+      ],
+      "Widget exported successfully!": [
+        "Widget blev eksporteret!"
+      ],
+      "Failed to export widget.": [
+        "Kunne ikke eksportere widget."
+      ],
+      "Widget imported successfully!": [
+        "Widget blev importeret!"
+      ],
+      "Failed to import widget.": [
+        "Kunne ikke importere widget."
+      ],
+      "Import Reel Widget": [
+        "Importer Reel-widget"
+      ],
+      "Choose a JSON file or drag it here": [
+        "Vælg en JSON-fil, eller træk den hertil"
+      ],
+      "Exported from ReelsWP Pro": [
+        "Eksporteret fra ReelsWP Pro"
+      ],
+      "Please upload a valid .json file.": [
+        "Upload en gyldig .json-fil."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "Ugyldigt filformat. Dette er ikke en gyldig ReelsWP Pro-widgeteksport."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "Versionsuoverensstemmelse: Filen blev eksporteret fra ReelsWP Pro v%1$s, men dette websted kører v%2$s. Opdater ReelsWP Pro på begge websteder."
+      ],
+      "Change File": [
+        "Skift fil"
+      ],
+      "reel": [
+        "reel"
+      ],
+      "reels": [
+        "reels"
+      ],
+      "Ready to import.": [
+        "Klar til import."
+      ],
+      "Update Media Domain": [
+        "Opdater mediedomæne"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "Erstat kildedomæne for selvhostede videoer og thumbnails"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "Kildedomæne (f.eks. https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "Destinationsdomæne (f.eks. https://newsite.com)"
+      ],
+      "Update All": [
+        "Opdater alle"
+      ],
+      "Updated %d media URL(s).": [
+        "Opdaterede %d medie-URL('er)."
+      ],
+      "Review Media URLs": [
+        "Gennemse medie-URL'er"
+      ],
+      "Video URL": [
+        "Video-URL"
+      ],
+      "Thumbnail URL": [
+        "Thumbnail-URL"
+      ],
+      "Cancel": [
+        "Annuller"
+      ],
+      "Importing...": [
+        "Importerer..."
+      ],
+      "Please enter valid domains.": [
+        "Indtast gyldige domæner."
+      ],
+      "No widget data to import.": [
+        "Ingen widgetdata at importere."
+      ],
+      "Failed to read JSON file.": [
+        "Kunne ikke læse JSON-filen."
+      ],
+      "Error reading file from disk.": [
+        "Fejl under læsning af fil fra disk."
+      ],
+      "Untitled Reel": [
+        "Unavngivet reel"
+      ],
+      "Visual Effects": [
+        "Visuelle effekter"
+      ],
+      "Advanced Options": [
+        "Avancerede indstillinger"
+      ],
+      "Carousel": [
+        "Karrusel"
+      ],
+      "Grid": [
+        "Gitter"
+      ],
+      "Marquee": [
+        "Marquee"
+      ],
+      "Stacked": [
+        "Stakket"
+      ],
+      "Popup": [
+        "Pop op"
+      ],
+      "Enable Dragging": [
+        "Aktiver træk"
+      ],
+      "Infinite Loop": [
+        "Uendelig løkke"
+      ],
+      "Interval (sec)": [
+        "Interval (sek)"
+      ],
+      "Grayscale Side Cards": [
+        "Gråtone-sidekort"
+      ],
+      "Reel Title": [
+        "Reel-titel"
+      ],
+      "Lazy Load Videos": [
+        "Lazy-load videoer"
+      ],
+      "Background Color": [
+        "Baggrundsfarve"
+      ],
+      "Stacked Buttons": [
+        "Stakkede knapper"
+      ],
+      "Carousel Buttons": [
+        "Karruselknapper"
+      ],
+      "Button Colors": [
+        "Knapfarver"
+      ],
+      "Normal": [
+        "Normal"
+      ],
+      "Hover": [
+        "Hold over"
+      ],
+      "Background": [
+        "Baggrund"
+      ],
+      "Icon Color": [
+        "Ikonfarve"
+      ],
+      "View Count Colors": [
+        "Visningstællerfarver"
+      ],
+      "Text & Icon Color": [
+        "Tekst- og ikonfarve"
+      ],
+      "Button Shape": [
+        "Knapform"
+      ],
+      "Disable": [
+        "Deaktiver"
+      ],
+      "YouTube preview": [
+        "YouTube-forhåndsvisning"
+      ],
+      "Invalid YouTube video": [
+        "Ugyldig YouTube-video"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "Der er ikke tilføjet nogen reels til denne widget endnu. Vælg nogle fra listen for at komme i gang."
+      ],
+      "Use Global Setting (Default)": [
+        "Brug global indstilling (standard)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "Skjul altid udsolgte"
+      ],
+      "Never Hide Out-of-Stock": [
+        "Skjul aldrig udsolgte"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "Butik: Reels med udsolgte varer er skjult"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "Butik: Udsolgte kort er skjult fra reels"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "Butik: Kort skjules, hvis en vare er udsolgt"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "Butik: Udsolgte varer viser en deaktiveret knap"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "Butik: Alle reels synlige, udsolgte kort skjult"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "Butik: Alle reels synlige, kort skjules hvis udsolgt"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "Butik: Alle reels synlige, udsolgte varer viser deaktiveret knap"
+      ],
+      "Product Page Reels": [
+        "Reels på produktside"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "Standardvisningsindstillinger for reels, der er tilknyttet WooCommerce-produkter. De enkelte produkter kan tilsidesætte disse standarder."
+      ],
+      "Show reels on product pages": [
+        "Vis reels på produktsider"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "Vis automatisk tilknyttede reels på WooCommerce-produktsider som standard."
+      ],
+      "Select position": [
+        "Vælg placering"
+      ],
+      "Under the product images": [
+        "Under produktbillederne"
+      ],
+      "Under the Add to cart button": [
+        "Under knappen Læg i kurv"
+      ],
+      "Playback": [
+        "Afspilning"
+      ],
+      "Select playback": [
+        "Vælg afspilning"
+      ],
+      "Tap to play": [
+        "Tryk for at afspille"
+      ],
+      "WooCommerce Inactive": [
+        "WC inaktiv"
+      ],
+      "WooCommerce is not active.": [
+        "WooCommerce er ikke aktiv."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "Installer og aktivér WooCommerce for at aktivere Reels på produktside."
+      ]
+    }
+  }
+}

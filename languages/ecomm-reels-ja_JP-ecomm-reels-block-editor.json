@@ -1,0 +1,31 @@
+{
+  "translation-revision-date": "2026-03-09 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "ja_JP",
+        "plural-forms": "nplurals=1; plural=0;"
+      },
+      "Failed to fetch reel groups.": [
+        "リールグループの取得に失敗しました。"
+      ],
+      "Select a Group": [
+        "グループを選択"
+      ],
+      "No matches": [
+        "一致するものがありません"
+      ],
+      "No groups found": [
+        "グループが見つかりません"
+      ],
+      "Reel Group": [
+        "リールグループ"
+      ],
+      "The selected reel group will be visible on the live page. Please save and view the page to see the final result.": [
+        "選択したリールグループはライブページに表示されます。最終結果を確認するには、ページを保存して表示してください。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1050 @@
+msgid ""
+msgstr "Project-Id-Version: ecomm-reels\n"
+"POT-Creation-Date: 2026-05-02 00:00+0000\n"
+"PO-Revision-Date: 2026-05-02 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Codex\n"
+""
+
+#: admin/class-reel-admin.php:31 admin/class-reel-admin.php:32
+msgid "ReelsWP"
+msgstr "ReelsWP"
+
+#: admin/class-reel-admin.php:41
+msgid "ReelsWP - All Widgets"
+msgstr "ReelsWP - 所有小组件"
+
+#: admin/class-reel-admin.php:42
+msgid "All Widgets"
+msgstr "所有小组件"
+
+#: admin/class-reel-admin.php:50
+msgid "ReelsWP - Create Reels"
+msgstr "ReelsWP - 创建 Reel"
+
+#: admin/class-reel-admin.php:51
+msgid "Create Widget"
+msgstr "创建小组件"
+
+#: admin/class-reel-admin.php:58
+msgid "ReelsWP - All Reels"
+msgstr "ReelsWP - 所有 Reel"
+
+#: admin/class-reel-admin.php:59
+msgid "All Reels"
+msgstr "所有 Reel"
+
+#: admin/class-reel-admin.php:67 admin/class-reel-admin.php:68
+msgid "Settings"
+msgstr "设置"
+
+#: includes/class-feedback.php:46
+msgid "Goodbyes are always hard"
+msgstr "告别总是很难"
+
+#: includes/class-feedback.php:49
+msgid "Would you quickly give us your reason for doing so?"
+msgstr "您可以简单告诉我们这样做的原因吗？"
+
+#: includes/class-feedback.php:54
+msgid "Temporary deactivation"
+msgstr "暂时停用"
+
+#: includes/class-feedback.php:58
+msgid "Set up is too difficult"
+msgstr "设置太困难"
+
+#: includes/class-feedback.php:62
+msgid "Causes issues with Elementor"
+msgstr "会导致 Elementor 出现问题"
+
+#: includes/class-feedback.php:66
+msgid "Lack of documentation"
+msgstr "缺少文档"
+
+#: includes/class-feedback.php:70
+msgid "Not the features I wanted"
+msgstr "不是我想要的功能"
+
+#: includes/class-feedback.php:74
+msgid "Found a better plugin"
+msgstr "找到了更好的插件"
+
+#: includes/class-feedback.php:78
+msgid "Incompatible with theme or plugin"
+msgstr "与主题或插件不兼容"
+
+#: includes/class-feedback.php:82
+msgid "Other"
+msgstr "其他"
+
+#: includes/class-feedback.php:86
+msgid "What was the difficult part?"
+msgstr "困难的部分是什么？"
+
+#: includes/class-feedback.php:87
+msgid "What was the issue?"
+msgstr "是什么问题？"
+
+#: includes/class-feedback.php:88
+msgid "What can we describe more?"
+msgstr "我们还可以补充说明什么？"
+
+#: includes/class-feedback.php:89
+msgid "How could we improve?"
+msgstr "我们可以如何改进？"
+
+#: includes/class-feedback.php:90
+msgid "Can you mention it?"
+msgstr "您可以具体说明吗？"
+
+#: includes/class-feedback.php:91
+msgid "With what plugin or theme is incompatible?"
+msgstr "与哪个插件或主题不兼容？"
+
+#: includes/class-feedback.php:92
+msgid "Please specify:"
+msgstr "请说明："
+
+#: includes/class-feedback.php:96
+msgid "Tell us more about your reason..."
+msgstr "请进一步说明您的原因..."
+
+#: includes/class-feedback.php:100
+msgid "Would you like to share your e-mail and elements usage with us so that we can write you back?"
+msgstr "您愿意与我们分享您的电子邮件和元素使用情况，以便我们回复您吗？"
+
+#: includes/class-feedback.php:105
+msgid "No, I'd like to stay anonymous"
+msgstr "不，我想保持匿名"
+
+#: includes/class-feedback.php:110
+msgid "Skip & Deactivate"
+msgstr "跳过并停用"
+
+#: includes/class-feedback.php:111
+msgid "Submit & Deactivate"
+msgstr "提交并停用"
+
+#: src/pages/Settings.tsx
+msgid "View Count Rate Limiting"
+msgstr "浏览限制"
+
+#: src/pages/Settings.tsx
+msgid "Out-of-Stock Visibility"
+msgstr "缺货显示"
+
+#: src/pages/Settings.tsx
+msgid "Dashboard"
+msgstr "仪表盘"
+
+#: src/pages/Settings.tsx
+msgid "Unable to load settings. Please refresh the page and try again."
+msgstr "无法加载设置。请刷新页面后重试。"
+
+#: src/pages/Settings.tsx
+msgid "Prevent analytics inflation by limiting how frequently video views are counted per user."
+msgstr "通过限制每位用户计算视频播放量的频率，防止数据虚高。"
+
+#: src/pages/Settings.tsx
+msgid "View Limit"
+msgstr "浏览限制"
+
+#: src/pages/Settings.tsx
+msgid "Maximum number of views allowed before cooling off."
+msgstr "进入冷却时间前允许的最大浏览次数。"
+
+#: src/pages/Settings.tsx
+msgid "views"
+msgstr "次"
+
+#: src/pages/Settings.tsx
+msgid "Time Interval"
+msgstr "时间间隔"
+
+#: src/pages/Settings.tsx
+msgid "Duration to wait before another view from the same user is counted."
+msgstr "计算同一用户的下一次浏览前需要等待的时间。"
+
+#: src/pages/Settings.tsx
+msgid "minutes"
+msgstr "分钟"
+
+#: src/pages/Settings.tsx
+msgid "You have unsaved changes. Leave this page without saving?"
+msgstr "您有未保存的更改。确定不保存就离开此页面吗？"
+
+#: src/pages/Settings.tsx
+msgid "Please enter valid numbers."
+msgstr "请输入有效的数字。"
+
+#: src/pages/Settings.tsx
+msgid "Settings updated successfully."
+msgstr "设置已成功更新。"
+
+#: src/pages/Settings.tsx
+msgid "Something went wrong. Try again later!"
+msgstr "出现错误。请稍后重试！"
+
+#: src/pages/Settings.tsx
+msgid "PRO"
+msgstr "PRO"
+
+#: src/pages/Settings.tsx
+msgid "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate."
+msgstr "当标记的商品缺货时自动隐藏视频 Reel，或显示带有禁用按钮的售罄商品，以保持商城信息准确。"
+
+#: src/all-groups
+msgid "Widget Name"
+msgstr "小部件名称"
+
+#: src/all-groups
+msgid "Duplicate Widget"
+msgstr "复制小部件"
+
+#: src/all-groups
+msgid "Export Widget"
+msgstr "导出小部件"
+
+#: src/all-groups
+msgid "Import Widget"
+msgstr "导入小部件"
+
+#: src/all-groups
+msgid "Delete Widget"
+msgstr "删除小部件"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this widget?"
+msgstr "您确定要删除此小部件吗？"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this item?"
+msgstr "您确定要删除此项目吗？"
+
+#: src/all-groups
+msgid "Widget deleted successfully!"
+msgstr "小部件已成功删除！"
+
+#: src/all-groups
+msgid "Failed to delete widget."
+msgstr "删除小部件失败。"
+
+#: src/all-groups
+msgid "Group duplicated successfully!"
+msgstr "分组已成功复制！"
+
+#: src/all-groups
+msgid "Failed to duplicate group."
+msgstr "复制分组失败。"
+
+#: src/all-groups
+msgid "Widget exported successfully!"
+msgstr "小部件已成功导出！"
+
+#: src/all-groups
+msgid "Failed to export widget."
+msgstr "导出小部件失败。"
+
+#: src/all-groups
+msgid "Widget imported successfully!"
+msgstr "小部件已成功导入！"
+
+#: src/all-groups
+msgid "Failed to import widget."
+msgstr "导入小部件失败。"
+
+#: src/all-groups
+msgid "Import Reel Widget"
+msgstr "导入 Reel 小部件"
+
+#: src/all-groups
+msgid "Choose a JSON file or drag it here"
+msgstr "选择 JSON 文件或将其拖至此处"
+
+#: src/all-groups
+msgid "Exported from ReelsWP Pro"
+msgstr "从 ReelsWP Pro 导出"
+
+#: src/all-groups
+msgid "Please upload a valid .json file."
+msgstr "请上传有效的 .json 文件。"
+
+#: src/all-groups
+msgid "Invalid file format. This is not a valid ReelsWP Pro widget export."
+msgstr "文件格式无效。这不是有效的 ReelsWP Pro 小部件导出文件。"
+
+#: src/all-groups
+msgid "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites."
+msgstr "版本不匹配：该文件从 ReelsWP Pro v%1$s 导出，但当前网站运行的是 v%2$s。请在两个网站上均更新至最新版本。"
+
+#: src/all-groups
+msgid "Change File"
+msgstr "更换文件"
+
+#: src/all-groups
+msgid "reel"
+msgstr "个视频"
+
+#: src/all-groups
+msgid "reels"
+msgstr "个视频"
+
+#: src/all-groups
+msgid "Ready to import."
+msgstr "准备好导入。"
+
+#: src/all-groups
+msgid "Update Media Domain"
+msgstr "更新媒体域名"
+
+#: src/all-groups
+msgid "Replace source domain for self-hosted videos and thumbnails"
+msgstr "替换自托管视频和缩略图的源域名"
+
+#: src/all-groups
+msgid "Source domain (e.g. https://oldsite.com)"
+msgstr "源域名（例如 https://oldsite.com）"
+
+#: src/all-groups
+msgid "Destination domain (e.g. https://newsite.com)"
+msgstr "目标域名（例如 https://newsite.com）"
+
+#: src/all-groups
+msgid "Update All"
+msgstr "全部更新"
+
+#: src/all-groups
+msgid "Updated %d media URL(s)."
+msgstr "已更新 %d 个媒体链接。"
+
+#: src/all-groups
+msgid "Review Media URLs"
+msgstr "检查媒体链接"
+
+#: src/all-groups
+msgid "Video URL"
+msgstr "视频链接"
+
+#: src/all-groups
+msgid "Thumbnail URL"
+msgstr "缩略图链接"
+
+#: src/all-groups
+msgid "Cancel"
+msgstr "取消"
+
+#: src/all-groups
+msgid "Importing..."
+msgstr "正在导入..."
+
+#: src/all-groups
+msgid "Please enter valid domains."
+msgstr "请输入有效的域名。"
+
+#: src/all-groups
+msgid "No widget data to import."
+msgstr "没有可导入的小部件数据。"
+
+#: src/all-groups
+msgid "Failed to read JSON file."
+msgstr "读取 JSON 文件失败。"
+
+#: src/all-groups
+msgid "Error reading file from disk."
+msgstr "从磁盘读取文件时出错。"
+
+#: src/all-groups
+msgid "Untitled Reel"
+msgstr "无标题 Reel"
+
+#: src/manage-group
+msgid "Manage Widget"
+msgstr "管理小部件"
+
+#: src/manage-group
+msgid "Enter group title"
+msgstr "输入分组标题"
+
+#: src/manage-group
+msgid "Customization"
+msgstr "自定义"
+
+#: src/manage-group
+msgid "Customize your widget however you like"
+msgstr "随心所欲自定义您的小部件"
+
+#: src/manage-group
+msgid "Customize title appearance"
+msgstr "自定义标题外观"
+
+#: src/manage-group
+msgid "Title Color"
+msgstr "标题颜色"
+
+#: src/manage-group
+msgid "Font size"
+msgstr "字体大小"
+
+#: src/manage-group
+msgid "Alignment"
+msgstr "对齐"
+
+#: src/manage-group
+msgid "Align Left"
+msgstr "左对齐"
+
+#: src/manage-group
+msgid "Align Center"
+msgstr "居中对齐"
+
+#: src/manage-group
+msgid "Align Right"
+msgstr "右对齐"
+
+#: src/manage-group
+msgid "Hidden"
+msgstr "隐藏"
+
+#: src/manage-group
+msgid "Ok"
+msgstr "确定"
+
+#: src/manage-group
+msgid "Thumbnail"
+msgstr "缩略图"
+
+#: src/manage-group
+msgid "Preview"
+msgstr "预览"
+
+#: src/manage-group
+msgid "Layout"
+msgstr "布局"
+
+#: src/manage-group
+msgid "Styles"
+msgstr "样式"
+
+#: src/manage-group
+msgid "Visual Effects"
+msgstr "视觉效果"
+
+#: src/manage-group
+msgid "Advanced Options"
+msgstr "高级选项"
+
+#: src/manage-group
+msgid "Shape"
+msgstr "形状"
+
+#: src/manage-group
+msgid "Rectangle"
+msgstr "矩形"
+
+#: src/manage-group
+msgid "Circle"
+msgstr "圆形"
+
+#: src/manage-group
+msgid "Template"
+msgstr "模板"
+
+#: src/manage-group
+msgid "Carousel"
+msgstr "轮播"
+
+#: src/manage-group
+msgid "Grid"
+msgstr "网格"
+
+#: src/manage-group
+msgid "Marquee"
+msgstr "跑马灯"
+
+#: src/manage-group
+msgid "Stacked"
+msgstr "层叠"
+
+#: src/manage-group
+msgid "Popup"
+msgstr "弹窗"
+
+#: src/manage-group
+msgid "Position"
+msgstr "位置"
+
+#: src/manage-group
+msgid "Left"
+msgstr "左"
+
+#: src/manage-group
+msgid "Right"
+msgstr "右"
+
+#: src/manage-group
+msgid "Enable Dragging"
+msgstr "启用拖拽"
+
+#: src/manage-group
+msgid "Show Popup"
+msgstr "显示弹窗"
+
+#: src/manage-group
+msgid "Initial Page Load"
+msgstr "页面初始加载时"
+
+#: src/manage-group
+msgid "After Some Time"
+msgstr "延时触发"
+
+#: src/manage-group
+msgid "After Scrolling Distance"
+msgstr "滚动一定距离后"
+
+#: src/manage-group
+msgid "Delay (seconds)"
+msgstr "延迟（秒）"
+
+#: src/manage-group
+msgid "Scroll (%)"
+msgstr "滚动百分比 (%)"
+
+#: src/manage-group
+msgid "Infinite Loop"
+msgstr "无限循环"
+
+#: src/manage-group
+msgid "Autoplay"
+msgstr "自动播放"
+
+#: src/manage-group
+msgid "Interval (sec)"
+msgstr "时间间隔（秒）"
+
+#: src/manage-group
+msgid "Grayscale Side Cards"
+msgstr "侧边卡片灰度化"
+
+#: src/manage-group
+msgid "Appearance"
+msgstr "外观"
+
+#: src/manage-group
+msgid "Overlay"
+msgstr "覆盖层"
+
+#: src/manage-group
+msgid "Modern"
+msgstr "现代"
+
+#: src/manage-group
+msgid "Classic"
+msgstr "经典"
+
+#: src/manage-group
+msgid "Only Title"
+msgstr "仅标题"
+
+#: src/manage-group
+msgid "None"
+msgstr "无"
+
+#: src/manage-group
+msgid "Reel Title"
+msgstr "Reel 标题"
+
+#: src/manage-group
+msgid "Lazy Load Videos"
+msgstr "视频延迟加载"
+
+#: src/manage-group
+msgid "Show Ratings"
+msgstr "显示评分"
+
+#: src/manage-group
+msgid "Show Views"
+msgstr "显示观看次数"
+
+#: src/manage-group
+msgid "Loop"
+msgstr "循环"
+
+#: src/manage-group
+msgid "Show Play Button"
+msgstr "显示播放按钮"
+
+#: src/manage-group
+msgid "Play Icon Size"
+msgstr "播放图标大小"
+
+#: src/manage-group
+msgid "Show Add to Cart"
+msgstr "显示加入购物车"
+
+#: src/manage-group
+msgid "Button Text"
+msgstr "按钮文字"
+
+#: src/manage-group
+msgid "Add to cart"
+msgstr "加入购物车"
+
+#: src/manage-group
+msgid "View cart"
+msgstr "查看购物车"
+
+#: src/manage-group
+msgid "Adding..."
+msgstr "正在添加..."
+
+#: src/manage-group
+msgid "Product thumbnail"
+msgstr "商品缩略图"
+
+#: src/manage-group
+msgid "Border Width"
+msgstr "边框宽度"
+
+#: src/manage-group
+msgid "Border Color"
+msgstr "边框颜色"
+
+#: src/manage-group
+msgid "Background Color"
+msgstr "背景颜色"
+
+#: src/manage-group
+msgid "Border Radius"
+msgstr "圆角半径"
+
+#: src/manage-group
+msgid "Stacked Buttons"
+msgstr "层叠按钮"
+
+#: src/manage-group
+msgid "Carousel Buttons"
+msgstr "轮播按钮"
+
+#: src/manage-group
+msgid "Button Colors"
+msgstr "按钮颜色"
+
+#: src/manage-group
+msgid "Normal"
+msgstr "常规"
+
+#: src/manage-group
+msgid "Hover"
+msgstr "悬停"
+
+#: src/manage-group
+msgid "Background"
+msgstr "背景"
+
+#: src/manage-group
+msgid "Icon Color"
+msgstr "图标颜色"
+
+#: src/manage-group
+msgid "View Count Colors"
+msgstr "观看次数计数器颜色"
+
+#: src/manage-group
+msgid "Text & Icon Color"
+msgstr "文字与图标颜色"
+
+#: src/manage-group
+msgid "Hover Effect"
+msgstr "悬停效果"
+
+#: src/manage-group
+msgid "Hover effect"
+msgstr "悬停效果"
+
+#: src/manage-group
+msgid "zoom in"
+msgstr "放大"
+
+#: src/manage-group
+msgid "zoom out"
+msgstr "缩小"
+
+#: src/manage-group
+msgid "Play with Sound"
+msgstr "带声音播放"
+
+#: src/manage-group
+msgid "Button Shape"
+msgstr "按钮形状"
+
+#: src/manage-group
+msgid "Slide Direction"
+msgstr "滑动方向"
+
+#: src/manage-group
+msgid "Horizontal"
+msgstr "水平"
+
+#: src/manage-group
+msgid "Vertical"
+msgstr "垂直"
+
+#: src/manage-group
+msgid "Disable"
+msgstr "禁用"
+
+#: src/manage-group
+msgid "Enable"
+msgstr "启用"
+
+#: src/manage-group
+msgid "Play on Hover"
+msgstr "悬停时播放"
+
+#: src/manage-group
+msgid "Size"
+msgstr "尺寸"
+
+#: src/manage-group
+msgid "Gap"
+msgstr "间隙"
+
+#: src/manage-group
+msgid "Column Gap"
+msgstr "列间距"
+
+#: src/manage-group
+msgid "Inside"
+msgstr "内部"
+
+#: src/manage-group
+msgid "Outside"
+msgstr "外部"
+
+#: src/manage-group
+msgid "Attached videos"
+msgstr "已添加的视频"
+
+#: src/manage-group
+msgid "These reels will be shown in this reel widget"
+msgstr "这些 Reel 视频将显示在此小部件中"
+
+#: src/manage-group
+msgid "Drag to Sort"
+msgstr "拖动以排序"
+
+#: src/manage-group
+msgid "All reels"
+msgstr "所有 Reel"
+
+#: src/manage-group
+msgid "Choose reels to attach in this widget"
+msgstr "选择要添加到此小部件中的 Reel 视频"
+
+#: src/manage-group
+msgid "Search reels..."
+msgstr "搜索 Reel 视频..."
+
+#: src/manage-group
+msgid "No reels are available to add."
+msgstr "没有可添加的 Reel 视频。"
+
+#: src/manage-group
+msgid "Click to add this reel"
+msgstr "点击以添加此 Reel"
+
+#: src/manage-group
+msgid "Reel #%d"
+msgstr "Reel #%d"
+
+#: src/manage-group
+msgid "Edit Story"
+msgstr "编辑 Reel"
+
+#: src/manage-group
+msgid "Remove Story"
+msgstr "移除 Reel"
+
+#: src/manage-group
+msgid "Close preview"
+msgstr "关闭预览"
+
+#: src/manage-group
+msgid "Disable Preview"
+msgstr "禁用预览"
+
+#: src/manage-group
+msgid "No preview available"
+msgstr "无可用预览"
+
+#: src/manage-group
+msgid "No reels available for preview."
+msgstr "没有可供预览的 Reel。"
+
+#: src/manage-group
+msgid "No media"
+msgstr "无媒体"
+
+#: src/manage-group
+msgid "Reel preview"
+msgstr "Reel 预览"
+
+#: src/manage-group
+msgid "YouTube preview"
+msgstr "YouTube 预览"
+
+#: src/manage-group
+msgid "Vimeo preview"
+msgstr "Vimeo 预览"
+
+#: src/manage-group
+msgid "Invalid YouTube video"
+msgstr "无效的 YouTube 视频"
+
+#: src/manage-group
+msgid "Invalid Vimeo video"
+msgstr "无效的 Vimeo 视频"
+
+#: src/manage-group
+msgid "This is simply a"
+msgstr "这只是向最终用户展示的"
+
+#: src/manage-group
+msgid "representation intended to show how the preview will appear to end users."
+msgstr "视觉预览效果，展示给最终用户的外观。"
+
+#: src/manage-group
+msgid "No reels have been added to this widget yet. Select some from the list to get started."
+msgstr "此小部件尚未添加任何 Reel 视频。从列表中选择一些开始吧。"
+
+#: src/manage-group
+msgid "Use Global Setting (Default)"
+msgstr "使用全局设置（默认）"
+
+#: src/manage-group
+msgid "Always Hide Out-of-Stock"
+msgstr "始终隐藏缺货项"
+
+#: src/manage-group
+msgid "Never Hide Out-of-Stock"
+msgstr "从不隐藏缺货项"
+
+#: src/manage-group
+msgid "Storefront: Reels with sold-out items are hidden"
+msgstr "前端：包含售罄商品的 Reel 视频已隐藏"
+
+#: src/manage-group
+msgid "Storefront: Sold-out cards are hidden from reels"
+msgstr "前端：售罄商品卡片在 Reel 中已隐藏"
+
+#: src/manage-group
+msgid "Storefront: Cards hidden if any item is sold out"
+msgstr "前端：若任一商品售罄则隐藏所有商品卡片"
+
+#: src/manage-group
+msgid "Storefront: Sold-out items show disabled button"
+msgstr "前端：售罄商品显示禁用按钮"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out cards hidden"
+msgstr "前端：所有 Reel 均可见，售罄卡片隐藏"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, cards hidden if sold out"
+msgstr "前端：所有 Reel 均可见，若售罄则隐藏卡片"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out items show disabled button"
+msgstr "前端：所有 Reel 均可见，售罄商品显示禁用按钮"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "(opens in a new tab)"
+msgstr "(在新标签页中打开)"
+
+#: src/pages/Settings.tsx
+msgid "Automatically display linked reels on WooCommerce product pages by default."
+msgstr "默认自动在 WooCommerce 产品页面上显示关联的 Reel。"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Change store default"
+msgstr "更改商店默认值"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Choose reels and order"
+msgstr "选择 Reel 和顺序"
+
+#: includes/product-reels/product-editor/class-template.php
+msgid "Choose whether and where this product’s reels show on its page, and which ones in what order."
+msgstr "选择此产品的 Reel 是否在其页面上显示、显示位置，以及显示哪些和顺序。"
+
+#: src/pages/Settings.tsx
+msgid "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults."
+msgstr "与 WooCommerce 产品关联的 Reel 的默认显示设置。单个产品可以覆盖这些默认值。"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Display"
+msgstr "显示"
+
+#: includes/product-reels/class-display.php
+msgid "Hide"
+msgstr "隐藏"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "More display options"
+msgstr "更多显示选项"
+
+#: src/product-editor/index.tsx
+msgid "Move down"
+msgstr "下移"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move down: %s"
+msgstr "下移：%s"
+
+#: src/product-editor/index.tsx
+msgid "Move up"
+msgstr "上移"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move up: %s"
+msgstr "上移：%s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No ReelsWP reels link to this product yet."
+msgstr "此产品尚未关联任何 ReelsWP Reel。"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No media, not shown"
+msgstr "无媒体，不显示"
+
+#: includes/product-reels/class-products-list.php
+msgid "Off (store default)"
+msgstr "关闭（商店默认）"
+
+#: includes/product-reels/class-display.php src/pages/Settings.tsx
+msgid "Playback"
+msgstr "播放"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product ID."
+msgstr "产品 ID。"
+
+#: src/pages/Settings.tsx
+msgid "Product Page Reels"
+msgstr "产品页面 Reel"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product not found."
+msgstr "未找到产品。"
+
+#: includes/product-reels/class-renderer.php
+msgid "Reel: %s"
+msgstr "Reel：%s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Reels"
+msgstr "Reel"
+
+#: includes/product-reels/class-product-metabox.php includes/product-reels/class-products-list.php includes/product-reels/product-editor/class-template.php
+msgid "ReelsWP Reels"
+msgstr "ReelsWP Reel"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "ReelsWP shortcodes and blocks may still show reels depending on placement rules."
+msgstr "ReelsWP 短代码和区块仍可能根据放置规则显示 Reel。"
+
+#: src/pages/Settings.tsx
+msgid "Select playback"
+msgstr "选择播放方式"
+
+#: src/pages/Settings.tsx
+msgid "Select position"
+msgstr "选择位置"
+
+#: includes/product-reels/class-display.php
+msgid "Show"
+msgstr "显示"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Show all linked reels"
+msgstr "显示所有关联的 Reel"
+
+#: includes/product-reels/class-display.php
+msgid "Show on this product"
+msgstr "在此产品上显示"
+
+#: src/pages/Settings.tsx
+msgid "Show reels on product pages"
+msgstr "在产品页面上显示 Reel"
+
+#: includes/product-reels/class-display.php
+msgid "Shown"
+msgstr "已显示"
+
+#: includes/product-reels/class-products-list.php
+msgid "Shown (store default off)"
+msgstr "已显示（商店默认关闭）"
+
+#: includes/product-reels/class-display.php
+msgid "Store default (%s)"
+msgstr "商店默认（%s）"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Tag this product in a reel"
+msgstr "在 Reel 中标记此产品"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Tap to play"
+msgstr "点击播放"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the Add to cart button"
+msgstr "在“加入购物车”按钮下方"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the product images"
+msgstr "在产品图片下方"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "View on product page"
+msgstr "在产品页面查看"
+
+#: includes/product-reels/class-product-meta.php
+msgid "Whether, where, and how ReelsWP reels show on this product page; \"default\" follows ReelsWP > Settings."
+msgstr "ReelsWP Reel 是否、在哪里以及如何在此产品页面显示；“default”遵循 ReelsWP > 设置。"
+
+#: includes/product-reels/class-product-meta.php
+msgid "Which ReelsWP reels show on this product page, and their order."
+msgstr "哪些 ReelsWP Reel 在此产品页面显示及其顺序。"
+
+#: includes/product-reels/class-products-list.php
+msgid "— No change —"
+msgstr "— 无更改 —"
+
+#: includes/product-reels/class-products-list.php
+msgid "%d reel"
+msgid_plural "%d reels"
+msgstr[0] "%d 个 Reel"
+
+#: src/product-editor/block.json
+msgid "Set whether and where ReelsWP reels show on this product page, and choose and order them."
+msgstr "选择是否在此产品页面显示 ReelsWP Reel 及其位置，然后选择并排序。"
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce Inactive"
+msgstr "WC 未激活"
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce is not active."
+msgstr "WooCommerce 未激活。"
+
+#: src/pages/Settings.tsx
+msgid "Please install and activate WooCommerce to enable product page reels."
+msgstr "请安装并激活 WooCommerce 以启用产品页面 Reel。"

@@ -12,6 +12,7 @@ use ReelsWP\domain\repositories\StoriesRepo;
 use ReelsWP\domain\repositories\SettingsRepo;
 use ReelsWP\domain\repositories\TrackingRepo;
 use ReelsWP\domain\repositories\GroupsRepo;
+use ReelsWP\domain\repositories\FilesRepo;
 use ReelsWP\domain\services\RateLimiter;
 // (Optional) use ReelsWP\domain\services\Analytics;
 
@@ -90,6 +91,7 @@ class TrackingController extends WP_REST_Controller
   {
     try {
       $group_id = (int) $req['group_id'];
+      $files_repo = new FilesRepo();
 
       $group = $this->groups_repo->get_by_id($group_id);
       if (!$group) {
@@ -97,6 +99,20 @@ class TrackingController extends WP_REST_Controller
       }
 
       $stories = $this->stories_repo->get_stories_by_group($group_id);
+      $story_ids = array_map(function ($story) {
+        return (int) $story['id'];
+      }, $stories);
+      $files_map = $files_repo->get_native_files_by_story_ids($story_ids);
+
+      $stories = array_values(array_filter(array_map(function ($story) use ($files_map) {
+        $sid = (int) $story['id'];
+        if (!isset($files_map[$sid])) {
+          return null;
+        }
+
+        $story['files'] = [$files_map[$sid]];
+        return $story;
+      }, $stories)));
 
       $group['stories'] = $stories;
 
@@ -119,7 +135,7 @@ class TrackingController extends WP_REST_Controller
       $rate_limit = !empty($settings['rate_limit']) ? (int)$settings['rate_limit'] : 2;
       $time_limit = !empty($settings['time_limit']) ? (int)$settings['time_limit'] * 60 : 60;
 
-      // Basic rate limit: from settings
+      // Basic View Limit: from settings
       $rlKey = 'view:' . $id . ':' . ($_SERVER['REMOTE_ADDR'] ?? '0.0.0.0');
       if (! RateLimiter::check($rlKey, $rate_limit, $time_limit)) {
         return rest_ensure_response(new WP_REST_Response(['error' => 'rate_limited'], 429));
@@ -141,6 +157,15 @@ class TrackingController extends WP_REST_Controller
   {
     try {
       $params = $req->get_params();
+      $btn_uuid = sanitize_text_field($params['btn_uuid'] ?? '');
+      $ip = $_SERVER['REMOTE_ADDR'] ?? '0.0.0.0';
+
+      // Rate limit button clicks (max 10 clicks per minute per button per IP)
+      $rlKey = 'click:' . $btn_uuid . ':' . $ip;
+      if (! RateLimiter::check($rlKey, 10, 60)) {
+        return rest_ensure_response(new WP_REST_Response(['error' => 'rate_limited'], 429));
+      }
+
       $this->repo->increment_click($params);
 
       return rest_ensure_response(new WP_REST_Response(['ok' => true], 200));

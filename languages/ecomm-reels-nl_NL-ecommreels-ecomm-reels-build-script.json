@@ -1,0 +1,1090 @@
+{
+  "translation-revision-date": "2026-03-10 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "nl_NL",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "%d reels deleted successfully!": [
+        "%d reels zijn succesvol verwijderd!"
+      ],
+      "%d reels failed to delete.": [
+        "%d reels konden niet worden verwijderd."
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "%d video('s) worden mogelijk niet betrouwbaar afgespeeld in Safari op iOS/macOS. Aanbevolen formaat: MP4 (H.264/AAC)."
+      ],
+      "Action": [
+        "Actie"
+      ],
+      "Add": [
+        "Toevoegen"
+      ],
+      "Active": [
+        "Actief"
+      ],
+      "Add Custom Link": [
+        "Aangepaste link toevoegen"
+      ],
+      "Add Another": [
+        "Nog een toevoegen"
+      ],
+      "Add Hosted Videos": [
+        "Gehoste video's toevoegen"
+      ],
+      "Add Reel": [
+        "Reel toevoegen"
+      ],
+      "Add Videos": [
+        "Video's toevoegen"
+      ],
+      "Add Vimeo Videos": [
+        "Vimeo-video's toevoegen"
+      ],
+      "Custom Videos": [
+        "Aangepaste video's"
+      ],
+      "Tag Products": [
+        "Producten taggen"
+      ],
+      "All Reels": [
+        "Alle reels"
+      ],
+      "All Widgets": [
+        "Alle widgets"
+      ],
+      "All reels": [
+        "Alle reels"
+      ],
+      "Autoplay": [
+        "Automatisch afspelen"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "Weet je zeker dat je %d reels wilt verwijderen?"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "Weet je zeker dat je deze reel wilt verwijderen?"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "Weet je zeker dat je dit bestand wilt verwijderen?"
+      ],
+      "Attached videos": [
+        "Gekoppelde video's"
+      ],
+      "A valid url is required!": [
+        "Een geldige URL is vereist!"
+      ],
+      "Back": [
+        "Terug"
+      ],
+      "Border Color": [
+        "Randkleur"
+      ],
+      "Border Radius": [
+        "Hoekafronding"
+      ],
+      "Border Width": [
+        "Randbreedte"
+      ],
+      "Breadcrumb": [
+        "Kruimelpad"
+      ],
+      "Button Text": [
+        "Knoptekst"
+      ],
+      "Button text is required!": [
+        "Knoptekst is verplicht!"
+      ],
+      "Campaign Name": [
+        "Campagnenaam"
+      ],
+      "Campaign name is required!": [
+        "Campagnenaam is verplicht!"
+      ],
+      "Choose from Media": [
+        "Kiezen uit media"
+      ],
+      "Choose reels to attach in this widget": [
+        "Kies reels om aan deze widget te koppelen"
+      ],
+      "Circle": [
+        "Cirkel"
+      ],
+      "Classic": [
+        "Klassiek"
+      ],
+      "Click here to upload videos": [
+        "Klik hier om video's te uploaden"
+      ],
+      "Click to add this reel": [
+        "Klik om deze reel toe te voegen"
+      ],
+      "Click or Drag and drop files here": [
+        "Klik of sleep bestanden hierheen"
+      ],
+      "Clear": [
+        "Wissen"
+      ],
+      "Close preview": [
+        "Voorbeeld sluiten"
+      ],
+      "Close dialog": [
+        "Dialoogvenster sluiten"
+      ],
+      "Close upload source picker": [
+        "Bronkiezer voor upload sluiten"
+      ],
+      "Copied!": [
+        "Gekopieerd!"
+      ],
+      "Copy": [
+        "Kopiëren"
+      ],
+      "Create Widget": [
+        "Widget maken"
+      ],
+      "Group created successfully!": [
+        "Groep succesvol aangemaakt!"
+      ],
+      "Reel deleted successfully!": [
+        "Reel succesvol verwijderd!"
+      ],
+      "Invalid product.": [
+        "Ongeldig product."
+      ],
+      "Product added to cart!": [
+        "Product toegevoegd aan winkelwagen!"
+      ],
+      "Failed to add to cart: %s": [
+        "Toevoegen aan winkelwagen mislukt: %s"
+      ],
+      "Failed to add to cart. Please try again.": [
+        "Toevoegen aan winkelwagen mislukt. Probeer het opnieuw."
+      ],
+      "Changes saved successfully!": [
+        "Wijzigingen succesvol opgeslagen!"
+      ],
+      "Group deleted successfully!": [
+        "Groep succesvol verwijderd!"
+      ],
+      "Failed to delete group.": [
+        "Groep kon niet worden verwijderd."
+      ],
+      "Story updated successfully!": [
+        "Story succesvol bijgewerkt!"
+      ],
+      "Story created successfully!": [
+        "Story succesvol aangemaakt!"
+      ],
+      "Please enter valid numbers.": [
+        "Voer geldige getallen in."
+      ],
+      "Settings updated successfully.": [
+        "Instellingen succesvol bijgewerkt."
+      ],
+      "useVideoPlayer must be used inside PublicStoryContext": [
+        "useVideoPlayer moet binnen PublicStoryContext worden gebruikt"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "Maak oneindige, automatisch scrollende videoplaylists met de Marquee-layoutsjabloon voor eindeloze betrokkenheid!"
+      ],
+      "Customization": [
+        "Aanpassing"
+      ],
+      "Customize title appearance": [
+        "Titelweergave aanpassen"
+      ],
+      "Customize your widget however you like": [
+        "Pas uw widget naar wens aan"
+      ],
+      "custom-class": [
+        "aangepaste-klasse"
+      ],
+      "Custom class": [
+        "Aangepaste klasse"
+      ],
+      "Dashboard": [
+        "Dashboard"
+      ],
+      "Delete Group": [
+        "Groep verwijderen"
+      ],
+      "Delete": [
+        "Verwijderen"
+      ],
+      "Delete Selected": [
+        "Geselecteerde verwijderen"
+      ],
+      "Disable Preview": [
+        "Voorbeeld uitschakelen"
+      ],
+      "Documentation": [
+        "Documentatie"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "Toon reels in een gestapelde lay-out voor een interactieve en winkelbare video-ervaring!"
+      ],
+      "Edit Reel": [
+        "Reel bewerken"
+      ],
+      "Edit Story": [
+        "Reel bewerken"
+      ],
+      "Enter group title": [
+        "Voer groepstitel in"
+      ],
+      "Enter reel title": [
+        "Voer reeltitel in"
+      ],
+      "e.g Buy Now": [
+        "bijv. Koop nu"
+      ],
+      "e.g https://example.com": [
+        "bijv. https://example.com"
+      ],
+      "e.g Summer sale": [
+        "bijv. Zomeruitverkoop"
+      ],
+      "Widget Name": [
+        "Widgetnaam"
+      ],
+      "Group": [
+        "Groep"
+      ],
+      "Gap": [
+        "Tussenruimte"
+      ],
+      "Hover Effect": [
+        "Hover-effect"
+      ],
+      "Horizontal": [
+        "Horizontaal"
+      ],
+      "Hosted Videos": [
+        "Gehoste video's"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "Voeg video's toe die worden gehost op externe opslag of CDN's door simpelweg de video-URL op te geven, zodat snelle en flexibele weergave in je reels mogelijk wordt."
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "Bepaal of productbeoordelingen zichtbaar zijn of niet, zodat je reels strak kunt houden of klantfeedback kunt benadrukken."
+      ],
+      "Drag to Sort": [
+        "Slepen om te sorteren"
+      ],
+      "Enable": [
+        "Inschakelen"
+      ],
+      "Play on Hover": [
+        "Afspelen bij aanwijzen"
+      ],
+      "Inside": [
+        "Binnen"
+      ],
+      "Outside": [
+        "Buiten"
+      ],
+      "Drop files here...": [
+        "Sleep bestanden hierheen..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "Schakel automatisch afspelen in voor video's op je product- en pagina's, zodat je direct de aandacht van gebruikers trekt!"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "Rangschik je best presterende reels eenvoudig opnieuw om je content fris en in de juiste volgorde te houden!"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "Verberg weergavetellingen om afleiding te verminderen en een schonere, meer gerichte visuele ervaring te bieden!"
+      ],
+      "Layout": [
+        "Lay-out"
+      ],
+      "Left": [
+        "Links"
+      ],
+      "Right": [
+        "Rechts"
+      ],
+      "Initial Page Load": [
+        "Eerste paginaweergave"
+      ],
+      "After Some Time": [
+        "Na enige tijd"
+      ],
+      "After Scrolling Distance": [
+        "Na scrollen"
+      ],
+      "Manage Widget": [
+        "Widget beheren"
+      ],
+      "Media library is not available.": [
+        "Mediabibliotheek is niet beschikbaar."
+      ],
+      "Modern": [
+        "Modern"
+      ],
+      "Multiple Videos": [
+        "Meerdere video's"
+      ],
+      "Multiple Links": [
+        "Meerdere links"
+      ],
+      "No preview available": [
+        "Geen voorbeeld beschikbaar"
+      ],
+      "No reels are available to add.": [
+        "Geen reels beschikbaar om toe te voegen."
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "Er zijn nog geen reels aan deze widget toegevoegd. Selecteer er enkele uit de lijst links om te beginnen."
+      ],
+      "No reels available for preview.": [
+        "Geen reels beschikbaar voor weergave."
+      ],
+      "No Stats available for this group": [
+        "Geen statistieken beschikbaar voor deze groep"
+      ],
+      "No": [
+        "Nee"
+      ],
+      "No Video": [
+        "Geen video"
+      ],
+      "No.": [
+        "Nr."
+      ],
+      "None": [
+        "Geen"
+      ],
+      "Ok": [
+        "OK"
+      ],
+      "Open in new tab": [
+        "Openen in nieuw tabblad"
+      ],
+      "Overlay": [
+        "Overlay"
+      ],
+      "Only Title": [
+        "Alleen titel"
+      ],
+      "Play with Sound": [
+        "Met geluid afspelen"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "Speel standaard met geluid af in het voorbeeld. Bezoekers kunnen het geluid nog steeds op elk moment tijdens het kijken dempen of inschakelen."
+      ],
+      "Product thumbnail": [
+        "Productminiatuur"
+      ],
+      "Product": [
+        "Product"
+      ],
+      "Products": [
+        "Producten"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Preview": [
+        "Voorbeeld"
+      ],
+      "Preview Reel": [
+        "Reelvoorbeeld"
+      ],
+      "Rectangle": [
+        "Rechthoek"
+      ],
+      "View Limit": [
+        "Weergavelimiet"
+      ],
+      "Rate Us": [
+        "Beoordeel ons"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "View Count Settings": [
+        "Instellingen voor aantal weergaven"
+      ],
+      "Link": [
+        "Link"
+      ],
+      "Links": [
+        "Links"
+      ],
+      "Reel preview": [
+        "Reelvoorbeeld"
+      ],
+      "Reel Widgets": [
+        "Reel-widgets"
+      ],
+      "Remove Reel": [
+        "Reel verwijderen"
+      ],
+      "Remove Story": [
+        "Reel verwijderen"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "visuele weergave van hoe het voorbeeld er voor eindgebruikers uitziet."
+      ],
+      "Save": [
+        "Opslaan"
+      ],
+      "Search products...": [
+        "Producten zoeken..."
+      ],
+      "Search reels...": [
+        "Reels zoeken..."
+      ],
+      "Search widgets...": [
+        "Widgets zoeken..."
+      ],
+      "Size": [
+        "Grootte"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "Toon reels in een pop-upweergave om de aandacht te trekken en overal op je site een meeslepende video-ervaring te bieden!"
+      ],
+      "Shape": [
+        "Vorm"
+      ],
+      "Play Icon Size": [
+        "Afspeelpictogramgrootte"
+      ],
+      "Position": [
+        "Positie"
+      ],
+      "Loop": [
+        "Herhalen"
+      ],
+      "Title Color": [
+        "Titelkleur"
+      ],
+      "Font size": [
+        "Lettergrootte"
+      ],
+      "Show Popup": [
+        "Pop-up tonen"
+      ],
+      "Delay (seconds)": [
+        "Vertraging (seconden)"
+      ],
+      "Scroll (%)": [
+        "Scrollen (%)"
+      ],
+      "Hover effect": [
+        "Hover-effect"
+      ],
+      "Reel #%d": [
+        "Reel #%d"
+      ],
+      "No media": [
+        "Geen media"
+      ],
+      "Align Left": [
+        "Links uitlijnen"
+      ],
+      "Align Center": [
+        "Centreren"
+      ],
+      "Align Right": [
+        "Rechts uitlijnen"
+      ],
+      "Hidden": [
+        "Verborgen"
+      ],
+      "Alignment": [
+        "Uitlijning"
+      ],
+      "Column Gap": [
+        "Kolomafstand"
+      ],
+      "Vimeo preview": [
+        "Vimeo-voorbeeld"
+      ],
+      "Show Add to Cart": [
+        "Toevoegen aan winkelwagen tonen"
+      ],
+      "Show Play Button": [
+        "Afspeelknop tonen"
+      ],
+      "Show Ratings": [
+        "Beoordelingen tonen"
+      ],
+      "Show Views": [
+        "Weergaven tonen"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "Toon een duidelijke knop Toevoegen aan winkelwagen op je getagde product om snelle aankopen te stimuleren en conversies te verhogen."
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "Ontgrendel de mogelijkheid om meerdere aangepaste links toe te voegen en gebruikers naadloos vanuit video's naar je pagina's te leiden!"
+      ],
+      "Select image or video files": [
+        "Selecteer afbeeldings- of videobestanden"
+      ],
+      "Select Products": [
+        "Producten selecteren"
+      ],
+      "Select video": [
+        "Video selecteren"
+      ],
+      "Select videos": [
+        "Video's selecteren"
+      ],
+      "Select all": [
+        "Alles selecteren"
+      ],
+      "Settings": [
+        "Instellingen"
+      ],
+      "Short Code": [
+        "Korte code"
+      ],
+      "Side Panel": [
+        "Zijpaneel"
+      ],
+      "Something went wrong. Please try again later!": [
+        "Er is iets misgegaan. Probeer het later opnieuw!"
+      ],
+      "Something went wrong. Try again later!": [
+        "Er is iets misgegaan. Probeer het later opnieuw!"
+      ],
+      "Something went wrong. Please try again.": [
+        "Er is iets misgegaan. Probeer het opnieuw."
+      ],
+      "Statistics": [
+        "Statistieken"
+      ],
+      "Story Title": [
+        "Storytitel"
+      ],
+      "Click": [
+        "Klik"
+      ],
+      "Styles": [
+        "Stijlen"
+      ],
+      "This is simply a": [
+        "Dit is slechts een"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "Schakel voorbeelden uit voor een strakkere uitstraling en een meer gerichte bladerervaring!"
+      ],
+      "Template": [
+        "Sjabloon"
+      ],
+      "These reels will be shown in this reel widget": [
+        "Deze reels worden getoond in deze widget"
+      ],
+      "Thumbnail": [
+        "Miniatuur"
+      ],
+      "Time Interval (minutes)": [
+        "Tijdsinterval (minuten)"
+      ],
+      "Total View": [
+        "Totaal aantal weergaven"
+      ],
+      "Unable to load settings. Please try again.": [
+        "Kan instellingen niet laden. Probeer het opnieuw."
+      ],
+      "Update Reel": [
+        "Reel bijwerken"
+      ],
+      "Update Stories": [
+        "Stories bijwerken"
+      ],
+      "Upload": [
+        "Uploaden"
+      ],
+      "Upload image": [
+        "Afbeelding uploaden"
+      ],
+      "Upload video": [
+        "Video uploaden"
+      ],
+      "Upload another video": [
+        "Nog een video uploaden"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "Upload vanuit de mediabibliotheek of plak Vimeo-links."
+      ],
+      "Upload videos": [
+        "Video's uploaden"
+      ],
+      "Upgrade to Pro": [
+        "Upgraden naar Pro"
+      ],
+      "Url": [
+        "URL"
+      ],
+      "Add to cart": [
+        "Toevoegen aan winkelwagen"
+      ],
+      "Adding...": [
+        "Toevoegen..."
+      ],
+      "View cart": [
+        "Winkelwagen bekijken"
+      ],
+      "Use this file": [
+        "Dit bestand gebruiken"
+      ],
+      "Vertical": [
+        "Verticaal"
+      ],
+      "marquee": [
+        "marquee"
+      ],
+      "carousel": [
+        "carrousel"
+      ],
+      "grid": [
+        "raster"
+      ],
+      "popup": [
+        "popup"
+      ],
+      "stacked": [
+        "gestapeld"
+      ],
+      "zoom in": [
+        "Inzoomen"
+      ],
+      "zoom out": [
+        "Uitzoomen"
+      ],
+      "Vimeo Videos": [
+        "Vimeo-video's"
+      ],
+      "Vimeo thumbnail preview": [
+        "Vimeo-miniatuurvoorbeeld"
+      ],
+      "Vimeo video preview": [
+        "Vimeo-videovoorbeeld"
+      ],
+      "Vimeo video": [
+        "Vimeo-video"
+      ],
+      "Invalid Vimeo URL": [
+        "Ongeldige Vimeo-URL"
+      ],
+      "Invalid Vimeo video": [
+        "Ongeldige Vimeo-video"
+      ],
+      "Play video": [
+        "Video afspelen"
+      ],
+      "Pause video": [
+        "Video pauzeren"
+      ],
+      "No products are available to add.": [
+        "Er zijn geen producten beschikbaar om toe te voegen."
+      ],
+      "Product #%d": [
+        "Product #%d"
+      ],
+      "No file selected.": [
+        "Geen bestand geselecteerd."
+      ],
+      "Please add valid video URLs.": [
+        "Voeg geldige video-URL's toe."
+      ],
+      "Please add valid Vimeo video URLs.": [
+        "Voeg geldige Vimeo-video-URL's toe."
+      ],
+      "Custom Video URL": [
+        "Aangepaste video-URL"
+      ],
+      "Custom Video URLs": [
+        "Aangepaste video-URL's"
+      ],
+      "For smooth playback across all browsers, use MP4 video URLs.": [
+        "Gebruik MP4-video-URL's voor vloeiende weergave in alle browsers."
+      ],
+      "Video URL %d": [
+        "Video-URL %d"
+      ],
+      "https://example.com/my-custom-video-url.mp4": [
+        "https://example.com/my-custom-video-url.mp4"
+      ],
+      "https://vimeo.com/123456789": [
+        "https://vimeo.com/123456789"
+      ],
+      "Remove Hosted URL %d": [
+        "Gehoste URL %d verwijderen"
+      ],
+      "Remove Vimeo URL %d": [
+        "Vimeo-URL %d verwijderen"
+      ],
+      "Enter a valid video URL.": [
+        "Voer een geldige video-URL in."
+      ],
+      "Enter a valid Vimeo video URL.": [
+        "Voer een geldige Vimeo-video-URL in."
+      ],
+      "Continue": [
+        "Doorgaan"
+      ],
+      "Add Vimeo video links": [
+        "Vimeo-videolinks toevoegen"
+      ],
+      "Yes": [
+        "Ja"
+      ],
+      "You did not create any reel group yet!": [
+        "Je hebt nog geen enkele reelgroep aangemaakt!"
+      ],
+      "You did not have any reel yet.": [
+        "Je hebt nog geen enkele reel."
+      ],
+      "You did not select any product!": [
+        "Je hebt geen product geselecteerd!"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "Je hebt niet-opgeslagen wijzigingen. Deze pagina verlaten zonder op te slaan?"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "Bied een mobile-first ervaring met verticaal scrollende reels in je widget voor betere betrokkenheid en oneindig scrollen!"
+      ],
+      "Slide Direction": [
+        "Schuifrichting"
+      ],
+      "Appearance": [
+        "Weergave"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "Geef de productkaart van je reel een strak, modern uiterlijk dat fris, schoon en visueel aantrekkelijk aanvoelt."
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "Geef de productkaart van je reel een tijdloos, klassiek uiterlijk dat vertrouwd, eenvoudig en gemakkelijk herkenbaar aanvoelt."
+      ],
+      "Add YouTube Shorts links": [
+        "YouTube Shorts-links toevoegen"
+      ],
+      "Youtube Shorts URL": [
+        "YouTube Shorts-URL"
+      ],
+      "Add YouTube Shorts": [
+        "YouTube Shorts toevoegen"
+      ],
+      "Youtube Shorts": [
+        "YouTube Shorts"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "Integreer YouTube Shorts eenvoudig door de video-URL op te geven, zodat deze naadloos in je reels wordt afgespeeld en de betrokkenheid bij korte videocontent toeneemt."
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "Weet je zeker dat je deze widget wilt verwijderen?"
+      ],
+      "View Count Rate Limiting": [
+        "Weergavelimiet"
+      ],
+      "Out-of-Stock Visibility": [
+        "Voorraadzichtbaarheid"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "Instellingen konden niet worden geladen. Vernieuw de pagina en probeer het opnieuw."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "Voorkom statistiekinflatie door te beperken hoe vaak videoweergaven per gebruiker worden geteld."
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "Maximaal aantal toegestane weergaven vóór de afkoelperiode."
+      ],
+      "views": [
+        "weergaven"
+      ],
+      "Time Interval": [
+        "Tijdsinterval"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "Wachttijd voordat een nieuwe weergave van dezelfde gebruiker wordt meegeteld."
+      ],
+      "minutes": [
+        "minuten"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "Verberg videoreels automatisch wanneer gekoppelde producten uitverkocht raken, of toon uitverkochte artikelen met een uitgeschakelde knop."
+      ],
+      "Duplicate Widget": [
+        "Widget dupliceren"
+      ],
+      "Export Widget": [
+        "Widget exporteren"
+      ],
+      "Import Widget": [
+        "Widget importeren"
+      ],
+      "Delete Widget": [
+        "Widget verwijderen"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "Weet u zeker dat u deze widget wilt verwijderen?"
+      ],
+      "Are you sure you want to delete this item?": [
+        "Weet u zeker dat u dit item wilt verwijderen?"
+      ],
+      "Widget deleted successfully!": [
+        "Widget succesvol verwijderd!"
+      ],
+      "Failed to delete widget.": [
+        "Kan widget niet verwijderen."
+      ],
+      "Group duplicated successfully!": [
+        "Groep succesvol gedupliceerd!"
+      ],
+      "Failed to duplicate group.": [
+        "Kan groep niet dupliceren."
+      ],
+      "Widget exported successfully!": [
+        "Widget succesvol geëxporteerd!"
+      ],
+      "Failed to export widget.": [
+        "Kan widget niet exporteren."
+      ],
+      "Widget imported successfully!": [
+        "Widget succesvol geïmporteerd!"
+      ],
+      "Failed to import widget.": [
+        "Kan widget niet importeren."
+      ],
+      "Import Reel Widget": [
+        "Reel-widget importeren"
+      ],
+      "Choose a JSON file or drag it here": [
+        "Kies een JSON-bestand of sleep het hierheen"
+      ],
+      "Exported from ReelsWP Pro": [
+        "Geëxporteerd vanuit ReelsWP Pro"
+      ],
+      "Please upload a valid .json file.": [
+        "Upload een geldig .json-bestand."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "Ongeldig bestandsformaat. Dit is geen geldige ReelsWP Pro-export."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "Versieverschil: Het bestand is geëxporteerd vanuit ReelsWP Pro v%1$s, maar deze site gebruikt v%2$s. Werk ReelsWP Pro op beide sites bij."
+      ],
+      "Change File": [
+        "Bestand wijzigen"
+      ],
+      "reel": [
+        "reel"
+      ],
+      "reels": [
+        "reels"
+      ],
+      "Ready to import.": [
+        "Klaar om te importeren."
+      ],
+      "Update Media Domain": [
+        "Mediadomein bijwerken"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "Brondomein vervangen voor zelf gehoste video's en miniaturen"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "Brondomein (bijv. https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "Doeldomein (bijv. https://newsite.com)"
+      ],
+      "Update All": [
+        "Alles bijwerken"
+      ],
+      "Updated %d media URL(s).": [
+        "%d media-URL('s) bijgewerkt."
+      ],
+      "Review Media URLs": [
+        "Media-URL's controleren"
+      ],
+      "Video URL": [
+        "Video-URL"
+      ],
+      "Thumbnail URL": [
+        "Miniatuur-URL"
+      ],
+      "Cancel": [
+        "Annuleren"
+      ],
+      "Importing...": [
+        "Bezig met importeren..."
+      ],
+      "Please enter valid domains.": [
+        "Voer geldige domeinen in."
+      ],
+      "No widget data to import.": [
+        "Geen widgetgegevens om te importeren."
+      ],
+      "Failed to read JSON file.": [
+        "Kan JSON-bestand niet lezen."
+      ],
+      "Error reading file from disk.": [
+        "Fout bij het lezen van het bestand van schijf."
+      ],
+      "Untitled Reel": [
+        "Naamloze reel"
+      ],
+      "Visual Effects": [
+        "Visuele effecten"
+      ],
+      "Advanced Options": [
+        "Geavanceerde opties"
+      ],
+      "Carousel": [
+        "Carrousel"
+      ],
+      "Grid": [
+        "Raster"
+      ],
+      "Marquee": [
+        "Lichtkrant"
+      ],
+      "Stacked": [
+        "Gestapeld"
+      ],
+      "Popup": [
+        "Pop-up"
+      ],
+      "Enable Dragging": [
+        "Slepen inschakelen"
+      ],
+      "Infinite Loop": [
+        "Oneindige lus"
+      ],
+      "Interval (sec)": [
+        "Interval (sec)"
+      ],
+      "Grayscale Side Cards": [
+        "Grijswaarden zijkarten"
+      ],
+      "Reel Title": [
+        "Reeltitel"
+      ],
+      "Lazy Load Videos": [
+        "Lazy load video's"
+      ],
+      "Background Color": [
+        "Achtergrondkleur"
+      ],
+      "Stacked Buttons": [
+        "Gestapelde knoppen"
+      ],
+      "Carousel Buttons": [
+        "Carrouselknoppen"
+      ],
+      "Button Colors": [
+        "Knopkleuren"
+      ],
+      "Normal": [
+        "Normaal"
+      ],
+      "Hover": [
+        "Aanwijzen"
+      ],
+      "Background": [
+        "Achtergrond"
+      ],
+      "Icon Color": [
+        "Pictogramkleur"
+      ],
+      "View Count Colors": [
+        "Kleuren weergaventeller"
+      ],
+      "Text & Icon Color": [
+        "Tekst- en pictogramkleur"
+      ],
+      "Button Shape": [
+        "Knopvorm"
+      ],
+      "Disable": [
+        "Uitschakelen"
+      ],
+      "YouTube preview": [
+        "YouTube-voorbeeld"
+      ],
+      "Invalid YouTube video": [
+        "Ongeldige YouTube-video"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "Er zijn nog geen reels aan deze widget toegevoegd. Selecteer er een paar uit de lijst om te beginnen."
+      ],
+      "Use Global Setting (Default)": [
+        "Globale instelling gebruiken (standaard)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "Niet-voorradig altijd verbergen"
+      ],
+      "Never Hide Out-of-Stock": [
+        "Niet-voorradig nooit verbergen"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "Winkel: Reels met uitverkochte items zijn verborgen"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "Winkel: Uitverkochte kaarten zijn verborgen in reels"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "Winkel: Kaarten verborgen als een item uitverkocht is"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "Winkel: Uitverkochte artikelen tonen uitgeschakelde knop"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "Winkel: Alle reels zichtbaar, uitverkochte kaarten verborgen"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "Winkel: Alle reels zichtbaar, kaarten verborgen bij uitverkoop"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "Winkel: Alle reels zichtbaar, uitverkochte items tonen uitgeschakelde knop"
+      ],
+      "Product Page Reels": [
+        "Productpagina-reels"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "Standaardweergave-instellingen voor reels die aan WooCommerce-producten zijn gekoppeld. Afzonderlijke producten kunnen deze standaardwaarden overschrijven."
+      ],
+      "Show reels on product pages": [
+        "Reels op productpagina's tonen"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "Toont standaard automatisch gekoppelde reels op WooCommerce-productpagina's."
+      ],
+      "Select position": [
+        "Positie selecteren"
+      ],
+      "Under the product images": [
+        "Onder de productafbeeldingen"
+      ],
+      "Under the Add to cart button": [
+        "Onder de knop In winkelwagen"
+      ],
+      "Playback": [
+        "Afspelen"
+      ],
+      "Select playback": [
+        "Afspelen selecteren"
+      ],
+      "Tap to play": [
+        "Tik om af te spelen"
+      ],
+      "WooCommerce Inactive": [
+        "WC inactief"
+      ],
+      "WooCommerce is not active.": [
+        "WooCommerce is niet actief."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "Installeer en activeer WooCommerce om Productpagina-reels in te schakelen."
+      ]
+    }
+  }
+}

@@ -1,0 +1,1090 @@
+{
+  "translation-revision-date": "2026-04-16 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "id_ID",
+        "plural-forms": "nplurals=1; plural=0;"
+      },
+      "%d reels deleted successfully!": [
+        "%d reel berhasil dihapus!"
+      ],
+      "%d reels failed to delete.": [
+        "%d reel gagal dihapus."
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "%d video mungkin tidak diputar dengan andal di Safari iOS/macOS. Format yang disarankan: MP4 (H.264/AAC)."
+      ],
+      "Action": [
+        "Tindakan"
+      ],
+      "Add": [
+        "Tambah"
+      ],
+      "Active": [
+        "Aktif"
+      ],
+      "Add Custom Link": [
+        "Tambahkan Tautan Kustom"
+      ],
+      "Custom Videos": [
+        "Video Kustom"
+      ],
+      "Add Another": [
+        "Tambah Lagi"
+      ],
+      "Add Hosted Videos": [
+        "Tambahkan Video Hosted"
+      ],
+      "Add Reel": [
+        "Tambah Reel"
+      ],
+      "Add Videos": [
+        "Tambahkan Video"
+      ],
+      "Add Vimeo Videos": [
+        "Tambahkan Video Vimeo"
+      ],
+      "Tag Products": [
+        "Tandai Produk"
+      ],
+      "All Reels": [
+        "Semua Reel"
+      ],
+      "All Widgets": [
+        "Semua Widget"
+      ],
+      "All reels": [
+        "Semua reel"
+      ],
+      "Autoplay": [
+        "Putar Otomatis"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "Apakah Anda yakin ingin menghapus %d reel?"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "Apakah Anda yakin ingin menghapus reel ini?"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "Apakah Anda yakin ingin menghapus file ini?"
+      ],
+      "Attached videos": [
+        "Video terlampir"
+      ],
+      "A valid url is required!": [
+        "URL yang valid wajib diisi!"
+      ],
+      "Back": [
+        "Kembali"
+      ],
+      "Border Color": [
+        "Warna Batas"
+      ],
+      "Border Radius": [
+        "Radius Sudut"
+      ],
+      "Border Width": [
+        "Lebar Batas"
+      ],
+      "Breadcrumb": [
+        "Breadcrumb"
+      ],
+      "Button Text": [
+        "Teks Tombol"
+      ],
+      "Button text is required!": [
+        "Teks tombol wajib diisi!"
+      ],
+      "Campaign Name": [
+        "Nama Kampanye"
+      ],
+      "Campaign name is required!": [
+        "Nama kampanye wajib diisi!"
+      ],
+      "Choose from Media": [
+        "Pilih dari Media"
+      ],
+      "Choose reels to attach in this widget": [
+        "Pilih reel untuk dilampirkan di widget ini"
+      ],
+      "Circle": [
+        "Lingkaran"
+      ],
+      "Classic": [
+        "Klasik"
+      ],
+      "Click here to upload videos": [
+        "Klik di sini untuk mengunggah video"
+      ],
+      "Click to add this reel": [
+        "Klik untuk menambahkan reel ini"
+      ],
+      "Click or Drag and drop files here": [
+        "Klik atau seret dan lepas file di sini"
+      ],
+      "Clear": [
+        "Bersihkan"
+      ],
+      "Close preview": [
+        "Tutup pratinjau"
+      ],
+      "Close dialog": [
+        "Tutup dialog"
+      ],
+      "Close upload source picker": [
+        "Tutup pemilih sumber unggahan"
+      ],
+      "Copied!": [
+        "Tersalin!"
+      ],
+      "Copy": [
+        "Salin"
+      ],
+      "Create Widget": [
+        "Buat Widget"
+      ],
+      "Group created successfully!": [
+        "Grup berhasil dibuat!"
+      ],
+      "Reel deleted successfully!": [
+        "Reel berhasil dihapus!"
+      ],
+      "Invalid product.": [
+        "Produk tidak valid."
+      ],
+      "Product added to cart!": [
+        "Produk ditambahkan ke keranjang!"
+      ],
+      "Failed to add to cart: %s": [
+        "Gagal menambahkan ke keranjang: %s"
+      ],
+      "Failed to add to cart. Please try again.": [
+        "Gagal menambahkan ke keranjang. Silakan coba lagi."
+      ],
+      "Changes saved successfully!": [
+        "Perubahan berhasil disimpan!"
+      ],
+      "Group deleted successfully!": [
+        "Grup berhasil dihapus!"
+      ],
+      "Failed to delete group.": [
+        "Gagal menghapus grup."
+      ],
+      "Story updated successfully!": [
+        "Story berhasil diperbarui!"
+      ],
+      "Story created successfully!": [
+        "Story berhasil dibuat!"
+      ],
+      "Please enter valid numbers.": [
+        "Harap masukkan angka yang valid."
+      ],
+      "Settings updated successfully.": [
+        "Pengaturan berhasil diperbarui."
+      ],
+      "useVideoPlayer must be used inside PublicStoryContext": [
+        "useVideoPlayer harus digunakan di dalam PublicStoryContext"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "Buat playlist video tanpa batas yang bergulir otomatis dengan template tata letak Marquee untuk interaksi tanpa henti!"
+      ],
+      "Customization": [
+        "Kustomisasi"
+      ],
+      "Customize title appearance": [
+        "Kustomisasi tampilan judul"
+      ],
+      "Customize your widget however you like": [
+        "Sesuaikan widget sesuai keinginan Anda"
+      ],
+      "custom-class": [
+        "custom-class"
+      ],
+      "Custom class": [
+        "Kelas kustom"
+      ],
+      "Dashboard": [
+        "Dasbor"
+      ],
+      "Delete Group": [
+        "Hapus Grup"
+      ],
+      "Delete": [
+        "Hapus"
+      ],
+      "Delete Selected": [
+        "Hapus yang Dipilih"
+      ],
+      "Disable Preview": [
+        "Nonaktifkan Pratinjau"
+      ],
+      "Documentation": [
+        "Dokumentasi"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "Tampilkan Reel dalam tata letak bertumpuk untuk pengalaman video interaktif dan mudah dibeli!"
+      ],
+      "Edit Reel": [
+        "Edit Reel"
+      ],
+      "Edit Story": [
+        "Edit Reel"
+      ],
+      "Enter group title": [
+        "Masukkan judul grup"
+      ],
+      "Enter reel title": [
+        "Masukkan judul reel"
+      ],
+      "e.g Buy Now": [
+        "mis. Beli Sekarang"
+      ],
+      "e.g https://example.com": [
+        "mis. https://example.com"
+      ],
+      "e.g Summer sale": [
+        "mis. Promo musim panas"
+      ],
+      "Widget Name": [
+        "Nama Widget"
+      ],
+      "Group": [
+        "Grup"
+      ],
+      "Gap": [
+        "Jarak"
+      ],
+      "Hover Effect": [
+        "Efek Sorot"
+      ],
+      "Horizontal": [
+        "Horizontal"
+      ],
+      "Hosted Videos": [
+        "Video Hosted"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "Tambahkan video yang dihosting di penyimpanan eksternal atau CDN hanya dengan memberikan URL video, sehingga pemutaran di reel Anda menjadi cepat dan fleksibel."
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "Atur apakah rating produk ditampilkan atau tidak, memberi Anda fleksibilitas untuk menjaga reel tetap bersih atau menonjolkan ulasan pelanggan."
+      ],
+      "Drag to Sort": [
+        "Seret untuk Mengurutkan"
+      ],
+      "Enable": [
+        "Aktifkan"
+      ],
+      "Play on Hover": [
+        "Putar saat Disorot"
+      ],
+      "Inside": [
+        "Di Dalam"
+      ],
+      "Outside": [
+        "Di Luar"
+      ],
+      "Drop files here...": [
+        "Lepas file di sini..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "Aktifkan putar otomatis untuk video di produk dan halaman Anda agar langsung menarik perhatian pengguna!"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "Atur ulang Reel berkinerja terbaik Anda dengan mudah agar konten tetap segar dan urutannya tepat!"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "Sembunyikan jumlah tayangan untuk mengurangi gangguan dan memberikan pengalaman visual yang lebih bersih dan fokus!"
+      ],
+      "Layout": [
+        "Tata Letak"
+      ],
+      "Left": [
+        "Kiri"
+      ],
+      "Right": [
+        "Kanan"
+      ],
+      "Initial Page Load": [
+        "Pemuatan Halaman Awal"
+      ],
+      "After Some Time": [
+        "Setelah Beberapa Waktu"
+      ],
+      "After Scrolling Distance": [
+        "Setelah Menggulir Halaman"
+      ],
+      "Manage Widget": [
+        "Kelola Widget"
+      ],
+      "Media library is not available.": [
+        "Pustaka media tidak tersedia."
+      ],
+      "Modern": [
+        "Modern"
+      ],
+      "Multiple Videos": [
+        "Banyak Video"
+      ],
+      "Multiple Links": [
+        "Banyak Tautan"
+      ],
+      "No preview available": [
+        "Pratinjau tidak tersedia"
+      ],
+      "No reels are available to add.": [
+        "Tidak ada reel yang tersedia untuk ditambahkan."
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "Belum ada reel yang ditambahkan ke widget ini. Pilih beberapa dari daftar di sebelah kiri untuk memulai."
+      ],
+      "No reels available for preview.": [
+        "Tidak ada reel yang tersedia untuk pratinjau."
+      ],
+      "No Stats available for this group": [
+        "Tidak ada statistik untuk grup ini"
+      ],
+      "No": [
+        "Tidak"
+      ],
+      "No Video": [
+        "Tidak Ada Video"
+      ],
+      "No.": [
+        "No."
+      ],
+      "None": [
+        "Tidak Ada"
+      ],
+      "Ok": [
+        "OK"
+      ],
+      "Open in new tab": [
+        "Buka di tab baru"
+      ],
+      "Overlay": [
+        "Hamparan"
+      ],
+      "Only Title": [
+        "Hanya Judul"
+      ],
+      "Play with Sound": [
+        "Putar dengan Suara"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "Putar dengan suara di pratinjau secara default. Pengunjung tetap dapat membisukan atau mengaktifkan suara kapan saja saat menonton."
+      ],
+      "Product thumbnail": [
+        "Thumbnail produk"
+      ],
+      "Product": [
+        "Produk"
+      ],
+      "Products": [
+        "Produk"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Preview": [
+        "Pratinjau"
+      ],
+      "Preview Reel": [
+        "Pratinjau Reel"
+      ],
+      "Rectangle": [
+        "Persegi Panjang"
+      ],
+      "View Limit": [
+        "Batas Tampilan"
+      ],
+      "Rate Us": [
+        "Nilai Kami"
+      ],
+      "Reels": [
+        "Reel"
+      ],
+      "View Count Settings": [
+        "Pengaturan Jumlah Tampilan"
+      ],
+      "Link": [
+        "Tautan"
+      ],
+      "Links": [
+        "Tautan"
+      ],
+      "Reel preview": [
+        "Pratinjau reel"
+      ],
+      "Reel Widgets": [
+        "Widget Reel"
+      ],
+      "Remove Reel": [
+        "Hapus Reel"
+      ],
+      "Remove Story": [
+        "Hapus Reel"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "visual untuk menunjukkan bagaimana pratinjau akan terlihat oleh pengguna akhir."
+      ],
+      "Save": [
+        "Simpan"
+      ],
+      "Search products...": [
+        "Cari produk..."
+      ],
+      "Search reels...": [
+        "Cari reel..."
+      ],
+      "Search widgets...": [
+        "Cari widget..."
+      ],
+      "Size": [
+        "Ukuran"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "Tampilkan Reel dalam tampilan popup untuk menarik perhatian dan menghadirkan pengalaman video yang imersif di mana saja di situs Anda!"
+      ],
+      "Shape": [
+        "Bentuk"
+      ],
+      "Play Icon Size": [
+        "Ukuran Ikon Putar"
+      ],
+      "Position": [
+        "Posisi"
+      ],
+      "Loop": [
+        "Ulangi"
+      ],
+      "Title Color": [
+        "Warna Judul"
+      ],
+      "Font size": [
+        "Ukuran font"
+      ],
+      "Show Popup": [
+        "Tampilkan Munculan"
+      ],
+      "Delay (seconds)": [
+        "Penundaan (detik)"
+      ],
+      "Scroll (%)": [
+        "Gulir (%)"
+      ],
+      "Hover effect": [
+        "Efek Sorot"
+      ],
+      "Reel #%d": [
+        "Reel #%d"
+      ],
+      "No media": [
+        "Tidak ada media"
+      ],
+      "Align Left": [
+        "Rata Kiri"
+      ],
+      "Align Center": [
+        "Rata Tengah"
+      ],
+      "Align Right": [
+        "Rata Kanan"
+      ],
+      "Hidden": [
+        "Tersembunyi"
+      ],
+      "Alignment": [
+        "Perataan"
+      ],
+      "Column Gap": [
+        "Jarak Kolom"
+      ],
+      "Vimeo preview": [
+        "Pratinjau Vimeo"
+      ],
+      "Show Add to Cart": [
+        "Tampilkan Tambah ke Keranjang"
+      ],
+      "Show Play Button": [
+        "Tampilkan Tombol Putar"
+      ],
+      "Show Ratings": [
+        "Tampilkan Peringkat"
+      ],
+      "Show Views": [
+        "Tampilkan Tayangan"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "Tampilkan tombol Tambah ke Keranjang yang jelas pada produk yang Anda tandai untuk mendorong pembelian cepat dan meningkatkan konversi."
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "Buka kemampuan untuk menambahkan beberapa tautan kustom, mengarahkan pengguna ke halaman Anda langsung dari video dengan mulus!"
+      ],
+      "Select image or video files": [
+        "Pilih file gambar atau video"
+      ],
+      "Select Products": [
+        "Pilih Produk"
+      ],
+      "Select video": [
+        "Pilih video"
+      ],
+      "Select videos": [
+        "Pilih video"
+      ],
+      "Select all": [
+        "Pilih semua"
+      ],
+      "Settings": [
+        "Pengaturan"
+      ],
+      "Short Code": [
+        "Shortcode"
+      ],
+      "Side Panel": [
+        "Panel Samping"
+      ],
+      "Something went wrong. Please try again later!": [
+        "Terjadi kesalahan. Silakan coba lagi nanti!"
+      ],
+      "Something went wrong. Try again later!": [
+        "Terjadi kesalahan. Silakan coba lagi nanti!"
+      ],
+      "Something went wrong. Please try again.": [
+        "Terjadi kesalahan. Silakan coba lagi."
+      ],
+      "Statistics": [
+        "Statistik"
+      ],
+      "Story Title": [
+        "Judul Story"
+      ],
+      "Click": [
+        "Klik"
+      ],
+      "Styles": [
+        "Gaya"
+      ],
+      "This is simply a": [
+        "Ini hanyalah representasi"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "Matikan pratinjau untuk tampilan yang lebih bersih dan pengalaman penelusuran yang lebih fokus!"
+      ],
+      "Template": [
+        "Templat"
+      ],
+      "These reels will be shown in this reel widget": [
+        "Reel ini akan ditampilkan di widget ini"
+      ],
+      "Thumbnail": [
+        "Thumbnail"
+      ],
+      "Time Interval (minutes)": [
+        "Interval Waktu (menit)"
+      ],
+      "Total View": [
+        "Total Tayangan"
+      ],
+      "Unable to load settings. Please try again.": [
+        "Tidak dapat memuat pengaturan. Silakan coba lagi."
+      ],
+      "Update Reel": [
+        "Perbarui Reel"
+      ],
+      "Update Stories": [
+        "Perbarui Story"
+      ],
+      "Upload": [
+        "Unggah"
+      ],
+      "Upload image": [
+        "Unggah gambar"
+      ],
+      "Upload video": [
+        "Unggah video"
+      ],
+      "Upload another video": [
+        "Unggah video lain"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "Unggah dari pustaka media atau tempel tautan Vimeo."
+      ],
+      "Upload videos": [
+        "Unggah video"
+      ],
+      "Upgrade to Pro": [
+        "Upgrade ke Pro"
+      ],
+      "Url": [
+        "URL"
+      ],
+      "Add to cart": [
+        "Tambah ke keranjang"
+      ],
+      "Adding...": [
+        "Menambahkan..."
+      ],
+      "View cart": [
+        "Lihat keranjang"
+      ],
+      "Use this file": [
+        "Gunakan file ini"
+      ],
+      "Vertical": [
+        "Vertikal"
+      ],
+      "marquee": [
+        "marquee"
+      ],
+      "carousel": [
+        "carousel"
+      ],
+      "grid": [
+        "grid"
+      ],
+      "popup": [
+        "popup"
+      ],
+      "stacked": [
+        "bertumpuk"
+      ],
+      "zoom in": [
+        "Perbesar"
+      ],
+      "zoom out": [
+        "Perkecil"
+      ],
+      "Vimeo Videos": [
+        "Video Vimeo"
+      ],
+      "Vimeo thumbnail preview": [
+        "Pratinjau thumbnail Vimeo"
+      ],
+      "Vimeo video preview": [
+        "Pratinjau video Vimeo"
+      ],
+      "Vimeo video": [
+        "Video Vimeo"
+      ],
+      "Invalid Vimeo URL": [
+        "URL Vimeo tidak valid"
+      ],
+      "Invalid Vimeo video": [
+        "Video Vimeo tidak valid"
+      ],
+      "Play video": [
+        "Putar video"
+      ],
+      "Pause video": [
+        "Jeda video"
+      ],
+      "No products are available to add.": [
+        "Tidak ada produk yang tersedia untuk ditambahkan."
+      ],
+      "Product #%d": [
+        "Produk #%d"
+      ],
+      "No file selected.": [
+        "Tidak ada file yang dipilih."
+      ],
+      "Please add valid video URLs.": [
+        "Silakan tambahkan URL video yang valid."
+      ],
+      "Please add valid Vimeo video URLs.": [
+        "Silakan tambahkan URL video Vimeo yang valid."
+      ],
+      "Custom Video URL": [
+        "URL Video Kustom"
+      ],
+      "Custom Video URLs": [
+        "URL Video Kustom"
+      ],
+      "For smooth playback across all browsers, use MP4 video URLs.": [
+        "Untuk pemutaran yang lancar di semua browser, gunakan URL video MP4."
+      ],
+      "Video URL %d": [
+        "URL Video %d"
+      ],
+      "https://example.com/my-custom-video-url.mp4": [
+        "https://example.com/my-custom-video-url.mp4"
+      ],
+      "https://vimeo.com/123456789": [
+        "https://vimeo.com/123456789"
+      ],
+      "Remove Hosted URL %d": [
+        "Hapus URL Hosted %d"
+      ],
+      "Remove Vimeo URL %d": [
+        "Hapus URL Vimeo %d"
+      ],
+      "Enter a valid video URL.": [
+        "Masukkan URL video yang valid."
+      ],
+      "Enter a valid Vimeo video URL.": [
+        "Masukkan URL video Vimeo yang valid."
+      ],
+      "Continue": [
+        "Lanjutkan"
+      ],
+      "Add Vimeo video links": [
+        "Tambahkan tautan video Vimeo"
+      ],
+      "Yes": [
+        "Ya"
+      ],
+      "You did not create any reel group yet!": [
+        "Anda belum membuat grup reel apa pun!"
+      ],
+      "You did not have any reel yet.": [
+        "Anda belum memiliki reel apa pun."
+      ],
+      "You did not select any product!": [
+        "Anda belum memilih produk apa pun!"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "Anda memiliki perubahan yang belum disimpan. Tinggalkan halaman ini tanpa menyimpan?"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "Hadirkan pengalaman mobile-first dengan Reel gulir vertikal di widget Anda untuk interaksi yang lebih baik dan gulir tanpa batas!"
+      ],
+      "Slide Direction": [
+        "Arah Geser"
+      ],
+      "Appearance": [
+        "Tampilan"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging."
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize."
+      ],
+      "Add YouTube Shorts links": [
+        "Tambahkan tautan YouTube Shorts"
+      ],
+      "Youtube Shorts URL": [
+        "URL YouTube Shorts"
+      ],
+      "Add YouTube Shorts": [
+        "Tambahkan YouTube Shorts"
+      ],
+      "Youtube Shorts": [
+        "YouTube Shorts"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "Integrasikan YouTube Shorts dengan mudah hanya dengan memberikan URL video, memungkinkan pemutaran mulus di dalam reel Anda dan meningkatkan interaksi dengan konten video pendek."
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "Apakah Anda yakin ingin menghapus widget ini?"
+      ],
+      "View Count Rate Limiting": [
+        "Batas Tampilan"
+      ],
+      "Out-of-Stock Visibility": [
+        "Visibilitas Stok"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "Tidak dapat memuat pengaturan. Silakan muat ulang halaman dan coba lagi."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "Cegah pembengkakan analitik dengan membatasi frekuensi penghitungan tayangan video per pengguna."
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "Jumlah tampilan maksimum yang diizinkan sebelum waktu jeda."
+      ],
+      "views": [
+        "tayangan"
+      ],
+      "Time Interval": [
+        "Interval Waktu"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "Durasi menunggu sebelum tayangan lain dari pengguna yang sama dihitung."
+      ],
+      "minutes": [
+        "menit"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "Sembunyikan reel video secara otomatis saat produk yang ditandai habis, atau tampilkan item yang habis dengan tombol dinonaktifkan."
+      ],
+      "Duplicate Widget": [
+        "Duplikat Widget"
+      ],
+      "Export Widget": [
+        "Ekspor Widget"
+      ],
+      "Import Widget": [
+        "Impor Widget"
+      ],
+      "Delete Widget": [
+        "Hapus Widget"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "Apakah Anda yakin ingin menghapus widget ini?"
+      ],
+      "Are you sure you want to delete this item?": [
+        "Apakah Anda yakin ingin menghapus item ini?"
+      ],
+      "Widget deleted successfully!": [
+        "Widget berhasil dihapus!"
+      ],
+      "Failed to delete widget.": [
+        "Gagal menghapus widget."
+      ],
+      "Group duplicated successfully!": [
+        "Grup berhasil diduplikasi!"
+      ],
+      "Failed to duplicate group.": [
+        "Gagal menduplikasi grup."
+      ],
+      "Widget exported successfully!": [
+        "Widget berhasil diekspor!"
+      ],
+      "Failed to export widget.": [
+        "Gagal mengekspor widget."
+      ],
+      "Widget imported successfully!": [
+        "Widget berhasil diimpor!"
+      ],
+      "Failed to import widget.": [
+        "Gagal mengimpor widget."
+      ],
+      "Import Reel Widget": [
+        "Impor Widget Reel"
+      ],
+      "Choose a JSON file or drag it here": [
+        "Pilih file JSON atau seret ke sini"
+      ],
+      "Exported from ReelsWP Pro": [
+        "Diekspor dari ReelsWP Pro"
+      ],
+      "Please upload a valid .json file.": [
+        "Harap unggah file .json yang valid."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "Format file tidak valid. Ini bukan ekspor widget ReelsWP Pro yang valid."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "Ketidakcocokan versi: File diekspor dari ReelsWP Pro v%1$s, tetapi situs ini menjalankan v%2$s. Harap perbarui ReelsWP Pro di kedua situs."
+      ],
+      "Change File": [
+        "Ubah File"
+      ],
+      "reel": [
+        "reel"
+      ],
+      "reels": [
+        "reels"
+      ],
+      "Ready to import.": [
+        "Siap untuk diimpor."
+      ],
+      "Update Media Domain": [
+        "Perbarui Domain Media"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "Ganti domain sumber untuk video dan thumbnail yang di-host sendiri"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "Domain sumber (misal: https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "Domain tujuan (misal: https://newsite.com)"
+      ],
+      "Update All": [
+        "Perbarui Semua"
+      ],
+      "Updated %d media URL(s).": [
+        "Memperbarui %d URL media."
+      ],
+      "Review Media URLs": [
+        "Tinjau URL Media"
+      ],
+      "Video URL": [
+        "URL Video"
+      ],
+      "Thumbnail URL": [
+        "URL Thumbnail"
+      ],
+      "Cancel": [
+        "Batal"
+      ],
+      "Importing...": [
+        "Mengimpor..."
+      ],
+      "Please enter valid domains.": [
+        "Harap masukkan domain yang valid."
+      ],
+      "No widget data to import.": [
+        "Tidak ada data widget untuk diimpor."
+      ],
+      "Failed to read JSON file.": [
+        "Gagal membaca file JSON."
+      ],
+      "Error reading file from disk.": [
+        "Terjadi kesalahan saat membaca file dari disk."
+      ],
+      "Untitled Reel": [
+        "Reel Tanpa Judul"
+      ],
+      "Visual Effects": [
+        "Efek Visual"
+      ],
+      "Advanced Options": [
+        "Opsi Lanjutan"
+      ],
+      "Carousel": [
+        "Karusel"
+      ],
+      "Grid": [
+        "Kisi"
+      ],
+      "Marquee": [
+        "Marquee"
+      ],
+      "Stacked": [
+        "Bertumpuk"
+      ],
+      "Popup": [
+        "Munculan"
+      ],
+      "Enable Dragging": [
+        "Aktifkan Seret"
+      ],
+      "Infinite Loop": [
+        "Loop Tak Terbatas"
+      ],
+      "Interval (sec)": [
+        "Interval (dtk)"
+      ],
+      "Grayscale Side Cards": [
+        "Kartu Samping Abu-abu"
+      ],
+      "Reel Title": [
+        "Judul Reel"
+      ],
+      "Lazy Load Videos": [
+        "Lazy Load Video"
+      ],
+      "Background Color": [
+        "Warna Latar"
+      ],
+      "Stacked Buttons": [
+        "Tombol Tumpukan"
+      ],
+      "Carousel Buttons": [
+        "Tombol Karusel"
+      ],
+      "Button Colors": [
+        "Warna Tombol"
+      ],
+      "Normal": [
+        "Normal"
+      ],
+      "Hover": [
+        "Saat Disorot"
+      ],
+      "Background": [
+        "Latar Belakang"
+      ],
+      "Icon Color": [
+        "Warna Ikon"
+      ],
+      "View Count Colors": [
+        "Warna Jumlah Tayangan"
+      ],
+      "Text & Icon Color": [
+        "Warna Teks & Ikon"
+      ],
+      "Button Shape": [
+        "Bentuk Tombol"
+      ],
+      "Disable": [
+        "Nonaktifkan"
+      ],
+      "YouTube preview": [
+        "Pratinjau YouTube"
+      ],
+      "Invalid YouTube video": [
+        "Video YouTube tidak valid"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "Belum ada reel yang ditambahkan ke widget ini. Pilih beberapa dari daftar untuk memulai."
+      ],
+      "Use Global Setting (Default)": [
+        "Gunakan Pengaturan Global (Default)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "Selalu Sembunyikan Stok Habis"
+      ],
+      "Never Hide Out-of-Stock": [
+        "Jangan Pernah Sembunyikan Stok Habis"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "Toko: Reel dengan item habis disembunyikan"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "Toko: Kartu produk habis disembunyikan dari reel"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "Toko: Kartu disembunyikan jika ada item yang habis"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "Toko: Item habis menampilkan tombol dinonaktifkan"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "Toko: Semua reel terlihat, kartu habis disembunyikan"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "Toko: Semua reel terlihat, kartu disembunyikan jika habis"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "Toko: Semua reel terlihat, item habis menampilkan tombol dinonaktifkan"
+      ],
+      "Product Page Reels": [
+        "Reel Halaman Produk"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "Pengaturan tampilan default untuk reel yang tertaut ke produk WooCommerce. Setiap produk dapat menimpa default ini."
+      ],
+      "Show reels on product pages": [
+        "Tampilkan reel di halaman produk"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "Secara default tampilkan reel tertaut secara otomatis di halaman produk WooCommerce."
+      ],
+      "Select position": [
+        "Pilih posisi"
+      ],
+      "Under the product images": [
+        "Di bawah gambar produk"
+      ],
+      "Under the Add to cart button": [
+        "Di bawah tombol Tambahkan ke keranjang"
+      ],
+      "Playback": [
+        "Pemutaran"
+      ],
+      "Select playback": [
+        "Pilih pemutaran"
+      ],
+      "Tap to play": [
+        "Ketuk untuk memutar"
+      ],
+      "WooCommerce Inactive": [
+        "WC Tidak Aktif"
+      ],
+      "WooCommerce is not active.": [
+        "WooCommerce tidak aktif."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "Silakan pasang dan aktifkan WooCommerce untuk mengaktifkan Reel Halaman Produk."
+      ]
+    }
+  }
+}

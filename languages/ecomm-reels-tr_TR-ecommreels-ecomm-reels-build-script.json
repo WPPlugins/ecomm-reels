@@ -1,0 +1,1090 @@
+{
+  "translation-revision-date": "2026-03-12 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "tr_TR",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "%d reels deleted successfully!": [
+        "%d reel başarıyla silindi!"
+      ],
+      "%d reels failed to delete.": [
+        "%d reel silinemedi."
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "%d video iOS/macOS Safari'de güvenilir şekilde oynatılmayabilir. Önerilen format: MP4 (H.264/AAC)."
+      ],
+      "Action": [
+        "Eylem"
+      ],
+      "Add": [
+        "Ekle"
+      ],
+      "Active": [
+        "Aktif"
+      ],
+      "Add Custom Link": [
+        "Özel Bağlantı Ekle"
+      ],
+      "Custom Videos": [
+        "Özel Videolar"
+      ],
+      "Add Another": [
+        "Bir Tane Daha Ekle"
+      ],
+      "Add Hosted Videos": [
+        "Barındırılan Videolar Ekle"
+      ],
+      "Add Reel": [
+        "Reel Ekle"
+      ],
+      "Add Videos": [
+        "Video Ekle"
+      ],
+      "Add Vimeo Videos": [
+        "Vimeo Videoları Ekle"
+      ],
+      "Tag Products": [
+        "Ürünleri Etiketle"
+      ],
+      "All Reels": [
+        "Tüm Reels"
+      ],
+      "All Widgets": [
+        "Tüm Bileşenler"
+      ],
+      "All reels": [
+        "Tüm reels"
+      ],
+      "Autoplay": [
+        "Otomatik Oynatma"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "%d reel kaldırmak istediğinizden emin misiniz?"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "Bu reeli kaldırmak istediğinizden emin misiniz?"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "Bu dosyayı kaldırmak istediğinizden emin misiniz?"
+      ],
+      "Attached videos": [
+        "Ekli videolar"
+      ],
+      "A valid url is required!": [
+        "Geçerli bir URL gereklidir!"
+      ],
+      "Back": [
+        "Geri"
+      ],
+      "Border Color": [
+        "Kenarlık Rengi"
+      ],
+      "Border Radius": [
+        "Köşe Yuvarlama"
+      ],
+      "Border Width": [
+        "Kenarlık Genişliği"
+      ],
+      "Breadcrumb": [
+        "Gezinti Yolu"
+      ],
+      "Button Text": [
+        "Düğme Metni"
+      ],
+      "Button text is required!": [
+        "Buton metni gereklidir!"
+      ],
+      "Campaign Name": [
+        "Kampanya Adı"
+      ],
+      "Campaign name is required!": [
+        "Kampanya adı gereklidir!"
+      ],
+      "Choose from Media": [
+        "Medyadan Seç"
+      ],
+      "Choose reels to attach in this widget": [
+        "Bu bileşene eklenecek reels seçin"
+      ],
+      "Circle": [
+        "Daire"
+      ],
+      "Classic": [
+        "Klasik"
+      ],
+      "Click here to upload videos": [
+        "Video yüklemek için buraya tıklayın"
+      ],
+      "Click to add this reel": [
+        "Bu reeli eklemek için tıklayın"
+      ],
+      "Click or Drag and drop files here": [
+        "Dosyaları buraya tıklayın veya sürükleyip bırakın"
+      ],
+      "Clear": [
+        "Temizle"
+      ],
+      "Close preview": [
+        "Önizlemeyi kapat"
+      ],
+      "Close dialog": [
+        "Pencereyi kapat"
+      ],
+      "Close upload source picker": [
+        "Yükleme kaynağı seçicisini kapat"
+      ],
+      "Copied!": [
+        "Kopyalandı!"
+      ],
+      "Copy": [
+        "Kopyala"
+      ],
+      "Create Widget": [
+        "Bileşen Oluştur"
+      ],
+      "Group created successfully!": [
+        "Grup başarıyla oluşturuldu!"
+      ],
+      "Reel deleted successfully!": [
+        "Reel başarıyla silindi!"
+      ],
+      "Invalid product.": [
+        "Geçersiz ürün."
+      ],
+      "Product added to cart!": [
+        "Ürün sepete eklendi!"
+      ],
+      "Failed to add to cart: %s": [
+        "Sepete eklenemedi: %s"
+      ],
+      "Failed to add to cart. Please try again.": [
+        "Sepete eklenemedi. Lütfen tekrar deneyin."
+      ],
+      "Changes saved successfully!": [
+        "Değişiklikler başarıyla kaydedildi!"
+      ],
+      "Group deleted successfully!": [
+        "Grup başarıyla silindi!"
+      ],
+      "Failed to delete group.": [
+        "Grup silinemedi."
+      ],
+      "Story updated successfully!": [
+        "Hikaye başarıyla güncellendi!"
+      ],
+      "Story created successfully!": [
+        "Hikaye başarıyla oluşturuldu!"
+      ],
+      "Please enter valid numbers.": [
+        "Lütfen geçerli sayılar girin."
+      ],
+      "Settings updated successfully.": [
+        "Ayarlar başarıyla güncellendi."
+      ],
+      "useVideoPlayer must be used inside PublicStoryContext": [
+        "useVideoPlayer, PublicStoryContext içinde kullanılmalıdır"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "Sonsuz etkileşim için Marquee düzen şablonuyla sonsuz, otomatik kayan video oynatma listeleri oluşturun!"
+      ],
+      "Customization": [
+        "Özelleştirme"
+      ],
+      "Customize title appearance": [
+        "Başlık görünümünü özelleştirin"
+      ],
+      "Customize your widget however you like": [
+        "Bileşeninizi dilediğiniz gibi özelleştirin"
+      ],
+      "custom-class": [
+        "ozel-sinif"
+      ],
+      "Custom class": [
+        "Özel sınıf"
+      ],
+      "Dashboard": [
+        "Kontrol Paneli"
+      ],
+      "Delete Group": [
+        "Grubu Sil"
+      ],
+      "Delete": [
+        "Sil"
+      ],
+      "Delete Selected": [
+        "Seçilenleri Sil"
+      ],
+      "Disable Preview": [
+        "Önizlemeyi Devre Dışı Bırak"
+      ],
+      "Documentation": [
+        "Dokümantasyon"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "Etkileşimli ve alışveriş yapılabilir bir video deneyimi için Reels'i katmanlı düzende gösterin!"
+      ],
+      "Edit Reel": [
+        "Reeli Düzenle"
+      ],
+      "Edit Story": [
+        "Reeli Düzenle"
+      ],
+      "Enter group title": [
+        "Grup başlığını girin"
+      ],
+      "Enter reel title": [
+        "Reel başlığını girin"
+      ],
+      "e.g Buy Now": [
+        "örn. Şimdi Satın Al"
+      ],
+      "e.g https://example.com": [
+        "örn. https://example.com"
+      ],
+      "e.g Summer sale": [
+        "örn. Yaz indirimi"
+      ],
+      "Widget Name": [
+        "Bileşen Adı"
+      ],
+      "Group": [
+        "Grup"
+      ],
+      "Gap": [
+        "Boşluk"
+      ],
+      "Hover Effect": [
+        "Hover Efekti"
+      ],
+      "Horizontal": [
+        "Yatay"
+      ],
+      "Hosted Videos": [
+        "Barındırılan Videolar"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "Harici depolama veya CDN üzerinde barındırılan videoları sadece video URL'sini girerek ekleyin ve reellerinizde hızlı ve esnek oynatma sağlayın."
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "Ürün puanlarının görünüp görünmeyeceğini kontrol ederek reelleri sade tutma veya müşteri geri bildirimini öne çıkarma esnekliği kazanın."
+      ],
+      "Drag to Sort": [
+        "Sıralamak İçin Sürükleyin"
+      ],
+      "Enable": [
+        "Etkin"
+      ],
+      "Play on Hover": [
+        "Üzerine Gelindiğinde Oynat"
+      ],
+      "Inside": [
+        "İçinde"
+      ],
+      "Outside": [
+        "Dışında"
+      ],
+      "Drop files here...": [
+        "Dosyaları buraya bırakın..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "Ürünlerinizde ve sayfalarınızda videolar için otomatik oynatmayı etkinleştirerek kullanıcıların dikkatini anında çekin!"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "İçeriğinizi taze ve doğru sırada tutmak için en iyi performans gösteren Reels'lerinizi kolayca yeniden sıralayın!"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "Dikkat dağıtıcı unsurları kaldırmak ve daha temiz, daha odaklı bir görsel deneyim sunmak için görüntüleme sayılarını gizleyin!"
+      ],
+      "Layout": [
+        "Düzen"
+      ],
+      "Left": [
+        "Sol"
+      ],
+      "Right": [
+        "Sağ"
+      ],
+      "Initial Page Load": [
+        "İlk Sayfa Yüklemesinde"
+      ],
+      "After Some Time": [
+        "Belirli Bir Süre Sonra"
+      ],
+      "After Scrolling Distance": [
+        "Kaydırma Mesafesinden Sonra"
+      ],
+      "Manage Widget": [
+        "Bileşeni Yönet"
+      ],
+      "Media library is not available.": [
+        "Medya kitaplığı kullanılamıyor."
+      ],
+      "Modern": [
+        "Modern"
+      ],
+      "Multiple Videos": [
+        "Birden Fazla Video"
+      ],
+      "Multiple Links": [
+        "Birden Fazla Bağlantı"
+      ],
+      "No preview available": [
+        "Önizleme yok"
+      ],
+      "No reels are available to add.": [
+        "Eklenecek reels yok."
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "Bu bileşene henüz reel eklenmedi. Başlamak için soldaki listeden bazılarını seçin."
+      ],
+      "No reels available for preview.": [
+        "Önizleme için reel yok."
+      ],
+      "No Stats available for this group": [
+        "Bu grup için istatistik mevcut değil"
+      ],
+      "No": [
+        "Hayır"
+      ],
+      "No Video": [
+        "Video Yok"
+      ],
+      "No.": [
+        "No."
+      ],
+      "None": [
+        "Yok"
+      ],
+      "Ok": [
+        "Tamam"
+      ],
+      "Open in new tab": [
+        "Yeni sekmede aç"
+      ],
+      "Overlay": [
+        "Kaplama"
+      ],
+      "Only Title": [
+        "Yalnızca Başlık"
+      ],
+      "Play with Sound": [
+        "Sesli Oynat"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "Varsayılan olarak önizlemede sesli oynat. Ziyaretçiler izlerken istedikleri zaman sesi kapatabilir veya açabilir."
+      ],
+      "Product thumbnail": [
+        "Ürün küçük resmi"
+      ],
+      "Product": [
+        "Ürün"
+      ],
+      "Products": [
+        "Ürünler"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Preview": [
+        "Önizleme"
+      ],
+      "Preview Reel": [
+        "Reel Önizlemesi"
+      ],
+      "Rectangle": [
+        "Dikdörtgen"
+      ],
+      "View Limit": [
+        "Görüntüleme Sınırı"
+      ],
+      "Rate Us": [
+        "Bizi Değerlendirin"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "View Count Settings": [
+        "Görüntüleme Sayısı Ayarları"
+      ],
+      "Link": [
+        "Bağlantı"
+      ],
+      "Links": [
+        "Bağlantılar"
+      ],
+      "Reel preview": [
+        "Reel önizlemesi"
+      ],
+      "Reel Widgets": [
+        "Reel Bileşenleri"
+      ],
+      "Remove Reel": [
+        "Reeli Kaldır"
+      ],
+      "Remove Story": [
+        "Reeli Kaldır"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "görsel bir önizleme temsilidir."
+      ],
+      "Save": [
+        "Kaydet"
+      ],
+      "Search products...": [
+        "Ürünleri ara..."
+      ],
+      "Search reels...": [
+        "Reels ara..."
+      ],
+      "Search widgets...": [
+        "Bileşenleri ara..."
+      ],
+      "Size": [
+        "Boyut"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "Dikkat çekmek ve sitenizin her yerinde sürükleyici bir video deneyimi sunmak için Reels'i açılır pencere görünümünde sergileyin!"
+      ],
+      "Shape": [
+        "Şekil"
+      ],
+      "Play Icon Size": [
+        "Oynat Simgesi Boyutu"
+      ],
+      "Position": [
+        "Konum"
+      ],
+      "Loop": [
+        "Döngü"
+      ],
+      "Title Color": [
+        "Başlık Rengi"
+      ],
+      "Font size": [
+        "Yazı Tipi Boyutu"
+      ],
+      "Show Popup": [
+        "Açılır Pencereyi Göster"
+      ],
+      "Delay (seconds)": [
+        "Gecikme (saniye)"
+      ],
+      "Scroll (%)": [
+        "Kaydırma (%)"
+      ],
+      "Hover effect": [
+        "Hover efekti"
+      ],
+      "Reel #%d": [
+        "Reel #%d"
+      ],
+      "No media": [
+        "Medya yok"
+      ],
+      "Align Left": [
+        "Sola Hizala"
+      ],
+      "Align Center": [
+        "Ortala"
+      ],
+      "Align Right": [
+        "Sağa Hizala"
+      ],
+      "Hidden": [
+        "Gizli"
+      ],
+      "Alignment": [
+        "Hizalama"
+      ],
+      "Column Gap": [
+        "Sütun Boşluğu"
+      ],
+      "Vimeo preview": [
+        "Vimeo önizlemesi"
+      ],
+      "Show Add to Cart": [
+        "Sepete Ekle'yi Göster"
+      ],
+      "Show Play Button": [
+        "Oynat Düğmesini Göster"
+      ],
+      "Show Ratings": [
+        "Puanları Göster"
+      ],
+      "Show Views": [
+        "Görüntülemeleri Göster"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "Hızlı satın alımları teşvik etmek ve dönüşümleri artırmak için etiketli ürününüzde belirgin bir Sepete Ekle butonu gösterin."
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "Birden fazla özel bağlantı ekleme özelliğini açın ve kullanıcıları videolardan sayfalarınıza sorunsuzca yönlendirin!"
+      ],
+      "Select image or video files": [
+        "Görsel veya video dosyaları seçin"
+      ],
+      "Select Products": [
+        "Ürünleri Seç"
+      ],
+      "Select video": [
+        "Video seç"
+      ],
+      "Select videos": [
+        "Videoları seç"
+      ],
+      "Select all": [
+        "Tümünü seç"
+      ],
+      "Settings": [
+        "Ayarlar"
+      ],
+      "Short Code": [
+        "Kısa Kod"
+      ],
+      "Side Panel": [
+        "Yan Panel"
+      ],
+      "Something went wrong. Please try again later!": [
+        "Bir şeyler yanlış gitti. Lütfen daha sonra tekrar deneyin!"
+      ],
+      "Something went wrong. Try again later!": [
+        "Bir sorun oluştu. Lütfen daha sonra tekrar deneyin!"
+      ],
+      "Something went wrong. Please try again.": [
+        "Bir şeyler yanlış gitti. Lütfen tekrar deneyin."
+      ],
+      "Statistics": [
+        "İstatistikler"
+      ],
+      "Story Title": [
+        "Hikaye Başlığı"
+      ],
+      "Click": [
+        "Tıkla"
+      ],
+      "Styles": [
+        "Stiller"
+      ],
+      "This is simply a": [
+        "Bu yalnızca son kullanıcılara yönelik"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "Daha temiz bir görünüm ve daha odaklı bir gezinme deneyimi için önizlemeleri kapatın!"
+      ],
+      "Template": [
+        "Şablon"
+      ],
+      "These reels will be shown in this reel widget": [
+        "Bu reels bu bileşende gösterilecek"
+      ],
+      "Thumbnail": [
+        "Küçük Resim"
+      ],
+      "Time Interval (minutes)": [
+        "Zaman Aralığı (dakika)"
+      ],
+      "Total View": [
+        "Toplam Görüntüleme"
+      ],
+      "Unable to load settings. Please try again.": [
+        "Ayarlar yüklenemedi. Lütfen tekrar deneyin."
+      ],
+      "Update Reel": [
+        "Reeli Güncelle"
+      ],
+      "Update Stories": [
+        "Hikayeleri Güncelle"
+      ],
+      "Upload": [
+        "Yükle"
+      ],
+      "Upload image": [
+        "Görsel yükle"
+      ],
+      "Upload video": [
+        "Video yükle"
+      ],
+      "Upload another video": [
+        "Başka bir video yükle"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "Medya kitaplığından yükleyin veya Vimeo bağlantılarını yapıştırın."
+      ],
+      "Upload videos": [
+        "Videoları yükle"
+      ],
+      "Upgrade to Pro": [
+        "Pro'ya Yükselt"
+      ],
+      "Url": [
+        "URL"
+      ],
+      "Add to cart": [
+        "Sepete ekle"
+      ],
+      "Adding...": [
+        "Ekleniyor..."
+      ],
+      "View cart": [
+        "Sepeti görüntüle"
+      ],
+      "Use this file": [
+        "Bu dosyayı kullan"
+      ],
+      "Vertical": [
+        "Dikey"
+      ],
+      "marquee": [
+        "marquee"
+      ],
+      "carousel": [
+        "carousel"
+      ],
+      "grid": [
+        "grid"
+      ],
+      "popup": [
+        "popup"
+      ],
+      "stacked": [
+        "stacked"
+      ],
+      "zoom in": [
+        "Yakınlaştır"
+      ],
+      "zoom out": [
+        "Uzaklaştır"
+      ],
+      "Vimeo Videos": [
+        "Vimeo Videoları"
+      ],
+      "Vimeo thumbnail preview": [
+        "Vimeo küçük resim önizlemesi"
+      ],
+      "Vimeo video preview": [
+        "Vimeo video önizlemesi"
+      ],
+      "Vimeo video": [
+        "Vimeo videosu"
+      ],
+      "Invalid Vimeo URL": [
+        "Geçersiz Vimeo URL'si"
+      ],
+      "Invalid Vimeo video": [
+        "Geçersiz Vimeo videosu"
+      ],
+      "Play video": [
+        "Videoyu oynat"
+      ],
+      "Pause video": [
+        "Videoyu duraklat"
+      ],
+      "No products are available to add.": [
+        "Eklenecek ürün yok."
+      ],
+      "Product #%d": [
+        "Ürün #%d"
+      ],
+      "No file selected.": [
+        "Dosya seçilmedi."
+      ],
+      "Please add valid video URLs.": [
+        "Lütfen geçerli video URL'leri ekleyin."
+      ],
+      "Please add valid Vimeo video URLs.": [
+        "Lütfen geçerli Vimeo video URL'leri ekleyin."
+      ],
+      "Custom Video URL": [
+        "Özel Video URL'si"
+      ],
+      "Custom Video URLs": [
+        "Özel Video URL'leri"
+      ],
+      "For smooth playback across all browsers, use MP4 video URLs.": [
+        "Tüm tarayıcılarda sorunsuz oynatma için MP4 video URL'leri kullanın."
+      ],
+      "Video URL %d": [
+        "Video URL %d"
+      ],
+      "https://example.com/my-custom-video-url.mp4": [
+        "https://example.com/my-custom-video-url.mp4"
+      ],
+      "https://vimeo.com/123456789": [
+        "https://vimeo.com/123456789"
+      ],
+      "Remove Hosted URL %d": [
+        "Barındırılan URL'yi Kaldır %d"
+      ],
+      "Remove Vimeo URL %d": [
+        "Vimeo URL'sini Kaldır %d"
+      ],
+      "Enter a valid video URL.": [
+        "Geçerli bir video URL'si girin."
+      ],
+      "Enter a valid Vimeo video URL.": [
+        "Geçerli bir Vimeo video URL'si girin."
+      ],
+      "Continue": [
+        "Devam Et"
+      ],
+      "Add Vimeo video links": [
+        "Vimeo video bağlantıları ekle"
+      ],
+      "Yes": [
+        "Evet"
+      ],
+      "You did not create any reel group yet!": [
+        "Henüz hiç reel grubu oluşturmadınız!"
+      ],
+      "You did not have any reel yet.": [
+        "Henüz hiç reeliniz yok."
+      ],
+      "You did not select any product!": [
+        "Hiç ürün seçmediniz!"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "Kaydedilmemiş değişiklikleriniz var. Sayfayı kaydetmeden terk etmek istiyor musunuz?"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "Daha iyi etkileşim ve sonsuz kaydırma için bileşeninizde dikey kayan Reels ile mobil öncelikli bir deneyim sunun!"
+      ],
+      "Slide Direction": [
+        "Kaydırma Yönü"
+      ],
+      "Appearance": [
+        "Görünüm"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "Reel ürün kartınıza taze, temiz ve görsel olarak etkileyici hissettiren şık ve modern bir görünüm verin."
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "Reel ürün kartınıza tanıdık, sade ve kolayca ayırt edilebilir hissettiren zamansız, klasik bir görünüm verin."
+      ],
+      "Add YouTube Shorts links": [
+        "YouTube Shorts bağlantıları ekle"
+      ],
+      "Youtube Shorts URL": [
+        "YouTube Shorts URL'si"
+      ],
+      "Add YouTube Shorts": [
+        "YouTube Shorts ekle"
+      ],
+      "Youtube Shorts": [
+        "YouTube Shorts"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "Video URL'sini sağlayarak YouTube Shorts'u kolayca entegre edin; böylece reels içinde sorunsuz oynatma sağlanır ve kısa video içerikleriyle etkileşim artar."
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "Bu widget'ı silmek istediğinizden emin misiniz?"
+      ],
+      "View Count Rate Limiting": [
+        "Görüntüleme Sınırı"
+      ],
+      "Out-of-Stock Visibility": [
+        "Stok Görünürlüğü"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "Ayarlar yüklenemedi. Lütfen sayfayı yenileyip tekrar deneyin."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "Kullanıcı başına video görüntülemelerinin ne sıklıkla sayılacağını sınırlandırarak istatistiklerin şişirilmesini önleyin."
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "Bekleme süresinden önce izin verilen maksimum görüntüleme sayısı."
+      ],
+      "views": [
+        "görüntü"
+      ],
+      "Time Interval": [
+        "Zaman Aralığı"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "Aynı kullanıcıdan başka bir görüntülemenin sayılması için beklenecek süre."
+      ],
+      "minutes": [
+        "dakika"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "Etiketlenen ürünler tükendiğinde video reel'lerini otomatik olarak gizleyin veya vitrininizi güncel tutmak için devre dışı bir butonla gösterin."
+      ],
+      "Duplicate Widget": [
+        "Bileşeni Çoğalt"
+      ],
+      "Export Widget": [
+        "Bileşeni Dışa Aktar"
+      ],
+      "Import Widget": [
+        "Bileşeni İçe Aktar"
+      ],
+      "Delete Widget": [
+        "Bileşeni Sil"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "Bu bileşeni silmek istediğinizden emin misiniz?"
+      ],
+      "Are you sure you want to delete this item?": [
+        "Bu öğeyi silmek istediğinizden emin misiniz?"
+      ],
+      "Widget deleted successfully!": [
+        "Bileşen başarıyla silindi!"
+      ],
+      "Failed to delete widget.": [
+        "Bileşen silinemedi."
+      ],
+      "Group duplicated successfully!": [
+        "Grup başarıyla çoğaltıldı!"
+      ],
+      "Failed to duplicate group.": [
+        "Grup çoğaltılamadı."
+      ],
+      "Widget exported successfully!": [
+        "Bileşen başarıyla dışa aktarıldı!"
+      ],
+      "Failed to export widget.": [
+        "Bileşen dışa aktarılamadı."
+      ],
+      "Widget imported successfully!": [
+        "Bileşen başarıyla içe aktarıldı!"
+      ],
+      "Failed to import widget.": [
+        "Bileşen içe aktarılamadı."
+      ],
+      "Import Reel Widget": [
+        "Reel Bileşenini İçe Aktar"
+      ],
+      "Choose a JSON file or drag it here": [
+        "Bir JSON dosyası seçin veya buraya sürükleyin"
+      ],
+      "Exported from ReelsWP Pro": [
+        "ReelsWP Pro'dan dışa aktarıldı"
+      ],
+      "Please upload a valid .json file.": [
+        "Lütfen geçerli bir .json dosyası yükleyin."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "Geçersiz dosya biçimi. Bu geçerli bir ReelsWP Pro dışa aktarımı değil."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "Sürüm uyuşmazlığı: Dosya ReelsWP Pro v%1$s sürümünden aktarıldı, ancak bu sitede v%2$s çalışıyor. Lütfen her iki sitede de güncelleyin."
+      ],
+      "Change File": [
+        "Dosyayı Değiştir"
+      ],
+      "reel": [
+        "reel"
+      ],
+      "reels": [
+        "reels"
+      ],
+      "Ready to import.": [
+        "İçe aktarılmaya hazır."
+      ],
+      "Update Media Domain": [
+        "Medya Alan Adını Güncelle"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "Kendi barındırılan videolar ve küçük resimler için kaynak alan adını değiştirin"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "Kaynak alan adı (örn. https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "Hedef alan adı (örn. https://newsite.com)"
+      ],
+      "Update All": [
+        "Tümünü Güncelle"
+      ],
+      "Updated %d media URL(s).": [
+        "%d medya URL'si güncellendi."
+      ],
+      "Review Media URLs": [
+        "Medya URL'lerini İncele"
+      ],
+      "Video URL": [
+        "Video URL'si"
+      ],
+      "Thumbnail URL": [
+        "Küçük Resim URL'si"
+      ],
+      "Cancel": [
+        "İptal"
+      ],
+      "Importing...": [
+        "İçe aktarılıyor..."
+      ],
+      "Please enter valid domains.": [
+        "Lütfen geçerli alan adları girin."
+      ],
+      "No widget data to import.": [
+        "İçe aktarılacak bileşen verisi yok."
+      ],
+      "Failed to read JSON file.": [
+        "JSON dosyası okunamadı."
+      ],
+      "Error reading file from disk.": [
+        "Dosya diskten okunurken hata oluştu."
+      ],
+      "Untitled Reel": [
+        "Başlıksız Reel"
+      ],
+      "Visual Effects": [
+        "Görsel Efektler"
+      ],
+      "Advanced Options": [
+        "Gelişmiş Seçenekler"
+      ],
+      "Carousel": [
+        "Atlıkarınca"
+      ],
+      "Grid": [
+        "Izgara"
+      ],
+      "Marquee": [
+        "Kayan Yazı"
+      ],
+      "Stacked": [
+        "Yığılmış"
+      ],
+      "Popup": [
+        "Açılır Pencere"
+      ],
+      "Enable Dragging": [
+        "Sürüklemeyi Etkinleştir"
+      ],
+      "Infinite Loop": [
+        "Sonsuz Döngü"
+      ],
+      "Interval (sec)": [
+        "Aralık (sn)"
+      ],
+      "Grayscale Side Cards": [
+        "Gri Tonlamalı Yan Kartlar"
+      ],
+      "Reel Title": [
+        "Reel Başlığı"
+      ],
+      "Lazy Load Videos": [
+        "Videoları Geç Yükle (Lazy Load)"
+      ],
+      "Background Color": [
+        "Arka Plan Rengi"
+      ],
+      "Stacked Buttons": [
+        "Yığılmış Düğmeler"
+      ],
+      "Carousel Buttons": [
+        "Atlıkarınca Düğmeleri"
+      ],
+      "Button Colors": [
+        "Düğme Renkleri"
+      ],
+      "Normal": [
+        "Normal"
+      ],
+      "Hover": [
+        "Üzerine Gelindiğinde"
+      ],
+      "Background": [
+        "Arka Plan"
+      ],
+      "Icon Color": [
+        "Simge Rengi"
+      ],
+      "View Count Colors": [
+        "Görüntüleme Sayacı Renkleri"
+      ],
+      "Text & Icon Color": [
+        "Metin ve Simge Rengi"
+      ],
+      "Button Shape": [
+        "Düğme Şekli"
+      ],
+      "Disable": [
+        "Devre Dışı"
+      ],
+      "YouTube preview": [
+        "YouTube önizlemesi"
+      ],
+      "Invalid YouTube video": [
+        "Geçersiz YouTube videosu"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "Bu bileşene henüz reel eklenmedi. Başlamak için listeden birkaç tane seçin."
+      ],
+      "Use Global Setting (Default)": [
+        "Genel Ayarı Kullan (Varsayılan)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "Tükenenleri Her Zaman Gizle"
+      ],
+      "Never Hide Out-of-Stock": [
+        "Tükenenleri Asla Gizleme"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "Mağaza: Tükenen ürünleri içeren reels gizlenir"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "Mağaza: Tükenen kartlar reels içinden gizlenir"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "Mağaza: Herhangi bir ürün tükenirse kartlar gizlenir"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "Mağaza: Tükenen ürünler devre dışı düğme gösterir"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "Mağaza: Tüm reels görünür, tükenen kartlar gizli"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "Mağaza: Tüm reels görünür, tükenirse kartlar gizlenir"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "Mağaza: Tüm reels görünür, tükenen ürünler devre dışı düğme gösterir"
+      ],
+      "Product Page Reels": [
+        "Ürün Sayfası Reels"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "WooCommerce ürünleriyle bağlantılı reels videoları için varsayılan görüntüleme ayarları. Her ürün bu varsayılanları geçersiz kılabilir."
+      ],
+      "Show reels on product pages": [
+        "Reels videolarını ürün sayfalarında göster"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "Bağlantılı reels videolarını varsayılan olarak WooCommerce ürün sayfalarında otomatik göster."
+      ],
+      "Select position": [
+        "Konumu seç"
+      ],
+      "Under the product images": [
+        "Ürün görsellerinin altında"
+      ],
+      "Under the Add to cart button": [
+        "Sepete ekle düğmesinin altında"
+      ],
+      "Playback": [
+        "Oynatma"
+      ],
+      "Select playback": [
+        "Oynatmayı seç"
+      ],
+      "Tap to play": [
+        "Oynatmak için dokunun"
+      ],
+      "WooCommerce Inactive": [
+        "WC Etkin Değil"
+      ],
+      "WooCommerce is not active.": [
+        "WooCommerce etkin değil."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "Ürün Sayfası Reels özelliğini etkinleştirmek için lütfen WooCommerce'i kurun ve etkinleştirin."
+      ]
+    }
+  }
+}

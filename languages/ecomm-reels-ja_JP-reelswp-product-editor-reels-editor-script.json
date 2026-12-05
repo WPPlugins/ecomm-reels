@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-04-12 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "ja_JP",
+        "plural-forms": "nplurals=1; plural=0;"
+      },
+      "Change store default": [
+        "ストアのデフォルトを変更"
+      ],
+      "Choose reels and order": [
+        "リールと順序を選択"
+      ],
+      "Display": [
+        "表示"
+      ],
+      "More display options": [
+        "その他の表示オプション"
+      ],
+      "Move down": [
+        "下へ移動"
+      ],
+      "Move up": [
+        "上へ移動"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "この商品にリンクされた ReelsWP のリールはまだありません。"
+      ],
+      "No media, not shown": [
+        "メディアなし、非表示"
+      ],
+      "Reels": [
+        "リール"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "ReelsWP のショートコードとブロックは、配置ルールに応じてリールを表示する場合があります。"
+      ],
+      "Show all linked reels": [
+        "リンクされたすべてのリールを表示"
+      ],
+      "Tag this product in a reel": [
+        "この商品をリールにタグ付け"
+      ]
+    }
+  }
+}

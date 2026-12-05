@@ -33,7 +33,8 @@ class Ecommreels_Story_Admin
             'manage_options',
             'reels-wp-groups',
             [$this, 'reelswp_admin_root'],
-            'dashicons-editor-video'
+            'dashicons-editor-video',
+            25
         );
 
         add_submenu_page(
@@ -50,7 +51,7 @@ class Ecommreels_Story_Admin
             __('ReelsWP - Create Reels', 'ecomm-reels'),
             __('Create Widget', 'ecomm-reels'),
             'manage_options',
-            'manage-group',
+            'reels-wp-groups#/?view=manage-group',
             [$this, 'ecommreels_create_widget_redirect']
         );
         add_submenu_page(
@@ -58,7 +59,7 @@ class Ecommreels_Story_Admin
             __('ReelsWP - All Reels', 'ecomm-reels'),
             __('All Reels', 'ecomm-reels'),
             'manage_options',
-            'reels-wp',
+            'reels-wp-groups#/?view=all-reels',
             [$this, 'ecommreels_reels_redirect']
         );
 
@@ -67,7 +68,7 @@ class Ecommreels_Story_Admin
             __('Settings', 'ecomm-reels'),
             __('Settings', 'ecomm-reels'),
             'manage_options',
-            'ecomm-reels-settings',
+            'reels-wp-groups#/?view=settings',
             [$this, 'ecommreels_settings_redirect']
         );
     }
@@ -119,20 +120,23 @@ class Ecommreels_Story_Admin
 
         $is_pro_active = class_exists('ReelsWPPro_Main');
         $is_pro_license_active = false;
-        if ($is_pro_active && class_exists('EcommreelsPro_Story_Admin') && method_exists('EcommreelsPro_Story_Admin', 'get_license_status')) {
-            $pro_admin = new EcommreelsPro_Story_Admin();
-            if ($pro_admin->get_license_status()) {
-                $is_pro_license_active = true;
-            }
+        if ($is_pro_active && function_exists('ecommreelspro_get_license_data')) {
+            $is_pro_license_active = !empty(ecommreelspro_get_license_data());
         }
 
         if (!$is_pro_license_active) {
             wp_enqueue_script(
                 'ecommreels-ecomm-reels-build-script',
-                ECOMMREELS_ASSETS . 'build/index.js',
+                ECOMMREELS_ASSETS . 'build/index.min.js',
                 ['react', 'react-jsx-runtime', 'wp-dom-ready', 'wp-element', 'wp-i18n'],
                 WP_REELS_VER,
                 true
+            );
+
+            wp_set_script_translations(
+                'ecommreels-ecomm-reels-build-script',
+                'ecomm-reels',
+                ECOMMREELS_PATH . 'languages'
             );
         }
         $localized_data = [
@@ -143,7 +147,8 @@ class Ecommreels_Story_Admin
             'currentStoryUrl' => home_url('/wp-admin/admin.php?page=my-reels&story='),
             'isProActive' => $is_pro_active,
             'isLicenseActive' => $is_pro_license_active,
-            'license_page' => home_url() . '/wp-admin/admin.php?page=ecomm-reels-license'
+            'license_page' => home_url() . '/wp-admin/admin.php?page=ecomm-reels-license',
+            'isRTL' => is_rtl()
         ];
 
         if (class_exists('WooCommerce')) {
@@ -173,6 +178,8 @@ class Ecommreels_Story_Admin
             return '<p>' . esc_html__('Invalid reel ID.', 'ecomm-reels') . '</p>';
         }
 
+        wp_enqueue_script('ecommreels-ecomm-reels-build-script');
+
         return '<div class="ecommreels-short-code" id="ecommreels-short-code-' . esc_attr($id) . '" data-id="' . esc_attr($id) . '"></div>';
     }
 
@@ -190,6 +197,8 @@ class Ecommreels_Story_Admin
         if ($id <= 0) {
             return '<p>' . esc_html__('Invalid reel ID.', 'ecomm-reels') . '</p>';
         }
+
+        wp_enqueue_script('ecommreels-ecomm-reels-build-script');
 
         return '<div class="reelswp-reel-short-code" id="reelswp-reel-short-code-' . esc_attr($id) . '" data-id="' . esc_attr($id) . '"></div>';
     }
@@ -209,6 +218,8 @@ class Ecommreels_Story_Admin
             return '<p>' . esc_html__('Invalid group ID.', 'ecomm-reels') . '</p>';
         }
 
+        wp_enqueue_script('ecommreels-ecomm-reels-build-script');
+
         return '<div class="reelswp-group-short-code" id="reelswp-group-short-code-' . esc_attr($id) . '" data-id="' . esc_attr($id) . '"></div>';
     }
 
@@ -217,6 +228,20 @@ class Ecommreels_Story_Admin
     {
         if (!isset($_POST['nonce']) || !wp_verify_nonce($_POST['nonce'], 'reelswp_nonce')) {
             wp_send_json_error('Invalid nonce');
+        }
+
+        if (!current_user_can('upload_files')) {
+            wp_send_json_error(__('Permission denied.', 'ecomm-reels'), 403);
+        }
+
+        if (empty($_FILES['file']) || !empty($_FILES['file']['error'])) {
+            wp_send_json_error(__('No file uploaded or upload error occurred.', 'ecomm-reels'));
+        }
+
+        $file_type = wp_check_filetype(basename($_FILES['file']['name']));
+        $allowed_types = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
+        if (!in_array($file_type['type'], $allowed_types, true)) {
+            wp_send_json_error(__('Invalid image format.', 'ecomm-reels'));
         }
 
         if (!function_exists('wp_handle_upload')) {

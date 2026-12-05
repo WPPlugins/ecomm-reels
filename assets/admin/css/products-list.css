@@ -1,0 +1,22 @@
+.wp-list-table .column-reelswp_reels {
+	width: 9em;
+}
+
+.reelswp-reels-col__note {
+	display: block;
+	color: #646970;
+	font-size: 12px;
+}
+
+.inline-edit-row .reelswp-list-field.alignleft {
+	clear: left;
+}
+
+.inline-edit-row fieldset .reelswp-list-field span.title {
+	width: 7.5em;
+	white-space: nowrap;
+}
+
+.inline-edit-row fieldset .reelswp-list-field span.input-text-wrap {
+	margin-left: 7.5em;
+}

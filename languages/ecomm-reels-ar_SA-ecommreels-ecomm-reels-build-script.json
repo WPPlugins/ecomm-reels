@@ -1,0 +1,1090 @@
+{
+  "translation-revision-date": "2026-03-12 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "ar_SA",
+        "plural-forms": "nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;"
+      },
+      "%d reels deleted successfully!": [
+        "%d تم حذف الريلز بنجاح!"
+      ],
+      "%d reels failed to delete.": [
+        "فشل حذف %d ريلز."
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "قد لا تعمل %d فيديوهات بشكل موثوق على Safari في iOS/macOS. الصيغة الموصى بها: MP4 (H.264/AAC)."
+      ],
+      "Action": [
+        "إجراء"
+      ],
+      "Add": [
+        "إضافة"
+      ],
+      "Active": [
+        "نشط"
+      ],
+      "Add Custom Link": [
+        "إضافة رابط مخصص"
+      ],
+      "Custom Videos": [
+        "فيديوهات مخصصة"
+      ],
+      "Add Another": [
+        "إضافة أخرى"
+      ],
+      "Add Hosted Videos": [
+        "إضافة فيديوهات مستضافة"
+      ],
+      "Add Reel": [
+        "إضافة ريل"
+      ],
+      "Add Videos": [
+        "إضافة فيديوهات"
+      ],
+      "Add Vimeo Videos": [
+        "إضافة فيديوهات Vimeo"
+      ],
+      "Tag Products": [
+        "وضع علامات على المنتجات"
+      ],
+      "All Reels": [
+        "كل الريلز"
+      ],
+      "All Widgets": [
+        "كل الودجات"
+      ],
+      "All reels": [
+        "كل الريلز"
+      ],
+      "Autoplay": [
+        "تشغيل تلقائي"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "هل أنت متأكد أنك تريد إزالة %d ريلز؟"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "هل أنت متأكد أنك تريد إزالة هذا الريل؟"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "هل أنت متأكد أنك تريد إزالة هذا الملف؟"
+      ],
+      "Attached videos": [
+        "مقاطع الفيديو المرفقة"
+      ],
+      "A valid url is required!": [
+        "مطلوب رابط URL صالح!"
+      ],
+      "Back": [
+        "رجوع"
+      ],
+      "Border Color": [
+        "لون الإطار"
+      ],
+      "Border Radius": [
+        "استدارة الإطار"
+      ],
+      "Border Width": [
+        "عرض الإطار"
+      ],
+      "Breadcrumb": [
+        "مسار التنقل"
+      ],
+      "Button Text": [
+        "نص الزر"
+      ],
+      "Button text is required!": [
+        "نص الزر مطلوب!"
+      ],
+      "Campaign Name": [
+        "اسم الحملة"
+      ],
+      "Campaign name is required!": [
+        "اسم الحملة مطلوب!"
+      ],
+      "Choose from Media": [
+        "اختر من الوسائط"
+      ],
+      "Choose reels to attach in this widget": [
+        "اختر الريلز لإرفاقها بهذا الودجت"
+      ],
+      "Circle": [
+        "دائرة"
+      ],
+      "Classic": [
+        "كلاسيكي"
+      ],
+      "Click here to upload videos": [
+        "انقر هنا لرفع الفيديوهات"
+      ],
+      "Click to add this reel": [
+        "انقر لإضافة هذا الريل"
+      ],
+      "Click or Drag and drop files here": [
+        "انقر أو اسحب وأفلت الملفات هنا"
+      ],
+      "Clear": [
+        "مسح"
+      ],
+      "Close preview": [
+        "إغلاق المعاينة"
+      ],
+      "Close dialog": [
+        "إغلاق النافذة"
+      ],
+      "Close upload source picker": [
+        "إغلاق اختيار مصدر الرفع"
+      ],
+      "Copied!": [
+        "تم النسخ!"
+      ],
+      "Copy": [
+        "نسخ"
+      ],
+      "Create Widget": [
+        "إنشاء ودجت"
+      ],
+      "Group created successfully!": [
+        "تم إنشاء المجموعة بنجاح!"
+      ],
+      "Reel deleted successfully!": [
+        "تم حذف الريل بنجاح!"
+      ],
+      "Invalid product.": [
+        "منتج غير صالح."
+      ],
+      "Product added to cart!": [
+        "تمت إضافة المنتج إلى السلة!"
+      ],
+      "Failed to add to cart: %s": [
+        "فشل الإضافة إلى السلة: %s"
+      ],
+      "Failed to add to cart. Please try again.": [
+        "فشلت الإضافة إلى السلة. يرجى المحاولة مرة أخرى."
+      ],
+      "Changes saved successfully!": [
+        "تم حفظ التغييرات بنجاح!"
+      ],
+      "Group deleted successfully!": [
+        "تم حذف المجموعة بنجاح!"
+      ],
+      "Failed to delete group.": [
+        "فشل حذف المجموعة."
+      ],
+      "Story updated successfully!": [
+        "تم تحديث القصة بنجاح!"
+      ],
+      "Story created successfully!": [
+        "تم إنشاء القصة بنجاح!"
+      ],
+      "Please enter valid numbers.": [
+        "يرجى إدخال أرقام صحيحة."
+      ],
+      "Settings updated successfully.": [
+        "تم تحديث الإعدادات بنجاح."
+      ],
+      "useVideoPlayer must be used inside PublicStoryContext": [
+        "يجب استخدام useVideoPlayer داخل PublicStoryContext"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "أنشئ قوائم تشغيل فيديو لا نهائية وتمريرًا تلقائيًا باستخدام قالب تخطيط Marquee لتحقيق تفاعل مستمر!"
+      ],
+      "Customization": [
+        "التخصيص"
+      ],
+      "Customize title appearance": [
+        "تخصيص مظهر العنوان"
+      ],
+      "Customize your widget however you like": [
+        "خصص ودجتك كما تحب"
+      ],
+      "custom-class": [
+        "فئة-مخصصة"
+      ],
+      "Custom class": [
+        "فئة مخصصة"
+      ],
+      "Dashboard": [
+        "لوحة التحكم"
+      ],
+      "Delete Group": [
+        "حذف المجموعة"
+      ],
+      "Delete": [
+        "حذف"
+      ],
+      "Delete Selected": [
+        "حذف المحدد"
+      ],
+      "Disable Preview": [
+        "تعطيل المعاينة"
+      ],
+      "Documentation": [
+        "التوثيق"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "اعرض الريلز بتخطيط مكدس لتجربة فيديو تفاعلية وقابلة للتسوق!"
+      ],
+      "Edit Reel": [
+        "تعديل الريل"
+      ],
+      "Edit Story": [
+        "تعديل الريل"
+      ],
+      "Enter group title": [
+        "أدخل عنوان الودجت"
+      ],
+      "Enter reel title": [
+        "أدخل عنوان الريل"
+      ],
+      "e.g Buy Now": [
+        "مثال: اشترِ الآن"
+      ],
+      "e.g https://example.com": [
+        "مثال: https://example.com"
+      ],
+      "e.g Summer sale": [
+        "مثال: تخفيضات الصيف"
+      ],
+      "Widget Name": [
+        "اسم الودجت"
+      ],
+      "Group": [
+        "مجموعة"
+      ],
+      "Gap": [
+        "المسافة"
+      ],
+      "Hover Effect": [
+        "تأثير التمرير"
+      ],
+      "Horizontal": [
+        "أفقي"
+      ],
+      "Hosted Videos": [
+        "فيديوهات مستضافة"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "أضف فيديوهات مستضافة على تخزين خارجي أو شبكات CDN بمجرد توفير رابط الفيديو، مما يتيح تشغيلًا سريعًا ومرنًا داخل الريلز."
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "تحكم في إظهار تقييمات المنتجات أو إخفائها، مما يمنحك مرونة للحفاظ على الريلز بشكل نظيف أو إبراز آراء العملاء."
+      ],
+      "Drag to Sort": [
+        "اسحب للترتيب"
+      ],
+      "Enable": [
+        "تمكين"
+      ],
+      "Play on Hover": [
+        "التشغيل عند التمرير"
+      ],
+      "Inside": [
+        "بالداخل"
+      ],
+      "Outside": [
+        "بالخارج"
+      ],
+      "Drop files here...": [
+        "أفلت الملفات هنا..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "فعّل التشغيل التلقائي للفيديوهات في منتجاتك وصفحاتك لجذب انتباه المستخدمين فورًا!"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "أعد ترتيب أفضل الريلز أداءً بسهولة للحفاظ على المحتوى حديثًا وبالترتيب الصحيح!"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "أخفِ عدد المشاهدات لتقليل التشتيت وتقديم تجربة بصرية أنظف وأكثر تركيزًا!"
+      ],
+      "Layout": [
+        "التخطيط"
+      ],
+      "Left": [
+        "يسار"
+      ],
+      "Right": [
+        "يمين"
+      ],
+      "Initial Page Load": [
+        "التحميل الأولي للصفحة"
+      ],
+      "After Some Time": [
+        "بعد فترة زمنية"
+      ],
+      "After Scrolling Distance": [
+        "بعد التمرير لمسافة"
+      ],
+      "Manage Widget": [
+        "إدارة الودجت"
+      ],
+      "Media library is not available.": [
+        "مكتبة الوسائط غير متاحة."
+      ],
+      "Modern": [
+        "عصري"
+      ],
+      "Multiple Videos": [
+        "فيديوهات متعددة"
+      ],
+      "Multiple Links": [
+        "روابط متعددة"
+      ],
+      "No preview available": [
+        "لا تتوفر معاينة"
+      ],
+      "No reels are available to add.": [
+        "لا توجد ريلز متاحة للإضافة."
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "لم تتم إضافة أي ريلز إلى هذه الودجت بعد. اختر بعضًا منها من القائمة على اليسار للبدء."
+      ],
+      "No reels available for preview.": [
+        "لا توجد ريلز متاحة للمعاينة."
+      ],
+      "No Stats available for this group": [
+        "لا توجد إحصائيات متاحة لهذه المجموعة"
+      ],
+      "No": [
+        "لا"
+      ],
+      "No Video": [
+        "لا يوجد فيديو"
+      ],
+      "No.": [
+        "رقم"
+      ],
+      "None": [
+        "بلا"
+      ],
+      "Ok": [
+        "موافق"
+      ],
+      "Open in new tab": [
+        "فتح في تبويب جديد"
+      ],
+      "Overlay": [
+        "تراكب"
+      ],
+      "Only Title": [
+        "العنوان فقط"
+      ],
+      "Play with Sound": [
+        "التشغيل مع الصوت"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "شغّل المعاينة مع الصوت افتراضيًا. لا يزال بإمكان الزوار كتم الصوت أو إلغاء كتمه في أي وقت أثناء المشاهدة."
+      ],
+      "Product thumbnail": [
+        "صورة مصغرة للمنتج"
+      ],
+      "Product": [
+        "المنتج"
+      ],
+      "Products": [
+        "المنتجات"
+      ],
+      "PRO": [
+        "برو"
+      ],
+      "Preview": [
+        "معاينة"
+      ],
+      "Preview Reel": [
+        "معاينة الريل"
+      ],
+      "Rectangle": [
+        "مستطيل"
+      ],
+      "View Limit": [
+        "حد المشاهدة"
+      ],
+      "Rate Us": [
+        "قيّمنا"
+      ],
+      "Reels": [
+        "ريلز"
+      ],
+      "View Count Settings": [
+        "إعدادات عدد المشاهدات"
+      ],
+      "Link": [
+        "رابط"
+      ],
+      "Links": [
+        "روابط"
+      ],
+      "Reel preview": [
+        "معاينة الريل"
+      ],
+      "Reel Widgets": [
+        "ودجات الريلز"
+      ],
+      "Remove Reel": [
+        "إزالة الريل"
+      ],
+      "Remove Story": [
+        "إزالة الريل"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "مرئي يهدف إلى إظهار كيف ستظهر المعاينة للمستخدمين النهائيين."
+      ],
+      "Save": [
+        "حفظ"
+      ],
+      "Search products...": [
+        "ابحث عن المنتجات..."
+      ],
+      "Search reels...": [
+        "البحث في الريلز..."
+      ],
+      "Search widgets...": [
+        "ابحث عن الودجات..."
+      ],
+      "Size": [
+        "الحجم"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "اعرض الريلز في نافذة منبثقة لجذب الانتباه وتقديم تجربة فيديو غامرة في أي مكان على موقعك!"
+      ],
+      "Shape": [
+        "الشكل"
+      ],
+      "Play Icon Size": [
+        "حجم أيقونة التشغيل"
+      ],
+      "Position": [
+        "الموضع"
+      ],
+      "Loop": [
+        "تكرار"
+      ],
+      "Title Color": [
+        "لون العنوان"
+      ],
+      "Font size": [
+        "حجم الخط"
+      ],
+      "Show Popup": [
+        "عرض النافذة المنبثقة"
+      ],
+      "Delay (seconds)": [
+        "التأخير (ثوانٍ)"
+      ],
+      "Scroll (%)": [
+        "التمرير (%)"
+      ],
+      "Hover effect": [
+        "تأثير التمرير"
+      ],
+      "Reel #%d": [
+        "ريل #%d"
+      ],
+      "No media": [
+        "لا توجد وسائط"
+      ],
+      "Align Left": [
+        "محاذاة لليسار"
+      ],
+      "Align Center": [
+        "محاذاة للوسط"
+      ],
+      "Align Right": [
+        "محاذاة لليمين"
+      ],
+      "Hidden": [
+        "مخفي"
+      ],
+      "Alignment": [
+        "المحاذاة"
+      ],
+      "Column Gap": [
+        "تباعد الأعمدة"
+      ],
+      "Vimeo preview": [
+        "معاينة فيميو"
+      ],
+      "Show Add to Cart": [
+        "عرض أضف إلى السلة"
+      ],
+      "Show Play Button": [
+        "عرض زر التشغيل"
+      ],
+      "Show Ratings": [
+        "عرض التقييمات"
+      ],
+      "Show Views": [
+        "عرض المشاهدات"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "اعرض زر \"إضافة إلى السلة\" بشكل واضح على المنتج المربوط لتشجيع الشراء السريع وزيادة التحويلات."
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "افتح إمكانية إضافة عدة روابط مخصصة لتوجيه المستخدمين بسلاسة إلى صفحاتك من الفيديوهات!"
+      ],
+      "Select image or video files": [
+        "حدد ملفات الصور أو الفيديو"
+      ],
+      "Select Products": [
+        "حدد المنتجات"
+      ],
+      "Select video": [
+        "حدد فيديو"
+      ],
+      "Select videos": [
+        "حدد الفيديوهات"
+      ],
+      "Select all": [
+        "تحديد الكل"
+      ],
+      "Settings": [
+        "الإعدادات"
+      ],
+      "Short Code": [
+        "الرمز المختصر"
+      ],
+      "Side Panel": [
+        "اللوحة الجانبية"
+      ],
+      "Something went wrong. Please try again later!": [
+        "حدث خطأ ما. يرجى المحاولة مرة أخرى لاحقًا!"
+      ],
+      "Something went wrong. Try again later!": [
+        "حدث خطأ ما. يرجى المحاولة مرة أخرى لاحقًا!"
+      ],
+      "Something went wrong. Please try again.": [
+        "حدث خطأ ما. يرجى المحاولة مرة أخرى."
+      ],
+      "Statistics": [
+        "الإحصائيات"
+      ],
+      "Story Title": [
+        "عنوان القصة"
+      ],
+      "Click": [
+        "انقر"
+      ],
+      "Styles": [
+        "الأنماط"
+      ],
+      "This is simply a": [
+        "هذا مجرد تمثيل"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "أوقف المعاينات للحصول على مظهر أنظف وتجربة تصفح أكثر تركيزًا!"
+      ],
+      "Template": [
+        "القالب"
+      ],
+      "These reels will be shown in this reel widget": [
+        "سيتم عرض هذه الريلز في هذا الودجت"
+      ],
+      "Thumbnail": [
+        "الصورة المصغرة"
+      ],
+      "Time Interval (minutes)": [
+        "الفاصل الزمني (دقائق)"
+      ],
+      "Total View": [
+        "إجمالي المشاهدات"
+      ],
+      "Unable to load settings. Please try again.": [
+        "تعذر تحميل الإعدادات. يرجى المحاولة مرة أخرى."
+      ],
+      "Update Reel": [
+        "تحديث الريل"
+      ],
+      "Update Stories": [
+        "تحديث القصص"
+      ],
+      "Upload": [
+        "رفع"
+      ],
+      "Upload image": [
+        "رفع صورة"
+      ],
+      "Upload video": [
+        "رفع فيديو"
+      ],
+      "Upload another video": [
+        "رفع فيديو آخر"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "ارفع من مكتبة الوسائط أو ألصق روابط Vimeo."
+      ],
+      "Upload videos": [
+        "رفع الفيديوهات"
+      ],
+      "Upgrade to Pro": [
+        "الترقية إلى Pro"
+      ],
+      "Url": [
+        "الرابط"
+      ],
+      "Add to cart": [
+        "أضف إلى السلة"
+      ],
+      "Adding...": [
+        "جارٍ الإضافة..."
+      ],
+      "View cart": [
+        "عرض السلة"
+      ],
+      "Use this file": [
+        "استخدم هذا الملف"
+      ],
+      "Vertical": [
+        "عمودي"
+      ],
+      "marquee": [
+        "ماركي"
+      ],
+      "carousel": [
+        "دوّار"
+      ],
+      "grid": [
+        "شبكة"
+      ],
+      "popup": [
+        "نافذة منبثقة"
+      ],
+      "stacked": [
+        "مكدس"
+      ],
+      "zoom in": [
+        "تكبير"
+      ],
+      "zoom out": [
+        "تصغير"
+      ],
+      "Vimeo Videos": [
+        "فيديوهات Vimeo"
+      ],
+      "Vimeo thumbnail preview": [
+        "معاينة الصورة المصغرة لـ Vimeo"
+      ],
+      "Vimeo video preview": [
+        "معاينة فيديو Vimeo"
+      ],
+      "Vimeo video": [
+        "فيديو Vimeo"
+      ],
+      "Invalid Vimeo URL": [
+        "رابط Vimeo غير صالح"
+      ],
+      "Invalid Vimeo video": [
+        "فيديو فيميو غير صالح"
+      ],
+      "Play video": [
+        "تشغيل الفيديو"
+      ],
+      "Pause video": [
+        "إيقاف الفيديو مؤقتًا"
+      ],
+      "No products are available to add.": [
+        "لا توجد منتجات متاحة للإضافة."
+      ],
+      "Product #%d": [
+        "المنتج #%d"
+      ],
+      "No file selected.": [
+        "لم يتم تحديد ملف."
+      ],
+      "Please add valid video URLs.": [
+        "يرجى إضافة روابط فيديو صالحة."
+      ],
+      "Please add valid Vimeo video URLs.": [
+        "يرجى إضافة روابط فيديو Vimeo صالحة."
+      ],
+      "Custom Video URL": [
+        "رابط فيديو مخصص"
+      ],
+      "Custom Video URLs": [
+        "روابط فيديو مخصصة"
+      ],
+      "For smooth playback across all browsers, use MP4 video URLs.": [
+        "للحصول على تشغيل سلس عبر جميع المتصفحات، استخدم روابط فيديو MP4."
+      ],
+      "Video URL %d": [
+        "رابط الفيديو %d"
+      ],
+      "https://example.com/my-custom-video-url.mp4": [
+        "https://example.com/my-custom-video-url.mp4"
+      ],
+      "https://vimeo.com/123456789": [
+        "https://vimeo.com/123456789"
+      ],
+      "Remove Hosted URL %d": [
+        "إزالة الرابط المستضاف %d"
+      ],
+      "Remove Vimeo URL %d": [
+        "إزالة رابط Vimeo %d"
+      ],
+      "Enter a valid video URL.": [
+        "أدخل رابط فيديو صالحًا."
+      ],
+      "Enter a valid Vimeo video URL.": [
+        "أدخل رابط فيديو Vimeo صالحًا."
+      ],
+      "Continue": [
+        "متابعة"
+      ],
+      "Add Vimeo video links": [
+        "إضافة روابط فيديو Vimeo"
+      ],
+      "Yes": [
+        "نعم"
+      ],
+      "You did not create any reel group yet!": [
+        "لم تقم بإنشاء أي مجموعة ريلز بعد!"
+      ],
+      "You did not have any reel yet.": [
+        "ليس لديك أي ريلز بعد."
+      ],
+      "You did not select any product!": [
+        "لم تحدد أي منتج!"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "لديك تغييرات غير محفوظة. هل تريد مغادرة هذه الصفحة دون حفظ؟"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "قدّم تجربة تركّز على الجوال أولًا مع ريلز تمرير عمودي داخل الودجت لتحسين التفاعل والتمرير اللانهائي!"
+      ],
+      "Slide Direction": [
+        "اتجاه التمرير"
+      ],
+      "Appearance": [
+        "المظهر"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "امنح بطاقة المنتج الخاصة بالريل مظهرًا أنيقًا وعصريًا يبدو حديثًا ونظيفًا وجذابًا بصريًا."
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "امنح بطاقة المنتج الخاصة بالريل مظهرًا كلاسيكيًا خالدًا يبدو مألوفًا وبسيطًا وسهل التعرف عليه."
+      ],
+      "Add YouTube Shorts links": [
+        "إضافة روابط YouTube Shorts"
+      ],
+      "Youtube Shorts URL": [
+        "رابط URL لـ YouTube Shorts"
+      ],
+      "Add YouTube Shorts": [
+        "إضافة YouTube Shorts"
+      ],
+      "Youtube Shorts": [
+        "YouTube Shorts"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "قم بدمج YouTube Shorts بسهولة عبر توفير رابط الفيديو، مما يتيح تشغيلًا سلسًا داخل الريلز ويعزز التفاعل مع محتوى الفيديو القصير."
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "هل أنت متأكد أنك تريد حذف هذا الودجت؟"
+      ],
+      "View Count Rate Limiting": [
+        "حد المشاهدات"
+      ],
+      "Out-of-Stock Visibility": [
+        "رؤية المخزون"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "تعذر تحميل الإعدادات. يرجى تحديث الصفحة والمحاولة مرة أخرى."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "امنع تضخيم الإحصاءات عن طريق تحديد عدد مرات احتساب مشاهدات الفيديو لكل مستخدم."
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "الحد الأقصى لعدد المشاهدات المسموح بها قبل بدء فترة الانتظار."
+      ],
+      "views": [
+        "مشاهدات"
+      ],
+      "Time Interval": [
+        "الفاصل الزمني"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "المدة المطلوبة للانتظار قبل احتساب مشاهدة أخرى من نفس المستخدم."
+      ],
+      "minutes": [
+        "دقائق"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "قم بإخفاء الفيديوهات القصيرة تلقائيًا عند نفاد المنتجات المرتبطة بها، أو اعرضها بزر معطل للحفاظ على دقة متجرك."
+      ],
+      "Duplicate Widget": [
+        "تكرار الودجت"
+      ],
+      "Export Widget": [
+        "تصدير الودجت"
+      ],
+      "Import Widget": [
+        "استيراد الودجت"
+      ],
+      "Delete Widget": [
+        "حذف الودجت"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "هل أنت متأكد من رغبتك في حذف هذا الودجت؟"
+      ],
+      "Are you sure you want to delete this item?": [
+        "هل أنت متأكد من رغبتك في حذف هذا العنصر؟"
+      ],
+      "Widget deleted successfully!": [
+        "تم حذف الودجت بنجاح!"
+      ],
+      "Failed to delete widget.": [
+        "فشل حذف الودجت."
+      ],
+      "Group duplicated successfully!": [
+        "تم تكرار المجموعة بنجاح!"
+      ],
+      "Failed to duplicate group.": [
+        "فشل تكرار المجموعة."
+      ],
+      "Widget exported successfully!": [
+        "تم تصدير الودجت بنجاح!"
+      ],
+      "Failed to export widget.": [
+        "فشل تصدير الودجت."
+      ],
+      "Widget imported successfully!": [
+        "تم استيراد الودجت بنجاح!"
+      ],
+      "Failed to import widget.": [
+        "فشل استيراد الودجت."
+      ],
+      "Import Reel Widget": [
+        "استيراد ودجت ريلز"
+      ],
+      "Choose a JSON file or drag it here": [
+        "اختر ملف JSON أو اسحبه إلى هنا"
+      ],
+      "Exported from ReelsWP Pro": [
+        "تم التصدير من ReelsWP Pro"
+      ],
+      "Please upload a valid .json file.": [
+        "يرجى تحميل ملف .json صالح."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "تنسيق ملف غير صالح. هذا ليس ملف تصدير ودجت ReelsWP Pro صالح."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "عدم تطابق الإصدار: تم تصدير الملف من ReelsWP Pro v%1$s، بينما يعمل هذا الموقع بالإصدار v%2$s. يرجى تحديث ReelsWP Pro إلى أحدث إصدار على كلا الموقعين."
+      ],
+      "Change File": [
+        "تغيير الملف"
+      ],
+      "reel": [
+        "ريل"
+      ],
+      "reels": [
+        "ريلز"
+      ],
+      "Ready to import.": [
+        "جاهز للاستيراد."
+      ],
+      "Update Media Domain": [
+        "تحديث نطاق الوسائط"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "استبدال نطاق المصدر لمقاطع الفيديو والصور المصغرة المستضافة ذاتيًا"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "نطاق المصدر (مثال: https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "نطاق الوجهة (مثال: https://newsite.com)"
+      ],
+      "Update All": [
+        "تحديث الكل"
+      ],
+      "Updated %d media URL(s).": [
+        "تم تحديث %d رابط وسائط."
+      ],
+      "Review Media URLs": [
+        "مراجعة روابط الوسائط"
+      ],
+      "Video URL": [
+        "رابط الفيديو"
+      ],
+      "Thumbnail URL": [
+        "رابط الصورة المصغرة"
+      ],
+      "Cancel": [
+        "إلغاء"
+      ],
+      "Importing...": [
+        "جارٍ الاستيراد..."
+      ],
+      "Please enter valid domains.": [
+        "يرجى إدخال نطاقات صالحة."
+      ],
+      "No widget data to import.": [
+        "لا توجد بيانات ودجت للاستيراد."
+      ],
+      "Failed to read JSON file.": [
+        "فشلت قراءة ملف JSON."
+      ],
+      "Error reading file from disk.": [
+        "خطأ أثناء قراءة الملف من القرص."
+      ],
+      "Untitled Reel": [
+        "ريل بدون عنوان"
+      ],
+      "Visual Effects": [
+        "تأثيرات مرئية"
+      ],
+      "Advanced Options": [
+        "خيارات متقدمة"
+      ],
+      "Carousel": [
+        "شريط متحرك"
+      ],
+      "Grid": [
+        "شبكة"
+      ],
+      "Marquee": [
+        "شريط تمرير"
+      ],
+      "Stacked": [
+        "مكدس"
+      ],
+      "Popup": [
+        "نافذة منبثقة"
+      ],
+      "Enable Dragging": [
+        "تمكين السحب"
+      ],
+      "Infinite Loop": [
+        "تكرار لا نهائي"
+      ],
+      "Interval (sec)": [
+        "الفاصل الزمني (ثوانٍ)"
+      ],
+      "Grayscale Side Cards": [
+        "بطاقات جانبية بتدرج رمادي"
+      ],
+      "Reel Title": [
+        "عنوان الريل"
+      ],
+      "Lazy Load Videos": [
+        "التحميل الكسول لمقاطع الفيديو"
+      ],
+      "Background Color": [
+        "لون الخلفية"
+      ],
+      "Stacked Buttons": [
+        "أزرار التكديس"
+      ],
+      "Carousel Buttons": [
+        "أزرار الشريط المتحرك"
+      ],
+      "Button Colors": [
+        "ألوان الأزرار"
+      ],
+      "Normal": [
+        "عادي"
+      ],
+      "Hover": [
+        "عند التمرير"
+      ],
+      "Background": [
+        "الخلفية"
+      ],
+      "Icon Color": [
+        "لون الأيقونة"
+      ],
+      "View Count Colors": [
+        "ألوان عداد المشاهدات"
+      ],
+      "Text & Icon Color": [
+        "لون النص والأيقونة"
+      ],
+      "Button Shape": [
+        "شكل الزر"
+      ],
+      "Disable": [
+        "تعطيل"
+      ],
+      "YouTube preview": [
+        "معاينة يوتيوب"
+      ],
+      "Invalid YouTube video": [
+        "فيديو يوتيوب غير صالح"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "لم تتم إضافة أي ريلز إلى هذا الودجت بعد. اختر بعضها من القائمة للبدء."
+      ],
+      "Use Global Setting (Default)": [
+        "استخدام الإعداد العام (افتراضي)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "إخفاء المنتجات غير المتوفرة دائمًا"
+      ],
+      "Never Hide Out-of-Stock": [
+        "عدم إخفاء المنتجات غير المتوفرة أبدًا"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "المتجر: يتم إخفاء الريلز التي تحتوي على منتجات غير متوفرة"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "المتجر: يتم إخفاء بطاقات المنتجات غير المتوفرة من الريلز"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "المتجر: يتم إخفاء البطاقات إذا كان أي منتج غير متوفر"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "المتجر: تظهر المنتجات غير المتوفرة مع زر معطل"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "المتجر: كل الريلز مرئية، والبطاقات غير المتوفرة مخفية"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "المتجر: كل الريلز مرئية، والبطاقات مخفية إذا كان هناك منتج غير متوفر"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "المتجر: كل الريلز مرئية، والمنتجات غير المتوفرة تظهر مع زر معطل"
+      ],
+      "Product Page Reels": [
+        "ريلز صفحة المنتج"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "إعدادات العرض الافتراضية للريلز المرتبطة بمنتجات WooCommerce. يمكن لكل منتج تجاوز هذه الإعدادات الافتراضية."
+      ],
+      "Show reels on product pages": [
+        "عرض الريلز على صفحات المنتجات"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "عرض الريلز المرتبطة تلقائيًا على صفحات منتجات WooCommerce افتراضيًا."
+      ],
+      "Select position": [
+        "اختيار الموضع"
+      ],
+      "Under the product images": [
+        "أسفل صور المنتج"
+      ],
+      "Under the Add to cart button": [
+        "أسفل زر الإضافة إلى السلة"
+      ],
+      "Playback": [
+        "التشغيل"
+      ],
+      "Select playback": [
+        "اختيار التشغيل"
+      ],
+      "Tap to play": [
+        "اضغط للتشغيل"
+      ],
+      "WooCommerce Inactive": [
+        "WC غير مفعل"
+      ],
+      "WooCommerce is not active.": [
+        "WooCommerce غير مفعل."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "يرجى تثبيت وتفعيل WooCommerce لتمكين ريلز صفحة المنتج."
+      ]
+    }
+  }
+}

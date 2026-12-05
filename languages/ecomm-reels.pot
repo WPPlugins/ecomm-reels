@@ -20,6 +20,34 @@ msgstr ""
 "X-Poedit-SearchPathExcluded-2: build\n"
 "X-Poedit-SearchPathExcluded-3: src\n"
 
+#: admin/class-reel-admin.php:31 admin/class-reel-admin.php:32
+msgid "ReelsWP"
+msgstr ""
+
+#: admin/class-reel-admin.php:41
+msgid "ReelsWP - All Widgets"
+msgstr ""
+
+#: admin/class-reel-admin.php:42
+msgid "All Widgets"
+msgstr ""
+
+#: admin/class-reel-admin.php:50
+msgid "ReelsWP - Create Reels"
+msgstr ""
+
+#: admin/class-reel-admin.php:51
+msgid "Create Widget"
+msgstr ""
+
+#: admin/class-reel-admin.php:58
+msgid "ReelsWP - All Reels"
+msgstr ""
+
+#: admin/class-reel-admin.php:59
+msgid "All Reels"
+msgstr ""
+
 #: admin/class-story-admin.php:26 admin/class-story-admin.php:27
 #: admin/class-story-admin.php:36 admin/class-story-admin.php:37
 msgid "ecommreels"
@@ -145,4 +173,92 @@ msgstr ""
 
 #: api/class-story-views.php:73
 msgid "Story views updated successfully"
+msgstr ""
+
+#: includes/class-feedback.php:46
+msgid "Goodbyes are always hard"
+msgstr ""
+
+#: includes/class-feedback.php:49
+msgid "Would you quickly give us your reason for doing so?"
+msgstr ""
+
+#: includes/class-feedback.php:54
+msgid "Temporary deactivation"
+msgstr ""
+
+#: includes/class-feedback.php:58
+msgid "Set up is too difficult"
+msgstr ""
+
+#: includes/class-feedback.php:62
+msgid "Causes issues with Elementor"
+msgstr ""
+
+#: includes/class-feedback.php:66
+msgid "Lack of documentation"
+msgstr ""
+
+#: includes/class-feedback.php:70
+msgid "Not the features I wanted"
+msgstr ""
+
+#: includes/class-feedback.php:74
+msgid "Found a better plugin"
+msgstr ""
+
+#: includes/class-feedback.php:78
+msgid "Incompatible with theme or plugin"
+msgstr ""
+
+#: includes/class-feedback.php:82
+msgid "Other"
+msgstr ""
+
+#: includes/class-feedback.php:86
+msgid "What was the difficult part?"
+msgstr ""
+
+#: includes/class-feedback.php:87
+msgid "What was the issue?"
+msgstr ""
+
+#: includes/class-feedback.php:88
+msgid "What can we describe more?"
+msgstr ""
+
+#: includes/class-feedback.php:89
+msgid "How could we improve?"
+msgstr ""
+
+#: includes/class-feedback.php:90
+msgid "Can you mention it?"
+msgstr ""
+
+#: includes/class-feedback.php:91
+msgid "With what plugin or theme is incompatible?"
+msgstr ""
+
+#: includes/class-feedback.php:92
+msgid "Please specify:"
+msgstr ""
+
+#: includes/class-feedback.php:96
+msgid "Tell us more about your reason..."
+msgstr ""
+
+#: includes/class-feedback.php:100
+msgid "Would you like to share your e-mail and elements usage with us so that we can write you back?"
+msgstr ""
+
+#: includes/class-feedback.php:105
+msgid "No, I'd like to stay anonymous"
+msgstr ""
+
+#: includes/class-feedback.php:110
+msgid "Skip & Deactivate"
+msgstr ""
+
+#: includes/class-feedback.php:111
+msgid "Submit & Deactivate"
 msgstr ""

@@ -1,0 +1,1090 @@
+{
+  "translation-revision-date": "2026-03-12 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "ja_JP",
+        "plural-forms": "nplurals=1; plural=0;"
+      },
+      "%d reels deleted successfully!": [
+        "%d 件のリールが正常に削除されました！"
+      ],
+      "%d reels failed to delete.": [
+        "%d 件のリールの削除に失敗しました。"
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "%d 件の動画は iOS/macOS Safari で正常に再生されない可能性があります。推奨形式: MP4（H.264/AAC）"
+      ],
+      "Action": [
+        "操作"
+      ],
+      "Add": [
+        "追加"
+      ],
+      "Active": [
+        "有効"
+      ],
+      "Add Custom Link": [
+        "カスタムリンクを追加"
+      ],
+      "Custom Videos": [
+        "カスタム動画"
+      ],
+      "Add Another": [
+        "さらに追加"
+      ],
+      "Add Hosted Videos": [
+        "ホスト動画を追加"
+      ],
+      "Add Reel": [
+        "リールを追加"
+      ],
+      "Add Videos": [
+        "動画を追加"
+      ],
+      "Add Vimeo Videos": [
+        "Vimeo動画を追加"
+      ],
+      "Tag Products": [
+        "商品をタグ付け"
+      ],
+      "All Reels": [
+        "すべてのリール"
+      ],
+      "All Widgets": [
+        "すべてのウィジェット"
+      ],
+      "All reels": [
+        "すべてのリール"
+      ],
+      "Autoplay": [
+        "自動再生"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "%d 件のリールを削除してもよろしいですか？"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "このリールを削除してもよろしいですか？"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "このファイルを削除してもよろしいですか？"
+      ],
+      "Attached videos": [
+        "添付された動画"
+      ],
+      "A valid url is required!": [
+        "有効なURLが必要です！"
+      ],
+      "Back": [
+        "戻る"
+      ],
+      "Border Color": [
+        "ボーダー色"
+      ],
+      "Border Radius": [
+        "角丸半径"
+      ],
+      "Border Width": [
+        "ボーダーの太さ"
+      ],
+      "Breadcrumb": [
+        "パンくずリスト"
+      ],
+      "Button Text": [
+        "ボタンテキスト"
+      ],
+      "Button text is required!": [
+        "ボタンテキストは必須です！"
+      ],
+      "Campaign Name": [
+        "キャンペーン名"
+      ],
+      "Campaign name is required!": [
+        "キャンペーン名は必須です！"
+      ],
+      "Choose from Media": [
+        "メディアから選択"
+      ],
+      "Choose reels to attach in this widget": [
+        "このウィジェットに追加するリールを選択"
+      ],
+      "Circle": [
+        "円形"
+      ],
+      "Classic": [
+        "クラシック"
+      ],
+      "Click here to upload videos": [
+        "ここをクリックして動画をアップロード"
+      ],
+      "Click to add this reel": [
+        "クリックしてこのリールを追加"
+      ],
+      "Click or Drag and drop files here": [
+        "ここをクリックまたはドラッグ＆ドロップ"
+      ],
+      "Clear": [
+        "クリア"
+      ],
+      "Close preview": [
+        "プレビューを閉じる"
+      ],
+      "Close dialog": [
+        "ダイアログを閉じる"
+      ],
+      "Close upload source picker": [
+        "アップロードソース選択を閉じる"
+      ],
+      "Copied!": [
+        "コピーしました！"
+      ],
+      "Copy": [
+        "コピー"
+      ],
+      "Create Widget": [
+        "ウィジェットを作成"
+      ],
+      "Group created successfully!": [
+        "グループが正常に作成されました！"
+      ],
+      "Reel deleted successfully!": [
+        "リールが正常に削除されました！"
+      ],
+      "Invalid product.": [
+        "無効な商品です。"
+      ],
+      "Product added to cart!": [
+        "商品がカートに追加されました！"
+      ],
+      "Failed to add to cart: %s": [
+        "カート追加に失敗しました: %s"
+      ],
+      "Failed to add to cart. Please try again.": [
+        "カート追加に失敗しました。再度お試しください。"
+      ],
+      "Changes saved successfully!": [
+        "変更が正常に保存されました！"
+      ],
+      "Group deleted successfully!": [
+        "グループが正常に削除されました！"
+      ],
+      "Failed to delete group.": [
+        "グループの削除に失敗しました。"
+      ],
+      "Story updated successfully!": [
+        "ストーリーが正常に更新されました！"
+      ],
+      "Story created successfully!": [
+        "ストーリーが正常に作成されました！"
+      ],
+      "Please enter valid numbers.": [
+        "有効な数値を入力してください。"
+      ],
+      "Settings updated successfully.": [
+        "設定が正常に更新されました。"
+      ],
+      "useVideoPlayer must be used inside PublicStoryContext": [
+        "useVideoPlayer は PublicStoryContext 内で使用する必要があります"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "Marquee レイアウトテンプレートで無限に自動スクロールする動画プレイリストを作成し、終わりのないエンゲージメントを実現しましょう！"
+      ],
+      "Customization": [
+        "カスタマイズ"
+      ],
+      "Customize title appearance": [
+        "タイトルの外観をカスタマイズ"
+      ],
+      "Customize your widget however you like": [
+        "お好みに合わせてウィジェットをカスタマイズ"
+      ],
+      "custom-class": [
+        "custom-class"
+      ],
+      "Custom class": [
+        "カスタムクラス"
+      ],
+      "Dashboard": [
+        "ダッシュボード"
+      ],
+      "Delete Group": [
+        "グループを削除"
+      ],
+      "Delete": [
+        "削除"
+      ],
+      "Delete Selected": [
+        "選択項目を削除"
+      ],
+      "Disable Preview": [
+        "プレビューを無効化"
+      ],
+      "Documentation": [
+        "ドキュメント"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "インタラクティブで購入可能な動画体験のために、Reels を積み重ねレイアウトで表示しましょう！"
+      ],
+      "Edit Reel": [
+        "リールを編集"
+      ],
+      "Edit Story": [
+        "リールを編集"
+      ],
+      "Enter group title": [
+        "グループタイトルを入力"
+      ],
+      "Enter reel title": [
+        "リールタイトルを入力"
+      ],
+      "e.g Buy Now": [
+        "例: 今すぐ購入"
+      ],
+      "e.g https://example.com": [
+        "例: https://example.com"
+      ],
+      "e.g Summer sale": [
+        "例: サマーセール"
+      ],
+      "Widget Name": [
+        "ウィジェット名"
+      ],
+      "Group": [
+        "グループ"
+      ],
+      "Gap": [
+        "間隔"
+      ],
+      "Hover Effect": [
+        "ホバーエフェクト"
+      ],
+      "Horizontal": [
+        "水平"
+      ],
+      "Hosted Videos": [
+        "ホスト動画"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "外部ストレージや CDN にホストされた動画を、動画URLを入力するだけで追加でき、リール内で高速かつ柔軟な再生が可能になります。"
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "商品評価を表示するかどうかを制御し、リールをすっきり見せたり、顧客の声を目立たせたりできます。"
+      ],
+      "Drag to Sort": [
+        "ドラッグして並べ替え"
+      ],
+      "Enable": [
+        "有効"
+      ],
+      "Play on Hover": [
+        "ホバー時に再生"
+      ],
+      "Inside": [
+        "内側"
+      ],
+      "Outside": [
+        "外側"
+      ],
+      "Drop files here...": [
+        "ここにファイルをドロップ..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "商品ページや各ページで動画の自動再生を有効にして、ユーザーの注意をすぐに引きつけましょう！"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "最も効果の高い Reels を簡単に並び替えて、コンテンツを新鮮で最適な順序に保ちましょう！"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "表示回数を隠して余計な情報を減らし、よりクリーンで集中しやすい視覚体験を提供します！"
+      ],
+      "Layout": [
+        "レイアウト"
+      ],
+      "Left": [
+        "左"
+      ],
+      "Right": [
+        "右"
+      ],
+      "Initial Page Load": [
+        "最初のページ読み込み時"
+      ],
+      "After Some Time": [
+        "一定時間経過後"
+      ],
+      "After Scrolling Distance": [
+        "スクロール後"
+      ],
+      "Manage Widget": [
+        "ウィジェットを管理"
+      ],
+      "Media library is not available.": [
+        "メディアライブラリは利用できません。"
+      ],
+      "Modern": [
+        "モダン"
+      ],
+      "Multiple Videos": [
+        "複数動画"
+      ],
+      "Multiple Links": [
+        "複数リンク"
+      ],
+      "No preview available": [
+        "プレビューを利用できません"
+      ],
+      "No reels are available to add.": [
+        "追加可能なリールがありません。"
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "このウィジェットにはまだリールが追加されていません。左側のリストから選択して始めてください。"
+      ],
+      "No reels available for preview.": [
+        "プレビュー可能なリールがありません。"
+      ],
+      "No Stats available for this group": [
+        "このグループの統計はありません"
+      ],
+      "No": [
+        "いいえ"
+      ],
+      "No Video": [
+        "動画なし"
+      ],
+      "No.": [
+        "番号"
+      ],
+      "None": [
+        "なし"
+      ],
+      "Ok": [
+        "OK"
+      ],
+      "Open in new tab": [
+        "新しいタブで開く"
+      ],
+      "Overlay": [
+        "オーバーレイ"
+      ],
+      "Only Title": [
+        "タイトルのみ"
+      ],
+      "Play with Sound": [
+        "音声ありで再生"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "プレビューではデフォルトで音あり再生します。閲覧者は視聴中いつでもミュートまたは解除できます。"
+      ],
+      "Product thumbnail": [
+        "商品のサムネイル"
+      ],
+      "Product": [
+        "商品"
+      ],
+      "Products": [
+        "商品"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Preview": [
+        "プレビュー"
+      ],
+      "Preview Reel": [
+        "リールをプレビュー"
+      ],
+      "Rectangle": [
+        "長方形"
+      ],
+      "View Limit": [
+        "閲覧制限"
+      ],
+      "Rate Us": [
+        "評価してください"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "View Count Settings": [
+        "閲覧数設定"
+      ],
+      "Link": [
+        "リンク"
+      ],
+      "Links": [
+        "リンク"
+      ],
+      "Reel preview": [
+        "リールプレビュー"
+      ],
+      "Reel Widgets": [
+        "リールウィジェット"
+      ],
+      "Remove Reel": [
+        "リールを削除"
+      ],
+      "Remove Story": [
+        "リールを削除"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "エンドユーザーにプレビューがどのように表示されるかを示す視覚的な表現です。"
+      ],
+      "Save": [
+        "保存"
+      ],
+      "Search products...": [
+        "商品を検索..."
+      ],
+      "Search reels...": [
+        "リールを検索..."
+      ],
+      "Search widgets...": [
+        "ウィジェットを検索..."
+      ],
+      "Size": [
+        "サイズ"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "ポップアップ表示で Reels を見せて注目を集め、サイトのどこでも没入感のある動画体験を提供しましょう！"
+      ],
+      "Shape": [
+        "形状"
+      ],
+      "Play Icon Size": [
+        "再生アイコンのサイズ"
+      ],
+      "Position": [
+        "位置"
+      ],
+      "Loop": [
+        "ループ"
+      ],
+      "Title Color": [
+        "タイトルの色"
+      ],
+      "Font size": [
+        "フォントサイズ"
+      ],
+      "Show Popup": [
+        "ポップアップを表示"
+      ],
+      "Delay (seconds)": [
+        "遅延（秒）"
+      ],
+      "Scroll (%)": [
+        "スクロール（%）"
+      ],
+      "Hover effect": [
+        "ホバーエフェクト"
+      ],
+      "Reel #%d": [
+        "リール #%d"
+      ],
+      "No media": [
+        "メディアなし"
+      ],
+      "Align Left": [
+        "左揃え"
+      ],
+      "Align Center": [
+        "中央揃え"
+      ],
+      "Align Right": [
+        "右揃え"
+      ],
+      "Hidden": [
+        "非表示"
+      ],
+      "Alignment": [
+        "配置"
+      ],
+      "Column Gap": [
+        "列の間隔"
+      ],
+      "Vimeo preview": [
+        "Vimeoプレビュー"
+      ],
+      "Show Add to Cart": [
+        "カートに追加を表示"
+      ],
+      "Show Play Button": [
+        "再生ボタンを表示"
+      ],
+      "Show Ratings": [
+        "評価を表示"
+      ],
+      "Show Views": [
+        "再生回数を表示"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "タグ付けした商品にわかりやすい「カートに追加」ボタンを表示し、素早い購入とコンバージョン向上を促進します。"
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "複数のカスタムリンクを追加できるようにし、動画からページへシームレスに誘導できます！"
+      ],
+      "Select image or video files": [
+        "画像または動画ファイルを選択"
+      ],
+      "Select Products": [
+        "商品を選択"
+      ],
+      "Select video": [
+        "動画を選択"
+      ],
+      "Select videos": [
+        "動画を選択"
+      ],
+      "Select all": [
+        "すべて選択"
+      ],
+      "Settings": [
+        "設定"
+      ],
+      "Short Code": [
+        "ショートコード"
+      ],
+      "Side Panel": [
+        "サイドパネル"
+      ],
+      "Something went wrong. Please try again later!": [
+        "問題が発生しました。後でもう一度お試しください！"
+      ],
+      "Something went wrong. Try again later!": [
+        "問題が発生しました。後でもう一度お試しください！"
+      ],
+      "Something went wrong. Please try again.": [
+        "問題が発生しました。もう一度お試しください。"
+      ],
+      "Statistics": [
+        "統計"
+      ],
+      "Story Title": [
+        "ストーリータイトル"
+      ],
+      "Click": [
+        "クリック"
+      ],
+      "Styles": [
+        "スタイル"
+      ],
+      "This is simply a": [
+        "これはあくまで"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "よりすっきりした見た目と集中しやすい閲覧体験のために、プレビューをオフにしましょう！"
+      ],
+      "Template": [
+        "テンプレート"
+      ],
+      "These reels will be shown in this reel widget": [
+        "これらのリールがこのウィジェットで表示されます"
+      ],
+      "Thumbnail": [
+        "サムネイル"
+      ],
+      "Time Interval (minutes)": [
+        "時間間隔 (分)"
+      ],
+      "Total View": [
+        "総表示数"
+      ],
+      "Unable to load settings. Please try again.": [
+        "設定を読み込めませんでした。もう一度お試しください。"
+      ],
+      "Update Reel": [
+        "リールを更新"
+      ],
+      "Update Stories": [
+        "ストーリーを更新"
+      ],
+      "Upload": [
+        "アップロード"
+      ],
+      "Upload image": [
+        "画像をアップロード"
+      ],
+      "Upload video": [
+        "動画をアップロード"
+      ],
+      "Upload another video": [
+        "別の動画をアップロード"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "メディアライブラリからアップロードするか、Vimeo リンクを貼り付けてください。"
+      ],
+      "Upload videos": [
+        "動画をアップロード"
+      ],
+      "Upgrade to Pro": [
+        "Pro にアップグレード"
+      ],
+      "Url": [
+        "URL"
+      ],
+      "Add to cart": [
+        "カートに追加"
+      ],
+      "Adding...": [
+        "追加中..."
+      ],
+      "View cart": [
+        "カートを表示"
+      ],
+      "Use this file": [
+        "このファイルを使用"
+      ],
+      "Vertical": [
+        "垂直"
+      ],
+      "marquee": [
+        "marquee"
+      ],
+      "carousel": [
+        "carousel"
+      ],
+      "grid": [
+        "grid"
+      ],
+      "popup": [
+        "popup"
+      ],
+      "stacked": [
+        "stacked"
+      ],
+      "zoom in": [
+        "ズームイン"
+      ],
+      "zoom out": [
+        "ズームアウト"
+      ],
+      "Vimeo Videos": [
+        "Vimeo 動画"
+      ],
+      "Vimeo thumbnail preview": [
+        "Vimeo サムネイルプレビュー"
+      ],
+      "Vimeo video preview": [
+        "Vimeo 動画プレビュー"
+      ],
+      "Vimeo video": [
+        "Vimeo 動画"
+      ],
+      "Invalid Vimeo URL": [
+        "無効な Vimeo URL"
+      ],
+      "Invalid Vimeo video": [
+        "無効なVimeo動画です"
+      ],
+      "Play video": [
+        "動画を再生"
+      ],
+      "Pause video": [
+        "動画を一時停止"
+      ],
+      "No products are available to add.": [
+        "追加できる商品がありません。"
+      ],
+      "Product #%d": [
+        "商品 #%d"
+      ],
+      "No file selected.": [
+        "ファイルが選択されていません。"
+      ],
+      "Please add valid video URLs.": [
+        "有効な動画URLを追加してください。"
+      ],
+      "Please add valid Vimeo video URLs.": [
+        "有効な Vimeo 動画URLを追加してください。"
+      ],
+      "Custom Video URL": [
+        "カスタム動画URL"
+      ],
+      "Custom Video URLs": [
+        "カスタム動画URL"
+      ],
+      "For smooth playback across all browsers, use MP4 video URLs.": [
+        "すべてのブラウザでスムーズに再生するには、MP4 動画URLを使用してください。"
+      ],
+      "Video URL %d": [
+        "動画URL %d"
+      ],
+      "https://example.com/my-custom-video-url.mp4": [
+        "https://example.com/my-custom-video-url.mp4"
+      ],
+      "https://vimeo.com/123456789": [
+        "https://vimeo.com/123456789"
+      ],
+      "Remove Hosted URL %d": [
+        "ホストURLを削除 %d"
+      ],
+      "Remove Vimeo URL %d": [
+        "Vimeo URLを削除 %d"
+      ],
+      "Enter a valid video URL.": [
+        "有効な動画URLを入力してください。"
+      ],
+      "Enter a valid Vimeo video URL.": [
+        "有効な Vimeo 動画URLを入力してください。"
+      ],
+      "Continue": [
+        "続行"
+      ],
+      "Add Vimeo video links": [
+        "Vimeo 動画リンクを追加"
+      ],
+      "Yes": [
+        "はい"
+      ],
+      "You did not create any reel group yet!": [
+        "まだリールグループを作成していません！"
+      ],
+      "You did not have any reel yet.": [
+        "まだリールがありません。"
+      ],
+      "You did not select any product!": [
+        "商品が選択されていません！"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "保存されていない変更があります。保存せずにこのページを離れますか？"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "縦スクロール Reels をウィジェットに表示して、より高いエンゲージメントと無限スクロールによるモバイルファースト体験を提供しましょう！"
+      ],
+      "Slide Direction": [
+        "スライド方向"
+      ],
+      "Appearance": [
+        "外観"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "リールの商品カードに、洗練されてモダンで、清潔感があり視覚的にも魅力的な外観を与えましょう。"
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "リールの商品カードに、親しみやすくシンプルで認識しやすい、時代を超えたクラシックな外観を与えましょう。"
+      ],
+      "Add YouTube Shorts links": [
+        "YouTube Shorts リンクを追加"
+      ],
+      "Youtube Shorts URL": [
+        "YouTube Shorts URL"
+      ],
+      "Add YouTube Shorts": [
+        "YouTube Shorts を追加"
+      ],
+      "Youtube Shorts": [
+        "YouTube Shorts"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "動画URLを入力するだけで YouTube Shorts を簡単に統合でき、リール内でスムーズに再生し、短尺動画コンテンツでエンゲージメントを高められます。"
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "このウィジェットを削除してもよろしいですか？"
+      ],
+      "View Count Rate Limiting": [
+        "閲覧制限"
+      ],
+      "Out-of-Stock Visibility": [
+        "在庫表示"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "設定を読み込めませんでした。ページを更新して再試行してください。"
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "ユーザーあたりの動画閲覧数のカウント頻度を制限して、統計の水増しを防ぎます。"
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "クールダウンまでの最大閲覧数。"
+      ],
+      "views": [
+        "回"
+      ],
+      "Time Interval": [
+        "時間間隔"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "同じユーザーからの次の閲覧がカウントされるまでの待機時間。"
+      ],
+      "minutes": [
+        "分"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "タグ付けされた商品が在庫切れになった際に動画リールを自動的に非表示にするか、無効化ボタン付きで売り切れ商品を表示してストアの正確性を保ちます。"
+      ],
+      "Duplicate Widget": [
+        "ウィジェットを複製"
+      ],
+      "Export Widget": [
+        "ウィジェットをエクスポート"
+      ],
+      "Import Widget": [
+        "ウィジェットをインポート"
+      ],
+      "Delete Widget": [
+        "ウィジェットを削除"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "このウィジェットを削除してもよろしいですか？"
+      ],
+      "Are you sure you want to delete this item?": [
+        "この項目を削除してもよろしいですか？"
+      ],
+      "Widget deleted successfully!": [
+        "ウィジェットを正常に削除しました！"
+      ],
+      "Failed to delete widget.": [
+        "ウィジェットの削除に失敗しました。"
+      ],
+      "Group duplicated successfully!": [
+        "グループを正常に複製しました！"
+      ],
+      "Failed to duplicate group.": [
+        "グループの複製に失敗しました。"
+      ],
+      "Widget exported successfully!": [
+        "ウィジェットを正常にエクスポートしました！"
+      ],
+      "Failed to export widget.": [
+        "ウィジェットのエクスポートに失敗しました。"
+      ],
+      "Widget imported successfully!": [
+        "ウィジェットを正常にインポートしました！"
+      ],
+      "Failed to import widget.": [
+        "ウィジェットのインポートに失敗しました。"
+      ],
+      "Import Reel Widget": [
+        "リールウィジェットをインポート"
+      ],
+      "Choose a JSON file or drag it here": [
+        "JSONファイルを選択するか、ここにドラッグしてください"
+      ],
+      "Exported from ReelsWP Pro": [
+        "ReelsWP Proからエクスポート済み"
+      ],
+      "Please upload a valid .json file.": [
+        "有効な.jsonファイルをアップロードしてください。"
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "無効なファイル形式です。有効なReelsWP Proエクスポートではありません。"
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "バージョンの不一致：このファイルはReelsWP Pro v%1$sからエクスポートされましたが、当サイトはv%2$sです。両サイトで最新版に更新してください。"
+      ],
+      "Change File": [
+        "ファイルを変更"
+      ],
+      "reel": [
+        "リール"
+      ],
+      "reels": [
+        "リール"
+      ],
+      "Ready to import.": [
+        "インポートの準備ができました。"
+      ],
+      "Update Media Domain": [
+        "メディアドメインを更新"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "セルフホスト動画およびサムネイルの移行元ドメインを置換"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "移行元ドメイン（例：https://oldsite.com）"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "移行先ドメイン（例：https://newsite.com）"
+      ],
+      "Update All": [
+        "すべて更新"
+      ],
+      "Updated %d media URL(s).": [
+        "%d件のメディアURLを更新しました。"
+      ],
+      "Review Media URLs": [
+        "メディアURLを確認"
+      ],
+      "Video URL": [
+        "動画URL"
+      ],
+      "Thumbnail URL": [
+        "サムネイルURL"
+      ],
+      "Cancel": [
+        "キャンセル"
+      ],
+      "Importing...": [
+        "インポート中..."
+      ],
+      "Please enter valid domains.": [
+        "有効なドメインを入力してください。"
+      ],
+      "No widget data to import.": [
+        "インポートするウィジェットデータがありません。"
+      ],
+      "Failed to read JSON file.": [
+        "JSONファイルの読み込みに失敗しました。"
+      ],
+      "Error reading file from disk.": [
+        "ディスクからのファイル読み込みエラーです。"
+      ],
+      "Untitled Reel": [
+        "無題のリール"
+      ],
+      "Visual Effects": [
+        "視覚効果"
+      ],
+      "Advanced Options": [
+        "高度なオプション"
+      ],
+      "Carousel": [
+        "カルーセル"
+      ],
+      "Grid": [
+        "グリッド"
+      ],
+      "Marquee": [
+        "マーキー"
+      ],
+      "Stacked": [
+        "スタック"
+      ],
+      "Popup": [
+        "ポップアップ"
+      ],
+      "Enable Dragging": [
+        "ドラッグを有効化"
+      ],
+      "Infinite Loop": [
+        "無限ループ"
+      ],
+      "Interval (sec)": [
+        "間隔（秒）"
+      ],
+      "Grayscale Side Cards": [
+        "サイドカードをグレースケール化"
+      ],
+      "Reel Title": [
+        "リールタイトル"
+      ],
+      "Lazy Load Videos": [
+        "動画の遅延読み込み"
+      ],
+      "Background Color": [
+        "背景色"
+      ],
+      "Stacked Buttons": [
+        "スタックボタン"
+      ],
+      "Carousel Buttons": [
+        "カルーセルボタン"
+      ],
+      "Button Colors": [
+        "ボタンの色"
+      ],
+      "Normal": [
+        "通常"
+      ],
+      "Hover": [
+        "ホバー時"
+      ],
+      "Background": [
+        "背景"
+      ],
+      "Icon Color": [
+        "アイコン色"
+      ],
+      "View Count Colors": [
+        "再生回数表示の色"
+      ],
+      "Text & Icon Color": [
+        "テキストとアイコンの色"
+      ],
+      "Button Shape": [
+        "ボタンの形状"
+      ],
+      "Disable": [
+        "無効"
+      ],
+      "YouTube preview": [
+        "YouTubeプレビュー"
+      ],
+      "Invalid YouTube video": [
+        "無効なYouTube動画です"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "このウィジェットにはまだリールが追加されていません。リストから選択して開始してください。"
+      ],
+      "Use Global Setting (Default)": [
+        "全体設定を使用（デフォルト）"
+      ],
+      "Always Hide Out-of-Stock": [
+        "在庫切れを常に非表示"
+      ],
+      "Never Hide Out-of-Stock": [
+        "在庫切れでも非表示にしない"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "ストアフロント：売り切れ商品を含むリールは非表示です"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "ストアフロント：売り切れのカードはリール内で非表示です"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "ストアフロント：いずれかの商品が売り切れの場合はカードを非表示にします"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "ストアフロント：売り切れ商品は無効化されたボタンを表示します"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "ストアフロント：全リール表示、売り切れカードは非表示"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "ストアフロント：全リール表示、売り切れ時はカードを非表示"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "ストアフロント：全リール表示、売り切れ商品は無効ボタンを表示"
+      ],
+      "Product Page Reels": [
+        "商品ページのリール"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "WooCommerce 商品にリンクされたリールのデフォルト表示設定です。商品ごとにこのデフォルトを上書きできます。"
+      ],
+      "Show reels on product pages": [
+        "商品ページにリールを表示"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "WooCommerce の商品ページにリンクされたリールをデフォルトで自動表示します。"
+      ],
+      "Select position": [
+        "位置を選択"
+      ],
+      "Under the product images": [
+        "商品画像の下"
+      ],
+      "Under the Add to cart button": [
+        "カートに追加ボタンの下"
+      ],
+      "Playback": [
+        "再生"
+      ],
+      "Select playback": [
+        "再生方法を選択"
+      ],
+      "Tap to play": [
+        "タップして再生"
+      ],
+      "WooCommerce Inactive": [
+        "WC無効"
+      ],
+      "WooCommerce is not active.": [
+        "WooCommerceが有効化されていません。"
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "商品ページのリールを有効にするには、WooCommerceをインストールして有効化してください。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-05-02 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "zh_CN",
+        "plural-forms": "nplurals=1; plural=0;"
+      },
+      "Change store default": [
+        "更改商店默认值"
+      ],
+      "Choose reels and order": [
+        "选择 Reel 和顺序"
+      ],
+      "Display": [
+        "显示"
+      ],
+      "More display options": [
+        "更多显示选项"
+      ],
+      "Move down": [
+        "下移"
+      ],
+      "Move up": [
+        "上移"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "此产品尚未关联任何 ReelsWP Reel。"
+      ],
+      "No media, not shown": [
+        "无媒体，不显示"
+      ],
+      "Reels": [
+        "Reel"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "ReelsWP 短代码和区块仍可能根据放置规则显示 Reel。"
+      ],
+      "Show all linked reels": [
+        "显示所有关联的 Reel"
+      ],
+      "Tag this product in a reel": [
+        "在 Reel 中标记此产品"
+      ]
+    }
+  }
+}

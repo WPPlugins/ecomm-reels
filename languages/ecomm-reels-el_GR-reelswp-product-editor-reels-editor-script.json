@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2024-11-26 11:13+0600",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "el_GR",
+        "plural-forms": "nplurals=2; plural=(n != 1);"
+      },
+      "Change store default": [
+        "Αλλαγή προεπιλογής καταστήματος"
+      ],
+      "Choose reels and order": [
+        "Επιλογή reels και σειράς"
+      ],
+      "Display": [
+        "Εμφάνιση"
+      ],
+      "More display options": [
+        "Περισσότερες επιλογές εμφάνισης"
+      ],
+      "Move down": [
+        "Μετακίνηση κάτω"
+      ],
+      "Move up": [
+        "Μετακίνηση πάνω"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "Δεν έχουν συνδεθεί ακόμη reels ReelsWP με αυτό το προϊόν."
+      ],
+      "No media, not shown": [
+        "Χωρίς πολυμέσα, δεν εμφανίζεται"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "Τα shortcodes και τα blocks του ReelsWP μπορεί να εξακολουθούν να εμφανίζουν reels ανάλογα με τους κανόνες τοποθέτησης."
+      ],
+      "Show all linked reels": [
+        "Εμφάνιση όλων των συνδεδεμένων reels"
+      ],
+      "Tag this product in a reel": [
+        "Επισήμανση αυτού του προϊόντος σε reel"
+      ]
+    }
+  }
+}

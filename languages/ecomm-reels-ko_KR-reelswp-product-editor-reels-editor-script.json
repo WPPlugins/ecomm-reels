@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-05-03 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "ko_KR",
+        "plural-forms": "nplurals=1; plural=0;"
+      },
+      "Change store default": [
+        "스토어 기본값 변경"
+      ],
+      "Choose reels and order": [
+        "릴스 및 순서 선택"
+      ],
+      "Display": [
+        "표시"
+      ],
+      "More display options": [
+        "추가 표시 옵션"
+      ],
+      "Move down": [
+        "아래로 이동"
+      ],
+      "Move up": [
+        "위로 이동"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "이 상품에 아직 연결된 ReelsWP 릴스가 없습니다."
+      ],
+      "No media, not shown": [
+        "미디어 없음, 표시되지 않음"
+      ],
+      "Reels": [
+        "릴스"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "ReelsWP 숏코드 및 블록은 배치 규칙에 따라 릴스를 계속 표시할 수 있습니다."
+      ],
+      "Show all linked reels": [
+        "연결된 모든 릴스 표시"
+      ],
+      "Tag this product in a reel": [
+        "릴스에서 이 상품 태그하기"
+      ]
+    }
+  }
+}

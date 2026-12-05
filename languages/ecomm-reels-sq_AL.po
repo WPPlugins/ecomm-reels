@@ -1,0 +1,1051 @@
+msgid ""
+msgstr "Project-Id-Version: ecomm-reels\n"
+"POT-Creation-Date: 2026-03-18 00:00+0000\n"
+"PO-Revision-Date: 2026-05-06 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: sq\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Codex\n"
+""
+
+#: admin/class-reel-admin.php:31 admin/class-reel-admin.php:32
+msgid "ReelsWP"
+msgstr "ReelsWP"
+
+#: admin/class-reel-admin.php:41
+msgid "ReelsWP - All Widgets"
+msgstr "ReelsWP - Të gjitha widget-et"
+
+#: admin/class-reel-admin.php:42
+msgid "All Widgets"
+msgstr "Të gjitha widget-et"
+
+#: admin/class-reel-admin.php:50
+msgid "ReelsWP - Create Reels"
+msgstr "ReelsWP - Krijo reels"
+
+#: admin/class-reel-admin.php:51
+msgid "Create Widget"
+msgstr "Krijo widget"
+
+#: admin/class-reel-admin.php:58
+msgid "ReelsWP - All Reels"
+msgstr "ReelsWP - Te gjitha reels"
+
+#: admin/class-reel-admin.php:59
+msgid "All Reels"
+msgstr "Të gjitha reels"
+
+#: admin/class-reel-admin.php:67 admin/class-reel-admin.php:68
+msgid "Settings"
+msgstr "Cilesimet"
+
+#: includes/class-feedback.php:46
+msgid "Goodbyes are always hard"
+msgstr "Lamtumirat janë gjithmonë të vështira"
+
+#: includes/class-feedback.php:49
+msgid "Would you quickly give us your reason for doing so?"
+msgstr "A mund të na jepni shpejt arsyen tuaj për këtë?"
+
+#: includes/class-feedback.php:54
+msgid "Temporary deactivation"
+msgstr "Çaktivizim i përkohshëm"
+
+#: includes/class-feedback.php:58
+msgid "Set up is too difficult"
+msgstr "Konfigurimi është shumë i vështirë"
+
+#: includes/class-feedback.php:62
+msgid "Causes issues with Elementor"
+msgstr "Shkakton probleme me Elementor"
+
+#: includes/class-feedback.php:66
+msgid "Lack of documentation"
+msgstr "Mungesë dokumentacioni"
+
+#: includes/class-feedback.php:70
+msgid "Not the features I wanted"
+msgstr "Nuk janë veçoritë që doja"
+
+#: includes/class-feedback.php:74
+msgid "Found a better plugin"
+msgstr "Gjeta një plugin më të mirë"
+
+#: includes/class-feedback.php:78
+msgid "Incompatible with theme or plugin"
+msgstr "I papajtueshëm me temën ose plugin-in"
+
+#: includes/class-feedback.php:82
+msgid "Other"
+msgstr "Tjeter"
+
+#: includes/class-feedback.php:86
+msgid "What was the difficult part?"
+msgstr "Cila ishte pjesa e vështirë?"
+
+#: includes/class-feedback.php:87
+msgid "What was the issue?"
+msgstr "Cili ishte problemi?"
+
+#: includes/class-feedback.php:88
+msgid "What can we describe more?"
+msgstr "Çfarë mund të përshkruajmë më shumë?"
+
+#: includes/class-feedback.php:89
+msgid "How could we improve?"
+msgstr "Si mund të përmirësohemi?"
+
+#: includes/class-feedback.php:90
+msgid "Can you mention it?"
+msgstr "A mund ta përmendni?"
+
+#: includes/class-feedback.php:91
+msgid "With what plugin or theme is incompatible?"
+msgstr "Me cilin plugin ose temë është i papajtueshëm?"
+
+#: includes/class-feedback.php:92
+msgid "Please specify:"
+msgstr "Ju lutemi specifikoni:"
+
+#: includes/class-feedback.php:96
+msgid "Tell us more about your reason..."
+msgstr "Na tregoni më shumë rreth arsyes suaj..."
+
+#: includes/class-feedback.php:100
+msgid "Would you like to share your e-mail and elements usage with us so that we can write you back?"
+msgstr "A dëshironi të ndani me ne email-in tuaj dhe përdorimin e elementeve, që të mund t'ju përgjigjemi?"
+
+#: includes/class-feedback.php:105
+msgid "No, I'd like to stay anonymous"
+msgstr "Jo, dua te mbetem anonim"
+
+#: includes/class-feedback.php:110
+msgid "Skip & Deactivate"
+msgstr "Anashkalo dhe çaktivizo"
+
+#: includes/class-feedback.php:111
+msgid "Submit & Deactivate"
+msgstr "Dërgo dhe çaktivizo"
+
+#: src/pages/Settings.tsx
+msgid "View Count Rate Limiting"
+msgstr "Kufiri i shikimeve"
+
+#: src/pages/Settings.tsx
+msgid "Out-of-Stock Visibility"
+msgstr "Dukshmëria e stokut"
+
+#: src/pages/Settings.tsx
+msgid "Dashboard"
+msgstr "Paneli"
+
+#: src/pages/Settings.tsx
+msgid "Unable to load settings. Please refresh the page and try again."
+msgstr "Nuk mund të ngarkoheshin cilësimet. Ju lutemi rifreskoni faqen dhe provoni përsëri."
+
+#: src/pages/Settings.tsx
+msgid "Prevent analytics inflation by limiting how frequently video views are counted per user."
+msgstr "Parandaloni fryrjen e statistikave duke kufizuar shpeshtësinë me të cilën llogariten shikimet e videove për përdorues."
+
+#: src/pages/Settings.tsx
+msgid "View Limit"
+msgstr "Kufiri i shikimeve"
+
+#: src/pages/Settings.tsx
+msgid "Maximum number of views allowed before cooling off."
+msgstr "Numri maksimal i shikimeve të lejuara para periudhës së pushimit."
+
+#: src/pages/Settings.tsx
+msgid "views"
+msgstr "shikime"
+
+#: src/pages/Settings.tsx
+msgid "Time Interval"
+msgstr "Intervali kohor"
+
+#: src/pages/Settings.tsx
+msgid "Duration to wait before another view from the same user is counted."
+msgstr "Koha e pritjes para se të numërohet një shikim tjetër nga i njëjti përdorues."
+
+#: src/pages/Settings.tsx
+msgid "minutes"
+msgstr "minuta"
+
+#: src/pages/Settings.tsx
+msgid "You have unsaved changes. Leave this page without saving?"
+msgstr "Keni ndryshime të paruajtura. Dëshironi të largoheni pa i ruajtur?"
+
+#: src/pages/Settings.tsx
+msgid "Please enter valid numbers."
+msgstr "Ju lutemi vendosni numra të vlefshëm."
+
+#: src/pages/Settings.tsx
+msgid "Settings updated successfully."
+msgstr "Cilësimet u përditësuan me sukses."
+
+#: src/pages/Settings.tsx
+msgid "Something went wrong. Try again later!"
+msgstr "Diçka shkoi keq. Ju lutemi provoni përsëri më vonë!"
+
+#: src/pages/Settings.tsx
+msgid "PRO"
+msgstr "PRO"
+
+#: src/pages/Settings.tsx
+msgid "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate."
+msgstr "Fshihni automatikisht reels kur produktet e lidhura mbarojnë, ose shfaqni artikujt e shitur me buton të çaktivizuar."
+
+#: src/all-groups
+msgid "Widget Name"
+msgstr "Emri i widget-it"
+
+#: src/all-groups
+msgid "Duplicate Widget"
+msgstr "Dubliko widget-in"
+
+#: src/all-groups
+msgid "Export Widget"
+msgstr "Eksporto widget-in"
+
+#: src/all-groups
+msgid "Import Widget"
+msgstr "Importo widget-in"
+
+#: src/all-groups
+msgid "Delete Widget"
+msgstr "Fshi widget-in"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this widget?"
+msgstr "A jeni të sigurt që dëshironi ta fshini këtë widget?"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this item?"
+msgstr "A jeni të sigurt që dëshironi ta fshini këtë element?"
+
+#: src/all-groups
+msgid "Widget deleted successfully!"
+msgstr "Widget-i u fshi me sukses!"
+
+#: src/all-groups
+msgid "Failed to delete widget."
+msgstr "Fshirja e widget-it dështoi."
+
+#: src/all-groups
+msgid "Group duplicated successfully!"
+msgstr "Grupi u dublikua me sukses!"
+
+#: src/all-groups
+msgid "Failed to duplicate group."
+msgstr "Dublikimi i grupit dështoi."
+
+#: src/all-groups
+msgid "Widget exported successfully!"
+msgstr "Widget-i u eksportua me sukses!"
+
+#: src/all-groups
+msgid "Failed to export widget."
+msgstr "Eksportimi i widget-it dështoi."
+
+#: src/all-groups
+msgid "Widget imported successfully!"
+msgstr "Widget-i u importua me sukses!"
+
+#: src/all-groups
+msgid "Failed to import widget."
+msgstr "Importimi i widget-it dështoi."
+
+#: src/all-groups
+msgid "Import Reel Widget"
+msgstr "Importo Reel Widget"
+
+#: src/all-groups
+msgid "Choose a JSON file or drag it here"
+msgstr "Zgjidhni një skedar JSON ose tërhiqeni këtu"
+
+#: src/all-groups
+msgid "Exported from ReelsWP Pro"
+msgstr "Eksportuar nga ReelsWP Pro"
+
+#: src/all-groups
+msgid "Please upload a valid .json file."
+msgstr "Ju lutemi ngarkoni një skedar të vlefshëm .json."
+
+#: src/all-groups
+msgid "Invalid file format. This is not a valid ReelsWP Pro widget export."
+msgstr "Format skedari i pavlefshëm. Ky nuk është një eksport i vlefshëm nga ReelsWP Pro."
+
+#: src/all-groups
+msgid "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites."
+msgstr "Mospërputhje versionesh: Skedari u eksportua nga ReelsWP Pro v%1$s, por ky sajt përdor v%2$s. Ju lutemi përditësojeni në të dy faqet."
+
+#: src/all-groups
+msgid "Change File"
+msgstr "Ndrysho skedarin"
+
+#: src/all-groups
+msgid "reel"
+msgstr "reel"
+
+#: src/all-groups
+msgid "reels"
+msgstr "reels"
+
+#: src/all-groups
+msgid "Ready to import."
+msgstr "Gati për importim."
+
+#: src/all-groups
+msgid "Update Media Domain"
+msgstr "Përditëso domenin e mediave"
+
+#: src/all-groups
+msgid "Replace source domain for self-hosted videos and thumbnails"
+msgstr "Zëvendësoni domenin burimor për videot dhe miniaturat e vetë-strehuara"
+
+#: src/all-groups
+msgid "Source domain (e.g. https://oldsite.com)"
+msgstr "Domeni burimor (p.sh. https://oldsite.com)"
+
+#: src/all-groups
+msgid "Destination domain (e.g. https://newsite.com)"
+msgstr "Domeni i destinacionit (p.sh. https://newsite.com)"
+
+#: src/all-groups
+msgid "Update All"
+msgstr "Përditëso të gjitha"
+
+#: src/all-groups
+msgid "Updated %d media URL(s)."
+msgstr "U përditësuan %d URL mediash."
+
+#: src/all-groups
+msgid "Review Media URLs"
+msgstr "Rishikoni URL-të e mediave"
+
+#: src/all-groups
+msgid "Video URL"
+msgstr "URL e videos"
+
+#: src/all-groups
+msgid "Thumbnail URL"
+msgstr "URL e miniaturës"
+
+#: src/all-groups
+msgid "Cancel"
+msgstr "Anulo"
+
+#: src/all-groups
+msgid "Importing..."
+msgstr "Duke importuar..."
+
+#: src/all-groups
+msgid "Please enter valid domains."
+msgstr "Ju lutemi vendosni domene të vlefshme."
+
+#: src/all-groups
+msgid "No widget data to import."
+msgstr "Nuk ka të dhëna widget-i për të importuar."
+
+#: src/all-groups
+msgid "Failed to read JSON file."
+msgstr "Leximi i skedarit JSON dështoi."
+
+#: src/all-groups
+msgid "Error reading file from disk."
+msgstr "Gabim gjatë leximit të skedarit nga disku."
+
+#: src/all-groups
+msgid "Untitled Reel"
+msgstr "Reel pa titull"
+
+#: src/manage-group
+msgid "Manage Widget"
+msgstr "Menaxho widget-in"
+
+#: src/manage-group
+msgid "Enter group title"
+msgstr "Vendosni titullin e grupit"
+
+#: src/manage-group
+msgid "Customization"
+msgstr "Përshtatje"
+
+#: src/manage-group
+msgid "Customize your widget however you like"
+msgstr "Përshtateni widget-in tuaj si të dëshironi"
+
+#: src/manage-group
+msgid "Customize title appearance"
+msgstr "Përshtat pamjen e titullit"
+
+#: src/manage-group
+msgid "Title Color"
+msgstr "Ngjyra e titullit"
+
+#: src/manage-group
+msgid "Font size"
+msgstr "Madhësia e shkrimit"
+
+#: src/manage-group
+msgid "Alignment"
+msgstr "Rreshtimi"
+
+#: src/manage-group
+msgid "Align Left"
+msgstr "Rreshto majtas"
+
+#: src/manage-group
+msgid "Align Center"
+msgstr "Rreshto në qendër"
+
+#: src/manage-group
+msgid "Align Right"
+msgstr "Rreshto djathtas"
+
+#: src/manage-group
+msgid "Hidden"
+msgstr "I fshehur"
+
+#: src/manage-group
+msgid "Ok"
+msgstr "Në rregull"
+
+#: src/manage-group
+msgid "Thumbnail"
+msgstr "Miniaturë"
+
+#: src/manage-group
+msgid "Preview"
+msgstr "Parapamje"
+
+#: src/manage-group
+msgid "Layout"
+msgstr "Struktura"
+
+#: src/manage-group
+msgid "Styles"
+msgstr "Stilet"
+
+#: src/manage-group
+msgid "Visual Effects"
+msgstr "Efektet vizuale"
+
+#: src/manage-group
+msgid "Advanced Options"
+msgstr "Opsione të avancuara"
+
+#: src/manage-group
+msgid "Shape"
+msgstr "Forma"
+
+#: src/manage-group
+msgid "Rectangle"
+msgstr "Drejtkëndësh"
+
+#: src/manage-group
+msgid "Circle"
+msgstr "Rreth"
+
+#: src/manage-group
+msgid "Template"
+msgstr "Shabllon"
+
+#: src/manage-group
+msgid "Carousel"
+msgstr "Karousel"
+
+#: src/manage-group
+msgid "Grid"
+msgstr "Rrejtë"
+
+#: src/manage-group
+msgid "Marquee"
+msgstr "Tekst lëvizës"
+
+#: src/manage-group
+msgid "Stacked"
+msgstr "Të grumbulluara"
+
+#: src/manage-group
+msgid "Popup"
+msgstr "Dritare kërcyese"
+
+#: src/manage-group
+msgid "Position"
+msgstr "Pozicioni"
+
+#: src/manage-group
+msgid "Left"
+msgstr "Majtas"
+
+#: src/manage-group
+msgid "Right"
+msgstr "Djathtas"
+
+#: src/manage-group
+msgid "Enable Dragging"
+msgstr "Aktivizo tërheqjen"
+
+#: src/manage-group
+msgid "Show Popup"
+msgstr "Shfaq dritaren kërcyese"
+
+#: src/manage-group
+msgid "Initial Page Load"
+msgstr "Ngarkimi fillestar i faqes"
+
+#: src/manage-group
+msgid "After Some Time"
+msgstr "Pas pak kohe"
+
+#: src/manage-group
+msgid "After Scrolling Distance"
+msgstr "Pas lëvizjes së faqes"
+
+#: src/manage-group
+msgid "Delay (seconds)"
+msgstr "Vonesa (sekonda)"
+
+#: src/manage-group
+msgid "Scroll (%)"
+msgstr "Lëvizja (%)"
+
+#: src/manage-group
+msgid "Infinite Loop"
+msgstr "Cikël i pafund"
+
+#: src/manage-group
+msgid "Autoplay"
+msgstr "Vetë-luajtje"
+
+#: src/manage-group
+msgid "Interval (sec)"
+msgstr "Intervali (sek)"
+
+#: src/manage-group
+msgid "Grayscale Side Cards"
+msgstr "Kartat anësore me nuanca gri"
+
+#: src/manage-group
+msgid "Appearance"
+msgstr "Pamja"
+
+#: src/manage-group
+msgid "Overlay"
+msgstr "Mbivendosje"
+
+#: src/manage-group
+msgid "Modern"
+msgstr "Moderne"
+
+#: src/manage-group
+msgid "Classic"
+msgstr "Klasike"
+
+#: src/manage-group
+msgid "Only Title"
+msgstr "Vetëm titulli"
+
+#: src/manage-group
+msgid "None"
+msgstr "Asnjë"
+
+#: src/manage-group
+msgid "Reel Title"
+msgstr "Titulli i reel-it"
+
+#: src/manage-group
+msgid "Lazy Load Videos"
+msgstr "Ngarkim dembel i videove"
+
+#: src/manage-group
+msgid "Show Ratings"
+msgstr "Shfaq vlerësimet"
+
+#: src/manage-group
+msgid "Show Views"
+msgstr "Shfaq shikimet"
+
+#: src/manage-group
+msgid "Loop"
+msgstr "Përsërit"
+
+#: src/manage-group
+msgid "Show Play Button"
+msgstr "Shfaq butonin e luajtjes"
+
+#: src/manage-group
+msgid "Play Icon Size"
+msgstr "Madhësia e ikonës së luajtjes"
+
+#: src/manage-group
+msgid "Show Add to Cart"
+msgstr "Shfaq Shto në shportë"
+
+#: src/manage-group
+msgid "Button Text"
+msgstr "Teksti i butonit"
+
+#: src/manage-group
+msgid "Add to cart"
+msgstr "Shto në shportë"
+
+#: src/manage-group
+msgid "View cart"
+msgstr "Shiko shportën"
+
+#: src/manage-group
+msgid "Adding..."
+msgstr "Duke shtuar..."
+
+#: src/manage-group
+msgid "Product thumbnail"
+msgstr "Miniatura e produktit"
+
+#: src/manage-group
+msgid "Border Width"
+msgstr "Gjerësia e kufirit"
+
+#: src/manage-group
+msgid "Border Color"
+msgstr "Ngjyra e kufirit"
+
+#: src/manage-group
+msgid "Background Color"
+msgstr "Ngjyra e sfondit"
+
+#: src/manage-group
+msgid "Border Radius"
+msgstr "Rrezja e këndeve"
+
+#: src/manage-group
+msgid "Stacked Buttons"
+msgstr "Butonat e grumbulluar"
+
+#: src/manage-group
+msgid "Carousel Buttons"
+msgstr "Butonat e karouselit"
+
+#: src/manage-group
+msgid "Button Colors"
+msgstr "Ngjyrat e butonave"
+
+#: src/manage-group
+msgid "Normal"
+msgstr "Normale"
+
+#: src/manage-group
+msgid "Hover"
+msgstr "Gjatë qëndrimit pezull"
+
+#: src/manage-group
+msgid "Background"
+msgstr "Sfondi"
+
+#: src/manage-group
+msgid "Icon Color"
+msgstr "Ngjyra e ikonës"
+
+#: src/manage-group
+msgid "View Count Colors"
+msgstr "Ngjyrat e numëruesit të shikimeve"
+
+#: src/manage-group
+msgid "Text & Icon Color"
+msgstr "Ngjyra e tekstit dhe ikonës"
+
+#: src/manage-group
+msgid "Hover Effect"
+msgstr "Efekti pezull"
+
+#: src/manage-group
+msgid "Hover effect"
+msgstr "Efekti pezull"
+
+#: src/manage-group
+msgid "zoom in"
+msgstr "Zmadho"
+
+#: src/manage-group
+msgid "zoom out"
+msgstr "Zvogëlo"
+
+#: src/manage-group
+msgid "Play with Sound"
+msgstr "Luaj me zë"
+
+#: src/manage-group
+msgid "Button Shape"
+msgstr "Forma e butonit"
+
+#: src/manage-group
+msgid "Slide Direction"
+msgstr "Drejtimi i rrëshqitjes"
+
+#: src/manage-group
+msgid "Horizontal"
+msgstr "Horizontale"
+
+#: src/manage-group
+msgid "Vertical"
+msgstr "Vertikale"
+
+#: src/manage-group
+msgid "Disable"
+msgstr "Çaktivizo"
+
+#: src/manage-group
+msgid "Enable"
+msgstr "Aktivizo"
+
+#: src/manage-group
+msgid "Play on Hover"
+msgstr "Luaj gjatë qëndrimit pezull"
+
+#: src/manage-group
+msgid "Size"
+msgstr "Madhësia"
+
+#: src/manage-group
+msgid "Gap"
+msgstr "Hapësira"
+
+#: src/manage-group
+msgid "Column Gap"
+msgstr "Hapësira e kolonave"
+
+#: src/manage-group
+msgid "Inside"
+msgstr "Brenda"
+
+#: src/manage-group
+msgid "Outside"
+msgstr "Jashtë"
+
+#: src/manage-group
+msgid "Attached videos"
+msgstr "Videot e bashkangjitura"
+
+#: src/manage-group
+msgid "These reels will be shown in this reel widget"
+msgstr "Këto reels do të shfaqen në këtë widget"
+
+#: src/manage-group
+msgid "Drag to Sort"
+msgstr "Tërhiq për të renditur"
+
+#: src/manage-group
+msgid "All reels"
+msgstr "Të gjitha reels"
+
+#: src/manage-group
+msgid "Choose reels to attach in this widget"
+msgstr "Zgjidhni reels për t'i bashkangjitur këtij widget-i"
+
+#: src/manage-group
+msgid "Search reels..."
+msgstr "Kërko reels..."
+
+#: src/manage-group
+msgid "No reels are available to add."
+msgstr "Nuk ka reels të disponueshme për të shtuar."
+
+#: src/manage-group
+msgid "Click to add this reel"
+msgstr "Kliko për të shtuar këtë reel"
+
+#: src/manage-group
+msgid "Reel #%d"
+msgstr "Reel #%d"
+
+#: src/manage-group
+msgid "Edit Story"
+msgstr "Ndrysho reel"
+
+#: src/manage-group
+msgid "Remove Story"
+msgstr "Hiq reel"
+
+#: src/manage-group
+msgid "Close preview"
+msgstr "Mbyll parapamjen"
+
+#: src/manage-group
+msgid "Disable Preview"
+msgstr "Çaktivizo parapamjen"
+
+#: src/manage-group
+msgid "No preview available"
+msgstr "Parapamja nuk është e disponueshme"
+
+#: src/manage-group
+msgid "No reels available for preview."
+msgstr "Nuk ka reels për parapamje."
+
+#: src/manage-group
+msgid "No media"
+msgstr "Nuk ka media"
+
+#: src/manage-group
+msgid "Reel preview"
+msgstr "Parapamja e reel-it"
+
+#: src/manage-group
+msgid "YouTube preview"
+msgstr "Parapamje e YouTube"
+
+#: src/manage-group
+msgid "Vimeo preview"
+msgstr "Parapamje e Vimeo"
+
+#: src/manage-group
+msgid "Invalid YouTube video"
+msgstr "Video e pavlefshme e YouTube"
+
+#: src/manage-group
+msgid "Invalid Vimeo video"
+msgstr "Video e pavlefshme e Vimeo"
+
+#: src/manage-group
+msgid "This is simply a"
+msgstr "Ky është thjesht një"
+
+#: src/manage-group
+msgid "representation intended to show how the preview will appear to end users."
+msgstr "paraqitje vizuale për të treguar se si do t'u shfaqet parapamja përdoruesve."
+
+#: src/manage-group
+msgid "No reels have been added to this widget yet. Select some from the list to get started."
+msgstr "Nuk është shtuar ende asnjë reel në këtë widget. Zgjidhni disa nga lista për të filluar."
+
+#: src/manage-group
+msgid "Use Global Setting (Default)"
+msgstr "Përdor cilësimin global (i paracaktuar)"
+
+#: src/manage-group
+msgid "Always Hide Out-of-Stock"
+msgstr "Fshih gjithmonë artikujt pa gjendje"
+
+#: src/manage-group
+msgid "Never Hide Out-of-Stock"
+msgstr "Mos i fshih kurrë artikujt pa gjendje"
+
+#: src/manage-group
+msgid "Storefront: Reels with sold-out items are hidden"
+msgstr "Dyqani: Reels me artikuj të shitur janë të fshehura"
+
+#: src/manage-group
+msgid "Storefront: Sold-out cards are hidden from reels"
+msgstr "Dyqani: Kartat e shitura janë të fshehura nga reels"
+
+#: src/manage-group
+msgid "Storefront: Cards hidden if any item is sold out"
+msgstr "Dyqani: Kartat fshihen nëse ndonjë artikull është i shitur"
+
+#: src/manage-group
+msgid "Storefront: Sold-out items show disabled button"
+msgstr "Dyqani: Artikujt e shitur shfaqin buton të çaktivizuar"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out cards hidden"
+msgstr "Dyqani: Të gjitha reels të dukshme, kartat e shitura të fshehura"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, cards hidden if sold out"
+msgstr "Dyqani: Të gjitha reels të dukshme, kartat të fshehura nëse shiten"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out items show disabled button"
+msgstr "Dyqani: Të gjitha reels të dukshme, artikujt e shitur shfaqin buton të çaktivizuar"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "(opens in a new tab)"
+msgstr "(hapet në një skedë të re)"
+
+#: src/pages/Settings.tsx
+msgid "Automatically display linked reels on WooCommerce product pages by default."
+msgstr "Shfaq automatikisht reels e lidhura në faqet e produkteve WooCommerce si parazgjedhje."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Change store default"
+msgstr "Ndrysho parazgjedhjen e dyqanit"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Choose reels and order"
+msgstr "Zgjidh reels dhe rendin"
+
+#: includes/product-reels/product-editor/class-template.php
+msgid "Choose whether and where this product’s reels show on its page, and which ones in what order."
+msgstr "Zgjidhni nëse dhe ku shfaqen reels e këtij produkti në faqen e tij, dhe cilat në çfarë rendi."
+
+#: src/pages/Settings.tsx
+msgid "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults."
+msgstr "Cilësimet e parazgjedhura të shfaqjes për reels e lidhura me produktet WooCommerce. Produktet individuale mund t'i anashkalojnë këto parazgjedhje."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Display"
+msgstr "Shfaqja"
+
+#: includes/product-reels/class-display.php
+msgid "Hide"
+msgstr "Fshih"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "More display options"
+msgstr "Më shumë opsione shfaqjeje"
+
+#: src/product-editor/index.tsx
+msgid "Move down"
+msgstr "Zhvendos poshtë"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move down: %s"
+msgstr "Zhvendos poshtë: %s"
+
+#: src/product-editor/index.tsx
+msgid "Move up"
+msgstr "Zhvendos lart"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move up: %s"
+msgstr "Zhvendos lart: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No ReelsWP reels link to this product yet."
+msgstr "Asnjë reel ReelsWP nuk është lidhur ende me këtë produkt."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No media, not shown"
+msgstr "Pa media, nuk shfaqet"
+
+#: includes/product-reels/class-products-list.php
+msgid "Off (store default)"
+msgstr "Joaktiv (parazgjedhja e dyqanit)"
+
+#: includes/product-reels/class-display.php src/pages/Settings.tsx
+msgid "Playback"
+msgstr "Riprodhimi"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product ID."
+msgstr "ID-ja e produktit."
+
+#: src/pages/Settings.tsx
+msgid "Product Page Reels"
+msgstr "Reels në faqen e produktit"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product not found."
+msgstr "Produkti nuk u gjet."
+
+#: includes/product-reels/class-renderer.php
+msgid "Reel: %s"
+msgstr "Reel: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Reels"
+msgstr "Reels"
+
+#: includes/product-reels/class-product-metabox.php includes/product-reels/class-products-list.php includes/product-reels/product-editor/class-template.php
+msgid "ReelsWP Reels"
+msgstr "ReelsWP Reels"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "ReelsWP shortcodes and blocks may still show reels depending on placement rules."
+msgstr "Shortcodes dhe blloqet e ReelsWP mund të shfaqin ende reels në varësi të rregullave të vendosjes."
+
+#: src/pages/Settings.tsx
+msgid "Select playback"
+msgstr "Zgjidh riprodhimin"
+
+#: src/pages/Settings.tsx
+msgid "Select position"
+msgstr "Zgjidh pozicionin"
+
+#: includes/product-reels/class-display.php
+msgid "Show"
+msgstr "Shfaq"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Show all linked reels"
+msgstr "Shfaq të gjitha reels e lidhura"
+
+#: includes/product-reels/class-display.php
+msgid "Show on this product"
+msgstr "Shfaq në këtë produkt"
+
+#: src/pages/Settings.tsx
+msgid "Show reels on product pages"
+msgstr "Shfaq reels në faqet e produkteve"
+
+#: includes/product-reels/class-display.php
+msgid "Shown"
+msgstr "Shfaqet"
+
+#: includes/product-reels/class-products-list.php
+msgid "Shown (store default off)"
+msgstr "Shfaqet (parazgjedhja e dyqanit joaktive)"
+
+#: includes/product-reels/class-display.php
+msgid "Store default (%s)"
+msgstr "Parazgjedhja e dyqanit (%s)"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Tag this product in a reel"
+msgstr "Etiketo këtë produkt në një reel"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Tap to play"
+msgstr "Trokit për të riprodhuar"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the Add to cart button"
+msgstr "Nën butonin Shto në shportë"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the product images"
+msgstr "Nën imazhet e produktit"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "View on product page"
+msgstr "Shiko në faqen e produktit"
+
+#: includes/product-reels/class-product-meta.php
+msgid "Whether, where, and how ReelsWP reels show on this product page; \"default\" follows ReelsWP > Settings."
+msgstr "Nëse, ku dhe si shfaqen reels e ReelsWP në këtë faqe produkti; \"default\" ndjek ReelsWP > Cilësimet."
+
+#: includes/product-reels/class-product-meta.php
+msgid "Which ReelsWP reels show on this product page, and their order."
+msgstr "Cilat reels ReelsWP shfaqen në këtë faqe produkti dhe rendi i tyre."
+
+#: includes/product-reels/class-products-list.php
+msgid "— No change —"
+msgstr "— Pa ndryshime —"
+
+#: includes/product-reels/class-products-list.php
+msgid "%d reel"
+msgid_plural "%d reels"
+msgstr[0] "%d reel"
+msgstr[1] "%d reels"
+
+#: src/product-editor/block.json
+msgid "Set whether and where ReelsWP reels show on this product page, and choose and order them."
+msgstr "Zgjidhni nëse dhe ku shfaqen reels e ReelsWP në këtë faqe produkti, më pas zgjidhni dhe renditni ato."
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce Inactive"
+msgstr "WC jo aktiv"
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce is not active."
+msgstr "WooCommerce nuk është aktiv."
+
+#: src/pages/Settings.tsx
+msgid "Please install and activate WooCommerce to enable product page reels."
+msgstr "Ju lutemi instaloni dhe aktivizoni WooCommerce për të aktivizuar Reels në faqen e produktit."

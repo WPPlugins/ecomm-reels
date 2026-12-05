@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-04-29 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "hu_HU",
+        "plural-forms": "nplurals=2; plural=(n != 1);"
+      },
+      "Change store default": [
+        "Áruház alapértelmezésének módosítása"
+      ],
+      "Choose reels and order": [
+        "Reels videók és sorrend kiválasztása"
+      ],
+      "Display": [
+        "Megjelenítés"
+      ],
+      "More display options": [
+        "További megjelenítési beállítások"
+      ],
+      "Move down": [
+        "Mozgatás lefelé"
+      ],
+      "Move up": [
+        "Mozgatás felfelé"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "Ehhez a termékhez még nincs ReelsWP-reels kapcsolva."
+      ],
+      "No media, not shown": [
+        "Nincs média, nem jelenik meg"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "A ReelsWP shortcode-ok és blokkok az elhelyezési szabályoktól függően továbbra is megjeleníthetnek reels videókat."
+      ],
+      "Show all linked reels": [
+        "Összes kapcsolt reel megjelenítése"
+      ],
+      "Tag this product in a reel": [
+        "A termék megjelölése egy reelben"
+      ]
+    }
+  }
+}

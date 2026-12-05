@@ -1,0 +1,19 @@
+{
+  "translation-revision-date": "2026-05-06 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "sq",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "Failed to fetch reel groups.": ["Nuk u arrit të merren grupet e reels."],
+      "Select a Group": ["Zgjidh një grup"],
+      "No matches": ["Asnjë përputhje"],
+      "No groups found": ["Nuk u gjetën grupe"],
+      "Reel Group": ["Grupi i reels"],
+      "The selected reel group will be visible on the live page. Please save and view the page to see the final result.": ["Grupi i zgjedhur i reels do të jetë i dukshëm në faqen live. Ju lutemi ruajeni dhe shikoni faqen për të parë rezultatin përfundimtar."]
+    }
+  }
+}

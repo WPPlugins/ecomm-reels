@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-04-30 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "uk_UA",
+        "plural-forms": "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+      },
+      "Change store default": [
+        "Змінити стандартне налаштування магазину"
+      ],
+      "Choose reels and order": [
+        "Вибрати рілси й порядок"
+      ],
+      "Display": [
+        "Відображення"
+      ],
+      "More display options": [
+        "Більше параметрів відображення"
+      ],
+      "Move down": [
+        "Перемістити вниз"
+      ],
+      "Move up": [
+        "Перемістити вгору"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "Із цим товаром ще не пов’язано жодного рілсу ReelsWP."
+      ],
+      "No media, not shown": [
+        "Немає медіа, не показується"
+      ],
+      "Reels": [
+        "Рілси"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "Шорткоди й блоки ReelsWP можуть і далі показувати рілси залежно від правил розміщення."
+      ],
+      "Show all linked reels": [
+        "Показати всі пов’язані рілси"
+      ],
+      "Tag this product in a reel": [
+        "Позначити цей товар у рілсі"
+      ]
+    }
+  }
+}

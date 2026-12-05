@@ -1,0 +1,964 @@
+{
+  "translation-revision-date": "2026-04-29 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "hu_HU",
+        "plural-forms": "nplurals=2; plural=(n != 1);"
+      },
+      "%d reels deleted successfully!": [
+        "%d reel sikeresen törölve!"
+      ],
+      "%d reels failed to delete.": [
+        "%d reel törlése sikertelen."
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "%d videó nem biztos, hogy megbízhatóan lejátszható iOS/macOS Safari böngészőben. Javasolt formátum: MP4 (H.264/AAC)."
+      ],
+      "Action": [
+        "Művelet"
+      ],
+      "Active": [
+        "Aktív"
+      ],
+      "Add Custom Link": [
+        "Egyedi link hozzáadása"
+      ],
+      "Add Another": [
+        "Másik hozzáadása"
+      ],
+      "Custom Video URL": [
+        "Egyedi videó URL"
+      ],
+      "Custom Videos": [
+        "Egyedi videók"
+      ],
+      "Add Reel": [
+        "Reel hozzáadása"
+      ],
+      "Add Videos": [
+        "Videók hozzáadása"
+      ],
+      "Add Vimeo Videos": [
+        "Vimeo videók hozzáadása"
+      ],
+      "Tag Products": [
+        "Termékek címkézése"
+      ],
+      "All Reels": [
+        "Összes reel"
+      ],
+      "All Widgets": [
+        "Összes widget"
+      ],
+      "All reels": [
+        "Összes reel"
+      ],
+      "Autoplay": [
+        "Automatikus lejátszás"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "Biztosan el akar távolítani %d reelt?"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "Biztosan el akarja távolítani ezt a reelt?"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "Biztosan el akarja távolítani ezt a fájlt?"
+      ],
+      "Attached videos": [
+        "Csatolt videók"
+      ],
+      "A valid url is required!": [
+        "Érvényes URL szükséges!"
+      ],
+      "Back": [
+        "Vissza"
+      ],
+      "Border Color": [
+        "Szegélyszín"
+      ],
+      "Border Radius": [
+        "Lekerekítési sugár"
+      ],
+      "Border Width": [
+        "Szegélyszélesség"
+      ],
+      "Breadcrumb": [
+        "Morzsamenü"
+      ],
+      "Button Text": [
+        "Gombszöveg"
+      ],
+      "Button text is required!": [
+        "A gomb szövege kötelező!"
+      ],
+      "Campaign Name": [
+        "Kampány neve"
+      ],
+      "Campaign name is required!": [
+        "A kampány neve kötelező!"
+      ],
+      "Choose from Media": [
+        "Választás a médiatárból"
+      ],
+      "Choose reels to attach in this widget": [
+        "Válasszon reel videókat a widgethez csatoláshoz"
+      ],
+      "Circle": [
+        "Kör"
+      ],
+      "Classic": [
+        "Klasszikus"
+      ],
+      "Click here to upload videos": [
+        "Kattintson ide a videók feltöltéséhez"
+      ],
+      "Click to add this reel": [
+        "Kattintson a reel hozzáadásához"
+      ],
+      "Click or Drag and drop files here": [
+        "Kattintson vagy húzza ide a fájlokat"
+      ],
+      "Clear": [
+        "Törlés"
+      ],
+      "Close preview": [
+        "Előnézet bezárása"
+      ],
+      "Close upload source picker": [
+        "Feltöltési forrás választó bezárása"
+      ],
+      "Copied!": [
+        "Másolva!"
+      ],
+      "Copy": [
+        "Másolás"
+      ],
+      "Create Widget": [
+        "Widget létrehozása"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "Hozzon létre végtelen, automatikusan görgető videólejátszási listákat a Marquee elrendezési sablonnal a folyamatos elköteleződés érdekében!"
+      ],
+      "Customization": [
+        "Testreszabás"
+      ],
+      "Customize title appearance": [
+        "Cím megjelenésének testreszabása"
+      ],
+      "Customize your widget however you like": [
+        "Szabja testre widgetjét tetszés szerint"
+      ],
+      "custom-class": [
+        "egyedi-osztaly"
+      ],
+      "Custom class": [
+        "Egyedi osztály"
+      ],
+      "Dashboard": [
+        "Vezérlőpult"
+      ],
+      "Delete Group": [
+        "Csoport törlése"
+      ],
+      "Delete Selected": [
+        "Kijelöltek törlése"
+      ],
+      "Disable Preview": [
+        "Előnézet letiltása"
+      ],
+      "Documentation": [
+        "Dokumentáció"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "Jelenítse meg a reeleket egymásra helyezett elrendezésben az interaktív és vásárolható videóélményért!"
+      ],
+      "Edit Reel": [
+        "Reel szerkesztése"
+      ],
+      "Edit Story": [
+        "Reel szerkesztése"
+      ],
+      "Enter group title": [
+        "Adja meg a csoport címét"
+      ],
+      "Enter reel title": [
+        "Adja meg a reel címét"
+      ],
+      "e.g Buy Now": [
+        "pl. Vásárlás most"
+      ],
+      "e.g https://example.com": [
+        "pl. https://pelda.hu"
+      ],
+      "e.g Summer sale": [
+        "pl. Nyári kiárusítás"
+      ],
+      "Widget Name": [
+        "Widget neve"
+      ],
+      "Group": [
+        "Csoport"
+      ],
+      "Gap": [
+        "Rés"
+      ],
+      "Hover Effect": [
+        "Rámutatási hatás"
+      ],
+      "Horizontal": [
+        "Vízszintes"
+      ],
+      "Hosted Videos": [
+        "Tárhelyen lévő videók"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "Külső tárhelyen vagy CDN-en tárolt videók hozzáadása az URL megadásával, ami gyors és rugalmas lejátszást tesz lehetővé a reelekben."
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "Szabályozhatja, hogy a termékértékelések láthatóak legyenek-e, így rugalmasan tisztán tarthatja a reeleket vagy kiemelheti a vásárlói visszajelzéseket."
+      ],
+      "Drag to Sort": [
+        "Húzza a rendezéshez"
+      ],
+      "Drop files here...": [
+        "Húzza ide a fájlokat..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "Engedélyezze a videók automatikus lejátszását a termék- és egyéb oldalakon, azonnal megragadva a felhasználók figyelmét!"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "Könnyen átrendezheti a legjobban teljesítő reeleket, hogy tartalma friss és megfelelő sorrendű maradjon!"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "Rejtse el a megtekintések számát a zavaró tényezők eltávolítása és a tisztább, fókuszáltabb vizuális élmény érdekében!"
+      ],
+      "Layout": [
+        "Elrendezés"
+      ],
+      "Manage Widget": [
+        "Widget kezelése"
+      ],
+      "Media library is not available.": [
+        "A médiatár nem érhető el."
+      ],
+      "Modern": [
+        "Modern"
+      ],
+      "Multiple Videos": [
+        "Több videó"
+      ],
+      "Multiple Links": [
+        "Több link"
+      ],
+      "No preview available": [
+        "Nincs elérhető előnézet"
+      ],
+      "No reels are available to add.": [
+        "Nincsenek hozzáadható reel videók."
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "Még nincsenek reelek hozzáadva ehhez a widgethez. Kezdésként válasszon néhányat a bal oldali listából."
+      ],
+      "No reels available for preview.": [
+        "Nincsenek megtekinthető reel videók."
+      ],
+      "No Stats available for this group": [
+        "Nincsenek elérhető statisztikák ehhez a csoporthoz"
+      ],
+      "No": [
+        "Nem"
+      ],
+      "No Video": [
+        "Nincs videó"
+      ],
+      "No.": [
+        "Sz."
+      ],
+      "None": [
+        "Nincs"
+      ],
+      "Ok": [
+        "OK"
+      ],
+      "Open in new tab": [
+        "Megnyitás új lapon"
+      ],
+      "Overlay": [
+        "Átfedés"
+      ],
+      "Only Title": [
+        "Csak cím"
+      ],
+      "Play with Sound": [
+        "Lejátszás hanggal"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "Alapértelmezés szerint hanggal indul az előnézet. A látogatók bármikor elnémíthatják vagy visszakapcsolhatják a hangot nézés közben."
+      ],
+      "Product thumbnail": [
+        "Termék bélyegkép"
+      ],
+      "Product": [
+        "Termék"
+      ],
+      "Products": [
+        "Termékek"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Preview": [
+        "Előnézet"
+      ],
+      "Preview Reel": [
+        "Reel előnézete"
+      ],
+      "Rectangle": [
+        "Téglalap"
+      ],
+      "View Limit": [
+        "Megtekintési korlát"
+      ],
+      "Rate Us": [
+        "Értékeljen minket"
+      ],
+      "Reels": [
+        "Reelek"
+      ],
+      "View Count Settings": [
+        "Megtekintési szám beállításai"
+      ],
+      "Link": [
+        "Link"
+      ],
+      "Links": [
+        "Linkek"
+      ],
+      "Reel preview": [
+        "Reel előnézet"
+      ],
+      "Reel Widgets": [
+        "Reel widgetek"
+      ],
+      "Remove Reel": [
+        "Reel eltávolítása"
+      ],
+      "Remove Story": [
+        "Reel eltávolítása"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "vizuális megjelenítés annak bemutatására, hogyan jelenik meg az előnézet a felhasználóknak."
+      ],
+      "Save": [
+        "Mentés"
+      ],
+      "Search products...": [
+        "Termékek keresése..."
+      ],
+      "Search reels...": [
+        "Reels keresése..."
+      ],
+      "Search widgets...": [
+        "Widgetek keresése..."
+      ],
+      "Size": [
+        "Méret"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "Jelenítse meg a reeleket felugró ablakban a figyelemfelkeltés és az elsöprő videóélmény érdekében bárhol az oldalon!"
+      ],
+      "Shape": [
+        "Alak"
+      ],
+      "Play Icon Size": [
+        "Lejátszás ikon mérete"
+      ],
+      "Show Add to Cart": [
+        "Kosárba gomb megjelenítése"
+      ],
+      "Show Play Button": [
+        "Lejátszás gomb megjelenítése"
+      ],
+      "Show Ratings": [
+        "Értékelések megjelenítése"
+      ],
+      "Show Views": [
+        "Megtekintések megjelenítése"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "Jelenítsen meg egy egyértelmű Kosárba tesz gombot a megjelölt terméken a gyors vásárlás ösztönzése és a konverziók növelése érdekében."
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "Oldja fel a több egyedi link hozzáadásának lehetőségét, zökkenőmentesen átirányítva a felhasználókat az oldalaira a videókból!"
+      ],
+      "Select image or video files": [
+        "Válasszon kép- vagy videófájlokat"
+      ],
+      "Select Products": [
+        "Termékek kiválasztása"
+      ],
+      "Select video": [
+        "Videó kiválasztása"
+      ],
+      "Select all": [
+        "Összes kijelölése"
+      ],
+      "Settings": [
+        "Beállítások"
+      ],
+      "Short Code": [
+        "Shortcode"
+      ],
+      "Side Panel": [
+        "Oldalsó panel"
+      ],
+      "Something went wrong. Please try again later!": [
+        "Valami hiba történt. Kérjük, próbálja újra később!"
+      ],
+      "Something went wrong. Try again later!": [
+        "Hiba történt. Kérjük, próbálja újra később!"
+      ],
+      "Statistics": [
+        "Statisztikák"
+      ],
+      "Styles": [
+        "Stílusok"
+      ],
+      "This is simply a": [
+        "Ez csupán egy"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "Kapcsolja ki az előnézeteket a tisztább megjelenés és a fókuszáltabb böngészési élmény érdekében!"
+      ],
+      "Template": [
+        "Sablon"
+      ],
+      "These reels will be shown in this reel widget": [
+        "Ezek a reels videók jelennek meg ebben a widgetben"
+      ],
+      "Thumbnail": [
+        "Bélyegkép"
+      ],
+      "Time Interval (minutes)": [
+        "Időintervallum (perc)"
+      ],
+      "Total View": [
+        "Összes megtekintés"
+      ],
+      "Unable to load settings. Please try again.": [
+        "A beállítások betöltése sikertelen. Kérjük, próbálja újra."
+      ],
+      "Update Reel": [
+        "Reel frissítése"
+      ],
+      "Update Stories": [
+        "Sztorik frissítése"
+      ],
+      "Upload": [
+        "Feltöltés"
+      ],
+      "Upload image": [
+        "Kép feltöltése"
+      ],
+      "Upload video": [
+        "Videó feltöltése"
+      ],
+      "Upload another video": [
+        "Másik videó feltöltése"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "Töltse fel a médiatárból vagy illesszen be Vimeo linkeket."
+      ],
+      "Upload videos": [
+        "Videók feltöltése"
+      ],
+      "Upgrade to Pro": [
+        "Frissítés Pro verzióra"
+      ],
+      "Url": [
+        "URL"
+      ],
+      "Use this file": [
+        "Fájl használata"
+      ],
+      "Vertical": [
+        "Függőleges"
+      ],
+      "marquee": [
+        "marquee"
+      ],
+      "carousel": [
+        "körhinta"
+      ],
+      "grid": [
+        "rács"
+      ],
+      "popup": [
+        "felugró"
+      ],
+      "stacked": [
+        "egymásra helyezett"
+      ],
+      "zoom in": [
+        "Nagyítás"
+      ],
+      "zoom out": [
+        "Kicsinyítés"
+      ],
+      "Vimeo Videos": [
+        "Vimeo videók"
+      ],
+      "Yes": [
+        "Igen"
+      ],
+      "You did not create any reel group yet!": [
+        "Még nem hozott létre egyetlen reel csoportot sem!"
+      ],
+      "You did not have any reel yet.": [
+        "Még nincs egyetlen reeled sem."
+      ],
+      "You did not select any product!": [
+        "Nem választott ki egyetlen terméket sem!"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "Nem mentett módosításai vannak. Elhagyja az oldalt mentés nélkül?"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "Kínáljon mobilközpontú élményt függőlegesen görgethető reelekkel a widgetben a jobb elköteleződés és a végtelen görgetés érdekében!"
+      ],
+      "Slide Direction": [
+        "Csúsztatási irány"
+      ],
+      "Appearance": [
+        "Megjelenés"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "Adjon reelje termékkártyájának elegáns, modern megjelenést, amely friss, tiszta és vizuálisan vonzó."
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "Adjon reelje termékkártyájának időtlen, klasszikus megjelenést, amely ismerősnek, egyszerűnek és könnyen felismerhetőnek hat."
+      ],
+      "Add YouTube Shorts links": [
+        "YouTube Shorts linkek hozzáadása"
+      ],
+      "Youtube Shorts URL": [
+        "YouTube Shorts URL"
+      ],
+      "Add YouTube Shorts": [
+        "YouTube Shorts hozzáadása"
+      ],
+      "Youtube Shorts": [
+        "YouTube Shorts"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "Könnyen integrálhatja a YouTube Shorts-ot az URL megadásával, lehetővé téve a zökkenőmentes lejátszást a reelekben, és növelve az elköteleződést a rövid videós tartalmakkal."
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "Biztosan törölni akarja ezt a widgetet?"
+      ],
+      "View Count Rate Limiting": [
+        "Megtekintési korlát"
+      ],
+      "Out-of-Stock Visibility": [
+        "Készlet-láthatóság"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "A beállítások betöltése sikertelen. Kérjük, frissítse az oldalt, és próbálja újra."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "Akadályozza meg a statisztikák torzulását a videómegtekintések felhasználónkénti számlálásának korlátozásával."
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "A várakozási idő előtt engedélyezett megtekintések maximális száma."
+      ],
+      "views": [
+        "megtekintés"
+      ],
+      "Time Interval": [
+        "Időintervallum"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "A várakozási idő, mielőtt ugyanazon felhasználó újabb megtekintését beszámítja a rendszer."
+      ],
+      "minutes": [
+        "perc"
+      ],
+      "Please enter valid numbers.": [
+        "Kérjük, érvényes számokat adjon meg."
+      ],
+      "Settings updated successfully.": [
+        "A beállítások sikeresen frissítve."
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "Automatikusan elrejti a videó reels-eket, ha a megjelölt termékek elfogynak, vagy inaktív gombbal jeleníti meg azokat."
+      ],
+      "Duplicate Widget": [
+        "Widget duplikálása"
+      ],
+      "Export Widget": [
+        "Widget exportálása"
+      ],
+      "Import Widget": [
+        "Widget importálása"
+      ],
+      "Delete Widget": [
+        "Widget törlése"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "Biztosan törölni szeretné ezt a widgetet?"
+      ],
+      "Are you sure you want to delete this item?": [
+        "Biztosan törölni szeretné ezt az elemet?"
+      ],
+      "Widget deleted successfully!": [
+        "A widget sikeresen törölve!"
+      ],
+      "Failed to delete widget.": [
+        "Nem sikerült törölni a widgetet."
+      ],
+      "Group duplicated successfully!": [
+        "A csoport sikeresen duplikálva!"
+      ],
+      "Failed to duplicate group.": [
+        "Nem sikerült duplikálni a csoportot."
+      ],
+      "Widget exported successfully!": [
+        "A widget sikeresen exportálva!"
+      ],
+      "Failed to export widget.": [
+        "Nem sikerült exportálni a widgetet."
+      ],
+      "Widget imported successfully!": [
+        "A widget sikeresen importálva!"
+      ],
+      "Failed to import widget.": [
+        "Nem sikerült importálni a widgetet."
+      ],
+      "Import Reel Widget": [
+        "Reel widget importálása"
+      ],
+      "Choose a JSON file or drag it here": [
+        "Válasszon egy JSON fájlt, vagy húzza ide"
+      ],
+      "Exported from ReelsWP Pro": [
+        "Exportálva a ReelsWP Pro-ból"
+      ],
+      "Please upload a valid .json file.": [
+        "Kérjük, töltsön fel egy érvényes .json fájlt."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "Érvénytelen fájlformátum. Ez nem érvényes ReelsWP Pro widget export."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "Verzióeltérés: A fájl a ReelsWP Pro v%1$s verziójából származik, de ez a webhely a v%2$s verziót futtatja. Kérjük, frissítsen a legújabb verzióra."
+      ],
+      "Change File": [
+        "Fájl módosítása"
+      ],
+      "reel": [
+        "reel"
+      ],
+      "reels": [
+        "reels"
+      ],
+      "Ready to import.": [
+        "Készen áll az importálásra."
+      ],
+      "Update Media Domain": [
+        "Média domain frissítése"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "Forrástartomány cseréje saját tárhelyen lévő videókhoz és bélyegképekhez"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "Forrás domain (pl. https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "Cél domain (pl. https://newsite.com)"
+      ],
+      "Update All": [
+        "Összes frissítése"
+      ],
+      "Updated %d media URL(s).": [
+        "%d média URL frissítve."
+      ],
+      "Review Media URLs": [
+        "Média URL-ek áttekintése"
+      ],
+      "Video URL": [
+        "Videó URL"
+      ],
+      "Thumbnail URL": [
+        "Bélyegkép URL"
+      ],
+      "Cancel": [
+        "Mégse"
+      ],
+      "Importing...": [
+        "Importálás..."
+      ],
+      "Please enter valid domains.": [
+        "Kérjük, adjon meg érvényes domaineket."
+      ],
+      "No widget data to import.": [
+        "Nincsenek importálható widget adatok."
+      ],
+      "Failed to read JSON file.": [
+        "Nem sikerült beolvasni a JSON fájlt."
+      ],
+      "Error reading file from disk.": [
+        "Hiba a fájl lemezről történő olvasásakor."
+      ],
+      "Untitled Reel": [
+        "Névtelen reel"
+      ],
+      "Title Color": [
+        "Cím színe"
+      ],
+      "Font size": [
+        "Betűméret"
+      ],
+      "Alignment": [
+        "Igazítás"
+      ],
+      "Align Left": [
+        "Balra igazítás"
+      ],
+      "Align Center": [
+        "Középre igazítás"
+      ],
+      "Align Right": [
+        "Jobbra igazítás"
+      ],
+      "Hidden": [
+        "Rejtett"
+      ],
+      "Visual Effects": [
+        "Vizuális hatások"
+      ],
+      "Advanced Options": [
+        "Haladó beállítások"
+      ],
+      "Carousel": [
+        "Körhinta"
+      ],
+      "Grid": [
+        "Rács"
+      ],
+      "Marquee": [
+        "Futószalag"
+      ],
+      "Stacked": [
+        "Halmozott"
+      ],
+      "Popup": [
+        "Felugró ablak"
+      ],
+      "Position": [
+        "Pozíció"
+      ],
+      "Left": [
+        "Bal"
+      ],
+      "Right": [
+        "Jobb"
+      ],
+      "Enable Dragging": [
+        "Húzás engedélyezése"
+      ],
+      "Show Popup": [
+        "Felugró ablak megjelenítése"
+      ],
+      "Initial Page Load": [
+        "Kezdeti oldalbetöltés"
+      ],
+      "After Some Time": [
+        "Bizonyos idő elteltével"
+      ],
+      "After Scrolling Distance": [
+        "Görgetési távolság után"
+      ],
+      "Delay (seconds)": [
+        "Késleltetés (másodperc)"
+      ],
+      "Scroll (%)": [
+        "Görgetés (%)"
+      ],
+      "Infinite Loop": [
+        "Végtelen hurok"
+      ],
+      "Interval (sec)": [
+        "Időköz (mp)"
+      ],
+      "Grayscale Side Cards": [
+        "Szürkeárnyalatos oldalkártyák"
+      ],
+      "Reel Title": [
+        "Reel címe"
+      ],
+      "Lazy Load Videos": [
+        "Videók lusta betöltése"
+      ],
+      "Loop": [
+        "Ismétlés"
+      ],
+      "Add to cart": [
+        "Kosárba"
+      ],
+      "View cart": [
+        "Kosár megtekintése"
+      ],
+      "Adding...": [
+        "Hozzáadás..."
+      ],
+      "Background Color": [
+        "Háttérszín"
+      ],
+      "Stacked Buttons": [
+        "Halmozott gombok"
+      ],
+      "Carousel Buttons": [
+        "Körhinta gombok"
+      ],
+      "Button Colors": [
+        "Gombszínek"
+      ],
+      "Normal": [
+        "Normál"
+      ],
+      "Hover": [
+        "Rámutatás"
+      ],
+      "Background": [
+        "Háttér"
+      ],
+      "Icon Color": [
+        "Ikon színe"
+      ],
+      "View Count Colors": [
+        "Megtekintésszámláló színei"
+      ],
+      "Text & Icon Color": [
+        "Szöveg és ikon színe"
+      ],
+      "Hover effect": [
+        "Rámutatási hatás"
+      ],
+      "Button Shape": [
+        "Gomb alakja"
+      ],
+      "Disable": [
+        "Letiltás"
+      ],
+      "Enable": [
+        "Engedélyezés"
+      ],
+      "Play on Hover": [
+        "Lejátszás rámutatáskor"
+      ],
+      "Column Gap": [
+        "Oszlopköz"
+      ],
+      "Inside": [
+        "Belül"
+      ],
+      "Outside": [
+        "Kívül"
+      ],
+      "Reel #%d": [
+        "Reel #%d"
+      ],
+      "No media": [
+        "Nincs média"
+      ],
+      "YouTube preview": [
+        "YouTube előnézet"
+      ],
+      "Vimeo preview": [
+        "Vimeo előnézet"
+      ],
+      "Invalid YouTube video": [
+        "Érvénytelen YouTube videó"
+      ],
+      "Invalid Vimeo video": [
+        "Érvénytelen Vimeo videó"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "Még nincsenek reels videók hozzáadva ehhez a widgethez. A kezdéshez válasszon a listából."
+      ],
+      "Use Global Setting (Default)": [
+        "Globális beállítás használata (alapértelmezett)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "Elfogyott termékek mindig elrejtése"
+      ],
+      "Never Hide Out-of-Stock": [
+        "Elfogyott termékeket soha ne rejtse el"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "Áruház: Az elfogyott termékeket tartalmazó reels el vannak rejtve"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "Áruház: Az elfogyott termékkártyák el vannak rejtve a reels videókból"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "Áruház: Kártyák elrejtve, ha bármely tétel elfogyott"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "Áruház: Az elfogyott cikkek letiltott gombbal jelennek meg"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "Áruház: Minden reel látható, az elfogyott kártyák rejtve"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "Áruház: Minden reel látható, kártyák rejtve ha elfogyott"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "Áruház: Minden reel látható, az elfogyott cikkek letiltott gombbal jelennek meg"
+      ],
+      "Product Page Reels": [
+        "Reels videók a termékoldalon"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "A WooCommerce-termékekhez kapcsolt reels videók alapértelmezett megjelenítési beállításai. Az egyes termékek felülbírálhatják ezeket az alapértelmezéseket."
+      ],
+      "Show reels on product pages": [
+        "Reels videók megjelenítése a termékoldalakon"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "A WooCommerce-termékoldalakon alapértelmezés szerint automatikusan jelenítse meg a kapcsolt reels videókat."
+      ],
+      "Select position": [
+        "Pozíció kiválasztása"
+      ],
+      "Under the product images": [
+        "A termék képei alatt"
+      ],
+      "Under the Add to cart button": [
+        "A Kosárba tesz gomb alatt"
+      ],
+      "Playback": [
+        "Lejátszás"
+      ],
+      "Select playback": [
+        "Lejátszás kiválasztása"
+      ],
+      "Tap to play": [
+        "Koppintson a lejátszáshoz"
+      ],
+      "WooCommerce Inactive": [
+        "WC inaktív"
+      ],
+      "WooCommerce is not active.": [
+        "A WooCommerce nem aktív."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "Kérjük, telepítse és aktiválja a WooCommerce-t a termékoldali Reels videók engedélyezéséhez."
+      ]
+    }
+  }
+}

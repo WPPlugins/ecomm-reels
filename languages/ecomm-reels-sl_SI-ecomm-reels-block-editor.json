@@ -1,0 +1,19 @@
+{
+  "translation-revision-date": "2026-05-07 16:00+0600",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "sl_SI",
+        "plural-forms": "nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3);"
+      },
+      "Failed to fetch reel groups.": ["Skupin reelov ni bilo mogoce pridobiti."],
+      "Select a Group": ["Izberite skupino"],
+      "No matches": ["Ni zadetkov"],
+      "No groups found": ["Ni najdenih skupin"],
+      "Reel Group": ["Skupina reelov"],
+      "The selected reel group will be visible on the live page. Please save and view the page to see the final result.": ["Izbrana skupina reelov bo vidna na objavljeni strani. Shranite in si oglejte stran, da vidite koncni rezultat."]
+    }
+  }
+}

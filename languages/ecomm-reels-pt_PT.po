@@ -1,0 +1,1051 @@
+msgid ""
+msgstr "Project-Id-Version: ecomm-reels\n"
+"POT-Creation-Date: 2026-03-18 00:00+0000\n"
+"PO-Revision-Date: 2026-03-12 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_PT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Codex\n"
+""
+
+#: admin/class-reel-admin.php:31 admin/class-reel-admin.php:32
+msgid "ReelsWP"
+msgstr "ReelsWP"
+
+#: admin/class-reel-admin.php:41
+msgid "ReelsWP - All Widgets"
+msgstr "ReelsWP - Todos os widgets"
+
+#: admin/class-reel-admin.php:42
+msgid "All Widgets"
+msgstr "Todos os widgets"
+
+#: admin/class-reel-admin.php:50
+msgid "ReelsWP - Create Reels"
+msgstr "ReelsWP - Criar reels"
+
+#: admin/class-reel-admin.php:51
+msgid "Create Widget"
+msgstr "Criar widget"
+
+#: admin/class-reel-admin.php:58
+msgid "ReelsWP - All Reels"
+msgstr "ReelsWP - Todos os reels"
+
+#: admin/class-reel-admin.php:59
+msgid "All Reels"
+msgstr "Todos os reels"
+
+#: admin/class-reel-admin.php:67 admin/class-reel-admin.php:68
+msgid "Settings"
+msgstr "Definições"
+
+#: includes/class-feedback.php:46
+msgid "Goodbyes are always hard"
+msgstr "As despedidas são sempre difíceis"
+
+#: includes/class-feedback.php:49
+msgid "Would you quickly give us your reason for doing so?"
+msgstr "Pode dizer-nos rapidamente o motivo?"
+
+#: includes/class-feedback.php:54
+msgid "Temporary deactivation"
+msgstr "Desativação temporária"
+
+#: includes/class-feedback.php:58
+msgid "Set up is too difficult"
+msgstr "A configuração é demasiado difícil"
+
+#: includes/class-feedback.php:62
+msgid "Causes issues with Elementor"
+msgstr "Causa problemas com o Elementor"
+
+#: includes/class-feedback.php:66
+msgid "Lack of documentation"
+msgstr "Falta de documentação"
+
+#: includes/class-feedback.php:70
+msgid "Not the features I wanted"
+msgstr "Não tem as funcionalidades que eu queria"
+
+#: includes/class-feedback.php:74
+msgid "Found a better plugin"
+msgstr "Encontrei um plugin melhor"
+
+#: includes/class-feedback.php:78
+msgid "Incompatible with theme or plugin"
+msgstr "Incompatível com o tema ou plugin"
+
+#: includes/class-feedback.php:82
+msgid "Other"
+msgstr "Outro"
+
+#: includes/class-feedback.php:86
+msgid "What was the difficult part?"
+msgstr "Qual foi a parte difícil?"
+
+#: includes/class-feedback.php:87
+msgid "What was the issue?"
+msgstr "Qual foi o problema?"
+
+#: includes/class-feedback.php:88
+msgid "What can we describe more?"
+msgstr "O que podemos descrever melhor?"
+
+#: includes/class-feedback.php:89
+msgid "How could we improve?"
+msgstr "Como poderíamos melhorar?"
+
+#: includes/class-feedback.php:90
+msgid "Can you mention it?"
+msgstr "Pode mencioná-lo?"
+
+#: includes/class-feedback.php:91
+msgid "With what plugin or theme is incompatible?"
+msgstr "Com que plugin ou tema é incompatível?"
+
+#: includes/class-feedback.php:92
+msgid "Please specify:"
+msgstr "Por favor, especifique:"
+
+#: includes/class-feedback.php:96
+msgid "Tell us more about your reason..."
+msgstr "Conte-nos mais sobre o seu motivo..."
+
+#: includes/class-feedback.php:100
+msgid "Would you like to share your e-mail and elements usage with us so that we can write you back?"
+msgstr "Gostaria de partilhar connosco o seu e-mail e a sua utilização do Elementor para que possamos responder-lhe?"
+
+#: includes/class-feedback.php:105
+msgid "No, I'd like to stay anonymous"
+msgstr "Não, prefiro manter-me anónimo"
+
+#: includes/class-feedback.php:110
+msgid "Skip & Deactivate"
+msgstr "Ignorar e desativar"
+
+#: includes/class-feedback.php:111
+msgid "Submit & Deactivate"
+msgstr "Enviar e desativar"
+
+#: src/pages/Settings.tsx
+msgid "View Count Rate Limiting"
+msgstr "Limite de Visualizações"
+
+#: src/pages/Settings.tsx
+msgid "Out-of-Stock Visibility"
+msgstr "Visibilidade de stock"
+
+#: src/pages/Settings.tsx
+msgid "Dashboard"
+msgstr "Painel"
+
+#: src/pages/Settings.tsx
+msgid "Unable to load settings. Please refresh the page and try again."
+msgstr "Não foi possível carregar as definições. Por favor, atualize a página e tente novamente."
+
+#: src/pages/Settings.tsx
+msgid "Prevent analytics inflation by limiting how frequently video views are counted per user."
+msgstr "Evite a inflação de estatísticas limitando a frequência com que as visualizações de vídeo são contadas por utilizador."
+
+#: src/pages/Settings.tsx
+msgid "View Limit"
+msgstr "Limite de visualizações"
+
+#: src/pages/Settings.tsx
+msgid "Maximum number of views allowed before cooling off."
+msgstr "Número máximo de visualizações permitidas antes do período de espera."
+
+#: src/pages/Settings.tsx
+msgid "views"
+msgstr "vistas"
+
+#: src/pages/Settings.tsx
+msgid "Time Interval"
+msgstr "Intervalo de tempo"
+
+#: src/pages/Settings.tsx
+msgid "Duration to wait before another view from the same user is counted."
+msgstr "Tempo de espera antes que outra visualização do mesmo utilizador seja contabilizada."
+
+#: src/pages/Settings.tsx
+msgid "minutes"
+msgstr "minutos"
+
+#: src/pages/Settings.tsx
+msgid "You have unsaved changes. Leave this page without saving?"
+msgstr "Tem alterações não guardadas. Sair desta página sem guardar?"
+
+#: src/pages/Settings.tsx
+msgid "Please enter valid numbers."
+msgstr "Por favor, introduza números válidos."
+
+#: src/pages/Settings.tsx
+msgid "Settings updated successfully."
+msgstr "Definições atualizadas com sucesso."
+
+#: src/pages/Settings.tsx
+msgid "Something went wrong. Try again later!"
+msgstr "Algo correu mal. Tente novamente mais tarde!"
+
+#: src/pages/Settings.tsx
+msgid "PRO"
+msgstr "PRO"
+
+#: src/pages/Settings.tsx
+msgid "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate."
+msgstr "Oculte automaticamente reels de vídeo quando os produtos associados esgotarem, ou mostre itens esgotados com botão desativado para manter a sua loja precisa."
+
+#: src/all-groups
+msgid "Widget Name"
+msgstr "Nome do widget"
+
+#: src/all-groups
+msgid "Duplicate Widget"
+msgstr "Duplicar widget"
+
+#: src/all-groups
+msgid "Export Widget"
+msgstr "Exportar widget"
+
+#: src/all-groups
+msgid "Import Widget"
+msgstr "Importar widget"
+
+#: src/all-groups
+msgid "Delete Widget"
+msgstr "Eliminar widget"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this widget?"
+msgstr "Tem a certeza de que pretende eliminar este widget?"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this item?"
+msgstr "Tem a certeza de que pretende eliminar este item?"
+
+#: src/all-groups
+msgid "Widget deleted successfully!"
+msgstr "Widget eliminado com sucesso!"
+
+#: src/all-groups
+msgid "Failed to delete widget."
+msgstr "Falha ao eliminar o widget."
+
+#: src/all-groups
+msgid "Group duplicated successfully!"
+msgstr "Grupo duplicado com sucesso!"
+
+#: src/all-groups
+msgid "Failed to duplicate group."
+msgstr "Falha ao duplicar o grupo."
+
+#: src/all-groups
+msgid "Widget exported successfully!"
+msgstr "Widget exportado com sucesso!"
+
+#: src/all-groups
+msgid "Failed to export widget."
+msgstr "Falha ao exportar o widget."
+
+#: src/all-groups
+msgid "Widget imported successfully!"
+msgstr "Widget importado com sucesso!"
+
+#: src/all-groups
+msgid "Failed to import widget."
+msgstr "Falha ao importar o widget."
+
+#: src/all-groups
+msgid "Import Reel Widget"
+msgstr "Importar widget de reels"
+
+#: src/all-groups
+msgid "Choose a JSON file or drag it here"
+msgstr "Escolha um ficheiro JSON ou arraste-o para aqui"
+
+#: src/all-groups
+msgid "Exported from ReelsWP Pro"
+msgstr "Exportado do ReelsWP Pro"
+
+#: src/all-groups
+msgid "Please upload a valid .json file."
+msgstr "Carregue um ficheiro .json válido."
+
+#: src/all-groups
+msgid "Invalid file format. This is not a valid ReelsWP Pro widget export."
+msgstr "Formato inválido. Não é uma exportação válida do ReelsWP Pro."
+
+#: src/all-groups
+msgid "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites."
+msgstr "Incompatibilidade de versão: o ficheiro foi exportado do ReelsWP Pro v%1$s, mas este site executa a v%2$s. Atualize o plugin em ambos os sites."
+
+#: src/all-groups
+msgid "Change File"
+msgstr "Alterar ficheiro"
+
+#: src/all-groups
+msgid "reel"
+msgstr "reel"
+
+#: src/all-groups
+msgid "reels"
+msgstr "reels"
+
+#: src/all-groups
+msgid "Ready to import."
+msgstr "Pronto para importar."
+
+#: src/all-groups
+msgid "Update Media Domain"
+msgstr "Atualizar domínio de multimédia"
+
+#: src/all-groups
+msgid "Replace source domain for self-hosted videos and thumbnails"
+msgstr "Substituir domínio de origem para vídeos e miniaturas auto-alojados"
+
+#: src/all-groups
+msgid "Source domain (e.g. https://oldsite.com)"
+msgstr "Domínio de origem (ex.: https://siteantigo.com)"
+
+#: src/all-groups
+msgid "Destination domain (e.g. https://newsite.com)"
+msgstr "Domínio de destino (ex.: https://novosite.com)"
+
+#: src/all-groups
+msgid "Update All"
+msgstr "Atualizar tudo"
+
+#: src/all-groups
+msgid "Updated %d media URL(s)."
+msgstr "%d URL(s) de multimédia atualizado(s)."
+
+#: src/all-groups
+msgid "Review Media URLs"
+msgstr "Rever URLs de multimédia"
+
+#: src/all-groups
+msgid "Video URL"
+msgstr "URL do vídeo"
+
+#: src/all-groups
+msgid "Thumbnail URL"
+msgstr "URL da miniatura"
+
+#: src/all-groups
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: src/all-groups
+msgid "Importing..."
+msgstr "A importar..."
+
+#: src/all-groups
+msgid "Please enter valid domains."
+msgstr "Introduza domínios válidos."
+
+#: src/all-groups
+msgid "No widget data to import."
+msgstr "Sem dados de widget para importar."
+
+#: src/all-groups
+msgid "Failed to read JSON file."
+msgstr "Falha ao ler o ficheiro JSON."
+
+#: src/all-groups
+msgid "Error reading file from disk."
+msgstr "Erro ao ler o ficheiro a partir do disco."
+
+#: src/all-groups
+msgid "Untitled Reel"
+msgstr "Reel sem título"
+
+#: src/manage-group
+msgid "Manage Widget"
+msgstr "Gerir widget"
+
+#: src/manage-group
+msgid "Enter group title"
+msgstr "Introduza o título do grupo"
+
+#: src/manage-group
+msgid "Customization"
+msgstr "Personalização"
+
+#: src/manage-group
+msgid "Customize your widget however you like"
+msgstr "Personalize o seu widget como preferir"
+
+#: src/manage-group
+msgid "Customize title appearance"
+msgstr "Personalizar aparência do título"
+
+#: src/manage-group
+msgid "Title Color"
+msgstr "Cor do título"
+
+#: src/manage-group
+msgid "Font size"
+msgstr "Tamanho da fonte"
+
+#: src/manage-group
+msgid "Alignment"
+msgstr "Alinhamento"
+
+#: src/manage-group
+msgid "Align Left"
+msgstr "Alinhar à esquerda"
+
+#: src/manage-group
+msgid "Align Center"
+msgstr "Centrar"
+
+#: src/manage-group
+msgid "Align Right"
+msgstr "Alinhar à direita"
+
+#: src/manage-group
+msgid "Hidden"
+msgstr "Oculto"
+
+#: src/manage-group
+msgid "Ok"
+msgstr "OK"
+
+#: src/manage-group
+msgid "Thumbnail"
+msgstr "Miniatura"
+
+#: src/manage-group
+msgid "Preview"
+msgstr "Pré-visualização"
+
+#: src/manage-group
+msgid "Layout"
+msgstr "Esquema"
+
+#: src/manage-group
+msgid "Styles"
+msgstr "Estilos"
+
+#: src/manage-group
+msgid "Visual Effects"
+msgstr "Efeitos visuais"
+
+#: src/manage-group
+msgid "Advanced Options"
+msgstr "Opções avançadas"
+
+#: src/manage-group
+msgid "Shape"
+msgstr "Forma"
+
+#: src/manage-group
+msgid "Rectangle"
+msgstr "Retângulo"
+
+#: src/manage-group
+msgid "Circle"
+msgstr "Círculo"
+
+#: src/manage-group
+msgid "Template"
+msgstr "Modelo"
+
+#: src/manage-group
+msgid "Carousel"
+msgstr "Carrossel"
+
+#: src/manage-group
+msgid "Grid"
+msgstr "Grelha"
+
+#: src/manage-group
+msgid "Marquee"
+msgstr "Marquise"
+
+#: src/manage-group
+msgid "Stacked"
+msgstr "Empilhado"
+
+#: src/manage-group
+msgid "Popup"
+msgstr "Janela instantânea"
+
+#: src/manage-group
+msgid "Position"
+msgstr "Posição"
+
+#: src/manage-group
+msgid "Left"
+msgstr "Esquerda"
+
+#: src/manage-group
+msgid "Right"
+msgstr "Direita"
+
+#: src/manage-group
+msgid "Enable Dragging"
+msgstr "Ativar arrasto"
+
+#: src/manage-group
+msgid "Show Popup"
+msgstr "Mostrar janela instantânea"
+
+#: src/manage-group
+msgid "Initial Page Load"
+msgstr "Carregamento inicial da página"
+
+#: src/manage-group
+msgid "After Some Time"
+msgstr "Após algum tempo"
+
+#: src/manage-group
+msgid "After Scrolling Distance"
+msgstr "Após rolar a página"
+
+#: src/manage-group
+msgid "Delay (seconds)"
+msgstr "Atraso (segundos)"
+
+#: src/manage-group
+msgid "Scroll (%)"
+msgstr "Rolagem (%)"
+
+#: src/manage-group
+msgid "Infinite Loop"
+msgstr "Loop infinito"
+
+#: src/manage-group
+msgid "Autoplay"
+msgstr "Reprodução automática"
+
+#: src/manage-group
+msgid "Interval (sec)"
+msgstr "Intervalo (seg)"
+
+#: src/manage-group
+msgid "Grayscale Side Cards"
+msgstr "Cartões laterais em escala de cinzentos"
+
+#: src/manage-group
+msgid "Appearance"
+msgstr "Aparência"
+
+#: src/manage-group
+msgid "Overlay"
+msgstr "Sobreposição"
+
+#: src/manage-group
+msgid "Modern"
+msgstr "Moderno"
+
+#: src/manage-group
+msgid "Classic"
+msgstr "Clássico"
+
+#: src/manage-group
+msgid "Only Title"
+msgstr "Apenas título"
+
+#: src/manage-group
+msgid "None"
+msgstr "Nenhum"
+
+#: src/manage-group
+msgid "Reel Title"
+msgstr "Título do reel"
+
+#: src/manage-group
+msgid "Lazy Load Videos"
+msgstr "Carregamento diferido de vídeos"
+
+#: src/manage-group
+msgid "Show Ratings"
+msgstr "Mostrar avaliações"
+
+#: src/manage-group
+msgid "Show Views"
+msgstr "Mostrar visualizações"
+
+#: src/manage-group
+msgid "Loop"
+msgstr "Repetir"
+
+#: src/manage-group
+msgid "Show Play Button"
+msgstr "Mostrar botão de reprodução"
+
+#: src/manage-group
+msgid "Play Icon Size"
+msgstr "Tamanho do ícone de reprodução"
+
+#: src/manage-group
+msgid "Show Add to Cart"
+msgstr "Mostrar Adicionar ao carrinho"
+
+#: src/manage-group
+msgid "Button Text"
+msgstr "Texto do botão"
+
+#: src/manage-group
+msgid "Add to cart"
+msgstr "Adicionar ao carrinho"
+
+#: src/manage-group
+msgid "View cart"
+msgstr "Ver carrinho"
+
+#: src/manage-group
+msgid "Adding..."
+msgstr "A adicionar..."
+
+#: src/manage-group
+msgid "Product thumbnail"
+msgstr "Miniatura do produto"
+
+#: src/manage-group
+msgid "Border Width"
+msgstr "Largura da borda"
+
+#: src/manage-group
+msgid "Border Color"
+msgstr "Cor da borda"
+
+#: src/manage-group
+msgid "Background Color"
+msgstr "Cor de fundo"
+
+#: src/manage-group
+msgid "Border Radius"
+msgstr "Raio da borda"
+
+#: src/manage-group
+msgid "Stacked Buttons"
+msgstr "Botões empilhados"
+
+#: src/manage-group
+msgid "Carousel Buttons"
+msgstr "Botões do carrossel"
+
+#: src/manage-group
+msgid "Button Colors"
+msgstr "Cores dos botões"
+
+#: src/manage-group
+msgid "Normal"
+msgstr "Normal"
+
+#: src/manage-group
+msgid "Hover"
+msgstr "Ao passar o rato"
+
+#: src/manage-group
+msgid "Background"
+msgstr "Fundo"
+
+#: src/manage-group
+msgid "Icon Color"
+msgstr "Cor do ícone"
+
+#: src/manage-group
+msgid "View Count Colors"
+msgstr "Cores do contador de visualizações"
+
+#: src/manage-group
+msgid "Text & Icon Color"
+msgstr "Cor do texto e do ícone"
+
+#: src/manage-group
+msgid "Hover Effect"
+msgstr "Efeito hover"
+
+#: src/manage-group
+msgid "Hover effect"
+msgstr "Efeito hover"
+
+#: src/manage-group
+msgid "zoom in"
+msgstr "Aproximar"
+
+#: src/manage-group
+msgid "zoom out"
+msgstr "Afastar"
+
+#: src/manage-group
+msgid "Play with Sound"
+msgstr "Reproduzir com som"
+
+#: src/manage-group
+msgid "Button Shape"
+msgstr "Forma do botão"
+
+#: src/manage-group
+msgid "Slide Direction"
+msgstr "Direção de deslizamento"
+
+#: src/manage-group
+msgid "Horizontal"
+msgstr "Horizontal"
+
+#: src/manage-group
+msgid "Vertical"
+msgstr "Vertical"
+
+#: src/manage-group
+msgid "Disable"
+msgstr "Desativar"
+
+#: src/manage-group
+msgid "Enable"
+msgstr "Ativar"
+
+#: src/manage-group
+msgid "Play on Hover"
+msgstr "Reproduzir ao passar o rato"
+
+#: src/manage-group
+msgid "Size"
+msgstr "Tamanho"
+
+#: src/manage-group
+msgid "Gap"
+msgstr "Espaçamento"
+
+#: src/manage-group
+msgid "Column Gap"
+msgstr "Espaçamento de colunas"
+
+#: src/manage-group
+msgid "Inside"
+msgstr "Dentro"
+
+#: src/manage-group
+msgid "Outside"
+msgstr "Fora"
+
+#: src/manage-group
+msgid "Attached videos"
+msgstr "Vídeos anexados"
+
+#: src/manage-group
+msgid "These reels will be shown in this reel widget"
+msgstr "Estes reels serão exibidos neste widget"
+
+#: src/manage-group
+msgid "Drag to Sort"
+msgstr "Arrastar para ordenar"
+
+#: src/manage-group
+msgid "All reels"
+msgstr "Todos os reels"
+
+#: src/manage-group
+msgid "Choose reels to attach in this widget"
+msgstr "Escolha os reels para anexar a este widget"
+
+#: src/manage-group
+msgid "Search reels..."
+msgstr "Pesquisar reels..."
+
+#: src/manage-group
+msgid "No reels are available to add."
+msgstr "Não há reels disponíveis para adicionar."
+
+#: src/manage-group
+msgid "Click to add this reel"
+msgstr "Clique para adicionar este reel"
+
+#: src/manage-group
+msgid "Reel #%d"
+msgstr "Reel #%d"
+
+#: src/manage-group
+msgid "Edit Story"
+msgstr "Editar reel"
+
+#: src/manage-group
+msgid "Remove Story"
+msgstr "Remover reel"
+
+#: src/manage-group
+msgid "Close preview"
+msgstr "Fechar pré-visualização"
+
+#: src/manage-group
+msgid "Disable Preview"
+msgstr "Desativar pré-visualização"
+
+#: src/manage-group
+msgid "No preview available"
+msgstr "Nenhuma pré-visualização disponível"
+
+#: src/manage-group
+msgid "No reels available for preview."
+msgstr "Não há reels disponíveis para pré-visualização."
+
+#: src/manage-group
+msgid "No media"
+msgstr "Sem multimédia"
+
+#: src/manage-group
+msgid "Reel preview"
+msgstr "Pré-visualização do reel"
+
+#: src/manage-group
+msgid "YouTube preview"
+msgstr "Pré-visualização do YouTube"
+
+#: src/manage-group
+msgid "Vimeo preview"
+msgstr "Pré-visualização do Vimeo"
+
+#: src/manage-group
+msgid "Invalid YouTube video"
+msgstr "Vídeo do YouTube inválido"
+
+#: src/manage-group
+msgid "Invalid Vimeo video"
+msgstr "Vídeo do Vimeo inválido"
+
+#: src/manage-group
+msgid "This is simply a"
+msgstr "Isto é simplesmente uma"
+
+#: src/manage-group
+msgid "representation intended to show how the preview will appear to end users."
+msgstr "representação visual de como a pré-visualização aparecerá para os utilizadores finais."
+
+#: src/manage-group
+msgid "No reels have been added to this widget yet. Select some from the list to get started."
+msgstr "Ainda não foram adicionados reels a este widget. Selecione alguns da lista para começar."
+
+#: src/manage-group
+msgid "Use Global Setting (Default)"
+msgstr "Utilizar definição global (predefinição)"
+
+#: src/manage-group
+msgid "Always Hide Out-of-Stock"
+msgstr "Ocultar sempre esgotados"
+
+#: src/manage-group
+msgid "Never Hide Out-of-Stock"
+msgstr "Nunca ocultar esgotados"
+
+#: src/manage-group
+msgid "Storefront: Reels with sold-out items are hidden"
+msgstr "Loja: Os reels com artigos esgotados estão ocultos"
+
+#: src/manage-group
+msgid "Storefront: Sold-out cards are hidden from reels"
+msgstr "Loja: Os cartões esgotados estão ocultos nos reels"
+
+#: src/manage-group
+msgid "Storefront: Cards hidden if any item is sold out"
+msgstr "Loja: Cartões ocultos se algum artigo estiver esgotado"
+
+#: src/manage-group
+msgid "Storefront: Sold-out items show disabled button"
+msgstr "Loja: Artigos esgotados mostram botão desativado"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out cards hidden"
+msgstr "Loja: Todos os reels visíveis, cartões esgotados ocultos"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, cards hidden if sold out"
+msgstr "Loja: Todos os reels visíveis, cartões ocultos se esgotados"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out items show disabled button"
+msgstr "Loja: Todos os reels visíveis, artigos esgotados mostram botão desativado"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "(opens in a new tab)"
+msgstr "(abre num novo separador)"
+
+#: src/pages/Settings.tsx
+msgid "Automatically display linked reels on WooCommerce product pages by default."
+msgstr "Mostra automaticamente os reels associados nas páginas de produto do WooCommerce por predefinição."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Change store default"
+msgstr "Alterar predefinição da loja"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Choose reels and order"
+msgstr "Escolher reels e ordem"
+
+#: includes/product-reels/product-editor/class-template.php
+msgid "Choose whether and where this product’s reels show on its page, and which ones in what order."
+msgstr "Escolha se e onde os reels deste produto são apresentados na respetiva página, e quais e por que ordem."
+
+#: src/pages/Settings.tsx
+msgid "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults."
+msgstr "Definições de apresentação predefinidas para reels associados a produtos WooCommerce. Cada produto pode substituir estas predefinições."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Display"
+msgstr "Apresentação"
+
+#: includes/product-reels/class-display.php
+msgid "Hide"
+msgstr "Ocultar"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "More display options"
+msgstr "Mais opções de apresentação"
+
+#: src/product-editor/index.tsx
+msgid "Move down"
+msgstr "Mover para baixo"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move down: %s"
+msgstr "Mover para baixo: %s"
+
+#: src/product-editor/index.tsx
+msgid "Move up"
+msgstr "Mover para cima"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move up: %s"
+msgstr "Mover para cima: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No ReelsWP reels link to this product yet."
+msgstr "Ainda não há reels ReelsWP associados a este produto."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No media, not shown"
+msgstr "Sem multimédia, não apresentado"
+
+#: includes/product-reels/class-products-list.php
+msgid "Off (store default)"
+msgstr "Desativado (predefinição da loja)"
+
+#: includes/product-reels/class-display.php src/pages/Settings.tsx
+msgid "Playback"
+msgstr "Reprodução"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product ID."
+msgstr "ID do produto."
+
+#: src/pages/Settings.tsx
+msgid "Product Page Reels"
+msgstr "Reels na página de produto"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product not found."
+msgstr "Produto não encontrado."
+
+#: includes/product-reels/class-renderer.php
+msgid "Reel: %s"
+msgstr "Reel: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Reels"
+msgstr "Reels"
+
+#: includes/product-reels/class-product-metabox.php includes/product-reels/class-products-list.php includes/product-reels/product-editor/class-template.php
+msgid "ReelsWP Reels"
+msgstr "ReelsWP Reels"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "ReelsWP shortcodes and blocks may still show reels depending on placement rules."
+msgstr "Os shortcodes e blocos ReelsWP podem continuar a mostrar reels consoante as regras de posicionamento."
+
+#: src/pages/Settings.tsx
+msgid "Select playback"
+msgstr "Selecionar reprodução"
+
+#: src/pages/Settings.tsx
+msgid "Select position"
+msgstr "Selecionar posição"
+
+#: includes/product-reels/class-display.php
+msgid "Show"
+msgstr "Mostrar"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Show all linked reels"
+msgstr "Mostrar todos os reels associados"
+
+#: includes/product-reels/class-display.php
+msgid "Show on this product"
+msgstr "Mostrar neste produto"
+
+#: src/pages/Settings.tsx
+msgid "Show reels on product pages"
+msgstr "Mostrar reels nas páginas de produto"
+
+#: includes/product-reels/class-display.php
+msgid "Shown"
+msgstr "Apresentado"
+
+#: includes/product-reels/class-products-list.php
+msgid "Shown (store default off)"
+msgstr "Apresentado (predefinição da loja desativada)"
+
+#: includes/product-reels/class-display.php
+msgid "Store default (%s)"
+msgstr "Predefinição da loja (%s)"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Tag this product in a reel"
+msgstr "Etiquetar este produto num reel"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Tap to play"
+msgstr "Toque para reproduzir"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the Add to cart button"
+msgstr "Abaixo do botão Adicionar ao carrinho"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the product images"
+msgstr "Abaixo das imagens do produto"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "View on product page"
+msgstr "Ver na página de produto"
+
+#: includes/product-reels/class-product-meta.php
+msgid "Whether, where, and how ReelsWP reels show on this product page; \"default\" follows ReelsWP > Settings."
+msgstr "Se, onde e como os reels ReelsWP são apresentados nesta página de produto; \"default\" segue ReelsWP > Definições."
+
+#: includes/product-reels/class-product-meta.php
+msgid "Which ReelsWP reels show on this product page, and their order."
+msgstr "Quais reels ReelsWP são apresentados nesta página de produto e a sua ordem."
+
+#: includes/product-reels/class-products-list.php
+msgid "— No change —"
+msgstr "— Sem alterações —"
+
+#: includes/product-reels/class-products-list.php
+msgid "%d reel"
+msgid_plural "%d reels"
+msgstr[0] "%d reel"
+msgstr[1] "%d reels"
+
+#: src/product-editor/block.json
+msgid "Set whether and where ReelsWP reels show on this product page, and choose and order them."
+msgstr "Escolha se e onde os reels ReelsWP são apresentados nesta página de produto, e selecione-os e ordene-os."
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce Inactive"
+msgstr "WC inativo"
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce is not active."
+msgstr "O WooCommerce não está ativo."
+
+#: src/pages/Settings.tsx
+msgid "Please install and activate WooCommerce to enable product page reels."
+msgstr "Por favor, instale e ative o WooCommerce para ativar os Reels na página de produto."

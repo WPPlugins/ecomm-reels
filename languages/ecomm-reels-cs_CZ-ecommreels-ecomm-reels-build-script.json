@@ -1,0 +1,1090 @@
+{
+  "translation-revision-date": "2026-03-12 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "cs_CZ",
+        "plural-forms": "nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;"
+      },
+      "%d reels deleted successfully!": [
+        "%d reelů bylo úspěšně smazáno!"
+      ],
+      "%d reels failed to delete.": [
+        "%d reelů se nepodařilo smazat."
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "%d videí se nemusí spolehlivě přehrávat v Safari na iOS/macOS. Doporučený formát: MP4 (H.264/AAC)."
+      ],
+      "Action": [
+        "Akce"
+      ],
+      "Add": [
+        "Přidat"
+      ],
+      "Active": [
+        "Aktivní"
+      ],
+      "Add Custom Link": [
+        "Přidat vlastní odkaz"
+      ],
+      "Custom Videos": [
+        "Vlastní videa"
+      ],
+      "Add Another": [
+        "Přidat další"
+      ],
+      "Add Hosted Videos": [
+        "Přidat hostovaná videa"
+      ],
+      "Add Reel": [
+        "Přidat reel"
+      ],
+      "Add Videos": [
+        "Přidat videa"
+      ],
+      "Add Vimeo Videos": [
+        "Přidat videa z Vimea"
+      ],
+      "Tag Products": [
+        "Označit produkty"
+      ],
+      "All Reels": [
+        "Všechny reely"
+      ],
+      "All Widgets": [
+        "Všechny widgety"
+      ],
+      "All reels": [
+        "Všechna reels"
+      ],
+      "Autoplay": [
+        "Automatické přehrávání"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "Opravdu chcete odebrat %d reelů?"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "Opravdu chcete odebrat tento reel?"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "Opravdu chcete odebrat tento soubor?"
+      ],
+      "Attached videos": [
+        "Připojená videa"
+      ],
+      "A valid url is required!": [
+        "Je vyžadována platná URL!"
+      ],
+      "Back": [
+        "Zpět"
+      ],
+      "Border Color": [
+        "Barva ohraničení"
+      ],
+      "Border Radius": [
+        "Poloměr zaoblení"
+      ],
+      "Border Width": [
+        "Šířka ohraničení"
+      ],
+      "Breadcrumb": [
+        "Drobečková navigace"
+      ],
+      "Button Text": [
+        "Text tlačítka"
+      ],
+      "Button text is required!": [
+        "Text tlačítka je povinný!"
+      ],
+      "Campaign Name": [
+        "Název kampaně"
+      ],
+      "Campaign name is required!": [
+        "Název kampaně je povinný!"
+      ],
+      "Choose from Media": [
+        "Vybrat z médií"
+      ],
+      "Choose reels to attach in this widget": [
+        "Vyberte reels k připojení k tomuto widgetu"
+      ],
+      "Circle": [
+        "Kruh"
+      ],
+      "Classic": [
+        "Klasický"
+      ],
+      "Click here to upload videos": [
+        "Kliknutím sem nahrajete videa"
+      ],
+      "Click to add this reel": [
+        "Kliknutím přidáte tento reel"
+      ],
+      "Click or Drag and drop files here": [
+        "Klikněte nebo sem přetáhněte soubory"
+      ],
+      "Clear": [
+        "Vymazat"
+      ],
+      "Close preview": [
+        "Zavřít náhled"
+      ],
+      "Close dialog": [
+        "Zavřít dialog"
+      ],
+      "Close upload source picker": [
+        "Zavřít výběr zdroje nahrávání"
+      ],
+      "Copied!": [
+        "Zkopírováno!"
+      ],
+      "Copy": [
+        "Kopírovat"
+      ],
+      "Create Widget": [
+        "Vytvořit widget"
+      ],
+      "Group created successfully!": [
+        "Skupina byla úspěšně vytvořena!"
+      ],
+      "Reel deleted successfully!": [
+        "Reel byl úspěšně smazán!"
+      ],
+      "Invalid product.": [
+        "Neplatný produkt."
+      ],
+      "Product added to cart!": [
+        "Produkt byl přidán do košíku!"
+      ],
+      "Failed to add to cart: %s": [
+        "Nepodařilo se přidat do košíku: %s"
+      ],
+      "Failed to add to cart. Please try again.": [
+        "Nepodařilo se přidat do košíku. Zkuste to prosím znovu."
+      ],
+      "Changes saved successfully!": [
+        "Změny byly úspěšně uloženy!"
+      ],
+      "Group deleted successfully!": [
+        "Skupina byla úspěšně smazána!"
+      ],
+      "Failed to delete group.": [
+        "Skupinu se nepodařilo smazat."
+      ],
+      "Story updated successfully!": [
+        "Příběh byl úspěšně aktualizován!"
+      ],
+      "Story created successfully!": [
+        "Příběh byl úspěšně vytvořen!"
+      ],
+      "Please enter valid numbers.": [
+        "Zadejte platná čísla."
+      ],
+      "Settings updated successfully.": [
+        "Nastavení bylo úspěšně aktualizováno."
+      ],
+      "useVideoPlayer must be used inside PublicStoryContext": [
+        "useVideoPlayer musí být použit uvnitř PublicStoryContext"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "Vytvářejte nekonečné, automaticky posouvané video playlisty pomocí šablony rozvržení Marquee pro nepřetržité zapojení!"
+      ],
+      "Customization": [
+        "Přizpůsobení"
+      ],
+      "Customize title appearance": [
+        "Přizpůsobit vzhled názvu"
+      ],
+      "Customize your widget however you like": [
+        "Přizpůsobte si widget podle svých představ"
+      ],
+      "custom-class": [
+        "vlastni-trida"
+      ],
+      "Custom class": [
+        "Vlastní třída"
+      ],
+      "Dashboard": [
+        "Nástěnka"
+      ],
+      "Delete Group": [
+        "Smazat skupinu"
+      ],
+      "Delete": [
+        "Smazat"
+      ],
+      "Delete Selected": [
+        "Smazat vybrané"
+      ],
+      "Disable Preview": [
+        "Zakázat náhled"
+      ],
+      "Documentation": [
+        "Dokumentace"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "Zobrazte reely ve vrstveném rozvržení pro interaktivní a nakupovatelný video zážitek!"
+      ],
+      "Edit Reel": [
+        "Upravit reel"
+      ],
+      "Edit Story": [
+        "Upravit reel"
+      ],
+      "Enter group title": [
+        "Zadejte název skupiny"
+      ],
+      "Enter reel title": [
+        "Zadejte název reelu"
+      ],
+      "e.g Buy Now": [
+        "např. Koupit nyní"
+      ],
+      "e.g https://example.com": [
+        "např. https://example.com"
+      ],
+      "e.g Summer sale": [
+        "např. Letní výprodej"
+      ],
+      "Widget Name": [
+        "Název widgetu"
+      ],
+      "Group": [
+        "Skupina"
+      ],
+      "Gap": [
+        "Mezera"
+      ],
+      "Hover Effect": [
+        "Efekt při najetí"
+      ],
+      "Horizontal": [
+        "Horizontální"
+      ],
+      "Hosted Videos": [
+        "Hostovaná videa"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "Přidejte videa hostovaná na externím úložišti nebo CDN pouhým zadáním URL videa a umožněte rychlé a flexibilní přehrávání ve svých reelech."
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "Určete, zda se mají zobrazovat hodnocení produktů, abyste mohli udržet reely čisté nebo zvýraznit zpětnou vazbu zákazníků."
+      ],
+      "Drag to Sort": [
+        "Přetáhněte pro seřazení"
+      ],
+      "Enable": [
+        "Povolit"
+      ],
+      "Play on Hover": [
+        "Přehrát při najetí"
+      ],
+      "Inside": [
+        "Uvnitř"
+      ],
+      "Outside": [
+        "Vně"
+      ],
+      "Drop files here...": [
+        "Přetáhněte soubory sem..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "Povolte automatické přehrávání videí u produktů a na stránkách, abyste okamžitě upoutali pozornost uživatelů!"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "Snadno přeuspořádejte své nejvýkonnější reely, aby obsah zůstal svěží a ve správném pořadí!"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "Skryjte počty zhlédnutí, odstraňte rušivé prvky a nabídněte čistší, soustředěnější vizuální zážitek!"
+      ],
+      "Layout": [
+        "Rozvržení"
+      ],
+      "Left": [
+        "Vlevo"
+      ],
+      "Right": [
+        "Vpravo"
+      ],
+      "Initial Page Load": [
+        "Počáteční načtení stránky"
+      ],
+      "After Some Time": [
+        "Po uplynutí času"
+      ],
+      "After Scrolling Distance": [
+        "Po posunutí stránky"
+      ],
+      "Manage Widget": [
+        "Spravovat widget"
+      ],
+      "Media library is not available.": [
+        "Knihovna médií není dostupná."
+      ],
+      "Modern": [
+        "Moderní"
+      ],
+      "Multiple Videos": [
+        "Více videí"
+      ],
+      "Multiple Links": [
+        "Více odkazů"
+      ],
+      "No preview available": [
+        "Náhled není k dispozici"
+      ],
+      "No reels are available to add.": [
+        "Nejsou k dispozici žádná reels k přidání."
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "Do tohoto widgetu zatím nebyly přidány žádné reely. Začněte výběrem některých ze seznamu vlevo."
+      ],
+      "No reels available for preview.": [
+        "K náhledu nejsou k dispozici žádná reels."
+      ],
+      "No Stats available for this group": [
+        "Pro tuto skupinu nejsou k dispozici žádné statistiky"
+      ],
+      "No": [
+        "Ne"
+      ],
+      "No Video": [
+        "Žádné video"
+      ],
+      "No.": [
+        "Č."
+      ],
+      "None": [
+        "Žádný"
+      ],
+      "Ok": [
+        "OK"
+      ],
+      "Open in new tab": [
+        "Otevřít na nové kartě"
+      ],
+      "Overlay": [
+        "Překrytí"
+      ],
+      "Only Title": [
+        "Pouze název"
+      ],
+      "Play with Sound": [
+        "Přehrávat se zvukem"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "Ve výchozím nastavení přehrávat náhled se zvukem. Návštěvníci mohou zvuk během sledování kdykoli ztlumit nebo zapnout."
+      ],
+      "Product thumbnail": [
+        "Miniatura produktu"
+      ],
+      "Product": [
+        "Produkt"
+      ],
+      "Products": [
+        "Produkty"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Preview": [
+        "Náhled"
+      ],
+      "Preview Reel": [
+        "Náhled reelu"
+      ],
+      "Rectangle": [
+        "Obdélník"
+      ],
+      "View Limit": [
+        "Limit zobrazení"
+      ],
+      "Rate Us": [
+        "Ohodnoťte nás"
+      ],
+      "Reels": [
+        "Reely"
+      ],
+      "View Count Settings": [
+        "Nastavení počtu zhlédnutí"
+      ],
+      "Link": [
+        "Odkaz"
+      ],
+      "Links": [
+        "Odkazy"
+      ],
+      "Reel preview": [
+        "Náhled reel"
+      ],
+      "Reel Widgets": [
+        "Widgety reelů"
+      ],
+      "Remove Reel": [
+        "Odebrat reel"
+      ],
+      "Remove Story": [
+        "Odebrat reel"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "vizuální ukázka toho, jak se náhled zobrazí koncovým uživatelům."
+      ],
+      "Save": [
+        "Uložit"
+      ],
+      "Search products...": [
+        "Hledat produkty..."
+      ],
+      "Search reels...": [
+        "Hledat reels..."
+      ],
+      "Search widgets...": [
+        "Hledat widgety..."
+      ],
+      "Size": [
+        "Velikost"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "Předveďte reely ve vyskakovacím zobrazení, upoutejte pozornost a nabídněte pohlcující video zážitek kdekoli na webu!"
+      ],
+      "Shape": [
+        "Tvar"
+      ],
+      "Play Icon Size": [
+        "Velikost ikony přehrávání"
+      ],
+      "Position": [
+        "Pozice"
+      ],
+      "Loop": [
+        "Smyčka"
+      ],
+      "Title Color": [
+        "Barva názvu"
+      ],
+      "Font size": [
+        "Velikost písma"
+      ],
+      "Show Popup": [
+        "Zobrazit vyskakovací okno"
+      ],
+      "Delay (seconds)": [
+        "Zpoždění (sekundy)"
+      ],
+      "Scroll (%)": [
+        "Posun (%)"
+      ],
+      "Hover effect": [
+        "Efekt při najetí"
+      ],
+      "Reel #%d": [
+        "Reel #%d"
+      ],
+      "No media": [
+        "Žádná média"
+      ],
+      "Align Left": [
+        "Zarovnat vlevo"
+      ],
+      "Align Center": [
+        "Zarovnat na střed"
+      ],
+      "Align Right": [
+        "Zarovnat vpravo"
+      ],
+      "Hidden": [
+        "Skryté"
+      ],
+      "Alignment": [
+        "Zarovnání"
+      ],
+      "Column Gap": [
+        "Mezera mezi sloupci"
+      ],
+      "Vimeo preview": [
+        "Náhled Vimeo"
+      ],
+      "Show Add to Cart": [
+        "Zobrazit Přidat do košíku"
+      ],
+      "Show Play Button": [
+        "Zobrazit tlačítko přehrávání"
+      ],
+      "Show Ratings": [
+        "Zobrazit hodnocení"
+      ],
+      "Show Views": [
+        "Zobrazit zhlédnutí"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "Zobrazte u označeného produktu jasné tlačítko Přidat do košíku, podpořte rychlé nákupy a zvyšte konverze."
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "Odemkněte možnost přidat více vlastních odkazů a plynule přesměrovat uživatele z videí na vaše stránky!"
+      ],
+      "Select image or video files": [
+        "Vyberte soubory obrázků nebo videí"
+      ],
+      "Select Products": [
+        "Vybrat produkty"
+      ],
+      "Select video": [
+        "Vybrat video"
+      ],
+      "Select videos": [
+        "Vybrat videa"
+      ],
+      "Select all": [
+        "Vybrat vše"
+      ],
+      "Settings": [
+        "Nastavení"
+      ],
+      "Short Code": [
+        "Shortcode"
+      ],
+      "Side Panel": [
+        "Boční panel"
+      ],
+      "Something went wrong. Please try again later!": [
+        "Něco se pokazilo. Zkuste to prosím později!"
+      ],
+      "Something went wrong. Try again later!": [
+        "Něco se pokazilo. Zkuste to prosím později!"
+      ],
+      "Something went wrong. Please try again.": [
+        "Něco se pokazilo. Zkuste to prosím znovu."
+      ],
+      "Statistics": [
+        "Statistiky"
+      ],
+      "Story Title": [
+        "Název příběhu"
+      ],
+      "Click": [
+        "Kliknutí"
+      ],
+      "Styles": [
+        "Styly"
+      ],
+      "This is simply a": [
+        "Toto je pouze"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "Vypněte náhledy pro čistší vzhled a soustředěnější prohlížení!"
+      ],
+      "Template": [
+        "Šablona"
+      ],
+      "These reels will be shown in this reel widget": [
+        "Tato reels se zobrazí v tomto widgetu"
+      ],
+      "Thumbnail": [
+        "Miniatura"
+      ],
+      "Time Interval (minutes)": [
+        "Časový interval (minuty)"
+      ],
+      "Total View": [
+        "Celkový počet zhlédnutí"
+      ],
+      "Unable to load settings. Please try again.": [
+        "Nastavení se nepodařilo načíst. Zkuste to prosím znovu."
+      ],
+      "Update Reel": [
+        "Aktualizovat reel"
+      ],
+      "Update Stories": [
+        "Aktualizovat příběhy"
+      ],
+      "Upload": [
+        "Nahrát"
+      ],
+      "Upload image": [
+        "Nahrát obrázek"
+      ],
+      "Upload video": [
+        "Nahrát video"
+      ],
+      "Upload another video": [
+        "Nahrát další video"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "Nahrajte z knihovny médií nebo vložte odkazy na Vimeo."
+      ],
+      "Upload videos": [
+        "Nahrát videa"
+      ],
+      "Upgrade to Pro": [
+        "Upgradovat na Pro"
+      ],
+      "Url": [
+        "URL"
+      ],
+      "Add to cart": [
+        "Přidat do košíku"
+      ],
+      "Adding...": [
+        "Přidávání..."
+      ],
+      "View cart": [
+        "Zobrazit košík"
+      ],
+      "Use this file": [
+        "Použít tento soubor"
+      ],
+      "Vertical": [
+        "Vertikální"
+      ],
+      "marquee": [
+        "marquee"
+      ],
+      "carousel": [
+        "karusel"
+      ],
+      "grid": [
+        "mřížka"
+      ],
+      "popup": [
+        "popup"
+      ],
+      "stacked": [
+        "vrstvené"
+      ],
+      "zoom in": [
+        "Přiblížit"
+      ],
+      "zoom out": [
+        "Oddálit"
+      ],
+      "Vimeo Videos": [
+        "Videa z Vimea"
+      ],
+      "Vimeo thumbnail preview": [
+        "Náhled miniatury Vimea"
+      ],
+      "Vimeo video preview": [
+        "Náhled videa z Vimea"
+      ],
+      "Vimeo video": [
+        "Video z Vimea"
+      ],
+      "Invalid Vimeo URL": [
+        "Neplatná URL Vimea"
+      ],
+      "Invalid Vimeo video": [
+        "Neplatné video Vimeo"
+      ],
+      "Play video": [
+        "Přehrát video"
+      ],
+      "Pause video": [
+        "Pozastavit video"
+      ],
+      "No products are available to add.": [
+        "Nejsou k dispozici žádné produkty k přidání."
+      ],
+      "Product #%d": [
+        "Produkt #%d"
+      ],
+      "No file selected.": [
+        "Není vybrán žádný soubor."
+      ],
+      "Please add valid video URLs.": [
+        "Přidejte prosím platné URL videí."
+      ],
+      "Please add valid Vimeo video URLs.": [
+        "Přidejte prosím platné URL videí z Vimea."
+      ],
+      "Custom Video URL": [
+        "Vlastní URL videa"
+      ],
+      "Custom Video URLs": [
+        "Vlastní URL videí"
+      ],
+      "For smooth playback across all browsers, use MP4 video URLs.": [
+        "Pro plynulé přehrávání ve všech prohlížečích používejte URL videí MP4."
+      ],
+      "Video URL %d": [
+        "URL videa %d"
+      ],
+      "https://example.com/my-custom-video-url.mp4": [
+        "https://example.com/my-custom-video-url.mp4"
+      ],
+      "https://vimeo.com/123456789": [
+        "https://vimeo.com/123456789"
+      ],
+      "Remove Hosted URL %d": [
+        "Odebrat hostovanou URL %d"
+      ],
+      "Remove Vimeo URL %d": [
+        "Odebrat URL Vimea %d"
+      ],
+      "Enter a valid video URL.": [
+        "Zadejte platnou URL videa."
+      ],
+      "Enter a valid Vimeo video URL.": [
+        "Zadejte platnou URL videa z Vimea."
+      ],
+      "Continue": [
+        "Pokračovat"
+      ],
+      "Add Vimeo video links": [
+        "Přidat odkazy na videa z Vimea"
+      ],
+      "Yes": [
+        "Ano"
+      ],
+      "You did not create any reel group yet!": [
+        "Zatím jste nevytvořili žádnou skupinu reelů!"
+      ],
+      "You did not have any reel yet.": [
+        "Zatím nemáte žádný reel."
+      ],
+      "You did not select any product!": [
+        "Nevybrali jste žádný produkt!"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "Máte neuložené změny. Chcete opustit tuto stránku bez uložení?"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "Nabídněte mobilní zážitek s vertikálně posouvanými reely ve widgetu pro lepší zapojení a nekonečné posouvání!"
+      ],
+      "Slide Direction": [
+        "Směr posunu"
+      ],
+      "Appearance": [
+        "Vzhled"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "Dodejte produktové kartě reelu elegantní, moderní vzhled, který působí svěže, čistě a vizuálně poutavě."
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "Dodejte produktové kartě reelu nadčasový, klasický vzhled, který působí povědomě, jednoduše a snadno rozpoznatelně."
+      ],
+      "Add YouTube Shorts links": [
+        "Přidat odkazy na YouTube Shorts"
+      ],
+      "Youtube Shorts URL": [
+        "URL YouTube Shorts"
+      ],
+      "Add YouTube Shorts": [
+        "Přidat YouTube Shorts"
+      ],
+      "Youtube Shorts": [
+        "YouTube Shorts"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "Snadno integrujte YouTube Shorts zadáním URL videa, umožněte plynulé přehrávání ve svých reelech a zvyšte zapojení pomocí krátkého video obsahu."
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "Opravdu chcete smazat tento widget?"
+      ],
+      "View Count Rate Limiting": [
+        "Limit zobrazení"
+      ],
+      "Out-of-Stock Visibility": [
+        "Viditelnost skladu"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "Nastavení se nepodařilo načíst. Obnovte stránku a zkuste to znovu."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "Zabraňte zkreslování statistik omezením frekvence započítávání zhlédnutí videa na uživatele."
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "Maximální povolený počet zhlédnutí před zahájením prodlevy."
+      ],
+      "views": [
+        "zobrazení"
+      ],
+      "Time Interval": [
+        "Časový interval"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "Doba čekání před započtením dalšího zhlédnutí od stejného uživatele."
+      ],
+      "minutes": [
+        "minut"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "Automaticky skryjte video reely, jakmile se označené produkty vyprodají, nebo zobrazte vyprodané položky s neaktivním tlačítkem."
+      ],
+      "Duplicate Widget": [
+        "Duplikovat widget"
+      ],
+      "Export Widget": [
+        "Exportovat widget"
+      ],
+      "Import Widget": [
+        "Importovat widget"
+      ],
+      "Delete Widget": [
+        "Smazat widget"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "Opravdu chcete tento widget smazat?"
+      ],
+      "Are you sure you want to delete this item?": [
+        "Opravdu chcete tuto položku smazat?"
+      ],
+      "Widget deleted successfully!": [
+        "Widget byl úspěšně smazán!"
+      ],
+      "Failed to delete widget.": [
+        "Smazání widgetu se nezdařilo."
+      ],
+      "Group duplicated successfully!": [
+        "Skupina byla úspěšně duplikována!"
+      ],
+      "Failed to duplicate group.": [
+        "Duplikace skupiny se nezdařila."
+      ],
+      "Widget exported successfully!": [
+        "Widget byl úspěšně exportován!"
+      ],
+      "Failed to export widget.": [
+        "Export widgetu se nezdařil."
+      ],
+      "Widget imported successfully!": [
+        "Widget byl úspěšně importován!"
+      ],
+      "Failed to import widget.": [
+        "Import widgetu se nezdařil."
+      ],
+      "Import Reel Widget": [
+        "Importovat Reel widget"
+      ],
+      "Choose a JSON file or drag it here": [
+        "Vyberte soubor JSON nebo jej přetáhněte sem"
+      ],
+      "Exported from ReelsWP Pro": [
+        "Exportováno z ReelsWP Pro"
+      ],
+      "Please upload a valid .json file.": [
+        "Nahrajte platný soubor .json."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "Neplatný formát souboru. Toto není platný export widgetu ReelsWP Pro."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "Neshoda verzí: Soubor byl exportován z ReelsWP Pro v%1$s, ale tento web používá v%2$s. Aktualizujte ReelsWP Pro na nejnovější verzi na obou webech."
+      ],
+      "Change File": [
+        "Změnit soubor"
+      ],
+      "reel": [
+        "reel"
+      ],
+      "reels": [
+        "reels"
+      ],
+      "Ready to import.": [
+        "Připraveno k importu."
+      ],
+      "Update Media Domain": [
+        "Aktualizovat doménu médií"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "Nahradit zdrojovou doménu pro vlastní hostovaná videa a miniatury"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "Zdrojová doména (např. https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "Cílová doména (např. https://newsite.com)"
+      ],
+      "Update All": [
+        "Aktualizovat vše"
+      ],
+      "Updated %d media URL(s).": [
+        "Aktualizováno %d mediálních adres URL."
+      ],
+      "Review Media URLs": [
+        "Zkontrolovat adresy URL médií"
+      ],
+      "Video URL": [
+        "URL videa"
+      ],
+      "Thumbnail URL": [
+        "URL miniatury"
+      ],
+      "Cancel": [
+        "Zrušit"
+      ],
+      "Importing...": [
+        "Importování..."
+      ],
+      "Please enter valid domains.": [
+        "Zadejte platné domény."
+      ],
+      "No widget data to import.": [
+        "Žádná data widgetu k importu."
+      ],
+      "Failed to read JSON file.": [
+        "Čtení souboru JSON se nezdařilo."
+      ],
+      "Error reading file from disk.": [
+        "Chyba při čtení souboru z disku."
+      ],
+      "Untitled Reel": [
+        "Reel bez názvu"
+      ],
+      "Visual Effects": [
+        "Vizuální efekty"
+      ],
+      "Advanced Options": [
+        "Pokročilé možnosti"
+      ],
+      "Carousel": [
+        "Kolotoč"
+      ],
+      "Grid": [
+        "Mřížka"
+      ],
+      "Marquee": [
+        "Marquee"
+      ],
+      "Stacked": [
+        "Skládané"
+      ],
+      "Popup": [
+        "Vyskakovací okno"
+      ],
+      "Enable Dragging": [
+        "Povolit přetahování"
+      ],
+      "Infinite Loop": [
+        "Nekonečná smyčka"
+      ],
+      "Interval (sec)": [
+        "Interval (s)"
+      ],
+      "Grayscale Side Cards": [
+        "Boční karty ve stupních šedi"
+      ],
+      "Reel Title": [
+        "Název reel"
+      ],
+      "Lazy Load Videos": [
+        "Líné načítání videí"
+      ],
+      "Background Color": [
+        "Barva pozadí"
+      ],
+      "Stacked Buttons": [
+        "Tlačítka skládaného zobrazení"
+      ],
+      "Carousel Buttons": [
+        "Tlačítka kolotoče"
+      ],
+      "Button Colors": [
+        "Barvy tlačítek"
+      ],
+      "Normal": [
+        "Normální"
+      ],
+      "Hover": [
+        "Při najetí"
+      ],
+      "Background": [
+        "Pozadí"
+      ],
+      "Icon Color": [
+        "Barva ikony"
+      ],
+      "View Count Colors": [
+        "Barvy počítadla zhlédnutí"
+      ],
+      "Text & Icon Color": [
+        "Barva textu a ikony"
+      ],
+      "Button Shape": [
+        "Tvar tlačítka"
+      ],
+      "Disable": [
+        "Zakázat"
+      ],
+      "YouTube preview": [
+        "Náhled YouTube"
+      ],
+      "Invalid YouTube video": [
+        "Neplatné video YouTube"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "K tomuto widgetu zatím nebyla přidána žádná reels. Začněte výběrem ze seznamu."
+      ],
+      "Use Global Setting (Default)": [
+        "Použít globální nastavení (výchozí)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "Vždy skrýt vyprodané"
+      ],
+      "Never Hide Out-of-Stock": [
+        "Nikdy neskrývat vyprodané"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "Obchod: Reels s vyprodanými položkami jsou skryta"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "Obchod: Karty vyprodaných produktů jsou z reels skryty"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "Obchod: Karty skryty, pokud je některá položka vyprodaná"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "Obchod: Vyprodané položky zobrazují neaktivní tlačítko"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "Obchod: Všechna reels viditelná, vyprodané karty skryté"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "Obchod: Všechna reels viditelná, karty skryty při vyprodání"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "Obchod: Všechna reels viditelná, vyprodané položky mají neaktivní tlačítko"
+      ],
+      "Product Page Reels": [
+        "Reels na stránce produktu"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "Výchozí nastavení zobrazení pro reels propojené s produkty WooCommerce. Jednotlivé produkty mohou tato výchozí nastavení přepsat."
+      ],
+      "Show reels on product pages": [
+        "Zobrazovat reels na stránkách produktů"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "Ve výchozím nastavení automaticky zobrazovat propojené reels na stránkách produktů WooCommerce."
+      ],
+      "Select position": [
+        "Vybrat pozici"
+      ],
+      "Under the product images": [
+        "Pod obrázky produktu"
+      ],
+      "Under the Add to cart button": [
+        "Pod tlačítkem Přidat do košíku"
+      ],
+      "Playback": [
+        "Přehrávání"
+      ],
+      "Select playback": [
+        "Vybrat přehrávání"
+      ],
+      "Tap to play": [
+        "Klepnutím přehrajete"
+      ],
+      "WooCommerce Inactive": [
+        "WC není aktivní"
+      ],
+      "WooCommerce is not active.": [
+        "WooCommerce není aktivní."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "Nainstalujte a aktivujte WooCommerce, abyste povolili Reels na stránce produktu."
+      ]
+    }
+  }
+}

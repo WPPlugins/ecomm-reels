@@ -1,0 +1,1090 @@
+{
+  "translation-revision-date": "2026-04-18 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "fa_IR",
+        "plural-forms": "nplurals=2; plural=n > 1;"
+      },
+      "%d reels deleted successfully!": [
+        "%d ریل با موفقیت حذف شد!"
+      ],
+      "%d reels failed to delete.": [
+        "حذف %d ریل ناموفق بود."
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "ممکن است %d ویدیو در Safari سیستم‌های iOS/macOS به‌درستی پخش نشود. فرمت پیشنهادی: MP4 (H.264/AAC)."
+      ],
+      "Action": [
+        "عملیات"
+      ],
+      "Add": [
+        "افزودن"
+      ],
+      "Active": [
+        "فعال"
+      ],
+      "Add Custom Link": [
+        "افزودن لینک سفارشی"
+      ],
+      "Custom Videos": [
+        "ویدیوهای سفارشی"
+      ],
+      "Add Another": [
+        "افزودن مورد دیگر"
+      ],
+      "Add Hosted Videos": [
+        "افزودن ویدیوهای میزبانی‌شده"
+      ],
+      "Add Reel": [
+        "افزودن ریل"
+      ],
+      "Add Videos": [
+        "افزودن ویدیوها"
+      ],
+      "Add Vimeo Videos": [
+        "افزودن ویدیوهای Vimeo"
+      ],
+      "Tag Products": [
+        "برچسب‌گذاری محصولات"
+      ],
+      "All Reels": [
+        "همه ریل‌ها"
+      ],
+      "All Widgets": [
+        "همه ویجت‌ها"
+      ],
+      "All reels": [
+        "همه ریلزها"
+      ],
+      "Autoplay": [
+        "پخش خودکار"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "آیا مطمئن هستید که می‌خواهید %d ریل را حذف کنید؟"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "آیا مطمئن هستید که می‌خواهید این ریل را حذف کنید؟"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "آیا مطمئن هستید که می‌خواهید این فایل را حذف کنید؟"
+      ],
+      "Attached videos": [
+        "ویدیوهای متصل‌شده"
+      ],
+      "A valid url is required!": [
+        "یک URL معتبر الزامی است!"
+      ],
+      "Back": [
+        "بازگشت"
+      ],
+      "Border Color": [
+        "رنگ حاشیه"
+      ],
+      "Border Radius": [
+        "شعاع حاشیه"
+      ],
+      "Border Width": [
+        "عرض حاشیه"
+      ],
+      "Breadcrumb": [
+        "مسیر راهبری"
+      ],
+      "Button Text": [
+        "متن دکمه"
+      ],
+      "Button text is required!": [
+        "متن دکمه الزامی است!"
+      ],
+      "Campaign Name": [
+        "نام کمپین"
+      ],
+      "Campaign name is required!": [
+        "نام کمپین الزامی است!"
+      ],
+      "Choose from Media": [
+        "انتخاب از رسانه"
+      ],
+      "Choose reels to attach in this widget": [
+        "ریلزها را برای اتصال به این ابزارک انتخاب کنید"
+      ],
+      "Circle": [
+        "دایره"
+      ],
+      "Classic": [
+        "کلاسیک"
+      ],
+      "Click here to upload videos": [
+        "برای بارگذاری ویدیوها اینجا کلیک کنید"
+      ],
+      "Click to add this reel": [
+        "برای افزودن این ریلز کلیک کنید"
+      ],
+      "Click or Drag and drop files here": [
+        "برای انتخاب کلیک کنید یا فایل‌ها را اینجا بکشید و رها کنید"
+      ],
+      "Clear": [
+        "پاک کردن"
+      ],
+      "Close preview": [
+        "بستن پیش‌نمایش"
+      ],
+      "Close dialog": [
+        "بستن پنجره"
+      ],
+      "Close upload source picker": [
+        "بستن انتخاب‌گر منبع بارگذاری"
+      ],
+      "Copied!": [
+        "کپی شد!"
+      ],
+      "Copy": [
+        "کپی"
+      ],
+      "Create Widget": [
+        "ایجاد ویجت"
+      ],
+      "Group created successfully!": [
+        "گروه با موفقیت ایجاد شد!"
+      ],
+      "Reel deleted successfully!": [
+        "ریل با موفقیت حذف شد!"
+      ],
+      "Invalid product.": [
+        "محصول نامعتبر است."
+      ],
+      "Product added to cart!": [
+        "محصول به سبد خرید اضافه شد!"
+      ],
+      "Failed to add to cart: %s": [
+        "افزودن به سبد خرید ناموفق بود: %s"
+      ],
+      "Failed to add to cart. Please try again.": [
+        "افزودن به سبد خرید ناموفق بود. لطفا دوباره تلاش کنید."
+      ],
+      "Changes saved successfully!": [
+        "تغییرات با موفقیت ذخیره شد!"
+      ],
+      "Group deleted successfully!": [
+        "گروه با موفقیت حذف شد!"
+      ],
+      "Failed to delete group.": [
+        "حذف گروه ناموفق بود."
+      ],
+      "Story updated successfully!": [
+        "استوری با موفقیت به‌روزرسانی شد!"
+      ],
+      "Story created successfully!": [
+        "استوری با موفقیت ایجاد شد!"
+      ],
+      "Please enter valid numbers.": [
+        "لطفاً اعداد معتبر وارد کنید."
+      ],
+      "Settings updated successfully.": [
+        "تنظیمات با موفقیت به‌روزرسانی شد."
+      ],
+      "useVideoPlayer must be used inside PublicStoryContext": [
+        "useVideoPlayer باید داخل PublicStoryContext استفاده شود"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "با قالب چیدمان Marquee فهرست‌های ویدیویی بی‌پایان و اسکرول خودکار بسازید تا تعامل مداوم ایجاد شود!"
+      ],
+      "Customization": [
+        "شخصی‌سازی"
+      ],
+      "Customize title appearance": [
+        "شخصی‌سازی ظاهر عنوان"
+      ],
+      "Customize your widget however you like": [
+        "ابزارک خود را به دلخواه شخصی‌سازی کنید"
+      ],
+      "custom-class": [
+        "custom-class"
+      ],
+      "Custom class": [
+        "کلاس سفارشی"
+      ],
+      "Dashboard": [
+        "پیشخوان"
+      ],
+      "Delete Group": [
+        "حذف گروه"
+      ],
+      "Delete": [
+        "حذف"
+      ],
+      "Delete Selected": [
+        "حذف موارد انتخاب‌شده"
+      ],
+      "Disable Preview": [
+        "غیرفعال‌سازی پیش‌نمایش"
+      ],
+      "Documentation": [
+        "مستندات"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "ریل‌ها را در یک چیدمان پشته‌ای نمایش دهید تا تجربه‌ای تعاملی و قابل خرید از ویدیو ایجاد شود!"
+      ],
+      "Edit Reel": [
+        "ویرایش ریل"
+      ],
+      "Edit Story": [
+        "ویرایش ریلز"
+      ],
+      "Enter group title": [
+        "عنوان گروه را وارد کنید"
+      ],
+      "Enter reel title": [
+        "عنوان ریل را وارد کنید"
+      ],
+      "e.g Buy Now": [
+        "مثلا اکنون بخرید"
+      ],
+      "e.g https://example.com": [
+        "مثلا https://example.com"
+      ],
+      "e.g Summer sale": [
+        "مثلا فروش تابستانی"
+      ],
+      "Widget Name": [
+        "نام ابزارک"
+      ],
+      "Group": [
+        "گروه"
+      ],
+      "Gap": [
+        "فاصله"
+      ],
+      "Hover Effect": [
+        "جلوه هاور"
+      ],
+      "Horizontal": [
+        "افقی"
+      ],
+      "Hosted Videos": [
+        "ویدیوهای میزبانی‌شده"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "با وارد کردن URL ویدیو، ویدیوهای میزبانی‌شده روی فضای ذخیره‌سازی خارجی یا CDN را اضافه کنید تا پخشی سریع و منعطف در ریل‌های شما فراهم شود."
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "نمایش یا عدم نمایش امتیاز محصولات را کنترل کنید تا بتوانید ریل‌ها را ساده نگه دارید یا بازخورد مشتریان را برجسته کنید."
+      ],
+      "Drag to Sort": [
+        "برای مرتب‌سازی بکشید"
+      ],
+      "Enable": [
+        "فعال"
+      ],
+      "Play on Hover": [
+        "پخش هنگام هاور"
+      ],
+      "Inside": [
+        "داخل"
+      ],
+      "Outside": [
+        "خارج"
+      ],
+      "Drop files here...": [
+        "فایل‌ها را اینجا رها کنید..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "پخش خودکار ویدیوها را در محصولات و صفحات خود فعال کنید تا بلافاصله توجه کاربران جلب شود!"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "به‌سادگی بهترین ریل‌های خود را دوباره مرتب کنید تا محتوای شما تازه و در ترتیب مناسب باقی بماند!"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "برای حذف عوامل مزاحم، تعداد بازدید را پنهان کنید و تجربه‌ای بصری تمیزتر و متمرکزتر ارائه دهید!"
+      ],
+      "Layout": [
+        "طرح‌بندی"
+      ],
+      "Left": [
+        "چپ"
+      ],
+      "Right": [
+        "راست"
+      ],
+      "Initial Page Load": [
+        "بارگذاری اولیه صفحه"
+      ],
+      "After Some Time": [
+        "پس از مدتی"
+      ],
+      "After Scrolling Distance": [
+        "پس از اسکرول صفحه"
+      ],
+      "Manage Widget": [
+        "مدیریت ابزارک"
+      ],
+      "Media library is not available.": [
+        "کتابخانه رسانه در دسترس نیست."
+      ],
+      "Modern": [
+        "مدرن"
+      ],
+      "Multiple Videos": [
+        "چند ویدیو"
+      ],
+      "Multiple Links": [
+        "چند لینک"
+      ],
+      "No preview available": [
+        "پیش‌نمایشی موجود نیست"
+      ],
+      "No reels are available to add.": [
+        "هیچ ریلزی برای افزودن در دسترس نیست."
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "هنوز هیچ ریلی به این ویجت اضافه نشده است. برای شروع، چند مورد را از فهرست سمت چپ انتخاب کنید."
+      ],
+      "No reels available for preview.": [
+        "هیچ ریلزی برای پیش‌نمایش موجود نیست."
+      ],
+      "No Stats available for this group": [
+        "هیچ آماری برای این گروه موجود نیست"
+      ],
+      "No": [
+        "خیر"
+      ],
+      "No Video": [
+        "بدون ویدیو"
+      ],
+      "No.": [
+        "شماره"
+      ],
+      "None": [
+        "هیچ‌کدام"
+      ],
+      "Ok": [
+        "تأیید"
+      ],
+      "Open in new tab": [
+        "باز کردن در تب جدید"
+      ],
+      "Overlay": [
+        "همپوشانی"
+      ],
+      "Only Title": [
+        "فقط عنوان"
+      ],
+      "Play with Sound": [
+        "پخش با صدا"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "به‌طور پیش‌فرض پیش‌نمایش با صدا پخش شود. بازدیدکنندگان همچنان می‌توانند هنگام تماشا هر زمان صدا را قطع یا وصل کنند."
+      ],
+      "Product thumbnail": [
+        "بندانگشتی محصول"
+      ],
+      "Product": [
+        "محصول"
+      ],
+      "Products": [
+        "محصولات"
+      ],
+      "PRO": [
+        "حرفه‌ای"
+      ],
+      "Preview": [
+        "پیش‌نمایش"
+      ],
+      "Preview Reel": [
+        "پیش‌نمایش ریل"
+      ],
+      "Rectangle": [
+        "مستطیل"
+      ],
+      "View Limit": [
+        "محدودیت بازدید"
+      ],
+      "Rate Us": [
+        "به ما امتیاز دهید"
+      ],
+      "Reels": [
+        "ریل‌ها"
+      ],
+      "View Count Settings": [
+        "تنظیمات تعداد بازدید"
+      ],
+      "Link": [
+        "لینک"
+      ],
+      "Links": [
+        "لینک‌ها"
+      ],
+      "Reel preview": [
+        "پیش‌نمایش ریلز"
+      ],
+      "Reel Widgets": [
+        "ویجت‌های ریل"
+      ],
+      "Remove Reel": [
+        "حذف ریل"
+      ],
+      "Remove Story": [
+        "حذف ریلز"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "بصری از نحوه نمایش پیش‌نمایش به کاربران نهایی است."
+      ],
+      "Save": [
+        "ذخیره"
+      ],
+      "Search products...": [
+        "جستجوی محصولات..."
+      ],
+      "Search reels...": [
+        "جستجوی ریلزها..."
+      ],
+      "Search widgets...": [
+        "جستجوی ویجت‌ها..."
+      ],
+      "Size": [
+        "اندازه"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "ریل‌ها را در نمای پاپ‌آپ نمایش دهید تا توجه را جلب کرده و تجربه‌ای فراگیر از ویدیو را در هرجای سایت ارائه کنید!"
+      ],
+      "Shape": [
+        "شکل"
+      ],
+      "Play Icon Size": [
+        "اندازه آیکون پخش"
+      ],
+      "Position": [
+        "موقعیت"
+      ],
+      "Loop": [
+        "تکرار"
+      ],
+      "Title Color": [
+        "رنگ عنوان"
+      ],
+      "Font size": [
+        "اندازه قلم"
+      ],
+      "Show Popup": [
+        "نمایش پنجره بازشو"
+      ],
+      "Delay (seconds)": [
+        "تاخیر (ثانیه)"
+      ],
+      "Scroll (%)": [
+        "اسکرول (%)"
+      ],
+      "Hover effect": [
+        "جلوه هاور"
+      ],
+      "Reel #%d": [
+        "ریلز #%d"
+      ],
+      "No media": [
+        "بدون رسانه"
+      ],
+      "Align Left": [
+        "چپ‌چین"
+      ],
+      "Align Center": [
+        "وسط‌چین"
+      ],
+      "Align Right": [
+        "راست‌چین"
+      ],
+      "Hidden": [
+        "مخفی"
+      ],
+      "Alignment": [
+        "تراز"
+      ],
+      "Column Gap": [
+        "فاصله ستون‌ها"
+      ],
+      "Vimeo preview": [
+        "پیش‌نمایش ویمیو"
+      ],
+      "Show Add to Cart": [
+        "نمایش افزودن به سبد"
+      ],
+      "Show Play Button": [
+        "نمایش دکمه پخش"
+      ],
+      "Show Ratings": [
+        "نمایش امتیازها"
+      ],
+      "Show Views": [
+        "نمایش بازدیدها"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "یک دکمه واضح «افزودن به سبد خرید» روی محصول برچسب‌گذاری‌شده نمایش دهید تا خرید سریع‌تر و نرخ تبدیل بیشتر شود."
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "امکان افزودن چندین لینک سفارشی را فعال کنید تا کاربران به‌صورت روان از ویدیوها به صفحات شما هدایت شوند!"
+      ],
+      "Select image or video files": [
+        "فایل‌های تصویر یا ویدیو را انتخاب کنید"
+      ],
+      "Select Products": [
+        "انتخاب محصولات"
+      ],
+      "Select video": [
+        "انتخاب ویدیو"
+      ],
+      "Select videos": [
+        "انتخاب ویدیوها"
+      ],
+      "Select all": [
+        "انتخاب همه"
+      ],
+      "Settings": [
+        "تنظیمات"
+      ],
+      "Short Code": [
+        "شورت‌کد"
+      ],
+      "Side Panel": [
+        "پنل کناری"
+      ],
+      "Something went wrong. Please try again later!": [
+        "مشکلی پیش آمد. لطفا بعدا دوباره تلاش کنید!"
+      ],
+      "Something went wrong. Try again later!": [
+        "مشکلی پیش آمد. لطفاً بعداً دوباره امتحان کنید!"
+      ],
+      "Something went wrong. Please try again.": [
+        "مشکلی پیش آمد. لطفا دوباره تلاش کنید."
+      ],
+      "Statistics": [
+        "آمار"
+      ],
+      "Story Title": [
+        "عنوان استوری"
+      ],
+      "Click": [
+        "کلیک"
+      ],
+      "Styles": [
+        "سبک‌ها"
+      ],
+      "This is simply a": [
+        "این صرفاً یک نمایش"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "برای ظاهری تمیزتر و تجربه مرور متمرکزتر، پیش‌نمایش‌ها را غیرفعال کنید!"
+      ],
+      "Template": [
+        "قالب"
+      ],
+      "These reels will be shown in this reel widget": [
+        "این ریلزها در این ابزارک نمایش داده خواهند شد"
+      ],
+      "Thumbnail": [
+        "بندانگشتی"
+      ],
+      "Time Interval (minutes)": [
+        "بازه زمانی (دقیقه)"
+      ],
+      "Total View": [
+        "مجموع بازدید"
+      ],
+      "Unable to load settings. Please try again.": [
+        "بارگذاری تنظیمات ممکن نیست. لطفا دوباره تلاش کنید."
+      ],
+      "Update Reel": [
+        "به‌روزرسانی ریل"
+      ],
+      "Update Stories": [
+        "به‌روزرسانی استوری‌ها"
+      ],
+      "Upload": [
+        "بارگذاری"
+      ],
+      "Upload image": [
+        "بارگذاری تصویر"
+      ],
+      "Upload video": [
+        "بارگذاری ویدیو"
+      ],
+      "Upload another video": [
+        "بارگذاری ویدیوی دیگر"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "از کتابخانه رسانه بارگذاری کنید یا لینک‌های Vimeo را جای‌گذاری کنید."
+      ],
+      "Upload videos": [
+        "بارگذاری ویدیوها"
+      ],
+      "Upgrade to Pro": [
+        "ارتقا به Pro"
+      ],
+      "Url": [
+        "آدرس"
+      ],
+      "Add to cart": [
+        "افزودن به سبد"
+      ],
+      "Adding...": [
+        "در حال افزودن..."
+      ],
+      "View cart": [
+        "مشاهده سبد"
+      ],
+      "Use this file": [
+        "استفاده از این فایل"
+      ],
+      "Vertical": [
+        "عمودی"
+      ],
+      "marquee": [
+        "مارکی"
+      ],
+      "carousel": [
+        "چرخ‌وفلک"
+      ],
+      "grid": [
+        "شبکه"
+      ],
+      "popup": [
+        "پاپ‌آپ"
+      ],
+      "stacked": [
+        "پشته‌ای"
+      ],
+      "zoom in": [
+        "بزرگ‌نمایی"
+      ],
+      "zoom out": [
+        "کوچک‌نمایی"
+      ],
+      "Vimeo Videos": [
+        "ویدیوهای Vimeo"
+      ],
+      "Vimeo thumbnail preview": [
+        "پیش‌نمایش تصویر بندانگشتی Vimeo"
+      ],
+      "Vimeo video preview": [
+        "پیش‌نمایش ویدیوی Vimeo"
+      ],
+      "Vimeo video": [
+        "ویدیوی Vimeo"
+      ],
+      "Invalid Vimeo URL": [
+        "URL ویمئو نامعتبر است"
+      ],
+      "Invalid Vimeo video": [
+        "ویدیوی نامعتبر ویمیو"
+      ],
+      "Play video": [
+        "پخش ویدیو"
+      ],
+      "Pause video": [
+        "مکث ویدیو"
+      ],
+      "No products are available to add.": [
+        "هیچ محصولی برای افزودن موجود نیست."
+      ],
+      "Product #%d": [
+        "محصول #%d"
+      ],
+      "No file selected.": [
+        "هیچ فایلی انتخاب نشده است."
+      ],
+      "Please add valid video URLs.": [
+        "لطفا URLهای ویدیوی معتبر اضافه کنید."
+      ],
+      "Please add valid Vimeo video URLs.": [
+        "لطفا URLهای معتبر ویدیوی Vimeo اضافه کنید."
+      ],
+      "Custom Video URL": [
+        "URL ویدیوی سفارشی"
+      ],
+      "Custom Video URLs": [
+        "URLهای ویدیوی سفارشی"
+      ],
+      "For smooth playback across all browsers, use MP4 video URLs.": [
+        "برای پخش روان در همه مرورگرها، از URLهای ویدیوی MP4 استفاده کنید."
+      ],
+      "Video URL %d": [
+        "URL ویدیو %d"
+      ],
+      "https://example.com/my-custom-video-url.mp4": [
+        "https://example.com/my-custom-video-url.mp4"
+      ],
+      "https://vimeo.com/123456789": [
+        "https://vimeo.com/123456789"
+      ],
+      "Remove Hosted URL %d": [
+        "حذف URL میزبانی‌شده %d"
+      ],
+      "Remove Vimeo URL %d": [
+        "حذف URL ویمئو %d"
+      ],
+      "Enter a valid video URL.": [
+        "یک URL ویدیوی معتبر وارد کنید."
+      ],
+      "Enter a valid Vimeo video URL.": [
+        "یک URL معتبر ویدیوی Vimeo وارد کنید."
+      ],
+      "Continue": [
+        "ادامه"
+      ],
+      "Add Vimeo video links": [
+        "افزودن لینک‌های ویدیوی Vimeo"
+      ],
+      "Yes": [
+        "بله"
+      ],
+      "You did not create any reel group yet!": [
+        "هنوز هیچ گروه ریلی ایجاد نکرده‌اید!"
+      ],
+      "You did not have any reel yet.": [
+        "هنوز هیچ ریلی ندارید."
+      ],
+      "You did not select any product!": [
+        "هیچ محصولی انتخاب نکرده‌اید!"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "تغییرات ذخیره‌نشده دارید. آیا می‌خواهید بدون ذخیره از این صفحه خارج شوید؟"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "با ریل‌های اسکرول عمودی در ویجت خود، تجربه‌ای موبایل‌محور برای تعامل بهتر و اسکرول بی‌نهایت ارائه دهید!"
+      ],
+      "Slide Direction": [
+        "جهت اسلاید"
+      ],
+      "Appearance": [
+        "ظاهر"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "به کارت محصول ریل خود ظاهری شیک و مدرن بدهید که تازه، تمیز و از نظر بصری جذاب باشد."
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "به کارت محصول ریل خود ظاهری کلاسیک و ماندگار بدهید که آشنا، ساده و به‌راحتی قابل تشخیص باشد."
+      ],
+      "Add YouTube Shorts links": [
+        "افزودن لینک‌های YouTube Shorts"
+      ],
+      "Youtube Shorts URL": [
+        "URL یوتیوب شورتس"
+      ],
+      "Add YouTube Shorts": [
+        "افزودن YouTube Shorts"
+      ],
+      "Youtube Shorts": [
+        "یوتیوب شورتس"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "با وارد کردن URL ویدیو، YouTube Shorts را به‌سادگی یکپارچه کنید تا درون ریل‌های شما به‌صورت روان پخش شود و تعامل با محتوای ویدیویی کوتاه افزایش یابد."
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "آیا مطمئن هستید که می‌خواهید این ویجت را حذف کنید؟"
+      ],
+      "View Count Rate Limiting": [
+        "محدودیت بازدید"
+      ],
+      "Out-of-Stock Visibility": [
+        "نمایش موجودی"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "بارگذاری تنظیمات انجام نشد. لطفاً صفحه را بازخوانی کرده و دوباره تلاش کنید."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "با محدود کردن دفعات ثبت بازدید ویدیو برای هر کاربر، از افزایش کاذب آمار جلوگیری کنید."
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "حداکثر تعداد بازدید مجاز قبل از شروع بازه استراحت."
+      ],
+      "views": [
+        "بازدید"
+      ],
+      "Time Interval": [
+        "بازه زمانی"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "مدت زمانی که باید صبر کرد تا بازدید دیگری از همان کاربر محاسبه شود."
+      ],
+      "minutes": [
+        "دقیقه"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "پنهان‌سازی خودکار ریلزهای ویدیو هنگام ناموجود شدن محصولات مرتبط، یا نمایش کالاهای تمام‌شده با دکمه غیرفعال."
+      ],
+      "Duplicate Widget": [
+        "تکثیر ابزارک"
+      ],
+      "Export Widget": [
+        "برون‌بری ابزارک"
+      ],
+      "Import Widget": [
+        "درون‌ریزی ابزارک"
+      ],
+      "Delete Widget": [
+        "حذف ابزارک"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "آیا از حذف این ابزارک اطمینان دارید؟"
+      ],
+      "Are you sure you want to delete this item?": [
+        "آیا از حذف این مورد اطمینان دارید؟"
+      ],
+      "Widget deleted successfully!": [
+        "ابزارک با موفقیت حذف شد!"
+      ],
+      "Failed to delete widget.": [
+        "حذف ابزارک انجام نشد."
+      ],
+      "Group duplicated successfully!": [
+        "گروه با موفقیت تکثیر شد!"
+      ],
+      "Failed to duplicate group.": [
+        "تکثیر گروه انجام نشد."
+      ],
+      "Widget exported successfully!": [
+        "ابزارک با موفقیت صادر شد!"
+      ],
+      "Failed to export widget.": [
+        "صادرات ابزارک انجام نشد."
+      ],
+      "Widget imported successfully!": [
+        "ابزارک با موفقیت درون‌ریزی شد!"
+      ],
+      "Failed to import widget.": [
+        "درون‌ریزی ابزارک انجام نشد."
+      ],
+      "Import Reel Widget": [
+        "درون‌ریزی ابزارک ریلز"
+      ],
+      "Choose a JSON file or drag it here": [
+        "یک فایل JSON انتخاب کنید یا آن را به اینجا بکشید"
+      ],
+      "Exported from ReelsWP Pro": [
+        "صادر شده از ReelsWP Pro"
+      ],
+      "Please upload a valid .json file.": [
+        "لطفاً یک فایل json. معتبر بارگذاری کنید."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "فرمت نامعتبر است. این فایل صادرات ابزارک ReelsWP Pro معتبر نیست."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "عدم تطابق نسخه: فایل از ReelsWP Pro نسخه %1$s صادر شده، اما این سایت با نسخه %2$s کار می‌کند. لطفاً نسخه را در هر دو سایت به‌روز کنید."
+      ],
+      "Change File": [
+        "تغییر فایل"
+      ],
+      "reel": [
+        "ریلز"
+      ],
+      "reels": [
+        "ریلز"
+      ],
+      "Ready to import.": [
+        "آماده برای درون‌ریزی."
+      ],
+      "Update Media Domain": [
+        "به‌روزرسانی دامنه رسانه"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "جایگزینی دامنه مبدا برای ویدیوها و بندانگشتی‌های میزبانی‌شده محلی"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "دامنه مبدا (مثلاً https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "دامنه مقصد (مثلاً https://newsite.com)"
+      ],
+      "Update All": [
+        "به‌روزرسانی همه"
+      ],
+      "Updated %d media URL(s).": [
+        "%d نشانی اینترنتی رسانه به‌روزرسانی شد."
+      ],
+      "Review Media URLs": [
+        "بررسی نشانی‌های رسانه"
+      ],
+      "Video URL": [
+        "نشانی ویدیو"
+      ],
+      "Thumbnail URL": [
+        "نشانی بندانگشتی"
+      ],
+      "Cancel": [
+        "انصراف"
+      ],
+      "Importing...": [
+        "در حال درون‌ریزی..."
+      ],
+      "Please enter valid domains.": [
+        "لطفاً دامنه‌های معتبر وارد کنید."
+      ],
+      "No widget data to import.": [
+        "داده‌ای برای ابزارک جهت درون‌ریزی وجود ندارد."
+      ],
+      "Failed to read JSON file.": [
+        "خواندن فایل JSON انجام نشد."
+      ],
+      "Error reading file from disk.": [
+        "خطا در خواندن فایل از دیسک."
+      ],
+      "Untitled Reel": [
+        "ریلز بدون عنوان"
+      ],
+      "Visual Effects": [
+        "جلوه‌های بصری"
+      ],
+      "Advanced Options": [
+        "گزینه‌های پیشرفته"
+      ],
+      "Carousel": [
+        "گردونه"
+      ],
+      "Grid": [
+        "شبکه"
+      ],
+      "Marquee": [
+        "متن روان"
+      ],
+      "Stacked": [
+        "پشته‌ای"
+      ],
+      "Popup": [
+        "پنجره بازشو"
+      ],
+      "Enable Dragging": [
+        "فعال‌سازی کشیدن"
+      ],
+      "Infinite Loop": [
+        "حلقه بی‌نهایت"
+      ],
+      "Interval (sec)": [
+        "فاصله (ثانیه)"
+      ],
+      "Grayscale Side Cards": [
+        "کارت‌های کناری سیاه‌وسفید"
+      ],
+      "Reel Title": [
+        "عنوان ریلز"
+      ],
+      "Lazy Load Videos": [
+        "بارگذاری تنبل ویدیوها"
+      ],
+      "Background Color": [
+        "رنگ پس‌زمینه"
+      ],
+      "Stacked Buttons": [
+        "دکمه‌های پشته‌ای"
+      ],
+      "Carousel Buttons": [
+        "دکمه‌های گردونه"
+      ],
+      "Button Colors": [
+        "رنگ‌های دکمه"
+      ],
+      "Normal": [
+        "عادی"
+      ],
+      "Hover": [
+        "هاور"
+      ],
+      "Background": [
+        "پس‌زمینه"
+      ],
+      "Icon Color": [
+        "رنگ آیکون"
+      ],
+      "View Count Colors": [
+        "رنگ‌های شمارنده بازدید"
+      ],
+      "Text & Icon Color": [
+        "رنگ متن و آیکون"
+      ],
+      "Button Shape": [
+        "شکل دکمه"
+      ],
+      "Disable": [
+        "غیرفعال"
+      ],
+      "YouTube preview": [
+        "پیش‌نمایش یوتیوب"
+      ],
+      "Invalid YouTube video": [
+        "ویدیوی نامعتبر یوتیوب"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "هنوز هیچ ریلزی به این ابزارک اضافه نشده است. چند مورد را از لیست برای شروع انتخاب کنید."
+      ],
+      "Use Global Setting (Default)": [
+        "استفاده از تنظیمات کلی (پیش‌فرض)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "همیشه موارد ناموجود مخفی شوند"
+      ],
+      "Never Hide Out-of-Stock": [
+        "هرگز موارد ناموجود مخفی نشوند"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "فروشگاه: ریلزهای دارای موارد ناموجود مخفی هستند"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "فروشگاه: کارت‌های ناموجود از ریلز مخفی هستند"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "فروشگاه: در صورت ناموجود بودن هر مورد، کارت‌ها مخفی می‌شوند"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "فروشگاه: موارد ناموجود با دکمه غیرفعال نمایش داده می‌شوند"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "فروشگاه: همه ریلزها قابل مشاهده، کارت‌های ناموجود مخفی"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "فروشگاه: همه ریلزها قابل مشاهده، کارت‌ها در صورت اتمام مخفی می‌شوند"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "فروشگاه: همه ریلزها قابل مشاهده، موارد ناموجود با دکمه غیرفعال"
+      ],
+      "Product Page Reels": [
+        "ریل‌های صفحه محصول"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "تنظیمات نمایش پیش‌فرض برای ریل‌های مرتبط با محصولات ووکامرس. هر محصول می‌تواند این پیش‌فرض‌ها را لغو کند."
+      ],
+      "Show reels on product pages": [
+        "نمایش ریل‌ها در صفحات محصول"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "به‌طور پیش‌فرض ریل‌های مرتبط را در صفحات محصول ووکامرس نمایش بده."
+      ],
+      "Select position": [
+        "انتخاب موقعیت"
+      ],
+      "Under the product images": [
+        "زیر تصاویر محصول"
+      ],
+      "Under the Add to cart button": [
+        "زیر دکمه افزودن به سبد خرید"
+      ],
+      "Playback": [
+        "پخش"
+      ],
+      "Select playback": [
+        "انتخاب پخش"
+      ],
+      "Tap to play": [
+        "برای پخش ضربه بزنید"
+      ],
+      "WooCommerce Inactive": [
+        "WC غیرفعال است"
+      ],
+      "WooCommerce is not active.": [
+        "ووکامرس فعال نیست."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "لطفاً برای فعال‌سازی ریل‌های صفحه محصول، ووکامرس را نصب و فعال کنید."
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "translation-revision-date": "2026-05-10 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "cs_CZ",
+        "plural-forms": "nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;"
+      },
+      "Failed to fetch reel groups.": [
+        "Nepodařilo se načíst skupiny reelů."
+      ],
+      "Select a Group": [
+        "Vyberte skupinu"
+      ],
+      "No matches": [
+        "Žádné shody"
+      ],
+      "No groups found": [
+        "Nebyly nalezeny žádné skupiny"
+      ],
+      "Reel Group": [
+        "Skupina reelů"
+      ],
+      "The selected reel group will be visible on the live page. Please save and view the page to see the final result.": [
+        "Vybraná skupina reelů bude viditelná na publikované stránce. Uložte prosím stránku a zobrazte ji, abyste viděli konečný výsledek."
+      ]
+    }
+  }
+}

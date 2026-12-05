@@ -7,6 +7,7 @@ use WP_REST_Request;
 use WP_REST_Response;
 use WP_REST_Server;
 use ReelsWP\domain\repositories\SettingsRepo;
+use ReelsWP\Product_Reels\Options as ProductReelsOptions;
 
 defined('ABSPATH') || exit;
 
@@ -37,8 +38,12 @@ class SettingsController extends WP_REST_Controller
             'callback'            => [$this, 'update_item'],
             'permission_callback' => [$this, 'permission_admin'],
             'args'                => [
-                'rate_limit' => ['required' => true, 'type' => 'integer'],
-                'time_limit' => ['required' => true, 'type' => 'integer'],
+                'rate_limit'             => ['required' => true, 'type' => 'integer'],
+                'time_limit'             => ['required' => true, 'type' => 'integer'],
+                'allow_public_fetch'     => ['required' => false, 'type' => 'integer'],
+                'product_reels_enabled'  => ['required' => false, 'type' => 'integer'],
+                'product_reels_position' => ['required' => false, 'type' => 'string'],
+                'product_reels_playback' => ['required' => false, 'type' => 'string'],
             ],
         ]);
     }
@@ -52,12 +57,19 @@ class SettingsController extends WP_REST_Controller
     {
         try {
             $settings = $this->repo->get();
+            $is_woocommerce_active = class_exists('WooCommerce');
             if (!$settings) {
                 return rest_ensure_response(new WP_REST_Response([
-                    'rate_limit' => null,
-                    'time_limit' => null,
+                    'rate_limit'            => null,
+                    'time_limit'            => null,
+                    'allow_public_fetch'    => 0,
+                    'is_woocommerce_active' => $is_woocommerce_active,
                 ], 200));
             }
+            if (!isset($settings['allow_public_fetch'])) {
+                $settings['allow_public_fetch'] = 0;
+            }
+            $settings['is_woocommerce_active'] = $is_woocommerce_active;
             return rest_ensure_response(new WP_REST_Response($settings, 200));
         } catch (\Throwable $e) {
             return rest_ensure_response(new WP_REST_Response([
@@ -76,6 +88,18 @@ class SettingsController extends WP_REST_Controller
             }
             if ($req->offsetExists('time_limit')) {
                 $params['time_limit'] = (int) $req['time_limit'];
+            }
+            if ($req->offsetExists('allow_public_fetch')) {
+                $params['allow_public_fetch'] = (int) $req['allow_public_fetch'] ? 1 : 0;
+            }
+            if ($req->offsetExists('product_reels_enabled')) {
+                $params['product_reels_enabled'] = ProductReelsOptions::sanitize('product_reels_enabled', $req['product_reels_enabled']);
+            }
+            if ($req->offsetExists('product_reels_position')) {
+                $params['product_reels_position'] = ProductReelsOptions::sanitize('product_reels_position', $req['product_reels_position']);
+            }
+            if ($req->offsetExists('product_reels_playback')) {
+                $params['product_reels_playback'] = ProductReelsOptions::sanitize('product_reels_playback', $req['product_reels_playback']);
             }
 
             $id = $this->repo->save($params);

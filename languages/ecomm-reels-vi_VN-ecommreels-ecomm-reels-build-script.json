@@ -1,0 +1,892 @@
+{
+  "translation-revision-date": "2026-04-19 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "vi_VN",
+        "plural-forms": "nplurals=1; plural=0;"
+      },
+      "%d reels deleted successfully!": [
+        "Đã xóa %d reel thành công!"
+      ],
+      "%d reels failed to delete.": [
+        "Xóa %d reel thất bại."
+      ],
+      "Action": [
+        "Hành động"
+      ],
+      "Add": [
+        "Thêm"
+      ],
+      "Active": [
+        "Đang hoạt động"
+      ],
+      "Add Custom Link": [
+        "Thêm liên kết tùy chỉnh"
+      ],
+      "Custom Videos": [
+        "Video tùy chỉnh"
+      ],
+      "Add Another": [
+        "Thêm cái khác"
+      ],
+      "Add Hosted Videos": [
+        "Thêm video được lưu trữ"
+      ],
+      "Add Reel": [
+        "Thêm Reel"
+      ],
+      "Add Videos": [
+        "Thêm Video"
+      ],
+      "Add Vimeo Videos": [
+        "Thêm video Vimeo"
+      ],
+      "Tag Products": [
+        "Gắn thẻ sản phẩm"
+      ],
+      "All Reels": [
+        "Tất cả Reels"
+      ],
+      "All Widgets": [
+        "Tất cả Widget"
+      ],
+      "All reels": [
+        "Tất cả reel"
+      ],
+      "Autoplay": [
+        "Tự động phát"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "Bạn có chắc chắn muốn xóa %d reel?"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "Bạn có chắc chắn muốn xóa reel này?"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "Bạn có chắc chắn muốn xóa tệp này?"
+      ],
+      "Attached videos": [
+        "Video đính kèm"
+      ],
+      "A valid url is required!": [
+        "Yêu cầu một URL hợp lệ!"
+      ],
+      "Back": [
+        "Quay lại"
+      ],
+      "Border Color": [
+        "Màu viền"
+      ],
+      "Border Radius": [
+        "Bo góc"
+      ],
+      "Border Width": [
+        "Độ dày viền"
+      ],
+      "Breadcrumb": [
+        "Thanh điều hướng"
+      ],
+      "Button Text": [
+        "Văn bản nút"
+      ],
+      "Button text is required!": [
+        "Văn bản nút là bắt buộc!"
+      ],
+      "Campaign Name": [
+        "Tên chiến dịch"
+      ],
+      "Campaign name is required!": [
+        "Tên chiến dịch là bắt buộc!"
+      ],
+      "Choose from Media": [
+        "Chọn từ Thư viện"
+      ],
+      "Circle": [
+        "Hình tròn"
+      ],
+      "Classic": [
+        "Cổ điển"
+      ],
+      "Click here to upload videos": [
+        "Nhấp vào đây để tải video lên"
+      ],
+      "Clear": [
+        "Xóa"
+      ],
+      "Close preview": [
+        "Đóng xem trước"
+      ],
+      "Close dialog": [
+        "Đóng hộp thoại"
+      ],
+      "Copied!": [
+        "Đã sao chép!"
+      ],
+      "Copy": [
+        "Sao chép"
+      ],
+      "Create Widget": [
+        "Tạo Widget"
+      ],
+      "Group created successfully!": [
+        "Đã tạo nhóm thành công!"
+      ],
+      "Reel deleted successfully!": [
+        "Đã xóa Reel thành công!"
+      ],
+      "Invalid product.": [
+        "Sản phẩm không hợp lệ."
+      ],
+      "Product added to cart!": [
+        "Đã thêm sản phẩm vào giỏ hàng!"
+      ],
+      "Changes saved successfully!": [
+        "Đã lưu thay đổi thành công!"
+      ],
+      "Group deleted successfully!": [
+        "Đã xóa nhóm thành công!"
+      ],
+      "Failed to delete group.": [
+        "Xóa nhóm thất bại."
+      ],
+      "Story updated successfully!": [
+        "Đã cập nhật story thành công!"
+      ],
+      "Story created successfully!": [
+        "Đã tạo story thành công!"
+      ],
+      "Please enter valid numbers.": [
+        "Vui lòng nhập số hợp lệ."
+      ],
+      "Settings updated successfully.": [
+        "Cài đặt đã được cập nhật thành công."
+      ],
+      "Customization": [
+        "Tùy chỉnh"
+      ],
+      "Dashboard": [
+        "Bảng điều khiển"
+      ],
+      "Delete Group": [
+        "Xóa Nhóm"
+      ],
+      "Delete": [
+        "Xóa"
+      ],
+      "Delete Selected": [
+        "Xóa mục đã chọn"
+      ],
+      "Disable Preview": [
+        "Tắt xem trước"
+      ],
+      "Documentation": [
+        "Tài liệu"
+      ],
+      "Edit Reel": [
+        "Chỉnh sửa Reel"
+      ],
+      "Edit Story": [
+        "Chỉnh sửa Reel"
+      ],
+      "Enter group title": [
+        "Nhập tiêu đề nhóm"
+      ],
+      "Enter reel title": [
+        "Nhập tiêu đề reel"
+      ],
+      "Widget Name": [
+        "Tên widget"
+      ],
+      "Group": [
+        "Nhóm"
+      ],
+      "Gap": [
+        "Khoảng cách"
+      ],
+      "Horizontal": [
+        "Ngang"
+      ],
+      "Hosted Videos": [
+        "Video được lưu trữ"
+      ],
+      "Enable": [
+        "Kích hoạt"
+      ],
+      "Play on Hover": [
+        "Phát khi rê chuột"
+      ],
+      "Inside": [
+        "Bên trong"
+      ],
+      "Outside": [
+        "Bên ngoài"
+      ],
+      "Drop files here...": [
+        "Thả tệp vào đây..."
+      ],
+      "Layout": [
+        "Bố cục"
+      ],
+      "Left": [
+        "Trái"
+      ],
+      "Right": [
+        "Phải"
+      ],
+      "Manage Widget": [
+        "Quản lý widget"
+      ],
+      "Modern": [
+        "Hiện đại"
+      ],
+      "Multiple Videos": [
+        "Nhiều Video"
+      ],
+      "Multiple Links": [
+        "Nhiều Liên kết"
+      ],
+      "No preview available": [
+        "Không có bản xem trước"
+      ],
+      "No": [
+        "Không"
+      ],
+      "No Video": [
+        "Không có video"
+      ],
+      "None": [
+        "Không"
+      ],
+      "Ok": [
+        "OK"
+      ],
+      "Open in new tab": [
+        "Mở trong tab mới"
+      ],
+      "Overlay": [
+        "Lớp phủ"
+      ],
+      "Only Title": [
+        "Chỉ tiêu đề"
+      ],
+      "Play with Sound": [
+        "Phát có âm thanh"
+      ],
+      "Product": [
+        "Sản phẩm"
+      ],
+      "Products": [
+        "Sản phẩm"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Preview": [
+        "Xem trước"
+      ],
+      "Preview Reel": [
+        "Xem trước Reel"
+      ],
+      "Rectangle": [
+        "Hình chữ nhật"
+      ],
+      "Rate Us": [
+        "Đánh giá chúng tôi"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "Link": [
+        "Liên kết"
+      ],
+      "Links": [
+        "Liên kết"
+      ],
+      "Save": [
+        "Lưu"
+      ],
+      "Search products...": [
+        "Tìm kiếm sản phẩm..."
+      ],
+      "Search reels...": [
+        "Tìm kiếm reel..."
+      ],
+      "Search widgets...": [
+        "Tìm kiếm widgets..."
+      ],
+      "Size": [
+        "Kích thước"
+      ],
+      "Shape": [
+        "Hình dạng"
+      ],
+      "Position": [
+        "Vị trí"
+      ],
+      "Loop": [
+        "Lặp lại"
+      ],
+      "Title Color": [
+        "Màu tiêu đề"
+      ],
+      "Font size": [
+        "Cỡ chữ"
+      ],
+      "Show Popup": [
+        "Hiển thị cửa sổ bật lên"
+      ],
+      "Alignment": [
+        "Căn chỉnh"
+      ],
+      "Show Add to Cart": [
+        "Hiển thị Thêm vào giỏ"
+      ],
+      "Show Play Button": [
+        "Hiển thị nút phát"
+      ],
+      "Show Ratings": [
+        "Hiển thị đánh giá"
+      ],
+      "Show Views": [
+        "Hiển thị lượt xem"
+      ],
+      "Select Products": [
+        "Chọn sản phẩm"
+      ],
+      "Select video": [
+        "Chọn video"
+      ],
+      "Select videos": [
+        "Chọn nhiều video"
+      ],
+      "Select all": [
+        "Chọn tất cả"
+      ],
+      "Settings": [
+        "Cài đặt"
+      ],
+      "Short Code": [
+        "Shortcode"
+      ],
+      "Side Panel": [
+        "Bảng bên"
+      ],
+      "Statistics": [
+        "Thống kê"
+      ],
+      "Story Title": [
+        "Tiêu đề Story"
+      ],
+      "Click": [
+        "Lượt nhấp"
+      ],
+      "Styles": [
+        "Kiểu dáng"
+      ],
+      "Template": [
+        "Bản mẫu"
+      ],
+      "Thumbnail": [
+        "Hình thu nhỏ"
+      ],
+      "Total View": [
+        "Tổng lượt xem"
+      ],
+      "Update Reel": [
+        "Cập nhật Reel"
+      ],
+      "Update Stories": [
+        "Cập nhật Stories"
+      ],
+      "Upload": [
+        "Tải lên"
+      ],
+      "Upload image": [
+        "Tải ảnh lên"
+      ],
+      "Upload video": [
+        "Tải video lên"
+      ],
+      "Upload another video": [
+        "Tải video khác lên"
+      ],
+      "Upload videos": [
+        "Tải nhiều video lên"
+      ],
+      "Upgrade to Pro": [
+        "Nâng cấp lên Pro"
+      ],
+      "Url": [
+        "URL"
+      ],
+      "Add to cart": [
+        "Thêm vào giỏ hàng"
+      ],
+      "Adding...": [
+        "Đang thêm..."
+      ],
+      "View cart": [
+        "Xem giỏ hàng"
+      ],
+      "Use this file": [
+        "Sử dụng tệp này"
+      ],
+      "Vertical": [
+        "Dọc"
+      ],
+      "marquee": [
+        "Marquee"
+      ],
+      "carousel": [
+        "Carousel"
+      ],
+      "grid": [
+        "Grid"
+      ],
+      "popup": [
+        "Popup"
+      ],
+      "stacked": [
+        "Stacked"
+      ],
+      "zoom in": [
+        "Phóng to"
+      ],
+      "zoom out": [
+        "Thu nhỏ"
+      ],
+      "Vimeo Videos": [
+        "Video Vimeo"
+      ],
+      "Play video": [
+        "Phát video"
+      ],
+      "Pause video": [
+        "Tạm dừng video"
+      ],
+      "Yes": [
+        "Có"
+      ],
+      "View Count Settings": [
+        "Cài đặt lượt xem"
+      ],
+      "View Limit": [
+        "Giới hạn lượt xem"
+      ],
+      "Time Interval (minutes)": [
+        "Khoảng thời gian (phút)"
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "Bạn có chắc chắn muốn xóa widget này?"
+      ],
+      "View Count Rate Limiting": [
+        "Giới hạn lượt xem"
+      ],
+      "Out-of-Stock Visibility": [
+        "Hiển thị tồn kho"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "Không thể tải cài đặt. Vui lòng làm mới trang và thử lại."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "Ngăn chặn việc thổi phồng số liệu thống kê bằng cách giới hạn tần suất tính lượt xem video trên mỗi người dùng."
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "Số lượt xem tối đa được phép trước khi bắt đầu thời gian chờ."
+      ],
+      "views": [
+        "lượt"
+      ],
+      "Time Interval": [
+        "Khoảng thời gian"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "Thời gian chờ trước khi tính thêm một lượt xem từ cùng một người dùng."
+      ],
+      "minutes": [
+        "phút"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "Bạn có thay đổi chưa lưu. Bạn có muốn rời khỏi trang này mà không lưu không?"
+      ],
+      "Something went wrong. Try again later!": [
+        "Đã xảy ra lỗi. Vui lòng thử lại sau!"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "Tự động ẩn video reel khi các sản phẩm được gắn thẻ hết hàng, hoặc hiển thị sản phẩm đã bán hết với nút bị tắt để giữ cho cửa hàng của bạn luôn chính xác."
+      ],
+      "Duplicate Widget": [
+        "Nhân bản widget"
+      ],
+      "Export Widget": [
+        "Xuất widget"
+      ],
+      "Import Widget": [
+        "Nhập widget"
+      ],
+      "Delete Widget": [
+        "Xóa widget"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "Bạn có chắc chắn muốn xóa widget này không?"
+      ],
+      "Are you sure you want to delete this item?": [
+        "Bạn có chắc chắn muốn xóa mục này không?"
+      ],
+      "Widget deleted successfully!": [
+        "Đã xóa widget thành công!"
+      ],
+      "Failed to delete widget.": [
+        "Xóa widget thất bại."
+      ],
+      "Group duplicated successfully!": [
+        "Đã nhân bản nhóm thành công!"
+      ],
+      "Failed to duplicate group.": [
+        "Nhân bản nhóm thất bại."
+      ],
+      "Widget exported successfully!": [
+        "Đã xuất widget thành công!"
+      ],
+      "Failed to export widget.": [
+        "Xuất widget thất bại."
+      ],
+      "Widget imported successfully!": [
+        "Đã nhập widget thành công!"
+      ],
+      "Failed to import widget.": [
+        "Nhập widget thất bại."
+      ],
+      "Import Reel Widget": [
+        "Nhập widget Reel"
+      ],
+      "Choose a JSON file or drag it here": [
+        "Chọn tệp JSON hoặc kéo vào đây"
+      ],
+      "Exported from ReelsWP Pro": [
+        "Được xuất từ ReelsWP Pro"
+      ],
+      "Please upload a valid .json file.": [
+        "Vui lòng tải lên tệp .json hợp lệ."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "Định dạng tệp không hợp lệ. Đây không phải tệp xuất ReelsWP Pro hợp lệ."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "Không khớp phiên bản: Tệp được xuất từ ReelsWP Pro v%1$s, nhưng trang này đang chạy v%2$s. Vui lòng cập nhật ReelsWP Pro trên cả hai trang."
+      ],
+      "Change File": [
+        "Thay đổi tệp"
+      ],
+      "reel": [
+        "reel"
+      ],
+      "reels": [
+        "reels"
+      ],
+      "Ready to import.": [
+        "Sẵn sàng nhập."
+      ],
+      "Update Media Domain": [
+        "Cập nhật tên miền media"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "Thay thế tên miền nguồn cho video và hình thu nhỏ tự lưu trữ"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "Tên miền nguồn (ví dụ: https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "Tên miền đích (ví dụ: https://newsite.com)"
+      ],
+      "Update All": [
+        "Cập nhật tất cả"
+      ],
+      "Updated %d media URL(s).": [
+        "Đã cập nhật %d URL media."
+      ],
+      "Review Media URLs": [
+        "Xem lại URL media"
+      ],
+      "Video URL": [
+        "URL Video"
+      ],
+      "Thumbnail URL": [
+        "URL hình thu nhỏ"
+      ],
+      "Cancel": [
+        "Hủy"
+      ],
+      "Importing...": [
+        "Đang nhập..."
+      ],
+      "Please enter valid domains.": [
+        "Vui lòng nhập tên miền hợp lệ."
+      ],
+      "No widget data to import.": [
+        "Không có dữ liệu widget để nhập."
+      ],
+      "Failed to read JSON file.": [
+        "Không thể đọc tệp JSON."
+      ],
+      "Error reading file from disk.": [
+        "Lỗi khi đọc tệp từ ổ đĩa."
+      ],
+      "Untitled Reel": [
+        "Reel không có tiêu đề"
+      ],
+      "Customize your widget however you like": [
+        "Tùy chỉnh widget theo ý thích của bạn"
+      ],
+      "Customize title appearance": [
+        "Tùy chỉnh giao diện tiêu đề"
+      ],
+      "Align Left": [
+        "Căn trái"
+      ],
+      "Align Center": [
+        "Căn giữa"
+      ],
+      "Align Right": [
+        "Căn phải"
+      ],
+      "Hidden": [
+        "Ẩn"
+      ],
+      "Visual Effects": [
+        "Hiệu ứng thị giác"
+      ],
+      "Advanced Options": [
+        "Tùy chọn nâng cao"
+      ],
+      "Carousel": [
+        "Băng chuyền"
+      ],
+      "Grid": [
+        "Lưới"
+      ],
+      "Marquee": [
+        "Chữ chạy"
+      ],
+      "Stacked": [
+        "Xếp chồng"
+      ],
+      "Popup": [
+        "Cửa sổ bật lên"
+      ],
+      "Enable Dragging": [
+        "Bật kéo thả"
+      ],
+      "Initial Page Load": [
+        "Tải trang ban đầu"
+      ],
+      "After Some Time": [
+        "Sau một khoảng thời gian"
+      ],
+      "After Scrolling Distance": [
+        "Sau khi cuộn trang"
+      ],
+      "Delay (seconds)": [
+        "Độ trễ (giây)"
+      ],
+      "Scroll (%)": [
+        "Cuộn (%)"
+      ],
+      "Infinite Loop": [
+        "Lặp vô hạn"
+      ],
+      "Interval (sec)": [
+        "Khoảng cách (giây)"
+      ],
+      "Grayscale Side Cards": [
+        "Thẻ bên cạnh màu xám"
+      ],
+      "Appearance": [
+        "Giao diện"
+      ],
+      "Reel Title": [
+        "Tiêu đề Reel"
+      ],
+      "Lazy Load Videos": [
+        "Tải chậm video (Lazy Load)"
+      ],
+      "Play Icon Size": [
+        "Cỡ biểu tượng phát"
+      ],
+      "Product thumbnail": [
+        "Hình thu nhỏ sản phẩm"
+      ],
+      "Background Color": [
+        "Màu nền"
+      ],
+      "Stacked Buttons": [
+        "Nút xếp chồng"
+      ],
+      "Carousel Buttons": [
+        "Nút băng chuyền"
+      ],
+      "Button Colors": [
+        "Màu nút"
+      ],
+      "Normal": [
+        "Bình thường"
+      ],
+      "Hover": [
+        "Khi rê chuột"
+      ],
+      "Background": [
+        "Nền"
+      ],
+      "Icon Color": [
+        "Màu biểu tượng"
+      ],
+      "View Count Colors": [
+        "Màu đếm lượt xem"
+      ],
+      "Text & Icon Color": [
+        "Màu văn bản & biểu tượng"
+      ],
+      "Hover Effect": [
+        "Hiệu ứng rê chuột"
+      ],
+      "Hover effect": [
+        "Hiệu ứng rê chuột"
+      ],
+      "Button Shape": [
+        "Hình dạng nút"
+      ],
+      "Slide Direction": [
+        "Hướng trượt"
+      ],
+      "Disable": [
+        "Vô hiệu hóa"
+      ],
+      "Column Gap": [
+        "Khoảng cách cột"
+      ],
+      "These reels will be shown in this reel widget": [
+        "Những reel này sẽ được hiển thị trong widget này"
+      ],
+      "Drag to Sort": [
+        "Kéo để sắp xếp"
+      ],
+      "Choose reels to attach in this widget": [
+        "Chọn reel để đính kèm vào widget này"
+      ],
+      "No reels are available to add.": [
+        "Không có reel nào khả dụng để thêm."
+      ],
+      "Click to add this reel": [
+        "Nhấp để thêm reel này"
+      ],
+      "Reel #%d": [
+        "Reel #%d"
+      ],
+      "Remove Story": [
+        "Xóa Reel"
+      ],
+      "No reels available for preview.": [
+        "Không có reel nào để xem trước."
+      ],
+      "No media": [
+        "Không có media"
+      ],
+      "Reel preview": [
+        "Xem trước Reel"
+      ],
+      "YouTube preview": [
+        "Xem trước YouTube"
+      ],
+      "Vimeo preview": [
+        "Xem trước Vimeo"
+      ],
+      "Invalid YouTube video": [
+        "Video YouTube không hợp lệ"
+      ],
+      "Invalid Vimeo video": [
+        "Video Vimeo không hợp lệ"
+      ],
+      "This is simply a": [
+        "Đây chỉ là hình ảnh"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "trực quan nhằm minh họa cách bản xem trước hiển thị cho người dùng cuối."
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "Chưa có reel nào được thêm vào widget này. Hãy chọn một số reel từ danh sách để bắt đầu."
+      ],
+      "Use Global Setting (Default)": [
+        "Dùng cài đặt chung (Mặc định)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "Luôn ẩn khi hết hàng"
+      ],
+      "Never Hide Out-of-Stock": [
+        "Không bao giờ ẩn khi hết hàng"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "Cửa hàng: Các reel có sản phẩm hết hàng bị ẩn"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "Cửa hàng: Các thẻ hết hàng bị ẩn khỏi reel"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "Cửa hàng: Ẩn thẻ nếu có bất kỳ sản phẩm nào hết hàng"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "Cửa hàng: Sản phẩm hết hàng hiển thị nút bị vô hiệu hóa"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "Cửa hàng: Tất cả reel hiển thị, thẻ hết hàng bị ẩn"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "Cửa hàng: Tất cả reel hiển thị, ẩn thẻ nếu hết hàng"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "Cửa hàng: Tất cả reel hiển thị, sản phẩm hết hàng hiển thị nút tắt"
+      ],
+      "Product Page Reels": [
+        "Reel trang sản phẩm"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "Cài đặt hiển thị mặc định cho reel được liên kết với sản phẩm WooCommerce. Từng sản phẩm có thể ghi đè các mặc định này."
+      ],
+      "Show reels on product pages": [
+        "Hiển thị reel trên trang sản phẩm"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "Tự động hiển thị reel được liên kết trên trang sản phẩm WooCommerce theo mặc định."
+      ],
+      "Select position": [
+        "Chọn vị trí"
+      ],
+      "Under the product images": [
+        "Bên dưới hình ảnh sản phẩm"
+      ],
+      "Under the Add to cart button": [
+        "Bên dưới nút Thêm vào giỏ hàng"
+      ],
+      "Playback": [
+        "Phát lại"
+      ],
+      "Select playback": [
+        "Chọn phát lại"
+      ],
+      "Tap to play": [
+        "Nhấn để phát"
+      ],
+      "WooCommerce Inactive": [
+        "WC chưa kích hoạt"
+      ],
+      "WooCommerce is not active.": [
+        "WooCommerce hiện không hoạt động."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "Vui lòng cài đặt và kích hoạt WooCommerce để bật Reel trang sản phẩm."
+      ]
+    }
+  }
+}

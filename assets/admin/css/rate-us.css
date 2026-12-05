@@ -74,3 +74,19 @@ button.button.ecomm-reels-never-show {
   padding: 0;
   background-color: transparent;
 }
+
+/* RTL Support */
+body.rtl #ecomm-reels-rate-us-notice.ecomm-reels-notice-wrap.notice.is-dismissible {
+  border-left: none;
+  border-right: 4px solid #4f46e5;
+}
+
+body.rtl .ecomm-reels-notice-icon {
+  margin-right: 0;
+  margin-left: 20px;
+}
+
+body.rtl button.button.ecomm-reels-never-show {
+  margin-left: 0;
+  margin-right: 8px;
+}

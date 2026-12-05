@@ -1,0 +1,19 @@
+{
+  "translation-revision-date": "2024-11-26 11:13+0600",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "el_GR",
+        "plural-forms": "nplurals=2; plural=(n != 1);"
+      },
+      "Failed to fetch reel groups.": ["Αποτυχία ανάκτησης ομάδων reel."],
+      "Select a Group": ["Επιλέξτε μια ομάδα"],
+      "No matches": ["Δεν βρέθηκαν αντιστοιχίες"],
+      "No groups found": ["Δεν βρέθηκαν ομάδες"],
+      "Reel Group": ["Ομάδα Reel"],
+      "The selected reel group will be visible on the live page. Please save and view the page to see the final result.": ["Η επιλεγμένη ομάδα reel θα είναι ορατή στη ζωντανή σελίδα. Παρακαλούμε αποθηκεύστε και δείτε τη σελίδα για να δείτε το τελικό αποτέλεσμα."]
+    }
+  }
+}

@@ -1,0 +1,1174 @@
+msgid ""
+msgstr "Project-Id-Version: ecomm-reels\n"
+"POT-Creation-Date: 2026-03-18 00:00+0000\n"
+"PO-Revision-Date: 2026-04-23 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: sv_SE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Codex\n"
+""
+
+#: admin/class-reel-admin.php:31 admin/class-reel-admin.php:32
+msgid "ReelsWP"
+msgstr "ReelsWP"
+
+#: admin/class-reel-admin.php:41
+msgid "ReelsWP - All Widgets"
+msgstr "ReelsWP - Alla widgets"
+
+#: admin/class-reel-admin.php:42
+msgid "All Widgets"
+msgstr "Alla widgets"
+
+#: admin/class-reel-admin.php:50
+msgid "ReelsWP - Create Reels"
+msgstr "ReelsWP - Skapa reels"
+
+#: admin/class-reel-admin.php:51
+msgid "Create Widget"
+msgstr "Skapa widget"
+
+#: admin/class-reel-admin.php:58
+msgid "ReelsWP - All Reels"
+msgstr "ReelsWP - Alla reels"
+
+#: admin/class-reel-admin.php:59
+msgid "All Reels"
+msgstr "Alla reels"
+
+#: admin/class-story-admin.php:26 admin/class-story-admin.php:27
+#: admin/class-story-admin.php:36 admin/class-story-admin.php:37
+msgid "ecommreels"
+msgstr "ecommreels"
+
+#: admin/class-story-admin.php:45 admin/class-story-admin.php:46
+msgid "Add New Reel"
+msgstr "Lägg till ny reel"
+
+#: admin/class-story-admin.php:54 admin/class-story-admin.php:55
+msgid "Settings"
+msgstr "Inställningar"
+
+#: admin/class-story-admin.php:71
+msgid "You are not allowed to access this page."
+msgstr "Du har inte behörighet att komma åt den här sidan."
+
+#: admin/class-story-admin.php:139
+msgid "Settings saved."
+msgstr "Inställningarna har sparats."
+
+#: admin/class-story-admin.php:190
+msgid "Invalid reel ID."
+msgstr "Ogiltigt reel-ID."
+
+#: api/class-create-story.php:45 api/class-delete-story.php:35
+msgid "Unauthorized request"
+msgstr "Obehörig begäran"
+
+#: api/class-create-story.php:51
+msgid "User not authenticated"
+msgstr "Användaren är inte autentiserad"
+
+#: api/class-create-story.php:64
+msgid "Missing required fields"
+msgstr "Obligatoriska fält saknas"
+
+#: api/class-create-story.php:70
+msgid "Invalid JSON data for group_stories"
+msgstr "Ogiltiga JSON-data för group_stories"
+
+#: api/class-create-story.php:92
+msgid "Error updating story"
+msgstr "Fel vid uppdatering av story"
+
+#: api/class-create-story.php:97
+msgid "Story updated successfully"
+msgstr "Story uppdaterades"
+
+#: api/class-create-story.php:113
+msgid "Error creating story"
+msgstr "Fel vid skapande av story"
+
+#: api/class-create-story.php:118
+msgid "Story created successfully"
+msgstr "Story skapades"
+
+#: api/class-delete-story.php:40
+msgid "Permission denied"
+msgstr "Åtkomst nekad"
+
+#: api/class-delete-story.php:50 api/class-story-views.php:54
+msgid "Story not found"
+msgstr "Story hittades inte"
+
+#: api/class-delete-story.php:60
+msgid "Error deleting story"
+msgstr "Fel vid radering av story"
+
+#: api/class-delete-story.php:63
+msgid "Story deleted successfully"
+msgstr "Story raderades"
+
+#: api/class-single-story-info.php:29
+msgid "Invalid story ID"
+msgstr "Ogiltigt story-ID"
+
+#: api/class-single-story-info.php:40 api/class-stories-info.php:31
+#: api/class-story-views.php:43
+msgid "No stories found"
+msgstr "Inga stories hittades"
+
+#: api/class-single-story-info.php:47 api/class-store-clicks.php:61
+#: api/class-story-views.php:48
+msgid "Invalid JSON format in group_stories"
+msgstr "Ogiltigt JSON-format i group_stories"
+
+#: api/class-single-story-info.php:51
+msgid "Stories or styles are missing in the data"
+msgstr "Stories eller stilar saknas i datan"
+
+#: api/class-store-clicks.php:40
+msgid "Rate limit exceeded for this story. Please try again later."
+msgstr "Gränsen för antal förfrågningar har överskridits för denna story. Försök igen senare."
+
+#: api/class-store-clicks.php:52
+msgid "Group not found"
+msgstr "Gruppen hittades inte"
+
+#: api/class-store-clicks.php:68
+msgid "Story not found or no updates were made."
+msgstr "Story hittades inte eller så gjordes inga uppdateringar."
+
+#: api/class-store-clicks.php:83
+msgid "Database error"
+msgstr "Databasfel"
+
+#: api/class-store-clicks.php:88
+msgid "Click saved"
+msgstr "Klick sparat"
+
+#: api/class-story-views.php:34
+msgid "Invalid group ID"
+msgstr "Ogiltigt grupp-ID"
+
+#: api/class-story-views.php:38
+msgid "You have reached the view limit"
+msgstr "Du har nått visningsgränsen"
+
+#: api/class-story-views.php:68
+msgid "Database update failed"
+msgstr "Databasuppdateringen misslyckades"
+
+#: api/class-story-views.php:73
+msgid "Story views updated successfully"
+msgstr "Storyvisningar uppdaterades"
+
+#: includes/class-feedback.php:46
+msgid "Goodbyes are always hard"
+msgstr "Avsked är alltid svåra"
+
+#: includes/class-feedback.php:49
+msgid "Would you quickly give us your reason for doing so?"
+msgstr "Kan du snabbt berätta varför du gör det?"
+
+#: includes/class-feedback.php:54
+msgid "Temporary deactivation"
+msgstr "Tillfällig inaktivering"
+
+#: includes/class-feedback.php:58
+msgid "Set up is too difficult"
+msgstr "Installationen är för svår"
+
+#: includes/class-feedback.php:62
+msgid "Causes issues with Elementor"
+msgstr "Orsakar problem med Elementor"
+
+#: includes/class-feedback.php:66
+msgid "Lack of documentation"
+msgstr "Brist på dokumentation"
+
+#: includes/class-feedback.php:70
+msgid "Not the features I wanted"
+msgstr "Inte de funktioner jag ville ha"
+
+#: includes/class-feedback.php:74
+msgid "Found a better plugin"
+msgstr "Hittade ett bättre plugin"
+
+#: includes/class-feedback.php:78
+msgid "Incompatible with theme or plugin"
+msgstr "Inkompatibelt med tema eller plugin"
+
+#: includes/class-feedback.php:82
+msgid "Other"
+msgstr "Annat"
+
+#: includes/class-feedback.php:86
+msgid "What was the difficult part?"
+msgstr "Vilken del var svår?"
+
+#: includes/class-feedback.php:87
+msgid "What was the issue?"
+msgstr "Vad var problemet?"
+
+#: includes/class-feedback.php:88
+msgid "What can we describe more?"
+msgstr "Vad kan vi beskriva bättre?"
+
+#: includes/class-feedback.php:89
+msgid "How could we improve?"
+msgstr "Hur kan vi förbättra det?"
+
+#: includes/class-feedback.php:90
+msgid "Can you mention it?"
+msgstr "Kan du nämna det?"
+
+#: includes/class-feedback.php:91
+msgid "With what plugin or theme is incompatible?"
+msgstr "Med vilket plugin eller tema är det inkompatibelt?"
+
+#: includes/class-feedback.php:92
+msgid "Please specify:"
+msgstr "Ange gärna:"
+
+#: includes/class-feedback.php:96
+msgid "Tell us more about your reason..."
+msgstr "Berätta mer om orsaken..."
+
+#: includes/class-feedback.php:100
+msgid "Would you like to share your e-mail and elements usage with us so that we can write you back?"
+msgstr "Vill du dela din e-postadress och användning av Elementor med oss så att vi kan återkomma till dig?"
+
+#: includes/class-feedback.php:105
+msgid "No, I'd like to stay anonymous"
+msgstr "Nej, jag vill vara anonym"
+
+#: includes/class-feedback.php:110
+msgid "Skip & Deactivate"
+msgstr "Hoppa över och inaktivera"
+
+#: includes/class-feedback.php:111
+msgid "Submit & Deactivate"
+msgstr "Skicka och inaktivera"
+
+#: src/pages/Settings.tsx
+msgid "View Count Rate Limiting"
+msgstr "Visningsgräns"
+
+#: src/pages/Settings.tsx
+msgid "Out-of-Stock Visibility"
+msgstr "Lagersynlighet"
+
+#: src/pages/Settings.tsx
+msgid "Dashboard"
+msgstr "Oversikt"
+
+#: src/pages/Settings.tsx
+msgid "Unable to load settings. Please refresh the page and try again."
+msgstr "Det gick inte att läsa in inställningarna. Uppdatera sidan och försök igen."
+
+#: src/pages/Settings.tsx
+msgid "Prevent analytics inflation by limiting how frequently video views are counted per user."
+msgstr "Förhindra uppblåst statistik genom att begränsa hur ofta videovisningar räknas per användare."
+
+#: src/pages/Settings.tsx
+msgid "View Limit"
+msgstr "Visningsgräns"
+
+#: src/pages/Settings.tsx
+msgid "Maximum number of views allowed before cooling off."
+msgstr "Maximalt antal tillåtna visningar innan avkylningsperiod."
+
+#: src/pages/Settings.tsx
+msgid "views"
+msgstr "visningar"
+
+#: src/pages/Settings.tsx
+msgid "Time Interval"
+msgstr "Tidsintervall"
+
+#: src/pages/Settings.tsx
+msgid "Duration to wait before another view from the same user is counted."
+msgstr "Tid att vänta innan ytterligare en visning från samma användare räknas."
+
+#: src/pages/Settings.tsx
+msgid "minutes"
+msgstr "minuter"
+
+#: src/pages/Settings.tsx
+msgid "You have unsaved changes. Leave this page without saving?"
+msgstr "Du har osparade ändringar. Vill du lämna sidan utan att spara?"
+
+#: src/pages/Settings.tsx
+msgid "Please enter valid numbers."
+msgstr "Ange giltiga siffror."
+
+#: src/pages/Settings.tsx
+msgid "Settings updated successfully."
+msgstr "Inställningarna har uppdaterats."
+
+#: src/pages/Settings.tsx
+msgid "Something went wrong. Try again later!"
+msgstr "Något gick fel. Försök igen senare!"
+
+#: src/pages/Settings.tsx
+msgid "PRO"
+msgstr "PRO"
+
+#: src/pages/Settings.tsx
+msgid "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate."
+msgstr "Dölj automatiskt videoreels när taggade produkter tar slut i lager, eller visa slutsålda artiklar med en inaktiverad knapp."
+
+#: src/all-groups
+msgid "Widget Name"
+msgstr "Widgetnamn"
+
+#: src/all-groups
+msgid "Duplicate Widget"
+msgstr "Duplicera widget"
+
+#: src/all-groups
+msgid "Export Widget"
+msgstr "Exportera widget"
+
+#: src/all-groups
+msgid "Import Widget"
+msgstr "Importera widget"
+
+#: src/all-groups
+msgid "Delete Widget"
+msgstr "Ta bort widget"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this widget?"
+msgstr "Är du säker på att du vill ta bort denna widget?"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this item?"
+msgstr "Är du säker på att du vill ta bort detta objekt?"
+
+#: src/all-groups
+msgid "Widget deleted successfully!"
+msgstr "Widgeten har tagits bort!"
+
+#: src/all-groups
+msgid "Failed to delete widget."
+msgstr "Kunde inte ta bort widgeten."
+
+#: src/all-groups
+msgid "Group duplicated successfully!"
+msgstr "Gruppen har duplicerats!"
+
+#: src/all-groups
+msgid "Failed to duplicate group."
+msgstr "Kunde inte duplicera gruppen."
+
+#: src/all-groups
+msgid "Widget exported successfully!"
+msgstr "Widgeten har exporterats!"
+
+#: src/all-groups
+msgid "Failed to export widget."
+msgstr "Kunde inte exportera widgeten."
+
+#: src/all-groups
+msgid "Widget imported successfully!"
+msgstr "Widgeten har importerats!"
+
+#: src/all-groups
+msgid "Failed to import widget."
+msgstr "Kunde inte importera widgeten."
+
+#: src/all-groups
+msgid "Import Reel Widget"
+msgstr "Importera Reel-widget"
+
+#: src/all-groups
+msgid "Choose a JSON file or drag it here"
+msgstr "Välj en JSON-fil eller dra den hit"
+
+#: src/all-groups
+msgid "Exported from ReelsWP Pro"
+msgstr "Exporterat från ReelsWP Pro"
+
+#: src/all-groups
+msgid "Please upload a valid .json file."
+msgstr "Ladda upp en giltig .json-fil."
+
+#: src/all-groups
+msgid "Invalid file format. This is not a valid ReelsWP Pro widget export."
+msgstr "Ogiltigt filformat. Detta är inte en giltig ReelsWP Pro-export."
+
+#: src/all-groups
+msgid "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites."
+msgstr "Versionskonflikt: Filen exporterades från ReelsWP Pro v%1$s, men denna webbplats kör v%2$s. Uppdatera ReelsWP Pro på båda webbplatserna."
+
+#: src/all-groups
+msgid "Change File"
+msgstr "Byt fil"
+
+#: src/all-groups
+msgid "reel"
+msgstr "reel"
+
+#: src/all-groups
+msgid "reels"
+msgstr "reels"
+
+#: src/all-groups
+msgid "Ready to import."
+msgstr "Redo att importera."
+
+#: src/all-groups
+msgid "Update Media Domain"
+msgstr "Uppdatera mediedomän"
+
+#: src/all-groups
+msgid "Replace source domain for self-hosted videos and thumbnails"
+msgstr "Ersätt källdomän för självvärdade videor och miniatyrer"
+
+#: src/all-groups
+msgid "Source domain (e.g. https://oldsite.com)"
+msgstr "Källdomän (t.ex. https://oldsite.com)"
+
+#: src/all-groups
+msgid "Destination domain (e.g. https://newsite.com)"
+msgstr "Måldomän (t.ex. https://newsite.com)"
+
+#: src/all-groups
+msgid "Update All"
+msgstr "Uppdatera alla"
+
+#: src/all-groups
+msgid "Updated %d media URL(s)."
+msgstr "Uppdaterade %d medie-URL(er)."
+
+#: src/all-groups
+msgid "Review Media URLs"
+msgstr "Granska medie-URL:er"
+
+#: src/all-groups
+msgid "Video URL"
+msgstr "Video-URL"
+
+#: src/all-groups
+msgid "Thumbnail URL"
+msgstr "Miniatyr-URL"
+
+#: src/all-groups
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: src/all-groups
+msgid "Importing..."
+msgstr "Importerar..."
+
+#: src/all-groups
+msgid "Please enter valid domains."
+msgstr "Ange giltiga domäner."
+
+#: src/all-groups
+msgid "No widget data to import."
+msgstr "Inga widgetdata att importera."
+
+#: src/all-groups
+msgid "Failed to read JSON file."
+msgstr "Kunde inte läsa JSON-filen."
+
+#: src/all-groups
+msgid "Error reading file from disk."
+msgstr "Fel vid läsning av fil från disk."
+
+#: src/all-groups
+msgid "Untitled Reel"
+msgstr "Namnlös reel"
+
+#: src/manage-group
+msgid "Manage Widget"
+msgstr "Hantera widget"
+
+#: src/manage-group
+msgid "Enter group title"
+msgstr "Ange grupptitel"
+
+#: src/manage-group
+msgid "Customization"
+msgstr "Anpassning"
+
+#: src/manage-group
+msgid "Customize your widget however you like"
+msgstr "Anpassa din widget som du vill"
+
+#: src/manage-group
+msgid "Customize title appearance"
+msgstr "Anpassa titelns utseende"
+
+#: src/manage-group
+msgid "Title Color"
+msgstr "Titelfärg"
+
+#: src/manage-group
+msgid "Font size"
+msgstr "Teckenstorlek"
+
+#: src/manage-group
+msgid "Alignment"
+msgstr "Justering"
+
+#: src/manage-group
+msgid "Align Left"
+msgstr "Vänsterjustera"
+
+#: src/manage-group
+msgid "Align Center"
+msgstr "Centrera"
+
+#: src/manage-group
+msgid "Align Right"
+msgstr "Högerjustera"
+
+#: src/manage-group
+msgid "Hidden"
+msgstr "Dold"
+
+#: src/manage-group
+msgid "Ok"
+msgstr "OK"
+
+#: src/manage-group
+msgid "Thumbnail"
+msgstr "Miniatyr"
+
+#: src/manage-group
+msgid "Preview"
+msgstr "Förhandsgranska"
+
+#: src/manage-group
+msgid "Layout"
+msgstr "Layout"
+
+#: src/manage-group
+msgid "Styles"
+msgstr "Stilar"
+
+#: src/manage-group
+msgid "Visual Effects"
+msgstr "Visuella effekter"
+
+#: src/manage-group
+msgid "Advanced Options"
+msgstr "Avancerade alternativ"
+
+#: src/manage-group
+msgid "Shape"
+msgstr "Form"
+
+#: src/manage-group
+msgid "Rectangle"
+msgstr "Rektangel"
+
+#: src/manage-group
+msgid "Circle"
+msgstr "Cirkel"
+
+#: src/manage-group
+msgid "Template"
+msgstr "Mall"
+
+#: src/manage-group
+msgid "Carousel"
+msgstr "Karusell"
+
+#: src/manage-group
+msgid "Grid"
+msgstr "Rutnät"
+
+#: src/manage-group
+msgid "Marquee"
+msgstr "Rullande band"
+
+#: src/manage-group
+msgid "Stacked"
+msgstr "Staplad"
+
+#: src/manage-group
+msgid "Popup"
+msgstr "Popup-fönster"
+
+#: src/manage-group
+msgid "Position"
+msgstr "Position"
+
+#: src/manage-group
+msgid "Left"
+msgstr "Vänster"
+
+#: src/manage-group
+msgid "Right"
+msgstr "Höger"
+
+#: src/manage-group
+msgid "Enable Dragging"
+msgstr "Aktivera dra-och-släpp"
+
+#: src/manage-group
+msgid "Show Popup"
+msgstr "Visa popup"
+
+#: src/manage-group
+msgid "Initial Page Load"
+msgstr "Inledande sidladdning"
+
+#: src/manage-group
+msgid "After Some Time"
+msgstr "Efter en viss tid"
+
+#: src/manage-group
+msgid "After Scrolling Distance"
+msgstr "Efter skrollning"
+
+#: src/manage-group
+msgid "Delay (seconds)"
+msgstr "Fördröjning (sekunder)"
+
+#: src/manage-group
+msgid "Scroll (%)"
+msgstr "Rullning (%)"
+
+#: src/manage-group
+msgid "Infinite Loop"
+msgstr "Oändlig loop"
+
+#: src/manage-group
+msgid "Autoplay"
+msgstr "Automatisk uppspelning"
+
+#: src/manage-group
+msgid "Interval (sec)"
+msgstr "Intervall (sek)"
+
+#: src/manage-group
+msgid "Grayscale Side Cards"
+msgstr "Gråskaliga sidokort"
+
+#: src/manage-group
+msgid "Appearance"
+msgstr "Utseende"
+
+#: src/manage-group
+msgid "Overlay"
+msgstr "Överlagring"
+
+#: src/manage-group
+msgid "Modern"
+msgstr "Modern"
+
+#: src/manage-group
+msgid "Classic"
+msgstr "Klassisk"
+
+#: src/manage-group
+msgid "Only Title"
+msgstr "Endast titel"
+
+#: src/manage-group
+msgid "None"
+msgstr "Ingen"
+
+#: src/manage-group
+msgid "Reel Title"
+msgstr "Reel-titel"
+
+#: src/manage-group
+msgid "Lazy Load Videos"
+msgstr "Ladda videor med lazy load"
+
+#: src/manage-group
+msgid "Show Ratings"
+msgstr "Visa betyg"
+
+#: src/manage-group
+msgid "Show Views"
+msgstr "Visa visningar"
+
+#: src/manage-group
+msgid "Loop"
+msgstr "Upprepa"
+
+#: src/manage-group
+msgid "Show Play Button"
+msgstr "Visa uppspelningsknapp"
+
+#: src/manage-group
+msgid "Play Icon Size"
+msgstr "Storlek på uppspelningsikon"
+
+#: src/manage-group
+msgid "Show Add to Cart"
+msgstr "Visa Lägg i varukorg"
+
+#: src/manage-group
+msgid "Button Text"
+msgstr "Knapptext"
+
+#: src/manage-group
+msgid "Add to cart"
+msgstr "Lägg i varukorg"
+
+#: src/manage-group
+msgid "View cart"
+msgstr "Visa varukorg"
+
+#: src/manage-group
+msgid "Adding..."
+msgstr "Lägger till..."
+
+#: src/manage-group
+msgid "Product thumbnail"
+msgstr "Produktminiatyr"
+
+#: src/manage-group
+msgid "Border Width"
+msgstr "Rambredd"
+
+#: src/manage-group
+msgid "Border Color"
+msgstr "Ramfärg"
+
+#: src/manage-group
+msgid "Background Color"
+msgstr "Bakgrundsfärg"
+
+#: src/manage-group
+msgid "Border Radius"
+msgstr "Hörnradie"
+
+#: src/manage-group
+msgid "Stacked Buttons"
+msgstr "Staplade knappar"
+
+#: src/manage-group
+msgid "Carousel Buttons"
+msgstr "Karusellknappar"
+
+#: src/manage-group
+msgid "Button Colors"
+msgstr "Knappfärger"
+
+#: src/manage-group
+msgid "Normal"
+msgstr "Normal"
+
+#: src/manage-group
+msgid "Hover"
+msgstr "Hovring"
+
+#: src/manage-group
+msgid "Background"
+msgstr "Bakgrund"
+
+#: src/manage-group
+msgid "Icon Color"
+msgstr "Ikonfärg"
+
+#: src/manage-group
+msgid "View Count Colors"
+msgstr "Färger för visningsräknare"
+
+#: src/manage-group
+msgid "Text & Icon Color"
+msgstr "Text- och ikonfärg"
+
+#: src/manage-group
+msgid "Hover Effect"
+msgstr "Hovringseffekt"
+
+#: src/manage-group
+msgid "Hover effect"
+msgstr "Hovringseffekt"
+
+#: src/manage-group
+msgid "zoom in"
+msgstr "Zooma in"
+
+#: src/manage-group
+msgid "zoom out"
+msgstr "Zooma ut"
+
+#: src/manage-group
+msgid "Play with Sound"
+msgstr "Spela med ljud"
+
+#: src/manage-group
+msgid "Button Shape"
+msgstr "Knappform"
+
+#: src/manage-group
+msgid "Slide Direction"
+msgstr "Glidriktning"
+
+#: src/manage-group
+msgid "Horizontal"
+msgstr "Horisontell"
+
+#: src/manage-group
+msgid "Vertical"
+msgstr "Vertikal"
+
+#: src/manage-group
+msgid "Disable"
+msgstr "Inaktivera"
+
+#: src/manage-group
+msgid "Enable"
+msgstr "Aktivera"
+
+#: src/manage-group
+msgid "Play on Hover"
+msgstr "Spela vid hovring"
+
+#: src/manage-group
+msgid "Size"
+msgstr "Storlek"
+
+#: src/manage-group
+msgid "Gap"
+msgstr "Avstånd"
+
+#: src/manage-group
+msgid "Column Gap"
+msgstr "Kolumnavstånd"
+
+#: src/manage-group
+msgid "Inside"
+msgstr "Inuti"
+
+#: src/manage-group
+msgid "Outside"
+msgstr "Utanför"
+
+#: src/manage-group
+msgid "Attached videos"
+msgstr "Bifogade videor"
+
+#: src/manage-group
+msgid "These reels will be shown in this reel widget"
+msgstr "Dessa reels visas i denna widget"
+
+#: src/manage-group
+msgid "Drag to Sort"
+msgstr "Dra för att sortera"
+
+#: src/manage-group
+msgid "All reels"
+msgstr "Alla reels"
+
+#: src/manage-group
+msgid "Choose reels to attach in this widget"
+msgstr "Välj reels att bifoga i denna widget"
+
+#: src/manage-group
+msgid "Search reels..."
+msgstr "Sök reels..."
+
+#: src/manage-group
+msgid "No reels are available to add."
+msgstr "Inga reels tillgängliga att lägga till."
+
+#: src/manage-group
+msgid "Click to add this reel"
+msgstr "Klicka för att lägga till denna reel"
+
+#: src/manage-group
+msgid "Reel #%d"
+msgstr "Reel #%d"
+
+#: src/manage-group
+msgid "Edit Story"
+msgstr "Redigera reel"
+
+#: src/manage-group
+msgid "Remove Story"
+msgstr "Ta bort reel"
+
+#: src/manage-group
+msgid "Close preview"
+msgstr "Stäng förhandsgranskning"
+
+#: src/manage-group
+msgid "Disable Preview"
+msgstr "Inaktivera förhandsgranskning"
+
+#: src/manage-group
+msgid "No preview available"
+msgstr "Ingen förhandsgranskning tillgänglig"
+
+#: src/manage-group
+msgid "No reels available for preview."
+msgstr "Inga reels tillgängliga för förhandsgranskning."
+
+#: src/manage-group
+msgid "No media"
+msgstr "Inga medier"
+
+#: src/manage-group
+msgid "Reel preview"
+msgstr "Förhandsvisning av reel"
+
+#: src/manage-group
+msgid "YouTube preview"
+msgstr "YouTube-förhandsvisning"
+
+#: src/manage-group
+msgid "Vimeo preview"
+msgstr "Vimeo-förhandsvisning"
+
+#: src/manage-group
+msgid "Invalid YouTube video"
+msgstr "Ogiltig YouTube-video"
+
+#: src/manage-group
+msgid "Invalid Vimeo video"
+msgstr "Ogiltig Vimeo-video"
+
+#: src/manage-group
+msgid "This is simply a"
+msgstr "Detta är bara en"
+
+#: src/manage-group
+msgid "representation intended to show how the preview will appear to end users."
+msgstr "visuell representation av hur förhandsgranskningen kommer att se ut för slutanvändare."
+
+#: src/manage-group
+msgid "No reels have been added to this widget yet. Select some from the list to get started."
+msgstr "Inga reels har lagts till i denna widget ännu. Välj några från listan för att komma igång."
+
+#: src/manage-group
+msgid "Use Global Setting (Default)"
+msgstr "Använd global inställning (standard)"
+
+#: src/manage-group
+msgid "Always Hide Out-of-Stock"
+msgstr "Dölj alltid slut i lager"
+
+#: src/manage-group
+msgid "Never Hide Out-of-Stock"
+msgstr "Dölj aldrig slut i lager"
+
+#: src/manage-group
+msgid "Storefront: Reels with sold-out items are hidden"
+msgstr "Butik: Reels med slutsålda varor är dolda"
+
+#: src/manage-group
+msgid "Storefront: Sold-out cards are hidden from reels"
+msgstr "Butik: Slutsålda kort är dolda från reels"
+
+#: src/manage-group
+msgid "Storefront: Cards hidden if any item is sold out"
+msgstr "Butik: Kort döljs om någon vara är slut"
+
+#: src/manage-group
+msgid "Storefront: Sold-out items show disabled button"
+msgstr "Butik: Slutsålda varor visar inaktiverad knapp"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out cards hidden"
+msgstr "Butik: Alla reels synliga, slutsålda kort dolda"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, cards hidden if sold out"
+msgstr "Butik: Alla reels synliga, kort döljs vid slutförsäljning"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out items show disabled button"
+msgstr "Butik: Alla reels synliga, slutsålda varor visar inaktiverad knapp"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "(opens in a new tab)"
+msgstr "(öppnas i en ny flik)"
+
+#: src/pages/Settings.tsx
+msgid "Automatically display linked reels on WooCommerce product pages by default."
+msgstr "Visa automatiskt länkade reels på WooCommerce-produktsidor som standard."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Change store default"
+msgstr "Ändra butikens standard"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Choose reels and order"
+msgstr "Välj reels och ordning"
+
+#: includes/product-reels/product-editor/class-template.php
+msgid "Choose whether and where this product’s reels show on its page, and which ones in what order."
+msgstr "Välj om och var den här produktens reels ska visas på dess sida, och vilka i vilken ordning."
+
+#: src/pages/Settings.tsx
+msgid "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults."
+msgstr "Standardvisningsinställningar för reels som är länkade till WooCommerce-produkter. Enskilda produkter kan åsidosätta dessa standardvärden."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Display"
+msgstr "Visning"
+
+#: includes/product-reels/class-display.php
+msgid "Hide"
+msgstr "Dölj"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "More display options"
+msgstr "Fler visningsalternativ"
+
+#: src/product-editor/index.tsx
+msgid "Move down"
+msgstr "Flytta ned"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move down: %s"
+msgstr "Flytta ned: %s"
+
+#: src/product-editor/index.tsx
+msgid "Move up"
+msgstr "Flytta upp"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move up: %s"
+msgstr "Flytta upp: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No ReelsWP reels link to this product yet."
+msgstr "Inga ReelsWP-reels är ännu länkade till den här produkten."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No media, not shown"
+msgstr "Ingen media, visas inte"
+
+#: includes/product-reels/class-products-list.php
+msgid "Off (store default)"
+msgstr "Av (butikens standard)"
+
+#: includes/product-reels/class-display.php src/pages/Settings.tsx
+msgid "Playback"
+msgstr "Uppspelning"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product ID."
+msgstr "Produkt-ID."
+
+#: src/pages/Settings.tsx
+msgid "Product Page Reels"
+msgstr "Reels på produktsidan"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product not found."
+msgstr "Produkten hittades inte."
+
+#: includes/product-reels/class-renderer.php
+msgid "Reel: %s"
+msgstr "Reel: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Reels"
+msgstr "Reels"
+
+#: includes/product-reels/class-product-metabox.php includes/product-reels/class-products-list.php includes/product-reels/product-editor/class-template.php
+msgid "ReelsWP Reels"
+msgstr "ReelsWP Reels"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "ReelsWP shortcodes and blocks may still show reels depending on placement rules."
+msgstr "ReelsWP-shortcodes och -block kan fortfarande visa reels beroende på placeringsreglerna."
+
+#: src/pages/Settings.tsx
+msgid "Select playback"
+msgstr "Välj uppspelning"
+
+#: src/pages/Settings.tsx
+msgid "Select position"
+msgstr "Välj position"
+
+#: includes/product-reels/class-display.php
+msgid "Show"
+msgstr "Visa"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Show all linked reels"
+msgstr "Visa alla länkade reels"
+
+#: includes/product-reels/class-display.php
+msgid "Show on this product"
+msgstr "Visa på den här produkten"
+
+#: src/pages/Settings.tsx
+msgid "Show reels on product pages"
+msgstr "Visa reels på produktsidor"
+
+#: includes/product-reels/class-display.php
+msgid "Shown"
+msgstr "Visas"
+
+#: includes/product-reels/class-products-list.php
+msgid "Shown (store default off)"
+msgstr "Visas (butikens standard är av)"
+
+#: includes/product-reels/class-display.php
+msgid "Store default (%s)"
+msgstr "Butikens standard (%s)"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Tag this product in a reel"
+msgstr "Tagga den här produkten i en reel"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Tap to play"
+msgstr "Tryck för att spela upp"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the Add to cart button"
+msgstr "Under knappen Lägg i varukorg"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the product images"
+msgstr "Under produktbilderna"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "View on product page"
+msgstr "Visa på produktsidan"
+
+#: includes/product-reels/class-product-meta.php
+msgid "Whether, where, and how ReelsWP reels show on this product page; \"default\" follows ReelsWP > Settings."
+msgstr "Om, var och hur ReelsWP-reels visas på den här produktsidan; \"default\" följer ReelsWP > Inställningar."
+
+#: includes/product-reels/class-product-meta.php
+msgid "Which ReelsWP reels show on this product page, and their order."
+msgstr "Vilka ReelsWP-reels som visas på den här produktsidan och deras ordning."
+
+#: includes/product-reels/class-products-list.php
+msgid "— No change —"
+msgstr "— Ingen ändring —"
+
+#: includes/product-reels/class-products-list.php
+msgid "%d reel"
+msgid_plural "%d reels"
+msgstr[0] "%d reel"
+msgstr[1] "%d reels"
+
+#: src/product-editor/block.json
+msgid "Set whether and where ReelsWP reels show on this product page, and choose and order them."
+msgstr "Välj om och var ReelsWP-reels visas på den här produktsidan, och välj och sortera dem."
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce Inactive"
+msgstr "WC inaktivt"
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce is not active."
+msgstr "WooCommerce är inte aktivt."
+
+#: src/pages/Settings.tsx
+msgid "Please install and activate WooCommerce to enable product page reels."
+msgstr "Installera och aktivera WooCommerce för att aktivera Reels på produktsidan."

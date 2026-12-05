@@ -23,24 +23,32 @@ class GroupsRepo extends BaseRepo
 		// Get the search term from args and sanitize it
 		$search = isset($args['search']) ? '%' . $this->wpdb->esc_like($args['search']) . '%' : '';
 
-		// Total count query with optional search filter
-		$total_query = "SELECT COUNT(*) FROM {$this->p}reels_groups";
-		if ($search) {
-			$total_query .= " WHERE group_name LIKE %s";
+		// Total count query and select query with optional search filter
+		if ($search !== '') {
+			$total = (int) $this->wpdb->get_var(
+				$this->wpdb->prepare("SELECT COUNT(*) FROM {$this->p}reels_groups WHERE group_name LIKE %s", $search)
+			);
+			$sql = $this->wpdb->prepare(
+				"SELECT id, slug, group_name, styles_json, created_by, created_at
+				 FROM {$this->p}reels_groups
+				 WHERE group_name LIKE %s
+				 ORDER BY {$orderby} {$order}
+				 LIMIT %d OFFSET %d",
+				$search,
+				$per_page,
+				$offset
+			);
+		} else {
+			$total = (int) $this->wpdb->get_var("SELECT COUNT(*) FROM {$this->p}reels_groups");
+			$sql = $this->wpdb->prepare(
+				"SELECT id, slug, group_name, styles_json, created_by, created_at
+				 FROM {$this->p}reels_groups
+				 ORDER BY {$orderby} {$order}
+				 LIMIT %d OFFSET %d",
+				$per_page,
+				$offset
+			);
 		}
-		$total = (int) $this->wpdb->get_var($this->wpdb->prepare($total_query, $search));
-
-		// Select query with optional search filter
-		$sql = "SELECT id, slug, group_name, styles_json, created_by, created_at
-            FROM {$this->p}reels_groups";
-		if ($search) {
-			$sql .= " WHERE group_name LIKE %s";
-		}
-		$sql .= " ORDER BY {$orderby} {$order}
-              LIMIT %d OFFSET %d";
-
-		// Prepare and execute the query
-		$sql = $this->wpdb->prepare($sql, $search, $per_page, $offset);
 		$items = $this->wpdb->get_results($sql, ARRAY_A);
 
 		foreach ($items as &$r) {

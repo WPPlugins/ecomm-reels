@@ -95,6 +95,7 @@ class StoriesController extends WP_REST_Controller
     try {
       $group_id = !empty($req['group_id']) ? (int) $req['group_id'] : null;
       $search = !empty($req['search']) ? sanitize_text_field($req['search']) : null;
+      $files_repo = new FilesRepo();
 
       $args = [
         'per_page' => (int) ($req['per_page'] ?? 50),
@@ -108,6 +109,21 @@ class StoriesController extends WP_REST_Controller
       } else {
         $result = $this->repo->get_all($search, $args);
       }
+
+      $story_ids = array_map(function ($story) {
+        return (int) $story['id'];
+      }, $result['items']);
+      $files_map = $files_repo->get_native_files_by_story_ids($story_ids);
+
+      $result['items'] = array_values(array_filter(array_map(function ($story) use ($files_map) {
+        $sid = (int) $story['id'];
+        if (!isset($files_map[$sid])) {
+          return null;
+        }
+
+        $story['files'] = [$files_map[$sid]];
+        return $story;
+      }, $result['items'])));
 
       $response = new WP_REST_Response($result['items'], 200);
       $response->header('X-WP-Total', (string) $result['total']);

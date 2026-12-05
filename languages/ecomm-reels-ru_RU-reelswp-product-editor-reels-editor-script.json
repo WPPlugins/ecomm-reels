@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-03-12 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "ru_RU",
+        "plural-forms": "nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;"
+      },
+      "Change store default": [
+        "Изменить настройку магазина по умолчанию"
+      ],
+      "Choose reels and order": [
+        "Выбрать рилсы и порядок"
+      ],
+      "Display": [
+        "Отображение"
+      ],
+      "More display options": [
+        "Дополнительные параметры отображения"
+      ],
+      "Move down": [
+        "Переместить вниз"
+      ],
+      "Move up": [
+        "Переместить вверх"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "С этим товаром пока не связаны рилсы ReelsWP."
+      ],
+      "No media, not shown": [
+        "Нет медиа, не показывается"
+      ],
+      "Reels": [
+        "Рилсы"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "Шорткоды и блоки ReelsWP могут по-прежнему показывать рилсы в зависимости от правил размещения."
+      ],
+      "Show all linked reels": [
+        "Показать все связанные рилсы"
+      ],
+      "Tag this product in a reel": [
+        "Отметить этот товар в рилсе"
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "translation-revision-date": "2026-05-12 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "hr_HR",
+        "plural-forms": "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+      },
+      "Failed to fetch reel groups.": ["Neuspjelo dohvaćanje grupa reelova."],
+      "Select a Group": ["Odaberite grupu"],
+      "No matches": ["Nema podudaranja"],
+      "No groups found": ["Nema pronađenih grupa"],
+      "Reel Group": ["Reel grupa"],
+      "The selected reel group will be visible on the live page. Please save and view the page to see the final result.": ["Odabrana grupa reelova bit će vidljiva na stranici uživo. Molimo spremite i pogledajte stranicu kako biste vidjeli konačni rezultat."]
+    }
+  }
+}

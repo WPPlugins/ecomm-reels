@@ -10,51 +10,63 @@ class Ecommreels_Story_Public
 {
     public function __construct()
     {
-        add_action('wp_enqueue_scripts', array($this, 'ecommreels_public_scripts'));
+        add_action('wp_enqueue_scripts', [$this, 'ecommreels_public_scripts']);
     }
 
     public function ecommreels_public_scripts()
     {
-        if (!class_exists('ReelsWPPro_Main')) {
+        // Only enqueue on frontend
+        if (is_admin()) {
+            return;
+        }
+
+        $is_pro_active = class_exists('ReelsWPPro_Main');
+        $is_pro_license_active = false;
+        if ($is_pro_active && function_exists('ecommreelspro_get_license_data')) {
+            $is_pro_license_active = !empty(ecommreelspro_get_license_data());
+        }
+        // Register script if Pro is not active
+        if (!$is_pro_license_active) {
             wp_register_script(
                 'ecommreels-ecomm-reels-build-script',
-                ECOMMREELS_ASSETS . 'build/index.js',
+                ECOMMREELS_ASSETS . 'build/index.min.js',
                 ['react', 'react-jsx-runtime', 'wp-dom-ready', 'wp-element', 'wp-i18n'],
                 WP_REELS_VER,
                 true
             );
+            wp_set_script_translations(
+                'ecommreels-ecomm-reels-build-script',
+                'ecomm-reels',
+                ECOMMREELS_PATH . 'languages'
+            );
         }
 
-        wp_localize_script('ecommreels-ecomm-reels-build-script', 'ecommreelsInfo', [
+        $localized_data = [
+            'rest_url' => esc_url_raw(rest_url()),
             'apiBase' => rest_url('wp-reels/v1/'),
-            'nonce' => wp_create_nonce('wp_rest'),
-            'url' => esc_url_raw(rest_url())
-        ]);
+            'nonce' => is_user_logged_in() ? wp_create_nonce('wp_rest') : '',
+            'url' => esc_url_raw(rest_url()),
+            'isRTL' => is_rtl(),
+        ];
 
-        // For content outside of our custom Elementor widget (like classic editor, Gutenberg, or Elementor's generic Shortcode widget),
-        // we still need to check the post content.
-        if (is_singular() || is_page() || is_archive()) {
-            global $post;
+        // WooCommerce support
+        if (class_exists('WooCommerce')) {
+            $localized_data['store_api_nonce'] = is_user_logged_in() ? wp_create_nonce('wc_store_api') : '';
+        }
 
-            if (empty($post->post_content)) {
-                // No content to check. Our custom widget is handled by Elementor's dependency system.
-                return;
-            }
+        // Localize data for the JS
+        wp_localize_script('ecommreels-ecomm-reels-build-script', 'ecommreelsInfo', $localized_data);
 
-            $shortcodes = ['ecommreels-reel', 'reelswp-group', 'reelswp-reel'];
-            $has_any_shortcode = false;
-            foreach ($shortcodes as $shortcode) {
-                if (has_shortcode($post->post_content, $shortcode)) {
-                    $has_any_shortcode = true;
-                    break;
-                }
-            }
-
-            if ($has_any_shortcode) {
-                wp_enqueue_style('ecommreels-fonts');
-                if (wp_script_is('ecommreels-ecomm-reels-build-script', 'registered')) {
-                    wp_enqueue_script('ecommreels-ecomm-reels-build-script');
-                }
+        // On-demand enqueueing: only enqueue on frontend if page contains reel shortcodes or blocks
+        global $post;
+        if (is_a($post, 'WP_Post') && (
+            has_shortcode($post->post_content, 'reelswp-group') ||
+            has_shortcode($post->post_content, 'reelswp-reel') ||
+            has_shortcode($post->post_content, 'ecommreels-reel') ||
+            (function_exists('has_block') && has_block('ecomm-reels/reelswp-block', $post))
+        )) {
+            if (wp_script_is('ecommreels-ecomm-reels-build-script', 'registered')) {
+                wp_enqueue_script('ecommreels-ecomm-reels-build-script');
             }
         }
     }

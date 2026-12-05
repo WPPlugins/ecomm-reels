@@ -1,0 +1,122 @@
+.reelswp-per {
+	--reelswp-per-text: #1e1e1e;
+	--reelswp-per-muted: #757575;
+	--reelswp-per-line: #e0e0e0;
+	--reelswp-per-accent: var(--wp-admin-theme-color, #3858e9);
+	color: var(--reelswp-per-text);
+}
+
+.reelswp-per__group {
+	min-width: 0;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.reelswp-per__group + .reelswp-per__group {
+	margin-top: 24px;
+	padding-top: 24px;
+	border-top: 1px solid var(--reelswp-per-line);
+}
+
+.reelswp-per__heading {
+	margin: 0 0 12px;
+	padding: 0;
+	color: var(--reelswp-per-text);
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.reelswp-per__fields {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 16px;
+}
+
+.reelswp-per__more {
+	margin-top: 12px;
+}
+
+.reelswp-per__more summary {
+	margin-bottom: 12px;
+	color: var(--reelswp-per-accent);
+	cursor: pointer;
+	font-size: 13px;
+}
+
+.reelswp-per__note {
+	margin: 16px 0 0;
+	color: var(--reelswp-per-muted);
+	font-size: 12px;
+}
+
+.reelswp-per__links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 20px;
+	margin: 8px 0 0;
+}
+
+.reelswp-per__modes {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin-bottom: 12px;
+}
+
+.reelswp-per__list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	border: 1px solid var(--reelswp-per-line);
+	border-radius: 4px;
+}
+
+.reelswp-per__row {
+	display: flex;
+	gap: 12px;
+	align-items: center;
+	margin: 0;
+	padding: 8px 12px;
+	background: #fff;
+}
+
+.reelswp-per__row + .reelswp-per__row {
+	border-top: 1px solid var(--reelswp-per-line);
+}
+
+.reelswp-per__thumb {
+	flex-shrink: 0;
+	width: 32px;
+	height: 48px;
+	overflow: hidden;
+	background: #f0f0f0;
+	border-radius: 4px;
+}
+
+.reelswp-per__thumb img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.reelswp-per__title {
+	flex: 1;
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.reelswp-per__status {
+	display: block;
+	color: var(--reelswp-per-muted);
+	font-size: 12px;
+}
+
+.reelswp-per__move {
+	display: flex;
+	gap: 4px;
+	flex-shrink: 0;
+}

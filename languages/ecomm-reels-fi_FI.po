@@ -1,0 +1,1051 @@
+msgid ""
+msgstr "Project-Id-Version: ecomm-reels\n"
+"POT-Creation-Date: 2026-03-18 00:00+0000\n"
+"PO-Revision-Date: 2026-03-15 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fi_FI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Codex\n"
+""
+
+#: admin/class-reel-admin.php:31 admin/class-reel-admin.php:32
+msgid "ReelsWP"
+msgstr "ReelsWP"
+
+#: admin/class-reel-admin.php:41
+msgid "ReelsWP - All Widgets"
+msgstr "ReelsWP - Kaikki widgetit"
+
+#: admin/class-reel-admin.php:42
+msgid "All Widgets"
+msgstr "Kaikki widgetit"
+
+#: admin/class-reel-admin.php:50
+msgid "ReelsWP - Create Reels"
+msgstr "ReelsWP - Luo reelsit"
+
+#: admin/class-reel-admin.php:51
+msgid "Create Widget"
+msgstr "Luo widget"
+
+#: admin/class-reel-admin.php:58
+msgid "ReelsWP - All Reels"
+msgstr "ReelsWP - Kaikki reelsit"
+
+#: admin/class-reel-admin.php:59
+msgid "All Reels"
+msgstr "Kaikki reelsit"
+
+#: admin/class-reel-admin.php:67 admin/class-reel-admin.php:68
+msgid "Settings"
+msgstr "Asetukset"
+
+#: includes/class-feedback.php:46
+msgid "Goodbyes are always hard"
+msgstr "Hyvästit ovat aina vaikeita"
+
+#: includes/class-feedback.php:49
+msgid "Would you quickly give us your reason for doing so?"
+msgstr "Kertoisitko nopeasti syysi tälle?"
+
+#: includes/class-feedback.php:54
+msgid "Temporary deactivation"
+msgstr "Väliaikainen poistaminen käytöstä"
+
+#: includes/class-feedback.php:58
+msgid "Set up is too difficult"
+msgstr "Käyttöönotto on liian vaikeaa"
+
+#: includes/class-feedback.php:62
+msgid "Causes issues with Elementor"
+msgstr "Aiheuttaa ongelmia Elementorin kanssa"
+
+#: includes/class-feedback.php:66
+msgid "Lack of documentation"
+msgstr "Dokumentaatiota puuttuu"
+
+#: includes/class-feedback.php:70
+msgid "Not the features I wanted"
+msgstr "Ei niitä ominaisuuksia, joita halusin"
+
+#: includes/class-feedback.php:74
+msgid "Found a better plugin"
+msgstr "Löysin paremman lisäosan"
+
+#: includes/class-feedback.php:78
+msgid "Incompatible with theme or plugin"
+msgstr "Ei yhteensopiva teeman tai lisäosan kanssa"
+
+#: includes/class-feedback.php:82
+msgid "Other"
+msgstr "Muu"
+
+#: includes/class-feedback.php:86
+msgid "What was the difficult part?"
+msgstr "Mikä osa oli vaikea?"
+
+#: includes/class-feedback.php:87
+msgid "What was the issue?"
+msgstr "Mikä oli ongelma?"
+
+#: includes/class-feedback.php:88
+msgid "What can we describe more?"
+msgstr "Mitä voisimme kuvata paremmin?"
+
+#: includes/class-feedback.php:89
+msgid "How could we improve?"
+msgstr "Miten voisimme parantaa?"
+
+#: includes/class-feedback.php:90
+msgid "Can you mention it?"
+msgstr "Voitko mainita sen?"
+
+#: includes/class-feedback.php:91
+msgid "With what plugin or theme is incompatible?"
+msgstr "Minkä lisäosan tai teeman kanssa se ei ole yhteensopiva?"
+
+#: includes/class-feedback.php:92
+msgid "Please specify:"
+msgstr "Täsmennä:"
+
+#: includes/class-feedback.php:96
+msgid "Tell us more about your reason..."
+msgstr "Kerro meille lisää syystäsi..."
+
+#: includes/class-feedback.php:100
+msgid "Would you like to share your e-mail and elements usage with us so that we can write you back?"
+msgstr "Haluatko jakaa sähköpostiosoitteesi ja Elementorin käyttötietosi kanssamme, jotta voimme vastata sinulle?"
+
+#: includes/class-feedback.php:105
+msgid "No, I'd like to stay anonymous"
+msgstr "En, haluan pysyä nimettömänä"
+
+#: includes/class-feedback.php:110
+msgid "Skip & Deactivate"
+msgstr "Ohita ja poista käytöstä"
+
+#: includes/class-feedback.php:111
+msgid "Submit & Deactivate"
+msgstr "Lähetä ja poista käytöstä"
+
+#: src/pages/Settings.tsx
+msgid "View Count Rate Limiting"
+msgstr "Katselurajoitus"
+
+#: src/pages/Settings.tsx
+msgid "Out-of-Stock Visibility"
+msgstr "Varastonäkyvyys"
+
+#: src/pages/Settings.tsx
+msgid "Dashboard"
+msgstr "Hallintapaneeli"
+
+#: src/pages/Settings.tsx
+msgid "Unable to load settings. Please refresh the page and try again."
+msgstr "Asetuksia ei voitu ladata. Päivitä sivu ja yritä uudelleen."
+
+#: src/pages/Settings.tsx
+msgid "Prevent analytics inflation by limiting how frequently video views are counted per user."
+msgstr "Estä tilastojen keinotekoinen kasvu rajoittamalla sitä, kuinka usein videon katselukerrat lasketaan käyttäjää kohden."
+
+#: src/pages/Settings.tsx
+msgid "View Limit"
+msgstr "Katselurajoitus"
+
+#: src/pages/Settings.tsx
+msgid "Maximum number of views allowed before cooling off."
+msgstr "Suurin sallittu katselumäärä ennen jäähdytysaikaa."
+
+#: src/pages/Settings.tsx
+msgid "views"
+msgstr "katselua"
+
+#: src/pages/Settings.tsx
+msgid "Time Interval"
+msgstr "Aikaväli"
+
+#: src/pages/Settings.tsx
+msgid "Duration to wait before another view from the same user is counted."
+msgstr "Aika, joka on odotettava ennen kuin saman käyttäjän uusi katselukerta lasketaan."
+
+#: src/pages/Settings.tsx
+msgid "minutes"
+msgstr "minuuttia"
+
+#: src/pages/Settings.tsx
+msgid "You have unsaved changes. Leave this page without saving?"
+msgstr "Sinulla on tallentamattomia muutoksia. Haluatko poistua tallentamatta?"
+
+#: src/pages/Settings.tsx
+msgid "Please enter valid numbers."
+msgstr "Anna kelvolliset numerot."
+
+#: src/pages/Settings.tsx
+msgid "Settings updated successfully."
+msgstr "Asetukset päivitettiin onnistuneesti."
+
+#: src/pages/Settings.tsx
+msgid "Something went wrong. Try again later!"
+msgstr "Jokin meni pieleen. Yritä myöhemmin uudelleen!"
+
+#: src/pages/Settings.tsx
+msgid "PRO"
+msgstr "PRO"
+
+#: src/pages/Settings.tsx
+msgid "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate."
+msgstr "Piilota videoreelit automaattisesti, kun merkityt tuotteet loppuvat, tai näytä loppuunmyydyt tuotteet passiivisella painikkeella."
+
+#: src/all-groups
+msgid "Widget Name"
+msgstr "Widgetin nimi"
+
+#: src/all-groups
+msgid "Duplicate Widget"
+msgstr "Kopioi widgetti"
+
+#: src/all-groups
+msgid "Export Widget"
+msgstr "Vie widgetti"
+
+#: src/all-groups
+msgid "Import Widget"
+msgstr "Tuo widgetti"
+
+#: src/all-groups
+msgid "Delete Widget"
+msgstr "Poista widgetti"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this widget?"
+msgstr "Haluatko varmasti poistaa tämän widgetin?"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this item?"
+msgstr "Haluatko varmasti poistaa tämän kohteen?"
+
+#: src/all-groups
+msgid "Widget deleted successfully!"
+msgstr "Widgetti poistettu onnistuneesti!"
+
+#: src/all-groups
+msgid "Failed to delete widget."
+msgstr "Widgetin poistaminen epäonnistui."
+
+#: src/all-groups
+msgid "Group duplicated successfully!"
+msgstr "Ryhmä kopioitu onnistuneesti!"
+
+#: src/all-groups
+msgid "Failed to duplicate group."
+msgstr "Ryhmän kopiointi epäonnistui."
+
+#: src/all-groups
+msgid "Widget exported successfully!"
+msgstr "Widgetti viety onnistuneesti!"
+
+#: src/all-groups
+msgid "Failed to export widget."
+msgstr "Widgetin vienti epäonnistui."
+
+#: src/all-groups
+msgid "Widget imported successfully!"
+msgstr "Widgetti tuotu onnistuneesti!"
+
+#: src/all-groups
+msgid "Failed to import widget."
+msgstr "Widgetin tuonti epäonnistui."
+
+#: src/all-groups
+msgid "Import Reel Widget"
+msgstr "Tuo Reel-widgetti"
+
+#: src/all-groups
+msgid "Choose a JSON file or drag it here"
+msgstr "Valitse JSON-tiedosto tai vedä se tähän"
+
+#: src/all-groups
+msgid "Exported from ReelsWP Pro"
+msgstr "Viety ReelsWP Prosta"
+
+#: src/all-groups
+msgid "Please upload a valid .json file."
+msgstr "Lataa kelvollinen .json-tiedosto."
+
+#: src/all-groups
+msgid "Invalid file format. This is not a valid ReelsWP Pro widget export."
+msgstr "Virheellinen tiedostomuoto. Tämä ei ole kelvollinen ReelsWP Pro -vienti."
+
+#: src/all-groups
+msgid "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites."
+msgstr "Versioristiriita: Tiedosto vietiin versiosta v%1$s, mutta tämä sivusto käyttää versiota v%2$s. Päivitä ReelsWP Pro molemmilla sivustoilla."
+
+#: src/all-groups
+msgid "Change File"
+msgstr "Vaihda tiedosto"
+
+#: src/all-groups
+msgid "reel"
+msgstr "reel"
+
+#: src/all-groups
+msgid "reels"
+msgstr "reels"
+
+#: src/all-groups
+msgid "Ready to import."
+msgstr "Valmis tuotavaksi."
+
+#: src/all-groups
+msgid "Update Media Domain"
+msgstr "Päivitä mediadomene"
+
+#: src/all-groups
+msgid "Replace source domain for self-hosted videos and thumbnails"
+msgstr "Korvaa lähdedomain omalla palvelimella sijaitseville videoille ja pikkukuville"
+
+#: src/all-groups
+msgid "Source domain (e.g. https://oldsite.com)"
+msgstr "Lähdedomene (esim. https://oldsite.com)"
+
+#: src/all-groups
+msgid "Destination domain (e.g. https://newsite.com)"
+msgstr "Kohdedomene (esim. https://newsite.com)"
+
+#: src/all-groups
+msgid "Update All"
+msgstr "Päivitä kaikki"
+
+#: src/all-groups
+msgid "Updated %d media URL(s)."
+msgstr "Päivitetty %d median URL-osoitetta."
+
+#: src/all-groups
+msgid "Review Media URLs"
+msgstr "Tarkista median URL-osoitteet"
+
+#: src/all-groups
+msgid "Video URL"
+msgstr "Videon URL"
+
+#: src/all-groups
+msgid "Thumbnail URL"
+msgstr "Pikkukuvan URL"
+
+#: src/all-groups
+msgid "Cancel"
+msgstr "Peruuta"
+
+#: src/all-groups
+msgid "Importing..."
+msgstr "Tuodaan..."
+
+#: src/all-groups
+msgid "Please enter valid domains."
+msgstr "Syötä kelvolliset verkkotunnukset."
+
+#: src/all-groups
+msgid "No widget data to import."
+msgstr "Ei tuotavia widget-tietoja."
+
+#: src/all-groups
+msgid "Failed to read JSON file."
+msgstr "JSON-tiedoston lukeminen epäonnistui."
+
+#: src/all-groups
+msgid "Error reading file from disk."
+msgstr "Virhe luettaessa tiedostoa levyltä."
+
+#: src/all-groups
+msgid "Untitled Reel"
+msgstr "Nimetön reel"
+
+#: src/manage-group
+msgid "Manage Widget"
+msgstr "Hallitse widgettiä"
+
+#: src/manage-group
+msgid "Enter group title"
+msgstr "Kirjoita ryhmän otsikko"
+
+#: src/manage-group
+msgid "Customization"
+msgstr "Mukauttaminen"
+
+#: src/manage-group
+msgid "Customize your widget however you like"
+msgstr "Mukauta widgettiäsi haluamallasi tavalla"
+
+#: src/manage-group
+msgid "Customize title appearance"
+msgstr "Mukauta otsikon ulkoasua"
+
+#: src/manage-group
+msgid "Title Color"
+msgstr "Otsikon väri"
+
+#: src/manage-group
+msgid "Font size"
+msgstr "Fonttikoko"
+
+#: src/manage-group
+msgid "Alignment"
+msgstr "Tasaus"
+
+#: src/manage-group
+msgid "Align Left"
+msgstr "Tasaa vasemmalle"
+
+#: src/manage-group
+msgid "Align Center"
+msgstr "Keskitä"
+
+#: src/manage-group
+msgid "Align Right"
+msgstr "Tasaa oikealle"
+
+#: src/manage-group
+msgid "Hidden"
+msgstr "Piilotettu"
+
+#: src/manage-group
+msgid "Ok"
+msgstr "OK"
+
+#: src/manage-group
+msgid "Thumbnail"
+msgstr "Pikkukuva"
+
+#: src/manage-group
+msgid "Preview"
+msgstr "Esikatselu"
+
+#: src/manage-group
+msgid "Layout"
+msgstr "Asettelu"
+
+#: src/manage-group
+msgid "Styles"
+msgstr "Tyylit"
+
+#: src/manage-group
+msgid "Visual Effects"
+msgstr "Visuaaliset tehosteet"
+
+#: src/manage-group
+msgid "Advanced Options"
+msgstr "Lisäasetukset"
+
+#: src/manage-group
+msgid "Shape"
+msgstr "Muoto"
+
+#: src/manage-group
+msgid "Rectangle"
+msgstr "Suorakulmio"
+
+#: src/manage-group
+msgid "Circle"
+msgstr "Ympyrä"
+
+#: src/manage-group
+msgid "Template"
+msgstr "Malli"
+
+#: src/manage-group
+msgid "Carousel"
+msgstr "Karuselli"
+
+#: src/manage-group
+msgid "Grid"
+msgstr "Ruudukko"
+
+#: src/manage-group
+msgid "Marquee"
+msgstr "Vierivä teksti"
+
+#: src/manage-group
+msgid "Stacked"
+msgstr "Pinottu"
+
+#: src/manage-group
+msgid "Popup"
+msgstr "Ponnahdusikkuna"
+
+#: src/manage-group
+msgid "Position"
+msgstr "Sijainti"
+
+#: src/manage-group
+msgid "Left"
+msgstr "Vasen"
+
+#: src/manage-group
+msgid "Right"
+msgstr "Oikea"
+
+#: src/manage-group
+msgid "Enable Dragging"
+msgstr "Ota raahaaminen käyttöön"
+
+#: src/manage-group
+msgid "Show Popup"
+msgstr "Näytä ponnahdusikkuna"
+
+#: src/manage-group
+msgid "Initial Page Load"
+msgstr "Sivun ensimmäinen lataus"
+
+#: src/manage-group
+msgid "After Some Time"
+msgstr "Tietyn ajan kuluttua"
+
+#: src/manage-group
+msgid "After Scrolling Distance"
+msgstr "Vierityksen jälkeen"
+
+#: src/manage-group
+msgid "Delay (seconds)"
+msgstr "Viive (sekuntia)"
+
+#: src/manage-group
+msgid "Scroll (%)"
+msgstr "Vieritys (%)"
+
+#: src/manage-group
+msgid "Infinite Loop"
+msgstr "Loputon silmukka"
+
+#: src/manage-group
+msgid "Autoplay"
+msgstr "Automaattinen toisto"
+
+#: src/manage-group
+msgid "Interval (sec)"
+msgstr "Aikaväli (sek)"
+
+#: src/manage-group
+msgid "Grayscale Side Cards"
+msgstr "Harmaasävyiset sivukortit"
+
+#: src/manage-group
+msgid "Appearance"
+msgstr "Ulkoasu"
+
+#: src/manage-group
+msgid "Overlay"
+msgstr "Päällekkäinen"
+
+#: src/manage-group
+msgid "Modern"
+msgstr "Moderni"
+
+#: src/manage-group
+msgid "Classic"
+msgstr "Klassinen"
+
+#: src/manage-group
+msgid "Only Title"
+msgstr "Vain otsikko"
+
+#: src/manage-group
+msgid "None"
+msgstr "Ei mitään"
+
+#: src/manage-group
+msgid "Reel Title"
+msgstr "Reelin otsikko"
+
+#: src/manage-group
+msgid "Lazy Load Videos"
+msgstr "Videoiden laiska lataus"
+
+#: src/manage-group
+msgid "Show Ratings"
+msgstr "Näytä arvostelut"
+
+#: src/manage-group
+msgid "Show Views"
+msgstr "Näytä katselukerrat"
+
+#: src/manage-group
+msgid "Loop"
+msgstr "Silmukka"
+
+#: src/manage-group
+msgid "Show Play Button"
+msgstr "Näytä toistopainike"
+
+#: src/manage-group
+msgid "Play Icon Size"
+msgstr "Toistokuvakkeen koko"
+
+#: src/manage-group
+msgid "Show Add to Cart"
+msgstr "Näytä Lisää ostoskoriin"
+
+#: src/manage-group
+msgid "Button Text"
+msgstr "Painikkeen teksti"
+
+#: src/manage-group
+msgid "Add to cart"
+msgstr "Lisää ostoskoriin"
+
+#: src/manage-group
+msgid "View cart"
+msgstr "Näytä ostoskori"
+
+#: src/manage-group
+msgid "Adding..."
+msgstr "Lisätään..."
+
+#: src/manage-group
+msgid "Product thumbnail"
+msgstr "Tuotteen pikkukuva"
+
+#: src/manage-group
+msgid "Border Width"
+msgstr "Reunuksen leveys"
+
+#: src/manage-group
+msgid "Border Color"
+msgstr "Reunuksen väri"
+
+#: src/manage-group
+msgid "Background Color"
+msgstr "Taustaväri"
+
+#: src/manage-group
+msgid "Border Radius"
+msgstr "Reunan pyöristys"
+
+#: src/manage-group
+msgid "Stacked Buttons"
+msgstr "Pinotut painikkeet"
+
+#: src/manage-group
+msgid "Carousel Buttons"
+msgstr "Karusellipainikkeet"
+
+#: src/manage-group
+msgid "Button Colors"
+msgstr "Painikkeiden värit"
+
+#: src/manage-group
+msgid "Normal"
+msgstr "Normaali"
+
+#: src/manage-group
+msgid "Hover"
+msgstr "Osoitettaessa"
+
+#: src/manage-group
+msgid "Background"
+msgstr "Tausta"
+
+#: src/manage-group
+msgid "Icon Color"
+msgstr "Kuvakkeen väri"
+
+#: src/manage-group
+msgid "View Count Colors"
+msgstr "Katselukertojen värit"
+
+#: src/manage-group
+msgid "Text & Icon Color"
+msgstr "Tekstin ja kuvakkeen väri"
+
+#: src/manage-group
+msgid "Hover Effect"
+msgstr "Osoitustehoste"
+
+#: src/manage-group
+msgid "Hover effect"
+msgstr "Osoitustehoste"
+
+#: src/manage-group
+msgid "zoom in"
+msgstr "Lähennä"
+
+#: src/manage-group
+msgid "zoom out"
+msgstr "Loitonna"
+
+#: src/manage-group
+msgid "Play with Sound"
+msgstr "Toista äänellä"
+
+#: src/manage-group
+msgid "Button Shape"
+msgstr "Painikkeen muoto"
+
+#: src/manage-group
+msgid "Slide Direction"
+msgstr "Liu'un suunta"
+
+#: src/manage-group
+msgid "Horizontal"
+msgstr "Vaakasuora"
+
+#: src/manage-group
+msgid "Vertical"
+msgstr "Pystysuora"
+
+#: src/manage-group
+msgid "Disable"
+msgstr "Poista käytöstä"
+
+#: src/manage-group
+msgid "Enable"
+msgstr "Ota käyttöön"
+
+#: src/manage-group
+msgid "Play on Hover"
+msgstr "Toista osoitettaessa"
+
+#: src/manage-group
+msgid "Size"
+msgstr "Koko"
+
+#: src/manage-group
+msgid "Gap"
+msgstr "Väli"
+
+#: src/manage-group
+msgid "Column Gap"
+msgstr "Sarakkeiden väli"
+
+#: src/manage-group
+msgid "Inside"
+msgstr "Sisällä"
+
+#: src/manage-group
+msgid "Outside"
+msgstr "Ulkopuolella"
+
+#: src/manage-group
+msgid "Attached videos"
+msgstr "Liitetyt videot"
+
+#: src/manage-group
+msgid "These reels will be shown in this reel widget"
+msgstr "Nämä reels-videot näytetään tässä widgetissä"
+
+#: src/manage-group
+msgid "Drag to Sort"
+msgstr "Järjestä vetämällä"
+
+#: src/manage-group
+msgid "All reels"
+msgstr "Kaikki reelit"
+
+#: src/manage-group
+msgid "Choose reels to attach in this widget"
+msgstr "Valitse tähän widgettiin liitettävät reelit"
+
+#: src/manage-group
+msgid "Search reels..."
+msgstr "Etsi reelejä..."
+
+#: src/manage-group
+msgid "No reels are available to add."
+msgstr "Ei lisättävissä olevia reelejä."
+
+#: src/manage-group
+msgid "Click to add this reel"
+msgstr "Napsauta lisätäksesi tämän reelin"
+
+#: src/manage-group
+msgid "Reel #%d"
+msgstr "Reel #%d"
+
+#: src/manage-group
+msgid "Edit Story"
+msgstr "Muokkaa reeliä"
+
+#: src/manage-group
+msgid "Remove Story"
+msgstr "Poista reel"
+
+#: src/manage-group
+msgid "Close preview"
+msgstr "Sulje esikatselu"
+
+#: src/manage-group
+msgid "Disable Preview"
+msgstr "Poista esikatselu käytöstä"
+
+#: src/manage-group
+msgid "No preview available"
+msgstr "Ei esikatselua saatavilla"
+
+#: src/manage-group
+msgid "No reels available for preview."
+msgstr "Ei reelejä esikatseltavissa."
+
+#: src/manage-group
+msgid "No media"
+msgstr "Ei mediaa"
+
+#: src/manage-group
+msgid "Reel preview"
+msgstr "Reelin esikatselu"
+
+#: src/manage-group
+msgid "YouTube preview"
+msgstr "YouTube-esikatselu"
+
+#: src/manage-group
+msgid "Vimeo preview"
+msgstr "Vimeo-esikatselu"
+
+#: src/manage-group
+msgid "Invalid YouTube video"
+msgstr "Virheellinen YouTube-video"
+
+#: src/manage-group
+msgid "Invalid Vimeo video"
+msgstr "Virheellinen Vimeo-video"
+
+#: src/manage-group
+msgid "This is simply a"
+msgstr "Tämä on vain"
+
+#: src/manage-group
+msgid "representation intended to show how the preview will appear to end users."
+msgstr "visuaalinen esitys siitä, miltä esikatselu näyttää loppukäyttäjille."
+
+#: src/manage-group
+msgid "No reels have been added to this widget yet. Select some from the list to get started."
+msgstr "Tähän widgettiin ei ole vielä lisätty reelejä. Aloita valitsemalla muutama luettelosta."
+
+#: src/manage-group
+msgid "Use Global Setting (Default)"
+msgstr "Käytä yleistä asetusta (oletus)"
+
+#: src/manage-group
+msgid "Always Hide Out-of-Stock"
+msgstr "Piilota aina loppuneet"
+
+#: src/manage-group
+msgid "Never Hide Out-of-Stock"
+msgstr "Älä koskaan piilota loppuneita"
+
+#: src/manage-group
+msgid "Storefront: Reels with sold-out items are hidden"
+msgstr "Kauppa: Loppuneita tuotteita sisältävät reelit on piilotettu"
+
+#: src/manage-group
+msgid "Storefront: Sold-out cards are hidden from reels"
+msgstr "Kauppa: Loppuneet kortit on piilotettu reeleistä"
+
+#: src/manage-group
+msgid "Storefront: Cards hidden if any item is sold out"
+msgstr "Kauppa: Kortit piilotetaan, jos jokin tuote on loppu"
+
+#: src/manage-group
+msgid "Storefront: Sold-out items show disabled button"
+msgstr "Kauppa: Loppuneissa tuotteissa näkyy poistettu painike"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out cards hidden"
+msgstr "Kauppa: Kaikki reelit näkyvissä, loppuneet kortit piilotettu"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, cards hidden if sold out"
+msgstr "Kauppa: Kaikki reelit näkyvissä, kortit piilotetaan jos loppu"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out items show disabled button"
+msgstr "Kauppa: Kaikki reelit näkyvissä, loppuneissa tuotteissa poistettu painike"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "(opens in a new tab)"
+msgstr "(avautuu uuteen välilehteen)"
+
+#: src/pages/Settings.tsx
+msgid "Automatically display linked reels on WooCommerce product pages by default."
+msgstr "Näytä linkitetyt reels-videot automaattisesti WooCommerce-tuotesivuilla oletuksena."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Change store default"
+msgstr "Muuta kaupan oletusta"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Choose reels and order"
+msgstr "Valitse reels-videot ja järjestys"
+
+#: includes/product-reels/product-editor/class-template.php
+msgid "Choose whether and where this product’s reels show on its page, and which ones in what order."
+msgstr "Valitse, näytetäänkö tämän tuotteen reels-videot sen sivulla ja missä, sekä mitkä ja missä järjestyksessä."
+
+#: src/pages/Settings.tsx
+msgid "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults."
+msgstr "Reels-videoiden oletusnäyttöasetukset WooCommerce-tuotteisiin linkitettynä. Yksittäiset tuotteet voivat ohittaa nämä oletukset."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Display"
+msgstr "Näyttö"
+
+#: includes/product-reels/class-display.php
+msgid "Hide"
+msgstr "Piilota"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "More display options"
+msgstr "Lisää näyttöasetuksia"
+
+#: src/product-editor/index.tsx
+msgid "Move down"
+msgstr "Siirrä alas"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move down: %s"
+msgstr "Siirrä alas: %s"
+
+#: src/product-editor/index.tsx
+msgid "Move up"
+msgstr "Siirrä ylös"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move up: %s"
+msgstr "Siirrä ylös: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No ReelsWP reels link to this product yet."
+msgstr "Tähän tuotteeseen ei ole vielä linkitetty ReelsWP-reels-videoita."
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No media, not shown"
+msgstr "Ei mediaa, ei näytetä"
+
+#: includes/product-reels/class-products-list.php
+msgid "Off (store default)"
+msgstr "Pois (kaupan oletus)"
+
+#: includes/product-reels/class-display.php src/pages/Settings.tsx
+msgid "Playback"
+msgstr "Toisto"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product ID."
+msgstr "Tuotetunnus."
+
+#: src/pages/Settings.tsx
+msgid "Product Page Reels"
+msgstr "Tuotesivun reels-videot"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product not found."
+msgstr "Tuotetta ei löytynyt."
+
+#: includes/product-reels/class-renderer.php
+msgid "Reel: %s"
+msgstr "Reel: %s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Reels"
+msgstr "Reels"
+
+#: includes/product-reels/class-product-metabox.php includes/product-reels/class-products-list.php includes/product-reels/product-editor/class-template.php
+msgid "ReelsWP Reels"
+msgstr "ReelsWP Reels"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "ReelsWP shortcodes and blocks may still show reels depending on placement rules."
+msgstr "ReelsWP-shortkoodit ja -lohkot voivat edelleen näyttää reels-videoita sijoitussäännöistä riippuen."
+
+#: src/pages/Settings.tsx
+msgid "Select playback"
+msgstr "Valitse toisto"
+
+#: src/pages/Settings.tsx
+msgid "Select position"
+msgstr "Valitse sijainti"
+
+#: includes/product-reels/class-display.php
+msgid "Show"
+msgstr "Näytä"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Show all linked reels"
+msgstr "Näytä kaikki linkitetyt reels-videot"
+
+#: includes/product-reels/class-display.php
+msgid "Show on this product"
+msgstr "Näytä tässä tuotteessa"
+
+#: src/pages/Settings.tsx
+msgid "Show reels on product pages"
+msgstr "Näytä reels-videot tuotesivuilla"
+
+#: includes/product-reels/class-display.php
+msgid "Shown"
+msgstr "Näytetään"
+
+#: includes/product-reels/class-products-list.php
+msgid "Shown (store default off)"
+msgstr "Näytetään (kaupan oletus pois päältä)"
+
+#: includes/product-reels/class-display.php
+msgid "Store default (%s)"
+msgstr "Kaupan oletus (%s)"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Tag this product in a reel"
+msgstr "Merkitse tämä tuote reels-videossa"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Tap to play"
+msgstr "Napauta toistaaksesi"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the Add to cart button"
+msgstr "Lisää ostoskoriin -painikkeen alla"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the product images"
+msgstr "Tuotekuvien alla"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "View on product page"
+msgstr "Näytä tuotesivulla"
+
+#: includes/product-reels/class-product-meta.php
+msgid "Whether, where, and how ReelsWP reels show on this product page; \"default\" follows ReelsWP > Settings."
+msgstr "Näytetäänkö ReelsWP-reels-videot tällä tuotesivulla, missä ja miten; \"default\" noudattaa asetusta ReelsWP > Asetukset."
+
+#: includes/product-reels/class-product-meta.php
+msgid "Which ReelsWP reels show on this product page, and their order."
+msgstr "Mitkä ReelsWP-reels-videot näytetään tällä tuotesivulla ja niiden järjestys."
+
+#: includes/product-reels/class-products-list.php
+msgid "— No change —"
+msgstr "— Ei muutosta —"
+
+#: includes/product-reels/class-products-list.php
+msgid "%d reel"
+msgid_plural "%d reels"
+msgstr[0] "%d reel"
+msgstr[1] "%d reels"
+
+#: src/product-editor/block.json
+msgid "Set whether and where ReelsWP reels show on this product page, and choose and order them."
+msgstr "Valitse, näytetäänkö ReelsWP-reels-videot tällä tuotesivulla ja missä, sekä valitse ja järjestä ne."
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce Inactive"
+msgstr "WC ei aktiivinen"
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce is not active."
+msgstr "WooCommerce ei ole käytössä."
+
+#: src/pages/Settings.tsx
+msgid "Please install and activate WooCommerce to enable product page reels."
+msgstr "Asenna ja aktivoi WooCommerce ottaaksesi käyttöön tuotesivun reels-videot."

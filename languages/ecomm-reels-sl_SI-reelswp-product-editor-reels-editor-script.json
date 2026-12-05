@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-05-07 16:00+0600",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "sl_SI",
+        "plural-forms": "nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3);"
+      },
+      "Change store default": [
+        "Spremeni privzeto nastavitev trgovine"
+      ],
+      "Choose reels and order": [
+        "Izberi reels in vrstni red"
+      ],
+      "Display": [
+        "Prikaz"
+      ],
+      "More display options": [
+        "Več možnosti prikaza"
+      ],
+      "Move down": [
+        "Premakni navzdol"
+      ],
+      "Move up": [
+        "Premakni navzgor"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "S tem izdelkom še ni povezanih ReelsWP reels."
+      ],
+      "No media, not shown": [
+        "Ni medijev, ni prikazano"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "ReelsWP kratke kode in bloki lahko še vedno prikazujejo reels glede na pravila postavitve."
+      ],
+      "Show all linked reels": [
+        "Prikaži vse povezane reels"
+      ],
+      "Tag this product in a reel": [
+        "Označi ta izdelek v reel"
+      ]
+    }
+  }
+}

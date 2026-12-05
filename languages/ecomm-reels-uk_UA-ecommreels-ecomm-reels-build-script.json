@@ -1,0 +1,1090 @@
+{
+  "translation-revision-date": "2026-04-30 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "uk_UA",
+        "plural-forms": "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+      },
+      "%d reels deleted successfully!": [
+        "%d reels успішно видалено!"
+      ],
+      "%d reels failed to delete.": [
+        "Не вдалося видалити %d reels."
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "%d відео можуть відтворюватися ненадійно в Safari на iOS/macOS. Рекомендований формат: MP4 (H.264/AAC)."
+      ],
+      "Action": [
+        "Дія"
+      ],
+      "Add": [
+        "Додати"
+      ],
+      "Active": [
+        "Активно"
+      ],
+      "Add Custom Link": [
+        "Додати власне посилання"
+      ],
+      "Custom Videos": [
+        "Власні відео"
+      ],
+      "Add Another": [
+        "Додати ще"
+      ],
+      "Add Hosted Videos": [
+        "Додати розміщені відео"
+      ],
+      "Add Reel": [
+        "Додати reel"
+      ],
+      "Add Videos": [
+        "Додати відео"
+      ],
+      "Add Vimeo Videos": [
+        "Додати відео Vimeo"
+      ],
+      "Tag Products": [
+        "Позначити товари"
+      ],
+      "All Reels": [
+        "Усі Reels"
+      ],
+      "All Widgets": [
+        "Усі віджети"
+      ],
+      "All reels": [
+        "Всі рілси"
+      ],
+      "Autoplay": [
+        "Автовідтворення"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "Ви впевнені, що хочете видалити %d reels?"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "Ви впевнені, що хочете видалити цей reel?"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "Ви впевнені, що хочете видалити цей файл?"
+      ],
+      "Attached videos": [
+        "Прикріплені відео"
+      ],
+      "A valid url is required!": [
+        "Потрібна дійсна URL-адреса!"
+      ],
+      "Back": [
+        "Назад"
+      ],
+      "Border Color": [
+        "Колір рамки"
+      ],
+      "Border Radius": [
+        "Скруглення кутів"
+      ],
+      "Border Width": [
+        "Ширина рамки"
+      ],
+      "Breadcrumb": [
+        "Навігаційний ланцюжок"
+      ],
+      "Button Text": [
+        "Текст кнопки"
+      ],
+      "Button text is required!": [
+        "Текст кнопки обов'язковий!"
+      ],
+      "Campaign Name": [
+        "Назва кампанії"
+      ],
+      "Campaign name is required!": [
+        "Назва кампанії обов'язкова!"
+      ],
+      "Choose from Media": [
+        "Вибрати з медіабібліотеки"
+      ],
+      "Choose reels to attach in this widget": [
+        "Виберіть рілси для прикріплення до цього віджета"
+      ],
+      "Circle": [
+        "Коло"
+      ],
+      "Classic": [
+        "Класичний"
+      ],
+      "Click here to upload videos": [
+        "Натисніть тут, щоб завантажити відео"
+      ],
+      "Click to add this reel": [
+        "Натисніть, щоб додати цей рілс"
+      ],
+      "Click or Drag and drop files here": [
+        "Натисніть або перетягніть файли сюди"
+      ],
+      "Clear": [
+        "Очистити"
+      ],
+      "Close preview": [
+        "Закрити перегляд"
+      ],
+      "Close dialog": [
+        "Закрити діалог"
+      ],
+      "Close upload source picker": [
+        "Закрити вибір джерела завантаження"
+      ],
+      "Copied!": [
+        "Скопійовано!"
+      ],
+      "Copy": [
+        "Копіювати"
+      ],
+      "Create Widget": [
+        "Створити віджет"
+      ],
+      "Group created successfully!": [
+        "Групу успішно створено!"
+      ],
+      "Reel deleted successfully!": [
+        "Reel успішно видалено!"
+      ],
+      "Invalid product.": [
+        "Некоректний товар."
+      ],
+      "Product added to cart!": [
+        "Товар додано в кошик!"
+      ],
+      "Failed to add to cart: %s": [
+        "Не вдалося додати в кошик: %s"
+      ],
+      "Failed to add to cart. Please try again.": [
+        "Не вдалося додати в кошик. Будь ласка, спробуйте ще раз."
+      ],
+      "Changes saved successfully!": [
+        "Зміни успішно збережено!"
+      ],
+      "Group deleted successfully!": [
+        "Групу успішно видалено!"
+      ],
+      "Failed to delete group.": [
+        "Не вдалося видалити групу."
+      ],
+      "Story updated successfully!": [
+        "Історію успішно оновлено!"
+      ],
+      "Story created successfully!": [
+        "Історію успішно створено!"
+      ],
+      "Please enter valid numbers.": [
+        "Будь ласка, введіть дійсні числа."
+      ],
+      "Settings updated successfully.": [
+        "Налаштування успішно оновлено."
+      ],
+      "useVideoPlayer must be used inside PublicStoryContext": [
+        "useVideoPlayer має використовуватися всередині PublicStoryContext"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "Створюйте нескінченні відео-плейлисти з автоматичною прокруткою за допомогою шаблону Marquee для нескінченного залучення!"
+      ],
+      "Customization": [
+        "Налаштування"
+      ],
+      "Customize title appearance": [
+        "Налаштувати вигляд заголовка"
+      ],
+      "Customize your widget however you like": [
+        "Налаштуйте віджет на свій смак"
+      ],
+      "custom-class": [
+        "власний-клас"
+      ],
+      "Custom class": [
+        "Власний клас"
+      ],
+      "Dashboard": [
+        "Панель керування"
+      ],
+      "Delete Group": [
+        "Видалити групу"
+      ],
+      "Delete": [
+        "Видалити"
+      ],
+      "Delete Selected": [
+        "Видалити вибране"
+      ],
+      "Disable Preview": [
+        "Вимкнути попередній перегляд"
+      ],
+      "Documentation": [
+        "Документація"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "Відображайте Reels у багатошаровому макеті для інтерактивного відео-досвіду з можливістю покупок!"
+      ],
+      "Edit Reel": [
+        "Редагувати reel"
+      ],
+      "Edit Story": [
+        "Редагувати рілс"
+      ],
+      "Enter group title": [
+        "Введіть назву групи"
+      ],
+      "Enter reel title": [
+        "Введіть назву reel"
+      ],
+      "e.g Buy Now": [
+        "напр. Купити зараз"
+      ],
+      "e.g https://example.com": [
+        "напр. https://example.com"
+      ],
+      "e.g Summer sale": [
+        "напр. Літній розпродаж"
+      ],
+      "Widget Name": [
+        "Назва віджета"
+      ],
+      "Group": [
+        "Група"
+      ],
+      "Gap": [
+        "Відступ"
+      ],
+      "Hover Effect": [
+        "Ефект при наведенні"
+      ],
+      "Horizontal": [
+        "Горизонтально"
+      ],
+      "Hosted Videos": [
+        "Розміщені відео"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "Додавайте відео, розміщені на зовнішніх сховищах або CDN, просто вказавши URL відео, що забезпечує швидке та гнучке відтворення у ваших reels."
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "Керуйте видимістю рейтингів товарів, що дає змогу зберігати reels чистими або виділяти відгуки клієнтів."
+      ],
+      "Drag to Sort": [
+        "Перетягніть для сортування"
+      ],
+      "Enable": [
+        "Увімкнути"
+      ],
+      "Play on Hover": [
+        "Відтворювати при наведенні"
+      ],
+      "Inside": [
+        "Всередині"
+      ],
+      "Outside": [
+        "Зовні"
+      ],
+      "Drop files here...": [
+        "Перетягніть файли сюди..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "Увімкніть автовідтворення відео на сторінках товарів та інших сторінках, миттєво привертаючи увагу користувачів!"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "Легко перевпорядковуйте свої найкращі Reels, щоб контент залишався свіжим і в правильному порядку!"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "Приховайте кількість переглядів, щоб усунути відволікаючі фактори та забезпечити чистіший, більш зосереджений візуальний досвід!"
+      ],
+      "Layout": [
+        "Макет"
+      ],
+      "Left": [
+        "Зліва"
+      ],
+      "Right": [
+        "Справа"
+      ],
+      "Initial Page Load": [
+        "При першому завантаженні сторінки"
+      ],
+      "After Some Time": [
+        "Через певний час"
+      ],
+      "After Scrolling Distance": [
+        "Після прокручування"
+      ],
+      "Manage Widget": [
+        "Керування віджетом"
+      ],
+      "Media library is not available.": [
+        "Медіабібліотека недоступна."
+      ],
+      "Modern": [
+        "Модерн"
+      ],
+      "Multiple Videos": [
+        "Кілька відео"
+      ],
+      "Multiple Links": [
+        "Кілька посилань"
+      ],
+      "No preview available": [
+        "Попередній перегляд недоступний"
+      ],
+      "No reels are available to add.": [
+        "Немає доступних рілсів для додавання."
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "До цього віджета ще не додано жодного reel. Виберіть кілька зі списку зліва, щоб почати."
+      ],
+      "No reels available for preview.": [
+        "Немає рілсів для попереднього перегляду."
+      ],
+      "No Stats available for this group": [
+        "Статистика для цієї групи недоступна"
+      ],
+      "No": [
+        "Ні"
+      ],
+      "No Video": [
+        "Немає відео"
+      ],
+      "No.": [
+        "№"
+      ],
+      "None": [
+        "Немає"
+      ],
+      "Ok": [
+        "ОК"
+      ],
+      "Open in new tab": [
+        "Відкрити в новій вкладці"
+      ],
+      "Overlay": [
+        "Накладання"
+      ],
+      "Only Title": [
+        "Тільки заголовок"
+      ],
+      "Play with Sound": [
+        "Відтворювати зі звуком"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "Відтворювати зі звуком у передгляді за замовчуванням. Відвідувачі все одно можуть увімкнути або вимкнути звук у будь-який момент під час перегляду."
+      ],
+      "Product thumbnail": [
+        "Мініатюра товару"
+      ],
+      "Product": [
+        "Товар"
+      ],
+      "Products": [
+        "Товари"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Preview": [
+        "Попередній перегляд"
+      ],
+      "Preview Reel": [
+        "Передгляд reel"
+      ],
+      "Rectangle": [
+        "Прямокутник"
+      ],
+      "View Limit": [
+        "Ліміт переглядів"
+      ],
+      "Rate Us": [
+        "Оцініть нас"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "View Count Settings": [
+        "Налаштування кількості переглядів"
+      ],
+      "Link": [
+        "Посилання"
+      ],
+      "Links": [
+        "Посилання"
+      ],
+      "Reel preview": [
+        "Перегляд рілса"
+      ],
+      "Reel Widgets": [
+        "Віджети Reel"
+      ],
+      "Remove Reel": [
+        "Видалити reel"
+      ],
+      "Remove Story": [
+        "Видалити рілс"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "відображення того, як перегляд виглядатиме для кінцевих користувачів."
+      ],
+      "Save": [
+        "Зберегти"
+      ],
+      "Search products...": [
+        "Пошук товарів..."
+      ],
+      "Search reels...": [
+        "Пошук рілсів..."
+      ],
+      "Search widgets...": [
+        "Пошук віджетів..."
+      ],
+      "Size": [
+        "Розмір"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "Показуйте Reels у спливаючому вікні, щоб привернути увагу та забезпечити захоплюючий відео-досвід у будь-якій частині вашого сайту!"
+      ],
+      "Shape": [
+        "Форма"
+      ],
+      "Play Icon Size": [
+        "Розмір іконки відтворення"
+      ],
+      "Position": [
+        "Позиція"
+      ],
+      "Loop": [
+        "Зациклити"
+      ],
+      "Title Color": [
+        "Колір заголовка"
+      ],
+      "Font size": [
+        "Розмір шрифту"
+      ],
+      "Show Popup": [
+        "Показувати спливаюче вікно"
+      ],
+      "Delay (seconds)": [
+        "Затримка (секунди)"
+      ],
+      "Scroll (%)": [
+        "Прокрутка (%)"
+      ],
+      "Hover effect": [
+        "Ефект при наведенні"
+      ],
+      "Reel #%d": [
+        "Рілс #%d"
+      ],
+      "No media": [
+        "Немає медіа"
+      ],
+      "Align Left": [
+        "По лівому краю"
+      ],
+      "Align Center": [
+        "По центру"
+      ],
+      "Align Right": [
+        "По правому краю"
+      ],
+      "Hidden": [
+        "Приховано"
+      ],
+      "Alignment": [
+        "Вирівнювання"
+      ],
+      "Column Gap": [
+        "Відступ колонок"
+      ],
+      "Vimeo preview": [
+        "Перегляд Vimeo"
+      ],
+      "Show Add to Cart": [
+        "Показувати Додати в кошик"
+      ],
+      "Show Play Button": [
+        "Показувати кнопку відтворення"
+      ],
+      "Show Ratings": [
+        "Показувати рейтинги"
+      ],
+      "Show Views": [
+        "Показувати перегляди"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "Показуйте чітку кнопку 'Додати в кошик' на позначеному товарі, щоб стимулювати швидкі покупки та підвищити конверсію."
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "Розблокуйте можливість додавати кілька власних посилань, плавно перенаправляючи користувачів на ваші сторінки з відео!"
+      ],
+      "Select image or video files": [
+        "Виберіть файли зображень або відео"
+      ],
+      "Select Products": [
+        "Вибрати товари"
+      ],
+      "Select video": [
+        "Вибрати відео"
+      ],
+      "Select videos": [
+        "Вибрати відео"
+      ],
+      "Select all": [
+        "Вибрати все"
+      ],
+      "Settings": [
+        "Налаштування"
+      ],
+      "Short Code": [
+        "Шорткод"
+      ],
+      "Side Panel": [
+        "Бічна панель"
+      ],
+      "Something went wrong. Please try again later!": [
+        "Щось пішло не так. Будь ласка, спробуйте пізніше!"
+      ],
+      "Something went wrong. Try again later!": [
+        "Щось пішло не так. Спробуйте пізніше!"
+      ],
+      "Something went wrong. Please try again.": [
+        "Щось пішло не так. Будь ласка, спробуйте ще раз."
+      ],
+      "Statistics": [
+        "Статистика"
+      ],
+      "Story Title": [
+        "Заголовок історії"
+      ],
+      "Click": [
+        "Клік"
+      ],
+      "Styles": [
+        "Стилі"
+      ],
+      "This is simply a": [
+        "Це виключно візуальне"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "Вимкніть передгляд для чистішого вигляду та більш зосередженого перегляду!"
+      ],
+      "Template": [
+        "Шаблон"
+      ],
+      "These reels will be shown in this reel widget": [
+        "Ці рілси будуть відображатися в цьому віджеті"
+      ],
+      "Thumbnail": [
+        "Мініатюра"
+      ],
+      "Time Interval (minutes)": [
+        "Часовий інтервал (хвилини)"
+      ],
+      "Total View": [
+        "Всього переглядів"
+      ],
+      "Unable to load settings. Please try again.": [
+        "Не вдалося завантажити налаштування. Будь ласка, спробуйте ще раз."
+      ],
+      "Update Reel": [
+        "Оновити reel"
+      ],
+      "Update Stories": [
+        "Оновити історії"
+      ],
+      "Upload": [
+        "Завантажити"
+      ],
+      "Upload image": [
+        "Завантажити зображення"
+      ],
+      "Upload video": [
+        "Завантажити відео"
+      ],
+      "Upload another video": [
+        "Завантажити ще одне відео"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "Завантажте з медіабібліотеки або вставте посилання Vimeo."
+      ],
+      "Upload videos": [
+        "Завантажити відео"
+      ],
+      "Upgrade to Pro": [
+        "Оновити до Pro"
+      ],
+      "Url": [
+        "URL"
+      ],
+      "Add to cart": [
+        "В кошик"
+      ],
+      "Adding...": [
+        "Додавання..."
+      ],
+      "View cart": [
+        "Переглянути кошик"
+      ],
+      "Use this file": [
+        "Використовути цей файл"
+      ],
+      "Vertical": [
+        "Вертикально"
+      ],
+      "marquee": [
+        "marquee"
+      ],
+      "carousel": [
+        "карусель"
+      ],
+      "grid": [
+        "сітка"
+      ],
+      "popup": [
+        "спливаюче вікно"
+      ],
+      "stacked": [
+        "стопкою"
+      ],
+      "zoom in": [
+        "Наблизити"
+      ],
+      "zoom out": [
+        "Віддалити"
+      ],
+      "Vimeo Videos": [
+        "Відео Vimeo"
+      ],
+      "Vimeo thumbnail preview": [
+        "Передгляд мініатюри Vimeo"
+      ],
+      "Vimeo video preview": [
+        "Передгляд відео Vimeo"
+      ],
+      "Vimeo video": [
+        "Відео Vimeo"
+      ],
+      "Invalid Vimeo URL": [
+        "Некоректний URL Vimeo"
+      ],
+      "Invalid Vimeo video": [
+        "Недійсне відео Vimeo"
+      ],
+      "Play video": [
+        "Відтворити відео"
+      ],
+      "Pause video": [
+        "Призупинити відео"
+      ],
+      "No products are available to add.": [
+        "Немає доступних товарів для додавання."
+      ],
+      "Product #%d": [
+        "Товар #%d"
+      ],
+      "No file selected.": [
+        "Файл не вибрано."
+      ],
+      "Please add valid video URLs.": [
+        "Будь ласка, додайте коректні URL-адреси відео."
+      ],
+      "Please add valid Vimeo video URLs.": [
+        "Будь ласка, додайте коректні URL-адреси відео Vimeo."
+      ],
+      "Custom Video URL": [
+        "Власний URL відео"
+      ],
+      "Custom Video URLs": [
+        "Власні URL відео"
+      ],
+      "For smooth playback across all browsers, use MP4 video URLs.": [
+        "Для плавного відтворення у всіх браузерах використовуйте MP4 URL-адреси відео."
+      ],
+      "Video URL %d": [
+        "URL відео %d"
+      ],
+      "https://example.com/my-custom-video-url.mp4": [
+        "https://example.com/my-custom-video-url.mp4"
+      ],
+      "https://vimeo.com/123456789": [
+        "https://vimeo.com/123456789"
+      ],
+      "Remove Hosted URL %d": [
+        "Видалити розміщений URL %d"
+      ],
+      "Remove Vimeo URL %d": [
+        "Видалити URL Vimeo %d"
+      ],
+      "Enter a valid video URL.": [
+        "Введіть коректний URL відео."
+      ],
+      "Enter a valid Vimeo video URL.": [
+        "Введіть коректний URL відео Vimeo."
+      ],
+      "Continue": [
+        "Продовжити"
+      ],
+      "Add Vimeo video links": [
+        "Додати посилання на відео Vimeo"
+      ],
+      "Yes": [
+        "Так"
+      ],
+      "You did not create any reel group yet!": [
+        "Ви ще не створили жодної групи reels!"
+      ],
+      "You did not have any reel yet.": [
+        "У вас ще немає жодного reel."
+      ],
+      "You did not select any product!": [
+        "Ви не вибрали жодного товару!"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "У вас є незбережені зміни. Залишити цю сторінку без збереження?"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "Пропонуйте mobile-first досвід з вертикальною прокруткою Reels у вашому віджеті для кращого залучення та нескінченної прокрутки!"
+      ],
+      "Slide Direction": [
+        "Напрямок слайда"
+      ],
+      "Appearance": [
+        "Оформлення"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "Надайте картці товару елегантний сучасний вигляд, який виглядає свіжим, чистим і візуально привабливим."
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "Надайте картці товару позачасовий класичний вигляд, який здається знайомим, простим і впізнаваним."
+      ],
+      "Add YouTube Shorts links": [
+        "Додати посилання YouTube Shorts"
+      ],
+      "Youtube Shorts URL": [
+        "URL YouTube Shorts"
+      ],
+      "Add YouTube Shorts": [
+        "Додати YouTube Shorts"
+      ],
+      "Youtube Shorts": [
+        "YouTube Shorts"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "Легко інтегруйте YouTube Shorts, вказавши URL відео, що забезпечує плавне відтворення у ваших reels та підвищує залучення за допомогою коротких відео."
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "Ви впевнені, що хочете видалити цей віджет?"
+      ],
+      "View Count Rate Limiting": [
+        "Ліміт переглядів"
+      ],
+      "Out-of-Stock Visibility": [
+        "Видимість залишків"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "Не вдалося завантажити налаштування. Оновіть сторінку та спробуйте ще раз."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "Запобігайте накрутці статистики, обмежуючи частоту зарахування переглядів відео для одного користувача."
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "Максимальна кількість переглядів до періоду очікування."
+      ],
+      "views": [
+        "переглядів"
+      ],
+      "Time Interval": [
+        "Інтервал часу"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "Час очікування перед зарахуванням наступного перегляду від того самого користувача."
+      ],
+      "minutes": [
+        "хвилин"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "Автоматично приховуйте відео-рілс, коли позначені товари розпродані, або відображайте розпродані товари з неактивною кнопкою."
+      ],
+      "Duplicate Widget": [
+        "Дублювати віджет"
+      ],
+      "Export Widget": [
+        "Експортувати віджет"
+      ],
+      "Import Widget": [
+        "Імпортувати віджет"
+      ],
+      "Delete Widget": [
+        "Видалити віджет"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "Ви дійсно бажаєте видалити цей віджет?"
+      ],
+      "Are you sure you want to delete this item?": [
+        "Ви дійсно бажаєте видалити цей елемент?"
+      ],
+      "Widget deleted successfully!": [
+        "Віджет успішно видалено!"
+      ],
+      "Failed to delete widget.": [
+        "Не вдалося видалити віджет."
+      ],
+      "Group duplicated successfully!": [
+        "Групу успішно продубльовано!"
+      ],
+      "Failed to duplicate group.": [
+        "Не вдалося продублювати групу."
+      ],
+      "Widget exported successfully!": [
+        "Віджет успішно експортовано!"
+      ],
+      "Failed to export widget.": [
+        "Не вдалося експортувати віджет."
+      ],
+      "Widget imported successfully!": [
+        "Віджет успішно імпортовано!"
+      ],
+      "Failed to import widget.": [
+        "Не вдалося імпортувати віджет."
+      ],
+      "Import Reel Widget": [
+        "Імпортувати Reel-віджет"
+      ],
+      "Choose a JSON file or drag it here": [
+        "Виберіть файл JSON або перетягніть його сюди"
+      ],
+      "Exported from ReelsWP Pro": [
+        "Експортовано з ReelsWP Pro"
+      ],
+      "Please upload a valid .json file.": [
+        "Будь ласка, завантажте дійсний файл .json."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "Недійсний формат. Це некоректний експорт віджета ReelsWP Pro."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "Невідповідність версій: файл експортовано з ReelsWP Pro v%1$s, але на цьому сайті встановлено v%2$s. Будь ласка, оновіть ReelsWP Pro на обох сайтах."
+      ],
+      "Change File": [
+        "Змінити файл"
+      ],
+      "reel": [
+        "рілс"
+      ],
+      "reels": [
+        "рілсів"
+      ],
+      "Ready to import.": [
+        "Готово до імпорту."
+      ],
+      "Update Media Domain": [
+        "Оновити домен медіа"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "Замінити вихідний домен для локальних відео та мініатюр"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "Вихідний домен (напр. https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "Цільовий домен (напр. https://newsite.com)"
+      ],
+      "Update All": [
+        "Оновити все"
+      ],
+      "Updated %d media URL(s).": [
+        "Оновлено %d URL медіафайлів."
+      ],
+      "Review Media URLs": [
+        "Перевірити URL медіа"
+      ],
+      "Video URL": [
+        "URL відео"
+      ],
+      "Thumbnail URL": [
+        "URL мініатюри"
+      ],
+      "Cancel": [
+        "Скасувати"
+      ],
+      "Importing...": [
+        "Імпортування..."
+      ],
+      "Please enter valid domains.": [
+        "Будь ласка, введіть дійсні домени."
+      ],
+      "No widget data to import.": [
+        "Немає даних віджета для імпорту."
+      ],
+      "Failed to read JSON file.": [
+        "Не вдалося прочитати файл JSON."
+      ],
+      "Error reading file from disk.": [
+        "Помилка читання файлу з диска."
+      ],
+      "Untitled Reel": [
+        "Рілс без назви"
+      ],
+      "Visual Effects": [
+        "Візуальні ефекти"
+      ],
+      "Advanced Options": [
+        "Розширені параметри"
+      ],
+      "Carousel": [
+        "Карусель"
+      ],
+      "Grid": [
+        "Сітка"
+      ],
+      "Marquee": [
+        "Рухомий рядок"
+      ],
+      "Stacked": [
+        "Стопка"
+      ],
+      "Popup": [
+        "Спливаюче вікно"
+      ],
+      "Enable Dragging": [
+        "Увімкнути перетягування"
+      ],
+      "Infinite Loop": [
+        "Нескінченний цикл"
+      ],
+      "Interval (sec)": [
+        "Інтервал (сек)"
+      ],
+      "Grayscale Side Cards": [
+        "Ч/б бічні картки"
+      ],
+      "Reel Title": [
+        "Назва рілса"
+      ],
+      "Lazy Load Videos": [
+        "Ліниве завантаження відео"
+      ],
+      "Background Color": [
+        "Колір фону"
+      ],
+      "Stacked Buttons": [
+        "Кнопки стопки"
+      ],
+      "Carousel Buttons": [
+        "Кнопки каруселі"
+      ],
+      "Button Colors": [
+        "Кольори кнопок"
+      ],
+      "Normal": [
+        "Звичайний"
+      ],
+      "Hover": [
+        "При наведенні"
+      ],
+      "Background": [
+        "Фон"
+      ],
+      "Icon Color": [
+        "Колір іконки"
+      ],
+      "View Count Colors": [
+        "Кольори лічильника переглядів"
+      ],
+      "Text & Icon Color": [
+        "Колір тексту та іконки"
+      ],
+      "Button Shape": [
+        "Форма кнопки"
+      ],
+      "Disable": [
+        "Вимкнути"
+      ],
+      "YouTube preview": [
+        "Перегляд YouTube"
+      ],
+      "Invalid YouTube video": [
+        "Недійсне відео YouTube"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "До цього віджета ще не додано жодного рілса. Виберіть декілька зі списку, щоб почати."
+      ],
+      "Use Global Setting (Default)": [
+        "Глобальне налаштування (за замовчуванням)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "Завжди приховувати за відсутності на складі"
+      ],
+      "Never Hide Out-of-Stock": [
+        "Ніколи не приховувати за відсутності на складі"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "Вітрина: рілси з розпроданими товарами приховані"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "Вітрина: розпродані картки приховані з рілсів"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "Вітрина: картки приховані, якщо хоча б один товар розпродано"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "Вітрина: розпродані товари показують вимкнену кнопку"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "Вітрина: всі рілси видимі, розпродані картки приховані"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "Вітрина: всі рілси видимі, картки приховані при розпродажі"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "Вітрина: всі рілси видимі, розпродані товари показують вимкнену кнопку"
+      ],
+      "Product Page Reels": [
+        "Рілси на сторінці товару"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "Стандартні налаштування відображення для рілсів, пов’язаних із товарами WooCommerce. Окремі товари можуть перевизначати ці стандартні значення."
+      ],
+      "Show reels on product pages": [
+        "Показувати рілси на сторінках товарів"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "Автоматично показувати пов’язані рілси на сторінках товарів WooCommerce за замовчуванням."
+      ],
+      "Select position": [
+        "Вибрати позицію"
+      ],
+      "Under the product images": [
+        "Під зображеннями товару"
+      ],
+      "Under the Add to cart button": [
+        "Під кнопкою «Додати до кошика»"
+      ],
+      "Playback": [
+        "Відтворення"
+      ],
+      "Select playback": [
+        "Вибрати відтворення"
+      ],
+      "Tap to play": [
+        "Торкніться, щоб відтворити"
+      ],
+      "WooCommerce Inactive": [
+        "WC неактивний"
+      ],
+      "WooCommerce is not active.": [
+        "WooCommerce не активовано."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "Будь ласка, встановіть та активуйте WooCommerce для роботи рілсів на сторінці товару."
+      ]
+    }
+  }
+}

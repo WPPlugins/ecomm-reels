@@ -21,6 +21,11 @@ class ReelsWP_Rate_Us
      */
     public function enqueue_assets($hook_suffix)
     {
+        // Don't enqueue assets if Pro is active
+        if ($this->is_pro_active()) {
+            return;
+        }
+
         // plugins.php screen id = plugins.php
         if ($hook_suffix !== 'plugins.php') {
             return;
@@ -50,8 +55,18 @@ class ReelsWP_Rate_Us
         );
     }
 
+    private function is_pro_active()
+    {
+        return class_exists('ReelsWPPro_Router');
+    }
+
     public function ecomm_reels_rate_us()
     {
+        // Don't show rate-us banner in Pro version
+        if ($this->is_pro_active()) {
+            return;
+        }
+
         global $pagenow;
 
         if ($pagenow !== 'plugins.php') {
@@ -113,7 +128,7 @@ class ReelsWP_Rate_Us
         set_transient(
             'ecomm-reels_never_show_notice',
             true,
-            MONTH_IN_SECONDS
+            YEAR_IN_SECONDS
         );
 
         wp_send_json_success();

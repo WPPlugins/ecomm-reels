@@ -1,0 +1,1090 @@
+{
+  "translation-revision-date": "2026-05-06 12:00+0600",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "sq_AL",
+        "plural-forms": "nplurals=2; plural=(n != 1);"
+      },
+      "%d reels deleted successfully!": [
+        "%d reel u fshine me sukses!"
+      ],
+      "%d reels failed to delete.": [
+        "%d reel deshtuan te fshihen."
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "%d video mund te mos luhet ne menyre te qendrueshme ne iOS/macOS Safari. Formati i rekomanduar: MP4 (H.264/AAC)."
+      ],
+      "Action": [
+        "Veprim"
+      ],
+      "Add": [
+        "Shto"
+      ],
+      "Active": [
+        "Aktiv"
+      ],
+      "Add Custom Link": [
+        "Shto lidhje te personalizuar"
+      ],
+      "Custom Videos": [
+        "Video te personalizuara"
+      ],
+      "Add Another": [
+        "Shto nje tjeter"
+      ],
+      "Add Hosted Videos": [
+        "Shto video te hostuara"
+      ],
+      "Add Reel": [
+        "Shto Reel"
+      ],
+      "Add Videos": [
+        "Shto video"
+      ],
+      "Add Vimeo Videos": [
+        "Shto video Vimeo"
+      ],
+      "Tag Products": [
+        "Etiketo produktet"
+      ],
+      "All Reels": [
+        "Te gjitha Reels"
+      ],
+      "All Widgets": [
+        "Te gjitha widget-et"
+      ],
+      "All reels": [
+        "Të gjitha reels"
+      ],
+      "Autoplay": [
+        "Vetë-luajtje"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "Jeni i sigurt qe doni te hiqni %d reels?"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "Jeni i sigurt qe doni ta hiqni kete reel?"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "Jeni i sigurt qe doni ta hiqni kete skedar?"
+      ],
+      "Attached videos": [
+        "Videot e bashkangjitura"
+      ],
+      "A valid url is required!": [
+        "Kerkohet nje URL e vlefshme!"
+      ],
+      "Back": [
+        "Mbrapa"
+      ],
+      "Border Color": [
+        "Ngjyra e kufirit"
+      ],
+      "Border Radius": [
+        "Rrezja e këndeve"
+      ],
+      "Border Width": [
+        "Gjerësia e kufirit"
+      ],
+      "Breadcrumb": [
+        "Shtegu i navigimit"
+      ],
+      "Button Text": [
+        "Teksti i butonit"
+      ],
+      "Button text is required!": [
+        "Teksti i butonit eshte i detyrueshem!"
+      ],
+      "Campaign Name": [
+        "Emri i fushates"
+      ],
+      "Campaign name is required!": [
+        "Emri i fushates eshte i detyrueshem!"
+      ],
+      "Choose from Media": [
+        "Zgjidh nga media"
+      ],
+      "Choose reels to attach in this widget": [
+        "Zgjidhni reels për t'i bashkangjitur këtij widget-i"
+      ],
+      "Circle": [
+        "Rreth"
+      ],
+      "Classic": [
+        "Klasike"
+      ],
+      "Click here to upload videos": [
+        "Klikoni ketu per te ngarkuar video"
+      ],
+      "Click to add this reel": [
+        "Kliko për të shtuar këtë reel"
+      ],
+      "Click or Drag and drop files here": [
+        "Klikoni ose terhiqni dhe leshoni skedaret ketu"
+      ],
+      "Clear": [
+        "Pastro"
+      ],
+      "Close preview": [
+        "Mbyll parapamjen"
+      ],
+      "Close dialog": [
+        "Mbyll dialogun"
+      ],
+      "Close upload source picker": [
+        "Mbyll zgjedhesin e burimit te ngarkimit"
+      ],
+      "Copied!": [
+        "U kopjua!"
+      ],
+      "Copy": [
+        "Kopjo"
+      ],
+      "Create Widget": [
+        "Krijo widget"
+      ],
+      "Group created successfully!": [
+        "Grupi u krijua me sukses!"
+      ],
+      "Reel deleted successfully!": [
+        "Reel u fshi me sukses!"
+      ],
+      "Invalid product.": [
+        "Produkt i pavlefshem."
+      ],
+      "Product added to cart!": [
+        "Produkti u shtua ne shporte!"
+      ],
+      "Failed to add to cart: %s": [
+        "Shtimi ne shporte deshtoi: %s"
+      ],
+      "Failed to add to cart. Please try again.": [
+        "Shtimi ne shporte deshtoi. Ju lutemi provoni perseri."
+      ],
+      "Changes saved successfully!": [
+        "Ndryshimet u ruajten me sukses!"
+      ],
+      "Group deleted successfully!": [
+        "Grupi u fshi me sukses!"
+      ],
+      "Failed to delete group.": [
+        "Fshirja e grupit deshtoi."
+      ],
+      "Story updated successfully!": [
+        "Story updated successfully!"
+      ],
+      "Story created successfully!": [
+        "Story created successfully!"
+      ],
+      "Please enter valid numbers.": [
+        "Ju lutemi vendosni numra të vlefshëm."
+      ],
+      "Settings updated successfully.": [
+        "Cilësimet u përditësuan me sukses."
+      ],
+      "useVideoPlayer must be used inside PublicStoryContext": [
+        "useVideoPlayer duhet te perdoret brenda PublicStoryContext"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "Krijoni lista videosh te pafundme me levizje automatike me shabllonin Marquee per angazhim te vazhdueshem!"
+      ],
+      "Customization": [
+        "Përshtatje"
+      ],
+      "Customize title appearance": [
+        "Përshtat pamjen e titullit"
+      ],
+      "Customize your widget however you like": [
+        "Përshtateni widget-in tuaj si të dëshironi"
+      ],
+      "custom-class": [
+        "klase-e-personalizuar"
+      ],
+      "Custom class": [
+        "Klase e personalizuar"
+      ],
+      "Dashboard": [
+        "Paneli"
+      ],
+      "Delete Group": [
+        "Fshi grupin"
+      ],
+      "Delete": [
+        "Fshi"
+      ],
+      "Delete Selected": [
+        "Fshi te perzgjedhurat"
+      ],
+      "Disable Preview": [
+        "Çaktivizo parapamjen"
+      ],
+      "Documentation": [
+        "Dokumentacioni"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "Shfaqni Reels ne nje paraqitje te stivosur per nje pervoje video interaktive dhe te blereshme!"
+      ],
+      "Edit Reel": [
+        "Redakto Reel"
+      ],
+      "Edit Story": [
+        "Ndrysho reel"
+      ],
+      "Enter group title": [
+        "Vendosni titullin e grupit"
+      ],
+      "Enter reel title": [
+        "Vendos titullin e reel-it"
+      ],
+      "e.g Buy Now": [
+        "p.sh. Bli tani"
+      ],
+      "e.g https://example.com": [
+        "p.sh. https://example.com"
+      ],
+      "e.g Summer sale": [
+        "p.sh. Ulje vere"
+      ],
+      "Widget Name": [
+        "Emri i widget-it"
+      ],
+      "Group": [
+        "Grupi"
+      ],
+      "Gap": [
+        "Hapësira"
+      ],
+      "Hover Effect": [
+        "Efekti pezull"
+      ],
+      "Horizontal": [
+        "Horizontale"
+      ],
+      "Hosted Videos": [
+        "Video te hostuara"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "Shtoni video te hostuara ne hapesira te jashtme ose CDN duke dhene thjesht URL-ne e videos, per luajtje te shpejte dhe fleksibel ne reels tuaj."
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "Kontrolloni nese vleresimet e produkteve jane te dukshme, duke ju dhene fleksibilitet te mbani reels te pastra ose te theksoni reagimet e klienteve."
+      ],
+      "Drag to Sort": [
+        "Tërhiq për të renditur"
+      ],
+      "Enable": [
+        "Aktivizo"
+      ],
+      "Play on Hover": [
+        "Luaj gjatë qëndrimit pezull"
+      ],
+      "Inside": [
+        "Brenda"
+      ],
+      "Outside": [
+        "Jashtë"
+      ],
+      "Drop files here...": [
+        "Leshoni skedaret ketu..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "Aktivizoni luajtjen automatike te videove ne produktet dhe faqet tuaja, duke terhequr menjehere vemendjen e perdoruesve!"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "Riorganizoni lehtesisht Reels me performancen me te mire per ta mbajtur permbajtjen te fresket dhe ne rendin e duhur!"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "Fshihni numrin e shikimeve per te hequr shperqendrimet dhe per te ofruar nje pervoje vizuale me te paster dhe me te fokusuar!"
+      ],
+      "Layout": [
+        "Struktura"
+      ],
+      "Left": [
+        "Majtas"
+      ],
+      "Right": [
+        "Djathtas"
+      ],
+      "Initial Page Load": [
+        "Ngarkimi fillestar i faqes"
+      ],
+      "After Some Time": [
+        "Pas pak kohe"
+      ],
+      "After Scrolling Distance": [
+        "Pas lëvizjes së faqes"
+      ],
+      "Manage Widget": [
+        "Menaxho widget-in"
+      ],
+      "Media library is not available.": [
+        "Biblioteka e medias nuk eshte e disponueshme."
+      ],
+      "Modern": [
+        "Moderne"
+      ],
+      "Multiple Videos": [
+        "Video te shumta"
+      ],
+      "Multiple Links": [
+        "Lidhje te shumta"
+      ],
+      "No preview available": [
+        "Parapamja nuk është e disponueshme"
+      ],
+      "No reels are available to add.": [
+        "Nuk ka reels të disponueshme për të shtuar."
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "Ende nuk jane shtuar reels ne kete widget. Zgjidhni disa nga lista ne te majte per te filluar."
+      ],
+      "No reels available for preview.": [
+        "Nuk ka reels për parapamje."
+      ],
+      "No Stats available for this group": [
+        "Nuk ka statistika per kete grup"
+      ],
+      "No": [
+        "Jo"
+      ],
+      "No Video": [
+        "Nuk ka video"
+      ],
+      "No.": [
+        "Nr."
+      ],
+      "None": [
+        "Asnjë"
+      ],
+      "Ok": [
+        "Në rregull"
+      ],
+      "Open in new tab": [
+        "Hap ne skede te re"
+      ],
+      "Overlay": [
+        "Mbivendosje"
+      ],
+      "Only Title": [
+        "Vetëm titulli"
+      ],
+      "Play with Sound": [
+        "Luaj me zë"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "Luaj me ze ne pamjen paraprake si parazgjedhje. Vizitoret mund ta heshtin ose ta aktivizojne zerin kurdo gjate shikimit."
+      ],
+      "Product thumbnail": [
+        "Miniatura e produktit"
+      ],
+      "Product": [
+        "Produkt"
+      ],
+      "Products": [
+        "Produkte"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Preview": [
+        "Parapamje"
+      ],
+      "Preview Reel": [
+        "Pamje paraprake e Reel"
+      ],
+      "Rectangle": [
+        "Drejtkëndësh"
+      ],
+      "View Limit": [
+        "Kufiri i shikimeve"
+      ],
+      "Rate Us": [
+        "Na vleresoni"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "View Count Settings": [
+        "Cilesimet e numrit te shikimeve"
+      ],
+      "Link": [
+        "Lidhje"
+      ],
+      "Links": [
+        "Lidhje"
+      ],
+      "Reel preview": [
+        "Parapamja e reel-it"
+      ],
+      "Reel Widgets": [
+        "Widget-e Reel"
+      ],
+      "Remove Reel": [
+        "Hiq Reel"
+      ],
+      "Remove Story": [
+        "Hiq reel"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "paraqitje vizuale për të treguar se si do t'u shfaqet parapamja përdoruesve."
+      ],
+      "Save": [
+        "Ruaj"
+      ],
+      "Search products...": [
+        "Kerko produkte..."
+      ],
+      "Search reels...": [
+        "Kërko reels..."
+      ],
+      "Search widgets...": [
+        "Kerko widget-e..."
+      ],
+      "Size": [
+        "Madhësia"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "Shfaqni Reels ne nje dritare popup per te terhequr vemendjen dhe per te ofruar nje pervoje video gjitheperfshirese kudo ne faqen tuaj!"
+      ],
+      "Shape": [
+        "Forma"
+      ],
+      "Play Icon Size": [
+        "Madhësia e ikonës së luajtjes"
+      ],
+      "Position": [
+        "Pozicioni"
+      ],
+      "Loop": [
+        "Përsërit"
+      ],
+      "Title Color": [
+        "Ngjyra e titullit"
+      ],
+      "Font size": [
+        "Madhësia e shkrimit"
+      ],
+      "Show Popup": [
+        "Shfaq dritaren kërcyese"
+      ],
+      "Delay (seconds)": [
+        "Vonesa (sekonda)"
+      ],
+      "Scroll (%)": [
+        "Lëvizja (%)"
+      ],
+      "Hover effect": [
+        "Efekti pezull"
+      ],
+      "Reel #%d": [
+        "Reel #%d"
+      ],
+      "No media": [
+        "Nuk ka media"
+      ],
+      "Align Left": [
+        "Rreshto majtas"
+      ],
+      "Align Center": [
+        "Rreshto në qendër"
+      ],
+      "Align Right": [
+        "Rreshto djathtas"
+      ],
+      "Hidden": [
+        "I fshehur"
+      ],
+      "Alignment": [
+        "Rreshtimi"
+      ],
+      "Column Gap": [
+        "Hapësira e kolonave"
+      ],
+      "Vimeo preview": [
+        "Parapamje e Vimeo"
+      ],
+      "Show Add to Cart": [
+        "Shfaq Shto në shportë"
+      ],
+      "Show Play Button": [
+        "Shfaq butonin e luajtjes"
+      ],
+      "Show Ratings": [
+        "Shfaq vlerësimet"
+      ],
+      "Show Views": [
+        "Shfaq shikimet"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "Shfaqni nje buton te qarte Shto ne shporte te produkti i etiketuar per te nxitur blerje te shpejta dhe konvertime me te larta."
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "Zhbllokoni mundesine per te shtuar disa lidhje te personalizuara, duke i ridrejtuar perdoruesit pa nderprerje nga videot ne faqet tuaja!"
+      ],
+      "Select image or video files": [
+        "Zgjidh skedare imazhi ose videoje"
+      ],
+      "Select Products": [
+        "Zgjidh produktet"
+      ],
+      "Select video": [
+        "Zgjidh video"
+      ],
+      "Select videos": [
+        "Zgjidh video"
+      ],
+      "Select all": [
+        "Zgjidh te gjitha"
+      ],
+      "Settings": [
+        "Cilesimet"
+      ],
+      "Short Code": [
+        "Shortcode"
+      ],
+      "Side Panel": [
+        "Panel anesor"
+      ],
+      "Something went wrong. Please try again later!": [
+        "Dieka shkoi keq. Ju lutemi provoni perseri me vone!"
+      ],
+      "Something went wrong. Try again later!": [
+        "Diçka shkoi keq. Ju lutemi provoni përsëri më vonë!"
+      ],
+      "Something went wrong. Please try again.": [
+        "Dieka shkoi keq. Ju lutemi provoni perseri."
+      ],
+      "Statistics": [
+        "Statistika"
+      ],
+      "Story Title": [
+        "Titulli i historise"
+      ],
+      "Click": [
+        "Klikim"
+      ],
+      "Styles": [
+        "Stilet"
+      ],
+      "This is simply a": [
+        "Ky është thjesht një"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "Caktivizoni pamjet paraprake per nje pamje me te paster dhe nje pervoje shfletimi me te fokusuar!"
+      ],
+      "Template": [
+        "Shabllon"
+      ],
+      "These reels will be shown in this reel widget": [
+        "Këto reels do të shfaqen në këtë widget"
+      ],
+      "Thumbnail": [
+        "Miniaturë"
+      ],
+      "Time Interval (minutes)": [
+        "Intervali kohor (minuta)"
+      ],
+      "Total View": [
+        "Totali i shikimeve"
+      ],
+      "Unable to load settings. Please try again.": [
+        "Nuk mund te ngarkohen cilesimet. Ju lutemi provoni perseri."
+      ],
+      "Update Reel": [
+        "Perditeso Reel"
+      ],
+      "Update Stories": [
+        "Perditeso historite"
+      ],
+      "Upload": [
+        "Ngarko"
+      ],
+      "Upload image": [
+        "Ngarko imazh"
+      ],
+      "Upload video": [
+        "Ngarko video"
+      ],
+      "Upload another video": [
+        "Ngarko nje video tjeter"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "Ngarkoni nga biblioteka e medias ose ngjitni lidhje Vimeo."
+      ],
+      "Upload videos": [
+        "Ngarko video"
+      ],
+      "Upgrade to Pro": [
+        "Permireso ne Pro"
+      ],
+      "Url": [
+        "URL"
+      ],
+      "Add to cart": [
+        "Shto në shportë"
+      ],
+      "Adding...": [
+        "Duke shtuar..."
+      ],
+      "View cart": [
+        "Shiko shportën"
+      ],
+      "Use this file": [
+        "Perdor kete skedar"
+      ],
+      "Vertical": [
+        "Vertikale"
+      ],
+      "marquee": [
+        "marquee"
+      ],
+      "carousel": [
+        "karusel"
+      ],
+      "grid": [
+        "rrjete"
+      ],
+      "popup": [
+        "popup"
+      ],
+      "stacked": [
+        "i stivosur"
+      ],
+      "zoom in": [
+        "Zmadho"
+      ],
+      "zoom out": [
+        "Zvogëlo"
+      ],
+      "Vimeo Videos": [
+        "Video Vimeo"
+      ],
+      "Vimeo thumbnail preview": [
+        "Pamje paraprake e miniatures Vimeo"
+      ],
+      "Vimeo video preview": [
+        "Pamje paraprake e videos Vimeo"
+      ],
+      "Vimeo video": [
+        "Video Vimeo"
+      ],
+      "Invalid Vimeo URL": [
+        "URL Vimeo e pavlefshme"
+      ],
+      "Invalid Vimeo video": [
+        "Video e pavlefshme e Vimeo"
+      ],
+      "Play video": [
+        "Luaj videon"
+      ],
+      "Pause video": [
+        "Ndalo videon"
+      ],
+      "No products are available to add.": [
+        "Nuk ka produkte te disponueshme per shtim."
+      ],
+      "Product #%d": [
+        "Produkti #%d"
+      ],
+      "No file selected.": [
+        "Nuk eshte zgjedhur asnje skedar."
+      ],
+      "Please add valid video URLs.": [
+        "Ju lutemi shtoni URL video te vlefshme."
+      ],
+      "Please add valid Vimeo video URLs.": [
+        "Ju lutemi shtoni URL video Vimeo te vlefshme."
+      ],
+      "Custom Video URL": [
+        "URL videoje e personalizuar"
+      ],
+      "Custom Video URLs": [
+        "URL videoje te personalizuara"
+      ],
+      "For smooth playback across all browsers, use MP4 video URLs.": [
+        "Per luajtje te qete ne te gjithe shfletuesit, perdorni URL video MP4."
+      ],
+      "Video URL %d": [
+        "URL videoje %d"
+      ],
+      "https://example.com/my-custom-video-url.mp4": [
+        "https://example.com/my-custom-video-url.mp4"
+      ],
+      "https://vimeo.com/123456789": [
+        "https://vimeo.com/123456789"
+      ],
+      "Remove Hosted URL %d": [
+        "Hiq URL-ne e hostuar %d"
+      ],
+      "Remove Vimeo URL %d": [
+        "Hiq URL-ne Vimeo %d"
+      ],
+      "Enter a valid video URL.": [
+        "Vendosni nje URL videoje te vlefshme."
+      ],
+      "Enter a valid Vimeo video URL.": [
+        "Vendosni nje URL videoje Vimeo te vlefshme."
+      ],
+      "Continue": [
+        "Vazhdo"
+      ],
+      "Add Vimeo video links": [
+        "Shto lidhje video Vimeo"
+      ],
+      "Yes": [
+        "Po"
+      ],
+      "You did not create any reel group yet!": [
+        "Nuk keni krijuar ende asnje grup reel!"
+      ],
+      "You did not have any reel yet.": [
+        "Nuk keni ende asnje reel."
+      ],
+      "You did not select any product!": [
+        "Nuk keni zgjedhur asnje produkt!"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "Keni ndryshime të paruajtura. Dëshironi të largoheni pa i ruajtur?"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "Ofroni nje pervoje mobile-first me Reels me levizje vertikale ne widget-in tuaj per angazhim me te mire dhe levizje te pafundme!"
+      ],
+      "Slide Direction": [
+        "Drejtimi i rrëshqitjes"
+      ],
+      "Appearance": [
+        "Pamja"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging."
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize."
+      ],
+      "Add YouTube Shorts links": [
+        "Shto lidhje YouTube Shorts"
+      ],
+      "Youtube Shorts URL": [
+        "URL e Youtube Shorts"
+      ],
+      "Add YouTube Shorts": [
+        "Shto YouTube Shorts"
+      ],
+      "Youtube Shorts": [
+        "Youtube Shorts"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "Integroni lehtesisht YouTube Shorts duke dhene URL-ne e videos, duke mundesuar luajtje te panderprere brenda reels tuaj dhe duke rritur angazhimin me permbajtje video te shkurter."
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "Jeni i sigurt qe doni ta fshini kete widget?"
+      ],
+      "View Count Rate Limiting": [
+        "Kufiri i shikimeve"
+      ],
+      "Out-of-Stock Visibility": [
+        "Dukshmëria e stokut"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "Nuk mund të ngarkoheshin cilësimet. Ju lutemi rifreskoni faqen dhe provoni përsëri."
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "Parandaloni fryrjen e statistikave duke kufizuar shpeshtësinë me të cilën llogariten shikimet e videove për përdorues."
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "Numri maksimal i shikimeve të lejuara para periudhës së pushimit."
+      ],
+      "views": [
+        "shikime"
+      ],
+      "Time Interval": [
+        "Intervali kohor"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "Koha e pritjes para se të numërohet një shikim tjetër nga i njëjti përdorues."
+      ],
+      "minutes": [
+        "minuta"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "Fshihni automatikisht reels kur produktet e lidhura mbarojnë, ose shfaqni artikujt e shitur me buton të çaktivizuar."
+      ],
+      "Duplicate Widget": [
+        "Dubliko widget-in"
+      ],
+      "Export Widget": [
+        "Eksporto widget-in"
+      ],
+      "Import Widget": [
+        "Importo widget-in"
+      ],
+      "Delete Widget": [
+        "Fshi widget-in"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "A jeni të sigurt që dëshironi ta fshini këtë widget?"
+      ],
+      "Are you sure you want to delete this item?": [
+        "A jeni të sigurt që dëshironi ta fshini këtë element?"
+      ],
+      "Widget deleted successfully!": [
+        "Widget-i u fshi me sukses!"
+      ],
+      "Failed to delete widget.": [
+        "Fshirja e widget-it dështoi."
+      ],
+      "Group duplicated successfully!": [
+        "Grupi u dublikua me sukses!"
+      ],
+      "Failed to duplicate group.": [
+        "Dublikimi i grupit dështoi."
+      ],
+      "Widget exported successfully!": [
+        "Widget-i u eksportua me sukses!"
+      ],
+      "Failed to export widget.": [
+        "Eksportimi i widget-it dështoi."
+      ],
+      "Widget imported successfully!": [
+        "Widget-i u importua me sukses!"
+      ],
+      "Failed to import widget.": [
+        "Importimi i widget-it dështoi."
+      ],
+      "Import Reel Widget": [
+        "Importo Reel Widget"
+      ],
+      "Choose a JSON file or drag it here": [
+        "Zgjidhni një skedar JSON ose tërhiqeni këtu"
+      ],
+      "Exported from ReelsWP Pro": [
+        "Eksportuar nga ReelsWP Pro"
+      ],
+      "Please upload a valid .json file.": [
+        "Ju lutemi ngarkoni një skedar të vlefshëm .json."
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "Format skedari i pavlefshëm. Ky nuk është një eksport i vlefshëm nga ReelsWP Pro."
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "Mospërputhje versionesh: Skedari u eksportua nga ReelsWP Pro v%1$s, por ky sajt përdor v%2$s. Ju lutemi përditësojeni në të dy faqet."
+      ],
+      "Change File": [
+        "Ndrysho skedarin"
+      ],
+      "reel": [
+        "reel"
+      ],
+      "reels": [
+        "reels"
+      ],
+      "Ready to import.": [
+        "Gati për importim."
+      ],
+      "Update Media Domain": [
+        "Përditëso domenin e mediave"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "Zëvendësoni domenin burimor për videot dhe miniaturat e vetë-strehuara"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "Domeni burimor (p.sh. https://oldsite.com)"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "Domeni i destinacionit (p.sh. https://newsite.com)"
+      ],
+      "Update All": [
+        "Përditëso të gjitha"
+      ],
+      "Updated %d media URL(s).": [
+        "U përditësuan %d URL mediash."
+      ],
+      "Review Media URLs": [
+        "Rishikoni URL-të e mediave"
+      ],
+      "Video URL": [
+        "URL e videos"
+      ],
+      "Thumbnail URL": [
+        "URL e miniaturës"
+      ],
+      "Cancel": [
+        "Anulo"
+      ],
+      "Importing...": [
+        "Duke importuar..."
+      ],
+      "Please enter valid domains.": [
+        "Ju lutemi vendosni domene të vlefshme."
+      ],
+      "No widget data to import.": [
+        "Nuk ka të dhëna widget-i për të importuar."
+      ],
+      "Failed to read JSON file.": [
+        "Leximi i skedarit JSON dështoi."
+      ],
+      "Error reading file from disk.": [
+        "Gabim gjatë leximit të skedarit nga disku."
+      ],
+      "Untitled Reel": [
+        "Reel pa titull"
+      ],
+      "Visual Effects": [
+        "Efektet vizuale"
+      ],
+      "Advanced Options": [
+        "Opsione të avancuara"
+      ],
+      "Carousel": [
+        "Karousel"
+      ],
+      "Grid": [
+        "Rrejtë"
+      ],
+      "Marquee": [
+        "Tekst lëvizës"
+      ],
+      "Stacked": [
+        "Të grumbulluara"
+      ],
+      "Popup": [
+        "Dritare kërcyese"
+      ],
+      "Enable Dragging": [
+        "Aktivizo tërheqjen"
+      ],
+      "Infinite Loop": [
+        "Cikël i pafund"
+      ],
+      "Interval (sec)": [
+        "Intervali (sek)"
+      ],
+      "Grayscale Side Cards": [
+        "Kartat anësore me nuanca gri"
+      ],
+      "Reel Title": [
+        "Titulli i reel-it"
+      ],
+      "Lazy Load Videos": [
+        "Ngarkim dembel i videove"
+      ],
+      "Background Color": [
+        "Ngjyra e sfondit"
+      ],
+      "Stacked Buttons": [
+        "Butonat e grumbulluar"
+      ],
+      "Carousel Buttons": [
+        "Butonat e karouselit"
+      ],
+      "Button Colors": [
+        "Ngjyrat e butonave"
+      ],
+      "Normal": [
+        "Normale"
+      ],
+      "Hover": [
+        "Gjatë qëndrimit pezull"
+      ],
+      "Background": [
+        "Sfondi"
+      ],
+      "Icon Color": [
+        "Ngjyra e ikonës"
+      ],
+      "View Count Colors": [
+        "Ngjyrat e numëruesit të shikimeve"
+      ],
+      "Text & Icon Color": [
+        "Ngjyra e tekstit dhe ikonës"
+      ],
+      "Button Shape": [
+        "Forma e butonit"
+      ],
+      "Disable": [
+        "Çaktivizo"
+      ],
+      "YouTube preview": [
+        "Parapamje e YouTube"
+      ],
+      "Invalid YouTube video": [
+        "Video e pavlefshme e YouTube"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "Nuk është shtuar ende asnjë reel në këtë widget. Zgjidhni disa nga lista për të filluar."
+      ],
+      "Use Global Setting (Default)": [
+        "Përdor cilësimin global (i paracaktuar)"
+      ],
+      "Always Hide Out-of-Stock": [
+        "Fshih gjithmonë artikujt pa gjendje"
+      ],
+      "Never Hide Out-of-Stock": [
+        "Mos i fshih kurrë artikujt pa gjendje"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "Dyqani: Reels me artikuj të shitur janë të fshehura"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "Dyqani: Kartat e shitura janë të fshehura nga reels"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "Dyqani: Kartat fshihen nëse ndonjë artikull është i shitur"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "Dyqani: Artikujt e shitur shfaqin buton të çaktivizuar"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "Dyqani: Të gjitha reels të dukshme, kartat e shitura të fshehura"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "Dyqani: Të gjitha reels të dukshme, kartat të fshehura nëse shiten"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "Dyqani: Të gjitha reels të dukshme, artikujt e shitur shfaqin buton të çaktivizuar"
+      ],
+      "Product Page Reels": [
+        "Reels në faqen e produktit"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "Cilësimet e parazgjedhura të shfaqjes për reels e lidhura me produktet WooCommerce. Produktet individuale mund t'i anashkalojnë këto parazgjedhje."
+      ],
+      "Show reels on product pages": [
+        "Shfaq reels në faqet e produkteve"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "Shfaq automatikisht reels e lidhura në faqet e produkteve WooCommerce si parazgjedhje."
+      ],
+      "Select position": [
+        "Zgjidh pozicionin"
+      ],
+      "Under the product images": [
+        "Nën imazhet e produktit"
+      ],
+      "Under the Add to cart button": [
+        "Nën butonin Shto në shportë"
+      ],
+      "Playback": [
+        "Riprodhimi"
+      ],
+      "Select playback": [
+        "Zgjidh riprodhimin"
+      ],
+      "Tap to play": [
+        "Trokit për të riprodhuar"
+      ],
+      "WooCommerce Inactive": [
+        "WC jo aktiv"
+      ],
+      "WooCommerce is not active.": [
+        "WooCommerce nuk është aktiv."
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "Ju lutemi instaloni dhe aktivizoni WooCommerce për të aktivizuar Reels në faqen e produktit."
+      ]
+    }
+  }
+}

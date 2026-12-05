@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-04-26 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "nb_NO",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "Change store default": [
+        "Endre butikkens standard"
+      ],
+      "Choose reels and order": [
+        "Velg reels og rekkefølge"
+      ],
+      "Display": [
+        "Visning"
+      ],
+      "More display options": [
+        "Flere visningsalternativer"
+      ],
+      "Move down": [
+        "Flytt ned"
+      ],
+      "Move up": [
+        "Flytt opp"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "Ingen ReelsWP-reels er knyttet til dette produktet ennå."
+      ],
+      "No media, not shown": [
+        "Ingen medier, vises ikke"
+      ],
+      "Reels": [
+        "Reels"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "ReelsWP-shortkoder og -blokker kan fortsatt vise reels avhengig av plasseringsreglene."
+      ],
+      "Show all linked reels": [
+        "Vis alle tilknyttede reels"
+      ],
+      "Tag this product in a reel": [
+        "Merk dette produktet i en reel"
+      ]
+    }
+  }
+}

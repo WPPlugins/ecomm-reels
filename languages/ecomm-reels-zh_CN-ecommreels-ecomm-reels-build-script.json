@@ -1,0 +1,1090 @@
+{
+  "translation-revision-date": "2026-05-02 22:55+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "zh_CN",
+        "plural-forms": "nplurals=1; plural=0;"
+      },
+      "%d reels deleted successfully!": [
+        "已成功删除 %d 个 Reel！"
+      ],
+      "%d reels failed to delete.": [
+        "%d 个 Reel 删除失败。"
+      ],
+      "%d video(s) may not play reliably on iOS/macOS Safari. Recommended format: MP4 (H.264/AAC).": [
+        "%d 个视频在 iOS/macOS Safari 上可能无法稳定播放。建议格式：MP4 (H.264/AAC)。"
+      ],
+      "Action": [
+        "操作"
+      ],
+      "Add": [
+        "添加"
+      ],
+      "Active": [
+        "启用"
+      ],
+      "Add Custom Link": [
+        "添加自定义链接"
+      ],
+      "Custom Videos": [
+        "自定义视频"
+      ],
+      "Add Another": [
+        "再添加一个"
+      ],
+      "Add Hosted Videos": [
+        "添加托管视频"
+      ],
+      "Add Reel": [
+        "添加 Reel"
+      ],
+      "Add Videos": [
+        "添加视频"
+      ],
+      "Add Vimeo Videos": [
+        "添加 Vimeo 视频"
+      ],
+      "Tag Products": [
+        "标记产品"
+      ],
+      "All Reels": [
+        "所有 Reel"
+      ],
+      "All Widgets": [
+        "所有小部件"
+      ],
+      "All reels": [
+        "所有 Reel"
+      ],
+      "Autoplay": [
+        "自动播放"
+      ],
+      "Are you sure you want to remove %d reels?": [
+        "您确定要移除 %d 个 Reel 吗？"
+      ],
+      "Are you sure you want to remove this reel?": [
+        "您确定要移除此 Reel 吗？"
+      ],
+      "Are you sure, You want to remove this file?": [
+        "您确定要移除此文件吗？"
+      ],
+      "Attached videos": [
+        "已添加的视频"
+      ],
+      "A valid url is required!": [
+        "需要有效的 URL！"
+      ],
+      "Back": [
+        "返回"
+      ],
+      "Border Color": [
+        "边框颜色"
+      ],
+      "Border Radius": [
+        "圆角半径"
+      ],
+      "Border Width": [
+        "边框宽度"
+      ],
+      "Breadcrumb": [
+        "面包屑"
+      ],
+      "Button Text": [
+        "按钮文字"
+      ],
+      "Button text is required!": [
+        "按钮文字为必填项！"
+      ],
+      "Campaign Name": [
+        "活动名称"
+      ],
+      "Campaign name is required!": [
+        "活动名称为必填项！"
+      ],
+      "Choose from Media": [
+        "从媒体库中选择"
+      ],
+      "Choose reels to attach in this widget": [
+        "选择要添加到此小部件中的 Reel 视频"
+      ],
+      "Circle": [
+        "圆形"
+      ],
+      "Classic": [
+        "经典"
+      ],
+      "Click here to upload videos": [
+        "点击此处上传视频"
+      ],
+      "Click to add this reel": [
+        "点击以添加此 Reel"
+      ],
+      "Click or Drag and drop files here": [
+        "点击或将文件拖放到此处"
+      ],
+      "Clear": [
+        "清除"
+      ],
+      "Close preview": [
+        "关闭预览"
+      ],
+      "Close dialog": [
+        "关闭对话框"
+      ],
+      "Close upload source picker": [
+        "关闭上传来源选择器"
+      ],
+      "Copied!": [
+        "已复制！"
+      ],
+      "Copy": [
+        "复制"
+      ],
+      "Create Widget": [
+        "创建小部件"
+      ],
+      "Group created successfully!": [
+        "分组创建成功！"
+      ],
+      "Reel deleted successfully!": [
+        "Reel 删除成功！"
+      ],
+      "Invalid product.": [
+        "无效的产品。"
+      ],
+      "Product added to cart!": [
+        "产品已加入购物车！"
+      ],
+      "Failed to add to cart: %s": [
+        "加入购物车失败：%s"
+      ],
+      "Failed to add to cart. Please try again.": [
+        "加入购物车失败。请重试。"
+      ],
+      "Changes saved successfully!": [
+        "更改已成功保存！"
+      ],
+      "Group deleted successfully!": [
+        "分组删除成功！"
+      ],
+      "Failed to delete group.": [
+        "删除分组失败。"
+      ],
+      "Story updated successfully!": [
+        "故事更新成功！"
+      ],
+      "Story created successfully!": [
+        "故事创建成功！"
+      ],
+      "Please enter valid numbers.": [
+        "请输入有效的数字。"
+      ],
+      "Settings updated successfully.": [
+        "设置已成功更新。"
+      ],
+      "useVideoPlayer must be used inside PublicStoryContext": [
+        "useVideoPlayer 必须在 PublicStoryContext 内使用"
+      ],
+      "Create infinite, auto-scrolling video playlists with the Marquee layout template for endless engagement!": [
+        "使用 Marquee 布局模板创建无限自动滚动的视频播放列表，持续提升互动！"
+      ],
+      "Customization": [
+        "自定义"
+      ],
+      "Customize title appearance": [
+        "自定义标题外观"
+      ],
+      "Customize your widget however you like": [
+        "随心所欲自定义您的小部件"
+      ],
+      "custom-class": [
+        "自定义类名"
+      ],
+      "Custom class": [
+        "自定义类名"
+      ],
+      "Dashboard": [
+        "仪表盘"
+      ],
+      "Delete Group": [
+        "删除分组"
+      ],
+      "Delete": [
+        "删除"
+      ],
+      "Delete Selected": [
+        "删除所选项"
+      ],
+      "Disable Preview": [
+        "禁用预览"
+      ],
+      "Documentation": [
+        "文档"
+      ],
+      "Display Reels in a stacked layout for an interactive and shoppable video experience!": [
+        "以堆叠布局显示 Reel，提供可互动且可购物的视频体验！"
+      ],
+      "Edit Reel": [
+        "编辑 Reel"
+      ],
+      "Edit Story": [
+        "编辑 Reel"
+      ],
+      "Enter group title": [
+        "输入分组标题"
+      ],
+      "Enter reel title": [
+        "输入 Reel 标题"
+      ],
+      "e.g Buy Now": [
+        "例如：立即购买"
+      ],
+      "e.g https://example.com": [
+        "例如：https://example.com"
+      ],
+      "e.g Summer sale": [
+        "例如：夏季促销"
+      ],
+      "Widget Name": [
+        "小部件名称"
+      ],
+      "Group": [
+        "分组"
+      ],
+      "Gap": [
+        "间隙"
+      ],
+      "Hover Effect": [
+        "悬停效果"
+      ],
+      "Horizontal": [
+        "水平"
+      ],
+      "Hosted Videos": [
+        "托管视频"
+      ],
+      "To add videos hosted on external storage or CDNs by simply providing the video URL, enabling fast and flexible playback in your reels.": [
+        "只需提供视频 URL，即可添加托管在外部存储或 CDN 上的视频，让您的 Reel 实现快速且灵活的播放。"
+      ],
+      "Control whether product ratings are visible or not, giving you the flexibility to keep reels clean or highlight customer feedback.": [
+        "控制是否显示产品评分，让您可以灵活选择保持 Reel 界面简洁，或突出展示客户反馈。"
+      ],
+      "Drag to Sort": [
+        "拖动以排序"
+      ],
+      "Enable": [
+        "启用"
+      ],
+      "Play on Hover": [
+        "悬停时播放"
+      ],
+      "Inside": [
+        "内部"
+      ],
+      "Outside": [
+        "外部"
+      ],
+      "Drop files here...": [
+        "将文件拖放到此处..."
+      ],
+      "Enable autoplay for videos on your product and pages, capturing users' attention instantly!": [
+        "为产品和页面中的视频启用自动播放，立即吸引用户注意力！"
+      ],
+      "Easily rearrange your best-performing Reels to keep your content fresh and in the right order!": [
+        "轻松重新排列表现最佳的 Reel，让内容保持新鲜并维持正确顺序！"
+      ],
+      "Hide view counts to remove distractions and provide a cleaner, more focused visual experience!": [
+        "隐藏浏览次数以减少干扰，带来更简洁、更专注的视觉体验！"
+      ],
+      "Layout": [
+        "布局"
+      ],
+      "Left": [
+        "左"
+      ],
+      "Right": [
+        "右"
+      ],
+      "Initial Page Load": [
+        "页面初始加载时"
+      ],
+      "After Some Time": [
+        "延时触发"
+      ],
+      "After Scrolling Distance": [
+        "滚动一定距离后"
+      ],
+      "Manage Widget": [
+        "管理小部件"
+      ],
+      "Media library is not available.": [
+        "媒体库不可用。"
+      ],
+      "Modern": [
+        "现代"
+      ],
+      "Multiple Videos": [
+        "多个视频"
+      ],
+      "Multiple Links": [
+        "多个链接"
+      ],
+      "No preview available": [
+        "无可用预览"
+      ],
+      "No reels are available to add.": [
+        "没有可添加的 Reel 视频。"
+      ],
+      "No reels have been added to this widget yet. Select some from the list on the left to get started.": [
+        "此小部件尚未添加任何 Reel。请从左侧列表中选择一些开始。"
+      ],
+      "No reels available for preview.": [
+        "没有可供预览的 Reel。"
+      ],
+      "No Stats available for this group": [
+        "此分组暂无统计数据"
+      ],
+      "No": [
+        "否"
+      ],
+      "No Video": [
+        "无视频"
+      ],
+      "No.": [
+        "编号"
+      ],
+      "None": [
+        "无"
+      ],
+      "Ok": [
+        "确定"
+      ],
+      "Open in new tab": [
+        "在新标签页中打开"
+      ],
+      "Overlay": [
+        "覆盖层"
+      ],
+      "Only Title": [
+        "仅标题"
+      ],
+      "Play with Sound": [
+        "带声音播放"
+      ],
+      "Play with sound in the preview by default. Visitors can still mute or unmute anytime while watching.": [
+        "默认在预览中开启声音播放。访客在观看时仍可随时静音或取消静音。"
+      ],
+      "Product thumbnail": [
+        "商品缩略图"
+      ],
+      "Product": [
+        "产品"
+      ],
+      "Products": [
+        "产品"
+      ],
+      "PRO": [
+        "PRO"
+      ],
+      "Preview": [
+        "预览"
+      ],
+      "Preview Reel": [
+        "预览 Reel"
+      ],
+      "Rectangle": [
+        "矩形"
+      ],
+      "View Limit": [
+        "浏览限制"
+      ],
+      "Rate Us": [
+        "给我们评分"
+      ],
+      "Reels": [
+        "Reel"
+      ],
+      "View Count Settings": [
+        "浏览次数设置"
+      ],
+      "Link": [
+        "链接"
+      ],
+      "Links": [
+        "链接"
+      ],
+      "Reel preview": [
+        "Reel 预览"
+      ],
+      "Reel Widgets": [
+        "Reel 小部件"
+      ],
+      "Remove Reel": [
+        "移除 Reel"
+      ],
+      "Remove Story": [
+        "移除 Reel"
+      ],
+      "representation intended to show how the preview will appear to end users.": [
+        "视觉预览效果，展示给最终用户的外观。"
+      ],
+      "Save": [
+        "保存"
+      ],
+      "Search products...": [
+        "搜索产品..."
+      ],
+      "Search reels...": [
+        "搜索 Reel 视频..."
+      ],
+      "Search widgets...": [
+        "搜索小部件..."
+      ],
+      "Size": [
+        "尺寸"
+      ],
+      "Showcase Reels in a popup view to grab attention and deliver an immersive video experience anywhere on your site!": [
+        "以弹窗视图展示 Reel，吸引用户注意，并在网站任意位置提供沉浸式视频体验！"
+      ],
+      "Shape": [
+        "形状"
+      ],
+      "Play Icon Size": [
+        "播放图标大小"
+      ],
+      "Position": [
+        "位置"
+      ],
+      "Loop": [
+        "循环"
+      ],
+      "Title Color": [
+        "标题颜色"
+      ],
+      "Font size": [
+        "字体大小"
+      ],
+      "Show Popup": [
+        "显示弹窗"
+      ],
+      "Delay (seconds)": [
+        "延迟（秒）"
+      ],
+      "Scroll (%)": [
+        "滚动百分比 (%)"
+      ],
+      "Hover effect": [
+        "悬停效果"
+      ],
+      "Reel #%d": [
+        "Reel #%d"
+      ],
+      "No media": [
+        "无媒体"
+      ],
+      "Align Left": [
+        "左对齐"
+      ],
+      "Align Center": [
+        "居中对齐"
+      ],
+      "Align Right": [
+        "右对齐"
+      ],
+      "Hidden": [
+        "隐藏"
+      ],
+      "Alignment": [
+        "对齐"
+      ],
+      "Column Gap": [
+        "列间距"
+      ],
+      "Vimeo preview": [
+        "Vimeo 预览"
+      ],
+      "Show Add to Cart": [
+        "显示加入购物车"
+      ],
+      "Show Play Button": [
+        "显示播放按钮"
+      ],
+      "Show Ratings": [
+        "显示评分"
+      ],
+      "Show Views": [
+        "显示观看次数"
+      ],
+      "Show a clear Add to Cart button on your tagged product to encourage quick purchases and boost conversions.": [
+        "在已标记产品上显示清晰的“加入购物车”按钮，鼓励快速购买并提升转化率。"
+      ],
+      "Unlock the ability to add multiple custom links, seamlessly redirecting users to your pages from the videos!": [
+        "解锁添加多个自定义链接的能力，将用户从视频无缝引导至您的页面！"
+      ],
+      "Select image or video files": [
+        "选择图片或视频文件"
+      ],
+      "Select Products": [
+        "选择产品"
+      ],
+      "Select video": [
+        "选择视频"
+      ],
+      "Select videos": [
+        "选择视频"
+      ],
+      "Select all": [
+        "全选"
+      ],
+      "Settings": [
+        "设置"
+      ],
+      "Short Code": [
+        "短代码"
+      ],
+      "Side Panel": [
+        "侧边面板"
+      ],
+      "Something went wrong. Please try again later!": [
+        "出了点问题。请稍后再试！"
+      ],
+      "Something went wrong. Try again later!": [
+        "出现错误。请稍后重试！"
+      ],
+      "Something went wrong. Please try again.": [
+        "出了点问题。请重试。"
+      ],
+      "Statistics": [
+        "统计"
+      ],
+      "Story Title": [
+        "故事标题"
+      ],
+      "Click": [
+        "点击"
+      ],
+      "Styles": [
+        "样式"
+      ],
+      "This is simply a": [
+        "这只是向最终用户展示的"
+      ],
+      "Turn off previews for a cleaner look and a more focused browsing experience!": [
+        "关闭预览可带来更简洁的外观和更专注的浏览体验！"
+      ],
+      "Template": [
+        "模板"
+      ],
+      "These reels will be shown in this reel widget": [
+        "这些 Reel 视频将显示在此小部件中"
+      ],
+      "Thumbnail": [
+        "缩略图"
+      ],
+      "Time Interval (minutes)": [
+        "时间间隔（分钟）"
+      ],
+      "Total View": [
+        "总浏览量"
+      ],
+      "Unable to load settings. Please try again.": [
+        "无法加载设置。请重试。"
+      ],
+      "Update Reel": [
+        "更新 Reel"
+      ],
+      "Update Stories": [
+        "更新故事"
+      ],
+      "Upload": [
+        "上传"
+      ],
+      "Upload image": [
+        "上传图片"
+      ],
+      "Upload video": [
+        "上传视频"
+      ],
+      "Upload another video": [
+        "上传另一个视频"
+      ],
+      "Upload from media library or paste Vimeo links.": [
+        "从媒体库上传或粘贴 Vimeo 链接。"
+      ],
+      "Upload videos": [
+        "上传视频"
+      ],
+      "Upgrade to Pro": [
+        "升级到专业版"
+      ],
+      "Url": [
+        "URL"
+      ],
+      "Add to cart": [
+        "加入购物车"
+      ],
+      "Adding...": [
+        "正在添加..."
+      ],
+      "View cart": [
+        "查看购物车"
+      ],
+      "Use this file": [
+        "使用此文件"
+      ],
+      "Vertical": [
+        "垂直"
+      ],
+      "marquee": [
+        "跑马灯"
+      ],
+      "carousel": [
+        "轮播"
+      ],
+      "grid": [
+        "网格"
+      ],
+      "popup": [
+        "弹窗"
+      ],
+      "stacked": [
+        "堆叠"
+      ],
+      "zoom in": [
+        "放大"
+      ],
+      "zoom out": [
+        "缩小"
+      ],
+      "Vimeo Videos": [
+        "Vimeo 视频"
+      ],
+      "Vimeo thumbnail preview": [
+        "Vimeo 缩略图预览"
+      ],
+      "Vimeo video preview": [
+        "Vimeo 视频预览"
+      ],
+      "Vimeo video": [
+        "Vimeo 视频"
+      ],
+      "Invalid Vimeo URL": [
+        "无效的 Vimeo URL"
+      ],
+      "Invalid Vimeo video": [
+        "无效的 Vimeo 视频"
+      ],
+      "Play video": [
+        "播放视频"
+      ],
+      "Pause video": [
+        "暂停视频"
+      ],
+      "No products are available to add.": [
+        "没有可添加的产品。"
+      ],
+      "Product #%d": [
+        "产品 #%d"
+      ],
+      "No file selected.": [
+        "未选择文件。"
+      ],
+      "Please add valid video URLs.": [
+        "请添加有效的视频 URL。"
+      ],
+      "Please add valid Vimeo video URLs.": [
+        "请添加有效的 Vimeo 视频 URL。"
+      ],
+      "Custom Video URL": [
+        "自定义视频 URL"
+      ],
+      "Custom Video URLs": [
+        "自定义视频 URL"
+      ],
+      "For smooth playback across all browsers, use MP4 video URLs.": [
+        "为了在所有浏览器中顺畅播放，请使用 MP4 视频 URL。"
+      ],
+      "Video URL %d": [
+        "视频 URL %d"
+      ],
+      "https://example.com/my-custom-video-url.mp4": [
+        "https://example.com/my-custom-video-url.mp4"
+      ],
+      "https://vimeo.com/123456789": [
+        "https://vimeo.com/123456789"
+      ],
+      "Remove Hosted URL %d": [
+        "移除托管 URL %d"
+      ],
+      "Remove Vimeo URL %d": [
+        "移除 Vimeo URL %d"
+      ],
+      "Enter a valid video URL.": [
+        "请输入有效的视频 URL。"
+      ],
+      "Enter a valid Vimeo video URL.": [
+        "请输入有效的 Vimeo 视频 URL。"
+      ],
+      "Continue": [
+        "继续"
+      ],
+      "Add Vimeo video links": [
+        "添加 Vimeo 视频链接"
+      ],
+      "Yes": [
+        "是"
+      ],
+      "You did not create any reel group yet!": [
+        "您尚未创建任何 Reel 分组！"
+      ],
+      "You did not have any reel yet.": [
+        "您还没有任何 Reel。"
+      ],
+      "You did not select any product!": [
+        "您尚未选择任何产品！"
+      ],
+      "You have unsaved changes. Leave this page without saving?": [
+        "您有未保存的更改。确定不保存就离开此页面吗？"
+      ],
+      "Offer a mobile-first experience with vertical scroll Reels in your widget for better engagement and infinite scrolling!": [
+        "在小部件中提供垂直滚动 Reel 的移动优先体验，以获得更好的互动和无限滚动效果！"
+      ],
+      "Slide Direction": [
+        "滑动方向"
+      ],
+      "Appearance": [
+        "外观"
+      ],
+      "Give your reel’s product card a sleek, modern appearance that feels fresh, clean, and visually engaging.": [
+        "为您的 Reel 产品卡片赋予流畅现代的外观，带来清新、简洁且更具视觉吸引力的体验。"
+      ],
+      "Give your reel’s product card a timeless, classic appearance that feels familiar, simple, and easy to recognize.": [
+        "为您的 Reel 产品卡片赋予经典耐看的外观，呈现熟悉、简洁且易于识别的感觉。"
+      ],
+      "Add YouTube Shorts links": [
+        "添加 YouTube Shorts 链接"
+      ],
+      "Youtube Shorts URL": [
+        "YouTube Shorts URL"
+      ],
+      "Add YouTube Shorts": [
+        "添加 YouTube Shorts"
+      ],
+      "Youtube Shorts": [
+        "YouTube Shorts"
+      ],
+      "Easily integrate YouTube Shorts by providing the video URL, allowing seamless playback within your reels and boosting engagement with short-form video content.": [
+        "只需提供视频 URL，即可轻松集成 YouTube Shorts，让其在您的 Reel 中无缝播放，并提升短视频内容的互动表现。"
+      ],
+      "Are you sure, You want to delete this widget?": [
+        "您确定要删除此小部件吗？"
+      ],
+      "View Count Rate Limiting": [
+        "浏览限制"
+      ],
+      "Out-of-Stock Visibility": [
+        "缺货显示"
+      ],
+      "Unable to load settings. Please refresh the page and try again.": [
+        "无法加载设置。请刷新页面后重试。"
+      ],
+      "Prevent analytics inflation by limiting how frequently video views are counted per user.": [
+        "通过限制每位用户计算视频播放量的频率，防止数据虚高。"
+      ],
+      "Maximum number of views allowed before cooling off.": [
+        "进入冷却时间前允许的最大浏览次数。"
+      ],
+      "views": [
+        "次"
+      ],
+      "Time Interval": [
+        "时间间隔"
+      ],
+      "Duration to wait before another view from the same user is counted.": [
+        "计算同一用户的下一次浏览前需要等待的时间。"
+      ],
+      "minutes": [
+        "分钟"
+      ],
+      "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate.": [
+        "当标记的商品缺货时自动隐藏视频 Reel，或显示带有禁用按钮的售罄商品，以保持商城信息准确。"
+      ],
+      "Duplicate Widget": [
+        "复制小部件"
+      ],
+      "Export Widget": [
+        "导出小部件"
+      ],
+      "Import Widget": [
+        "导入小部件"
+      ],
+      "Delete Widget": [
+        "删除小部件"
+      ],
+      "Are you sure you want to delete this widget?": [
+        "您确定要删除此小部件吗？"
+      ],
+      "Are you sure you want to delete this item?": [
+        "您确定要删除此项目吗？"
+      ],
+      "Widget deleted successfully!": [
+        "小部件已成功删除！"
+      ],
+      "Failed to delete widget.": [
+        "删除小部件失败。"
+      ],
+      "Group duplicated successfully!": [
+        "分组已成功复制！"
+      ],
+      "Failed to duplicate group.": [
+        "复制分组失败。"
+      ],
+      "Widget exported successfully!": [
+        "小部件已成功导出！"
+      ],
+      "Failed to export widget.": [
+        "导出小部件失败。"
+      ],
+      "Widget imported successfully!": [
+        "小部件已成功导入！"
+      ],
+      "Failed to import widget.": [
+        "导入小部件失败。"
+      ],
+      "Import Reel Widget": [
+        "导入 Reel 小部件"
+      ],
+      "Choose a JSON file or drag it here": [
+        "选择 JSON 文件或将其拖至此处"
+      ],
+      "Exported from ReelsWP Pro": [
+        "从 ReelsWP Pro 导出"
+      ],
+      "Please upload a valid .json file.": [
+        "请上传有效的 .json 文件。"
+      ],
+      "Invalid file format. This is not a valid ReelsWP Pro widget export.": [
+        "文件格式无效。这不是有效的 ReelsWP Pro 小部件导出文件。"
+      ],
+      "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites.": [
+        "版本不匹配：该文件从 ReelsWP Pro v%1$s 导出，但当前网站运行的是 v%2$s。请在两个网站上均更新至最新版本。"
+      ],
+      "Change File": [
+        "更换文件"
+      ],
+      "reel": [
+        "个视频"
+      ],
+      "reels": [
+        "个视频"
+      ],
+      "Ready to import.": [
+        "准备好导入。"
+      ],
+      "Update Media Domain": [
+        "更新媒体域名"
+      ],
+      "Replace source domain for self-hosted videos and thumbnails": [
+        "替换自托管视频和缩略图的源域名"
+      ],
+      "Source domain (e.g. https://oldsite.com)": [
+        "源域名（例如 https://oldsite.com）"
+      ],
+      "Destination domain (e.g. https://newsite.com)": [
+        "目标域名（例如 https://newsite.com）"
+      ],
+      "Update All": [
+        "全部更新"
+      ],
+      "Updated %d media URL(s).": [
+        "已更新 %d 个媒体链接。"
+      ],
+      "Review Media URLs": [
+        "检查媒体链接"
+      ],
+      "Video URL": [
+        "视频链接"
+      ],
+      "Thumbnail URL": [
+        "缩略图链接"
+      ],
+      "Cancel": [
+        "取消"
+      ],
+      "Importing...": [
+        "正在导入..."
+      ],
+      "Please enter valid domains.": [
+        "请输入有效的域名。"
+      ],
+      "No widget data to import.": [
+        "没有可导入的小部件数据。"
+      ],
+      "Failed to read JSON file.": [
+        "读取 JSON 文件失败。"
+      ],
+      "Error reading file from disk.": [
+        "从磁盘读取文件时出错。"
+      ],
+      "Untitled Reel": [
+        "无标题 Reel"
+      ],
+      "Visual Effects": [
+        "视觉效果"
+      ],
+      "Advanced Options": [
+        "高级选项"
+      ],
+      "Carousel": [
+        "轮播"
+      ],
+      "Grid": [
+        "网格"
+      ],
+      "Marquee": [
+        "跑马灯"
+      ],
+      "Stacked": [
+        "层叠"
+      ],
+      "Popup": [
+        "弹窗"
+      ],
+      "Enable Dragging": [
+        "启用拖拽"
+      ],
+      "Infinite Loop": [
+        "无限循环"
+      ],
+      "Interval (sec)": [
+        "时间间隔（秒）"
+      ],
+      "Grayscale Side Cards": [
+        "侧边卡片灰度化"
+      ],
+      "Reel Title": [
+        "Reel 标题"
+      ],
+      "Lazy Load Videos": [
+        "视频延迟加载"
+      ],
+      "Background Color": [
+        "背景颜色"
+      ],
+      "Stacked Buttons": [
+        "层叠按钮"
+      ],
+      "Carousel Buttons": [
+        "轮播按钮"
+      ],
+      "Button Colors": [
+        "按钮颜色"
+      ],
+      "Normal": [
+        "常规"
+      ],
+      "Hover": [
+        "悬停"
+      ],
+      "Background": [
+        "背景"
+      ],
+      "Icon Color": [
+        "图标颜色"
+      ],
+      "View Count Colors": [
+        "观看次数计数器颜色"
+      ],
+      "Text & Icon Color": [
+        "文字与图标颜色"
+      ],
+      "Button Shape": [
+        "按钮形状"
+      ],
+      "Disable": [
+        "禁用"
+      ],
+      "YouTube preview": [
+        "YouTube 预览"
+      ],
+      "Invalid YouTube video": [
+        "无效的 YouTube 视频"
+      ],
+      "No reels have been added to this widget yet. Select some from the list to get started.": [
+        "此小部件尚未添加任何 Reel 视频。从列表中选择一些开始吧。"
+      ],
+      "Use Global Setting (Default)": [
+        "使用全局设置（默认）"
+      ],
+      "Always Hide Out-of-Stock": [
+        "始终隐藏缺货项"
+      ],
+      "Never Hide Out-of-Stock": [
+        "从不隐藏缺货项"
+      ],
+      "Storefront: Reels with sold-out items are hidden": [
+        "前端：包含售罄商品的 Reel 视频已隐藏"
+      ],
+      "Storefront: Sold-out cards are hidden from reels": [
+        "前端：售罄商品卡片在 Reel 中已隐藏"
+      ],
+      "Storefront: Cards hidden if any item is sold out": [
+        "前端：若任一商品售罄则隐藏所有商品卡片"
+      ],
+      "Storefront: Sold-out items show disabled button": [
+        "前端：售罄商品显示禁用按钮"
+      ],
+      "Storefront: All reels visible, sold-out cards hidden": [
+        "前端：所有 Reel 均可见，售罄卡片隐藏"
+      ],
+      "Storefront: All reels visible, cards hidden if sold out": [
+        "前端：所有 Reel 均可见，若售罄则隐藏卡片"
+      ],
+      "Storefront: All reels visible, sold-out items show disabled button": [
+        "前端：所有 Reel 均可见，售罄商品显示禁用按钮"
+      ],
+      "Product Page Reels": [
+        "产品页面 Reel"
+      ],
+      "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults.": [
+        "与 WooCommerce 产品关联的 Reel 的默认显示设置。单个产品可以覆盖这些默认值。"
+      ],
+      "Show reels on product pages": [
+        "在产品页面上显示 Reel"
+      ],
+      "Automatically display linked reels on WooCommerce product pages by default.": [
+        "默认自动在 WooCommerce 产品页面上显示关联的 Reel。"
+      ],
+      "Select position": [
+        "选择位置"
+      ],
+      "Under the product images": [
+        "在产品图片下方"
+      ],
+      "Under the Add to cart button": [
+        "在“加入购物车”按钮下方"
+      ],
+      "Playback": [
+        "播放"
+      ],
+      "Select playback": [
+        "选择播放方式"
+      ],
+      "Tap to play": [
+        "点击播放"
+      ],
+      "WooCommerce Inactive": [
+        "WC 未激活"
+      ],
+      "WooCommerce is not active.": [
+        "WooCommerce 未激活。"
+      ],
+      "Please install and activate WooCommerce to enable product page reels.": [
+        "请安装并激活 WooCommerce 以启用产品页面 Reel。"
+      ]
+    }
+  }
+}

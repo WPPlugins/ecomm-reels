@@ -1,0 +1,31 @@
+{
+  "translation-revision-date": "2026-03-08 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "bg_BG",
+        "plural-forms": "nplurals=2; plural=n != 1;"
+      },
+      "Failed to fetch reel groups.": [
+        "Неуспешно извличане на групите с reels."
+      ],
+      "Select a Group": [
+        "Изберете група"
+      ],
+      "No matches": [
+        "Няма съвпадения"
+      ],
+      "No groups found": [
+        "Не са намерени групи"
+      ],
+      "Reel Group": [
+        "Група с reels"
+      ],
+      "The selected reel group will be visible on the live page. Please save and view the page to see the final result.": [
+        "Избраната група с reels ще бъде видима на живата страница. Моля, запазете и прегледайте страницата, за да видите крайния резултат."
+      ]
+    }
+  }
+}

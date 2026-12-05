@@ -1,0 +1,49 @@
+{
+  "translation-revision-date": "2026-04-18 00:00+0000",
+  "domain": "ecomm-reels",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "ecomm-reels",
+        "lang": "fa_IR",
+        "plural-forms": "nplurals=2; plural=n > 1;"
+      },
+      "Change store default": [
+        "تغییر پیش‌فرض فروشگاه"
+      ],
+      "Choose reels and order": [
+        "انتخاب ریل‌ها و ترتیب"
+      ],
+      "Display": [
+        "نمایش"
+      ],
+      "More display options": [
+        "گزینه‌های نمایش بیشتر"
+      ],
+      "Move down": [
+        "انتقال به پایین"
+      ],
+      "Move up": [
+        "انتقال به بالا"
+      ],
+      "No ReelsWP reels link to this product yet.": [
+        "هنوز هیچ ریل ReelsWP به این محصول مرتبط نشده است."
+      ],
+      "No media, not shown": [
+        "بدون رسانه، نمایش داده نمی‌شود"
+      ],
+      "Reels": [
+        "ریل‌ها"
+      ],
+      "ReelsWP shortcodes and blocks may still show reels depending on placement rules.": [
+        "شورت‌کدها و بلوک‌های ReelsWP ممکن است بسته به قواعد جای‌گذاری همچنان ریل‌ها را نمایش دهند."
+      ],
+      "Show all linked reels": [
+        "نمایش همه ریل‌های مرتبط"
+      ],
+      "Tag this product in a reel": [
+        "برچسب‌گذاری این محصول در یک ریل"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1174 @@
+msgid ""
+msgstr "Project-Id-Version: ecomm-reels\n"
+"POT-Creation-Date: 2026-05-02 00:00+0000\n"
+"PO-Revision-Date: 2026-05-02 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Gemini CLI\n"
+""
+
+#: admin/class-reel-admin.php:31 admin/class-reel-admin.php:32
+msgid "ReelsWP"
+msgstr "ReelsWP"
+
+#: admin/class-reel-admin.php:41
+msgid "ReelsWP - All Widgets"
+msgstr "ReelsWP - 所有小工具"
+
+#: admin/class-reel-admin.php:42
+msgid "All Widgets"
+msgstr "所有小工具"
+
+#: admin/class-reel-admin.php:50
+msgid "ReelsWP - Create Reels"
+msgstr "ReelsWP - 建立 Reel"
+
+#: admin/class-reel-admin.php:51
+msgid "Create Widget"
+msgstr "建立小工具"
+
+#: admin/class-reel-admin.php:58
+msgid "ReelsWP - All Reels"
+msgstr "ReelsWP - 所有 Reel"
+
+#: admin/class-reel-admin.php:59
+msgid "All Reels"
+msgstr "所有 Reel"
+
+#: admin/class-story-admin.php:26 admin/class-story-admin.php:27
+#: admin/class-story-admin.php:36 admin/class-story-admin.php:37
+msgid "ecommreels"
+msgstr "ecommreels"
+
+#: admin/class-story-admin.php:45 admin/class-story-admin.php:46
+msgid "Add New Reel"
+msgstr "新增 Reel"
+
+#: admin/class-story-admin.php:54 admin/class-story-admin.php:55
+#: admin/class-reel-admin.php:67 admin/class-reel-admin.php:68
+msgid "Settings"
+msgstr "設定"
+
+#: admin/class-story-admin.php:71
+msgid "You are not allowed to access this page."
+msgstr "您沒有權限存取此頁面。"
+
+#: admin/class-story-admin.php:139
+msgid "Settings saved."
+msgstr "設定已儲存。"
+
+#: admin/class-story-admin.php:190
+msgid "Invalid reel ID."
+msgstr "無效的 Reel ID。"
+
+#: api/class-create-story.php:45 api/class-delete-story.php:35
+msgid "Unauthorized request"
+msgstr "未授權的請求"
+
+#: api/class-create-story.php:51
+msgid "User not authenticated"
+msgstr "使用者未通過身份驗證"
+
+#: api/class-create-story.php:64
+msgid "Missing required fields"
+msgstr "缺少必要欄位"
+
+#: api/class-create-story.php:70
+msgid "Invalid JSON data for group_stories"
+msgstr "group_stories 的 JSON 資料無效"
+
+#: api/class-create-story.php:92
+msgid "Error updating story"
+msgstr "更新故事時發生錯誤"
+
+#: api/class-create-story.php:97
+msgid "Story updated successfully"
+msgstr "故事更新成功"
+
+#: api/class-create-story.php:113
+msgid "Error creating story"
+msgstr "建立故事時發生錯誤"
+
+#: api/class-create-story.php:118
+msgid "Story created successfully"
+msgstr "故事建立成功"
+
+#: api/class-delete-story.php:40
+msgid "Permission denied"
+msgstr "權限遭拒"
+
+#: api/class-delete-story.php:50 api/class-story-views.php:54
+msgid "Story not found"
+msgstr "找不到故事"
+
+#: api/class-delete-story.php:60
+msgid "Error deleting story"
+msgstr "刪除故事時發生錯誤"
+
+#: api/class-delete-story.php:63
+msgid "Story deleted successfully"
+msgstr "故事刪除成功"
+
+#: api/class-single-story-info.php:29
+msgid "Invalid story ID"
+msgstr "故事 ID 無效"
+
+#: api/class-single-story-info.php:40 api/class-stories-info.php:31
+#: api/class-story-views.php:43
+msgid "No stories found"
+msgstr "找不到任何故事"
+
+#: api/class-single-story-info.php:47 api/class-store-clicks.php:61
+#: api/class-story-views.php:48
+msgid "Invalid JSON format in group_stories"
+msgstr "group_stories 中的 JSON 格式無效"
+
+#: api/class-single-story-info.php:51
+msgid "Stories or styles are missing in the data"
+msgstr "資料中缺少故事或樣式"
+
+#: api/class-store-clicks.php:40
+msgid "Rate limit exceeded for this story. Please try again later."
+msgstr "此故事已超過速率限制。請稍後再試。"
+
+#: api/class-store-clicks.php:52
+msgid "Group not found"
+msgstr "找不到群組"
+
+#: api/class-store-clicks.php:68
+msgid "Story not found or no updates were made."
+msgstr "找不到故事或未進行任何更新。"
+
+#: api/class-store-clicks.php:83
+msgid "Database error"
+msgstr "資料庫錯誤"
+
+#: api/class-store-clicks.php:88
+msgid "Click saved"
+msgstr "點擊已儲存"
+
+#: api/class-story-views.php:34
+msgid "Invalid group ID"
+msgstr "群組 ID 無效"
+
+#: api/class-story-views.php:38
+msgid "You have reached the view limit"
+msgstr "您已達到瀏覽限制"
+
+#: api/class-story-views.php:68
+msgid "Database update failed"
+msgstr "資料庫更新失敗"
+
+#: api/class-story-views.php:73
+msgid "Story views updated successfully"
+msgstr "故事瀏覽次數更新成功"
+
+#: includes/class-feedback.php:46
+msgid "Goodbyes are always hard"
+msgstr "再見總是難以啟齒"
+
+#: includes/class-feedback.php:49
+msgid "Would you quickly give us your reason for doing so?"
+msgstr "您可以快速告訴我們您這樣做的原因嗎？"
+
+#: includes/class-feedback.php:54
+msgid "Temporary deactivation"
+msgstr "暫時停用"
+
+#: includes/class-feedback.php:58
+msgid "Set up is too difficult"
+msgstr "設定太困難"
+
+#: includes/class-feedback.php:62
+msgid "Causes issues with Elementor"
+msgstr "導致 Elementor 出現問題"
+
+#: includes/class-feedback.php:66
+msgid "Lack of documentation"
+msgstr "缺乏說明文件"
+
+#: includes/class-feedback.php:70
+msgid "Not the features I wanted"
+msgstr "不是我想要的功能"
+
+#: includes/class-feedback.php:74
+msgid "Found a better plugin"
+msgstr "找到了更好的外掛"
+
+#: includes/class-feedback.php:78
+msgid "Incompatible with theme or plugin"
+msgstr "與佈景主題或外掛不相容"
+
+#: includes/class-feedback.php:82
+msgid "Other"
+msgstr "其他"
+
+#: includes/class-feedback.php:86
+msgid "What was the difficult part?"
+msgstr "困難的部分是什麼？"
+
+#: includes/class-feedback.php:87
+msgid "What was the issue?"
+msgstr "問題是什麼？"
+
+#: includes/class-feedback.php:88
+msgid "What can we describe more?"
+msgstr "我們可以多描述些什麼？"
+
+#: includes/class-feedback.php:89
+msgid "How could we improve?"
+msgstr "我們該如何改進？"
+
+#: includes/class-feedback.php:90
+msgid "Can you mention it?"
+msgstr "您可以提到它嗎？"
+
+#: includes/class-feedback.php:91
+msgid "With what plugin or theme is incompatible?"
+msgstr "與哪個外掛或佈景主題不相容？"
+
+#: includes/class-feedback.php:92
+msgid "Please specify:"
+msgstr "請說明："
+
+#: includes/class-feedback.php:96
+msgid "Tell us more about your reason..."
+msgstr "告訴我們更多關於您的原因..."
+
+#: includes/class-feedback.php:100
+msgid "Would you like to share your e-mail and elements usage with us so that we can write you back?"
+msgstr "您是否願意與我們分享您的電子郵件和元素使用情況，以便我們給您回信？"
+
+#: includes/class-feedback.php:105
+msgid "No, I'd like to stay anonymous"
+msgstr "不，我想保持匿名"
+
+#: includes/class-feedback.php:110
+msgid "Skip & Deactivate"
+msgstr "跳過並停用"
+
+#: includes/class-feedback.php:111
+msgid "Submit & Deactivate"
+msgstr "提交並停用"
+
+#: src/pages/Settings.tsx
+msgid "View Count Rate Limiting"
+msgstr "觀看限制"
+
+#: src/pages/Settings.tsx
+msgid "Out-of-Stock Visibility"
+msgstr "缺貨顯示"
+
+#: src/pages/Settings.tsx
+msgid "Dashboard"
+msgstr "儀表板"
+
+#: src/pages/Settings.tsx
+msgid "Unable to load settings. Please refresh the page and try again."
+msgstr "無法載入設定。請重新整理頁面後再試。"
+
+#: src/pages/Settings.tsx
+msgid "Prevent analytics inflation by limiting how frequently video views are counted per user."
+msgstr "透過限制每位使用者計算影片觀看次數的頻率，防止數據虛高。"
+
+#: src/pages/Settings.tsx
+msgid "View Limit"
+msgstr "觀看限制"
+
+#: src/pages/Settings.tsx
+msgid "Maximum number of views allowed before cooling off."
+msgstr "進入冷卻時間前允許的最高觀看次數。"
+
+#: src/pages/Settings.tsx
+msgid "views"
+msgstr "次"
+
+#: src/pages/Settings.tsx
+msgid "Time Interval"
+msgstr "時間間隔"
+
+#: src/pages/Settings.tsx
+msgid "Duration to wait before another view from the same user is counted."
+msgstr "計算同一使用者的下一次觀看前需等待的時間。"
+
+#: src/pages/Settings.tsx
+msgid "minutes"
+msgstr "分鐘"
+
+#: src/pages/Settings.tsx
+msgid "You have unsaved changes. Leave this page without saving?"
+msgstr "您有未儲存的變更。確定要在未儲存的情況下離開此頁面嗎？"
+
+#: src/pages/Settings.tsx
+msgid "Please enter valid numbers."
+msgstr "請輸入有效數字。"
+
+#: src/pages/Settings.tsx
+msgid "Settings updated successfully."
+msgstr "設定已成功更新。"
+
+#: src/pages/Settings.tsx
+msgid "Something went wrong. Try again later!"
+msgstr "發生錯誤。請稍後再試！"
+
+#: src/pages/Settings.tsx
+msgid "PRO"
+msgstr "PRO"
+
+#: src/pages/Settings.tsx
+msgid "Automatically hide video reels when tagged products go out of stock, or display sold-out items with a disabled button to keep your storefront accurate."
+msgstr "標記的商品缺貨時自動隱藏影片 Reel，或以停用按鈕顯示售罄商品以保持商店資料準確。"
+
+#: src/all-groups
+msgid "Widget Name"
+msgstr "小工具名稱"
+
+#: src/all-groups
+msgid "Duplicate Widget"
+msgstr "複製小工具"
+
+#: src/all-groups
+msgid "Export Widget"
+msgstr "匯出小工具"
+
+#: src/all-groups
+msgid "Import Widget"
+msgstr "匯入小工具"
+
+#: src/all-groups
+msgid "Delete Widget"
+msgstr "刪除小工具"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this widget?"
+msgstr "您確定要刪除此小工具嗎？"
+
+#: src/all-groups
+msgid "Are you sure you want to delete this item?"
+msgstr "您確定要刪除此項目嗎？"
+
+#: src/all-groups
+msgid "Widget deleted successfully!"
+msgstr "小工具已成功刪除！"
+
+#: src/all-groups
+msgid "Failed to delete widget."
+msgstr "刪除小工具失敗。"
+
+#: src/all-groups
+msgid "Group duplicated successfully!"
+msgstr "群組已成功複製！"
+
+#: src/all-groups
+msgid "Failed to duplicate group."
+msgstr "複製群組失敗。"
+
+#: src/all-groups
+msgid "Widget exported successfully!"
+msgstr "小工具已成功匯出！"
+
+#: src/all-groups
+msgid "Failed to export widget."
+msgstr "匯出小工具失敗。"
+
+#: src/all-groups
+msgid "Widget imported successfully!"
+msgstr "小工具已成功匯入！"
+
+#: src/all-groups
+msgid "Failed to import widget."
+msgstr "匯入小工具失敗。"
+
+#: src/all-groups
+msgid "Import Reel Widget"
+msgstr "匯入 Reel 小工具"
+
+#: src/all-groups
+msgid "Choose a JSON file or drag it here"
+msgstr "選擇 JSON 檔案或拖曳至此處"
+
+#: src/all-groups
+msgid "Exported from ReelsWP Pro"
+msgstr "從 ReelsWP Pro 匯出"
+
+#: src/all-groups
+msgid "Please upload a valid .json file."
+msgstr "請上傳有效的 .json 檔案。"
+
+#: src/all-groups
+msgid "Invalid file format. This is not a valid ReelsWP Pro widget export."
+msgstr "檔案格式無效。這不是有效的 ReelsWP Pro 小工具匯出檔案。"
+
+#: src/all-groups
+msgid "Version mismatch: The file was exported from ReelsWP Pro v%1$s, but this site is running v%2$s. Please update ReelsWP Pro to the latest version on both websites."
+msgstr "版本不符合：此檔案從 ReelsWP Pro v%1$s 匯出，但目前網站執行的是 v%2$s。請在兩個網站上均更新至最新版本。"
+
+#: src/all-groups
+msgid "Change File"
+msgstr "變更檔案"
+
+#: src/all-groups
+msgid "reel"
+msgstr "個影片"
+
+#: src/all-groups
+msgid "reels"
+msgstr "個影片"
+
+#: src/all-groups
+msgid "Ready to import."
+msgstr "準備好匯入。"
+
+#: src/all-groups
+msgid "Update Media Domain"
+msgstr "更新媒體網域"
+
+#: src/all-groups
+msgid "Replace source domain for self-hosted videos and thumbnails"
+msgstr "替換自託管影片與縮圖的來源網域"
+
+#: src/all-groups
+msgid "Source domain (e.g. https://oldsite.com)"
+msgstr "來源網域（例如 https://oldsite.com）"
+
+#: src/all-groups
+msgid "Destination domain (e.g. https://newsite.com)"
+msgstr "目標網域（例如 https://newsite.com）"
+
+#: src/all-groups
+msgid "Update All"
+msgstr "全部更新"
+
+#: src/all-groups
+msgid "Updated %d media URL(s)."
+msgstr "已更新 %d 個媒體連結。"
+
+#: src/all-groups
+msgid "Review Media URLs"
+msgstr "檢查媒體連結"
+
+#: src/all-groups
+msgid "Video URL"
+msgstr "影片連結"
+
+#: src/all-groups
+msgid "Thumbnail URL"
+msgstr "縮圖連結"
+
+#: src/all-groups
+msgid "Cancel"
+msgstr "取消"
+
+#: src/all-groups
+msgid "Importing..."
+msgstr "正在匯入..."
+
+#: src/all-groups
+msgid "Please enter valid domains."
+msgstr "請輸入有效的網域。"
+
+#: src/all-groups
+msgid "No widget data to import."
+msgstr "沒有可匯入的小工具資料。"
+
+#: src/all-groups
+msgid "Failed to read JSON file."
+msgstr "讀取 JSON 檔案失敗。"
+
+#: src/all-groups
+msgid "Error reading file from disk."
+msgstr "從磁碟讀取檔案時發生錯誤。"
+
+#: src/all-groups
+msgid "Untitled Reel"
+msgstr "無標題 Reel"
+
+#: src/manage-group
+msgid "Manage Widget"
+msgstr "管理小工具"
+
+#: src/manage-group
+msgid "Enter group title"
+msgstr "輸入群組標題"
+
+#: src/manage-group
+msgid "Customization"
+msgstr "自訂"
+
+#: src/manage-group
+msgid "Customize your widget however you like"
+msgstr "隨心所欲自訂您的小工具"
+
+#: src/manage-group
+msgid "Customize title appearance"
+msgstr "自訂標題外觀"
+
+#: src/manage-group
+msgid "Title Color"
+msgstr "標題顏色"
+
+#: src/manage-group
+msgid "Font size"
+msgstr "字型大小"
+
+#: src/manage-group
+msgid "Alignment"
+msgstr "對齊"
+
+#: src/manage-group
+msgid "Align Left"
+msgstr "靠左對齊"
+
+#: src/manage-group
+msgid "Align Center"
+msgstr "置中對齊"
+
+#: src/manage-group
+msgid "Align Right"
+msgstr "靠右對齊"
+
+#: src/manage-group
+msgid "Hidden"
+msgstr "隱藏"
+
+#: src/manage-group
+msgid "Ok"
+msgstr "確定"
+
+#: src/manage-group
+msgid "Thumbnail"
+msgstr "縮圖"
+
+#: src/manage-group
+msgid "Preview"
+msgstr "預覽"
+
+#: src/manage-group
+msgid "Layout"
+msgstr "版面配置"
+
+#: src/manage-group
+msgid "Styles"
+msgstr "樣式"
+
+#: src/manage-group
+msgid "Visual Effects"
+msgstr "視覺效果"
+
+#: src/manage-group
+msgid "Advanced Options"
+msgstr "進階選項"
+
+#: src/manage-group
+msgid "Shape"
+msgstr "形狀"
+
+#: src/manage-group
+msgid "Rectangle"
+msgstr "矩形"
+
+#: src/manage-group
+msgid "Circle"
+msgstr "圓形"
+
+#: src/manage-group
+msgid "Template"
+msgstr "範本"
+
+#: src/manage-group
+msgid "Carousel"
+msgstr "輪播"
+
+#: src/manage-group
+msgid "Grid"
+msgstr "網格"
+
+#: src/manage-group
+msgid "Marquee"
+msgstr "跑馬燈"
+
+#: src/manage-group
+msgid "Stacked"
+msgstr "層疊"
+
+#: src/manage-group
+msgid "Popup"
+msgstr "彈出視窗"
+
+#: src/manage-group
+msgid "Position"
+msgstr "位置"
+
+#: src/manage-group
+msgid "Left"
+msgstr "左"
+
+#: src/manage-group
+msgid "Right"
+msgstr "右"
+
+#: src/manage-group
+msgid "Enable Dragging"
+msgstr "啟用拖曳"
+
+#: src/manage-group
+msgid "Show Popup"
+msgstr "顯示彈出視窗"
+
+#: src/manage-group
+msgid "Initial Page Load"
+msgstr "頁面初始載入時"
+
+#: src/manage-group
+msgid "After Some Time"
+msgstr "延時觸發"
+
+#: src/manage-group
+msgid "After Scrolling Distance"
+msgstr "捲動一定距離後"
+
+#: src/manage-group
+msgid "Delay (seconds)"
+msgstr "延遲（秒）"
+
+#: src/manage-group
+msgid "Scroll (%)"
+msgstr "捲動百分比 (%)"
+
+#: src/manage-group
+msgid "Infinite Loop"
+msgstr "無限循環"
+
+#: src/manage-group
+msgid "Autoplay"
+msgstr "自動播放"
+
+#: src/manage-group
+msgid "Interval (sec)"
+msgstr "時間間隔（秒）"
+
+#: src/manage-group
+msgid "Grayscale Side Cards"
+msgstr "側邊卡片灰階化"
+
+#: src/manage-group
+msgid "Appearance"
+msgstr "外觀"
+
+#: src/manage-group
+msgid "Overlay"
+msgstr "覆蓋層"
+
+#: src/manage-group
+msgid "Modern"
+msgstr "現代"
+
+#: src/manage-group
+msgid "Classic"
+msgstr "經典"
+
+#: src/manage-group
+msgid "Only Title"
+msgstr "僅標題"
+
+#: src/manage-group
+msgid "None"
+msgstr "無"
+
+#: src/manage-group
+msgid "Reel Title"
+msgstr "Reel 標題"
+
+#: src/manage-group
+msgid "Lazy Load Videos"
+msgstr "影片延遲載入"
+
+#: src/manage-group
+msgid "Show Ratings"
+msgstr "顯示評分"
+
+#: src/manage-group
+msgid "Show Views"
+msgstr "顯示觀看次數"
+
+#: src/manage-group
+msgid "Loop"
+msgstr "循環"
+
+#: src/manage-group
+msgid "Show Play Button"
+msgstr "顯示播放按鈕"
+
+#: src/manage-group
+msgid "Play Icon Size"
+msgstr "播放圖示大小"
+
+#: src/manage-group
+msgid "Show Add to Cart"
+msgstr "顯示加入購物車"
+
+#: src/manage-group
+msgid "Button Text"
+msgstr "按鈕文字"
+
+#: src/manage-group
+msgid "Add to cart"
+msgstr "加入購物車"
+
+#: src/manage-group
+msgid "View cart"
+msgstr "查看購物車"
+
+#: src/manage-group
+msgid "Adding..."
+msgstr "正在新增..."
+
+#: src/manage-group
+msgid "Product thumbnail"
+msgstr "商品縮圖"
+
+#: src/manage-group
+msgid "Border Width"
+msgstr "邊框寬度"
+
+#: src/manage-group
+msgid "Border Color"
+msgstr "邊框顏色"
+
+#: src/manage-group
+msgid "Background Color"
+msgstr "背景顏色"
+
+#: src/manage-group
+msgid "Border Radius"
+msgstr "圓角半徑"
+
+#: src/manage-group
+msgid "Stacked Buttons"
+msgstr "層疊按鈕"
+
+#: src/manage-group
+msgid "Carousel Buttons"
+msgstr "輪播按鈕"
+
+#: src/manage-group
+msgid "Button Colors"
+msgstr "按鈕顏色"
+
+#: src/manage-group
+msgid "Normal"
+msgstr "一般"
+
+#: src/manage-group
+msgid "Hover"
+msgstr "懸停"
+
+#: src/manage-group
+msgid "Background"
+msgstr "背景"
+
+#: src/manage-group
+msgid "Icon Color"
+msgstr "圖示顏色"
+
+#: src/manage-group
+msgid "View Count Colors"
+msgstr "觀看次數計數器顏色"
+
+#: src/manage-group
+msgid "Text & Icon Color"
+msgstr "文字與圖示顏色"
+
+#: src/manage-group
+msgid "Hover Effect"
+msgstr "懸停效果"
+
+#: src/manage-group
+msgid "Hover effect"
+msgstr "懸停效果"
+
+#: src/manage-group
+msgid "zoom in"
+msgstr "放大"
+
+#: src/manage-group
+msgid "zoom out"
+msgstr "縮小"
+
+#: src/manage-group
+msgid "Play with Sound"
+msgstr "開啟聲音播放"
+
+#: src/manage-group
+msgid "Button Shape"
+msgstr "按鈕形狀"
+
+#: src/manage-group
+msgid "Slide Direction"
+msgstr "滑動方向"
+
+#: src/manage-group
+msgid "Horizontal"
+msgstr "水平"
+
+#: src/manage-group
+msgid "Vertical"
+msgstr "垂直"
+
+#: src/manage-group
+msgid "Disable"
+msgstr "停用"
+
+#: src/manage-group
+msgid "Enable"
+msgstr "啟用"
+
+#: src/manage-group
+msgid "Play on Hover"
+msgstr "懸停時播放"
+
+#: src/manage-group
+msgid "Size"
+msgstr "大小"
+
+#: src/manage-group
+msgid "Gap"
+msgstr "間距"
+
+#: src/manage-group
+msgid "Column Gap"
+msgstr "欄間距"
+
+#: src/manage-group
+msgid "Inside"
+msgstr "內部"
+
+#: src/manage-group
+msgid "Outside"
+msgstr "外部"
+
+#: src/manage-group
+msgid "Attached videos"
+msgstr "已附加的影片"
+
+#: src/manage-group
+msgid "These reels will be shown in this reel widget"
+msgstr "這些 Reel 影片將會顯示在此小工具中"
+
+#: src/manage-group
+msgid "Drag to Sort"
+msgstr "拖曳以排序"
+
+#: src/manage-group
+msgid "All reels"
+msgstr "所有 Reel"
+
+#: src/manage-group
+msgid "Choose reels to attach in this widget"
+msgstr "選擇要附加到此小工具中的 Reel 影片"
+
+#: src/manage-group
+msgid "Search reels..."
+msgstr "搜尋 Reel 影片..."
+
+#: src/manage-group
+msgid "No reels are available to add."
+msgstr "沒有可新增的 Reel 影片。"
+
+#: src/manage-group
+msgid "Click to add this reel"
+msgstr "點擊以新增此 Reel"
+
+#: src/manage-group
+msgid "Reel #%d"
+msgstr "Reel #%d"
+
+#: src/manage-group
+msgid "Edit Story"
+msgstr "編輯 Reel"
+
+#: src/manage-group
+msgid "Remove Story"
+msgstr "移除 Reel"
+
+#: src/manage-group
+msgid "Close preview"
+msgstr "關閉預覽"
+
+#: src/manage-group
+msgid "Disable Preview"
+msgstr "停用預覽"
+
+#: src/manage-group
+msgid "No preview available"
+msgstr "無可用預覽"
+
+#: src/manage-group
+msgid "No reels available for preview."
+msgstr "沒有可供預覽的 Reel。"
+
+#: src/manage-group
+msgid "No media"
+msgstr "無媒體"
+
+#: src/manage-group
+msgid "Reel preview"
+msgstr "Reel 預覽"
+
+#: src/manage-group
+msgid "YouTube preview"
+msgstr "YouTube 預覽"
+
+#: src/manage-group
+msgid "Vimeo preview"
+msgstr "Vimeo 預覽"
+
+#: src/manage-group
+msgid "Invalid YouTube video"
+msgstr "無效的 YouTube 影片"
+
+#: src/manage-group
+msgid "Invalid Vimeo video"
+msgstr "無效的 Vimeo 影片"
+
+#: src/manage-group
+msgid "This is simply a"
+msgstr "這只是向最終使用者展示的"
+
+#: src/manage-group
+msgid "representation intended to show how the preview will appear to end users."
+msgstr "視覺預覽效果，展示給最終使用者的外觀。"
+
+#: src/manage-group
+msgid "No reels have been added to this widget yet. Select some from the list to get started."
+msgstr "此小工具尚未新增任何 Reel 影片。從清單中選取一些開始吧。"
+
+#: src/manage-group
+msgid "Use Global Setting (Default)"
+msgstr "使用全域設定（預設）"
+
+#: src/manage-group
+msgid "Always Hide Out-of-Stock"
+msgstr "一律隱藏缺貨項"
+
+#: src/manage-group
+msgid "Never Hide Out-of-Stock"
+msgstr "從不隱藏缺貨項"
+
+#: src/manage-group
+msgid "Storefront: Reels with sold-out items are hidden"
+msgstr "前端：包含售罄商品的 Reel 影片已隱藏"
+
+#: src/manage-group
+msgid "Storefront: Sold-out cards are hidden from reels"
+msgstr "前端：售罄商品卡片在 Reel 中已隱藏"
+
+#: src/manage-group
+msgid "Storefront: Cards hidden if any item is sold out"
+msgstr "前端：若任一商品售罄則隱藏所有商品卡片"
+
+#: src/manage-group
+msgid "Storefront: Sold-out items show disabled button"
+msgstr "前端：售罄商品顯示停用按鈕"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out cards hidden"
+msgstr "前端：所有 Reel 均可見，售罄卡片隱藏"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, cards hidden if sold out"
+msgstr "前端：所有 Reel 均可見，若售罄則隱藏卡片"
+
+#: src/manage-group
+msgid "Storefront: All reels visible, sold-out items show disabled button"
+msgstr "前端：所有 Reel 均可見，售罄商品顯示停用按鈕"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "(opens in a new tab)"
+msgstr "(在新分頁中開啟)"
+
+#: src/pages/Settings.tsx
+msgid "Automatically display linked reels on WooCommerce product pages by default."
+msgstr "預設自動在 WooCommerce 產品頁面顯示連結的 Reel。"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Change store default"
+msgstr "變更商店預設值"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Choose reels and order"
+msgstr "選擇 Reel 與順序"
+
+#: includes/product-reels/product-editor/class-template.php
+msgid "Choose whether and where this product’s reels show on its page, and which ones in what order."
+msgstr "選擇此產品的 Reel 是否在其頁面顯示、顯示位置，以及顯示哪些與順序。"
+
+#: src/pages/Settings.tsx
+msgid "Default display settings for reels linked to WooCommerce products. Individual products can override these defaults."
+msgstr "與 WooCommerce 產品連結的 Reel 預設顯示設定。個別產品可以覆寫這些預設值。"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Display"
+msgstr "顯示"
+
+#: includes/product-reels/class-display.php
+msgid "Hide"
+msgstr "隱藏"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "More display options"
+msgstr "更多顯示選項"
+
+#: src/product-editor/index.tsx
+msgid "Move down"
+msgstr "下移"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move down: %s"
+msgstr "下移：%s"
+
+#: src/product-editor/index.tsx
+msgid "Move up"
+msgstr "上移"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "Move up: %s"
+msgstr "上移：%s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No ReelsWP reels link to this product yet."
+msgstr "此產品尚未連結任何 ReelsWP Reel。"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "No media, not shown"
+msgstr "無媒體，不顯示"
+
+#: includes/product-reels/class-products-list.php
+msgid "Off (store default)"
+msgstr "關閉 (商店預設)"
+
+#: includes/product-reels/class-display.php src/pages/Settings.tsx
+msgid "Playback"
+msgstr "播放"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product ID."
+msgstr "產品 ID。"
+
+#: src/pages/Settings.tsx
+msgid "Product Page Reels"
+msgstr "產品頁面 Reel"
+
+#: includes/product-reels/product-editor/class-reels-route.php
+msgid "Product not found."
+msgstr "找不到產品。"
+
+#: includes/product-reels/class-renderer.php
+msgid "Reel: %s"
+msgstr "Reel：%s"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Reels"
+msgstr "Reel"
+
+#: includes/product-reels/class-product-metabox.php includes/product-reels/class-products-list.php includes/product-reels/product-editor/class-template.php
+msgid "ReelsWP Reels"
+msgstr "ReelsWP Reel"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "ReelsWP shortcodes and blocks may still show reels depending on placement rules."
+msgstr "ReelsWP 短代碼與區塊仍可能依放置規則顯示 Reel。"
+
+#: src/pages/Settings.tsx
+msgid "Select playback"
+msgstr "選擇播放方式"
+
+#: src/pages/Settings.tsx
+msgid "Select position"
+msgstr "選擇位置"
+
+#: includes/product-reels/class-display.php
+msgid "Show"
+msgstr "顯示"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Show all linked reels"
+msgstr "顯示所有連結的 Reel"
+
+#: includes/product-reels/class-display.php
+msgid "Show on this product"
+msgstr "在此產品顯示"
+
+#: src/pages/Settings.tsx
+msgid "Show reels on product pages"
+msgstr "在產品頁面顯示 Reel"
+
+#: includes/product-reels/class-display.php
+msgid "Shown"
+msgstr "已顯示"
+
+#: includes/product-reels/class-products-list.php
+msgid "Shown (store default off)"
+msgstr "已顯示 (商店預設關閉)"
+
+#: includes/product-reels/class-display.php
+msgid "Store default (%s)"
+msgstr "商店預設 (%s)"
+
+#: includes/product-reels/class-product-metabox.php src/product-editor/index.tsx
+msgid "Tag this product in a reel"
+msgstr "在 Reel 中標記此產品"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Tap to play"
+msgstr "點按播放"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the Add to cart button"
+msgstr "在「加入購物車」按鈕下方"
+
+#: includes/product-reels/class-options.php src/pages/Settings.tsx
+msgid "Under the product images"
+msgstr "在產品圖片下方"
+
+#: includes/product-reels/class-product-metabox.php
+msgid "View on product page"
+msgstr "在產品頁面檢視"
+
+#: includes/product-reels/class-product-meta.php
+msgid "Whether, where, and how ReelsWP reels show on this product page; \"default\" follows ReelsWP > Settings."
+msgstr "ReelsWP Reel 是否、在哪裡以及如何在此產品頁面顯示；「default」遵循 ReelsWP > 設定。"
+
+#: includes/product-reels/class-product-meta.php
+msgid "Which ReelsWP reels show on this product page, and their order."
+msgstr "哪些 ReelsWP Reel 在此產品頁面顯示及其順序。"
+
+#: includes/product-reels/class-products-list.php
+msgid "— No change —"
+msgstr "— 無變更 —"
+
+#: includes/product-reels/class-products-list.php
+msgid "%d reel"
+msgid_plural "%d reels"
+msgstr[0] "%d 個 Reel"
+
+#: src/product-editor/block.json
+msgid "Set whether and where ReelsWP reels show on this product page, and choose and order them."
+msgstr "選擇是否在此產品頁面顯示 ReelsWP Reel 及其位置，然後選擇並排序。"
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce Inactive"
+msgstr "WC 未啟用"
+
+#: src/pages/Settings.tsx
+msgid "WooCommerce is not active."
+msgstr "WooCommerce 尚未啟用。"
+
+#: src/pages/Settings.tsx
+msgid "Please install and activate WooCommerce to enable product page reels."
+msgstr "請安裝並啟用 WooCommerce 以啟用產品頁面 Reel。"

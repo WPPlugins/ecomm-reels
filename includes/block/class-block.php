@@ -8,13 +8,7 @@ class Ecommreels_Block
 {
     public function __construct()
     {
-        add_action('init', [$this, 'register_block']);
         add_action('admin_enqueue_scripts', [$this, 'enqueue_block_editor_assets']);
-    }
-
-    public function register_block()
-    {
-        register_block_type(ECOMMREELS_PATH . 'src/block');
     }
 
     public function enqueue_block_editor_assets()
@@ -23,10 +17,16 @@ class Ecommreels_Block
         if ($screen && $screen->is_block_editor()) {
             wp_enqueue_script(
                 'ecomm-reels-block-editor',
-                ECOMMREELS_ASSETS . 'build/block.js',
+                ECOMMREELS_ASSETS . 'build/block.min.js',
                 ['wp-blocks', 'wp-i18n', 'wp-element', 'wp-block-editor', 'wp-components'],
                 WP_REELS_VER,
                 true
+            );
+
+            wp_set_script_translations(
+                'ecomm-reels-block-editor',
+                'ecomm-reels',
+                ECOMMREELS_PATH . 'languages'
             );
 
             // Pass data to the block editor script
